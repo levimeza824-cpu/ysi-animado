@@ -4,7 +4,13 @@
 |---|---|---|---|---|
 | ¿Qué pasaría si la Tierra dejara de girar? | Tema clásico del nicho (no se copia ninguna historia) | Planeta | 32/35 (1:5 2:5 3:5 4:4 5:5 6:5 7:5) | Propuesta 2026-12-02 |
 | ¿Qué pasaría si cavaras un hoyo que atraviesa la Tierra? | Tema clásico del nicho | Planeta / física | 30/35 (1:5 2:5 3:4 4:4 5:5 6:5 7:5)* | Propuesta 2026-12-02 |
+| ¿Qué pasaría si te quedaras despierto 11 días? | Pregunta cotidiana del nicho + caso real (Randy Gardner, 1964) | Cuerpo | 33/35 (1:5 2:5 3:4 4:5 5:5 6:5 7:4) | Elegida 2026-12-03 |
+| ¿Qué pasaría si todas las abejas desaparecieran? | Tema clásico del nicho | Animales | 29/35 (1:5 2:4 3:4 4:5 5:4 6:5 7:5)** | Propuesta 2026-12-03 |
 | ¿Qué pasaría si la Tierra tuviera anillos como Saturno? | Noticia de ciencia (Monash 2024) | Espacio | 27/35 (1:5 2:4 3:4 4:4 5:3 6:5 7:5) | Propuesta 2026-12-02 |
+
+**Abejas:** el dato fuerte es que NO se acaba la comida (35 % de la producción depende de polinizadores, caída estimada 5–8 %) pero desaparecen el chocolate, el melón y el kiwi. FAO: https://www.fao.org/pollination/about · WEF 2021: https://www.weforum.org/stories/food-water-air/how-essential-are-pollinators-for-global-food-security/
+
+Hoyo y anillos: **en pausa**, repiten la Tierra (objeto del short 1).
 
 *El hoyo es el ejemplo de gancho del propio método; para no sonar igual, buscar otro ángulo.
 
