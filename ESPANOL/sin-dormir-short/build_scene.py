@@ -119,7 +119,7 @@ def on(x, y, z, dist, yaw=0, **k):
     return s
 
 
-WIDE0 = dict(anchor=[R - 0.9, 1.5, -2.2], distance=7.6, yaw=-6, pitch=3, zoom=10, pan=[10, 0])
+WIDE0 = dict(anchor=[R - 0.9, 2.05, -2.2], distance=7.6, yaw=-6, pitch=3, zoom=10, pan=[10, 0])
 shots = [
     # 0 gancho: tú en la cama con ojeras, el reloj y el calendario tachado detrás
     {"start": at(0), **WIDE0, "actions": [act(0, "hR", face="ojeras", pose={"armL": 30, "armR": -30}), act(1.4, "hR", shake=0.5)]},
