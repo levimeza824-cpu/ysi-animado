@@ -214,6 +214,38 @@
     226.0
    ],
    "diameter": 358.0
+  },
+  "dormido": {
+   "file": "faces/dormido.png",
+   "size": [
+    367,
+    420
+   ],
+   "pivot": [
+    181.5,
+    393.9
+   ],
+   "center": [
+    181.5,
+    226.0
+   ],
+   "diameter": 358.0
+  },
+  "ojeras": {
+   "file": "faces/ojeras.png",
+   "size": [
+    370,
+    420
+   ],
+   "pivot": [
+    182.0,
+    387.4
+   ],
+   "center": [
+    182.0,
+    219.0
+   ],
+   "diameter": 359.0
   }
  }
 }

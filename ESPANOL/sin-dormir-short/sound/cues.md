@@ -1,0 +1,85 @@
+# Sound cues (time s, what, dB)
+
+-   0.00 s (f0) noche -24 dB
+-   0.30 s (f9) reloj -15 dB
+-   0.80 s (f24) reloj -15 dB
+-   1.30 s (f39) reloj -15 dB
+-   1.80 s (f54) reloj -15 dB
+-   2.30 s (f69) reloj -15 dB
+-   2.38 s (f71) shot whoosh -16 dB
+-   2.80 s (f84) reloj -15 dB
+-   3.10 s (f93) se apaga -16 dB
+-   3.50 s (f105) se prende -15 dB
+-   4.00 s (f120) se apaga -16 dB
+-   4.40 s (f132) se prende -15 dB
+-   4.64 s (f139) shot whoosh -16 dB
+-   4.91 s (f147) ojos del reloj -12 dB
+-   7.05 s (f212) shot whoosh -16 dB
+-   7.27 s (f218) pajaros -24 dB
+-   9.44 s (f283) shot whoosh -16 dB
+-   9.71 s (f291) bajon -14 dB
+-  11.58 s (f347) shot whoosh -16 dB
+-  11.90 s (f357) tambaleo -18 dB
+-  12.80 s (f384) tambaleo -18 dB
+-  14.42 s (f433) shot whoosh -16 dB
+-  14.64 s (f439) coche -18 dB
+-  15.24 s (f457) derrape -16 dB
+-  16.51 s (f495) shot whoosh -16 dB
+-  16.73 s (f502) amigo habla -24 dB
+-  20.02 s (f601) shot whoosh -16 dB
+-  20.29 s (f609) ronquido -12 dB
+-  22.83 s (f685) shot whoosh -16 dB
+-  23.10 s (f693) despierta -13 dB
+-  23.92 s (f718) shot whoosh -16 dB
+-  24.24 s (f727) cartel -14 dB
+-  25.98 s (f779) shot whoosh -16 dB
+-  26.20 s (f786) publico -20 dB
+-  30.75 s (f922) shot whoosh -16 dB
+-  31.17 s (f935) 11 dias -14 dB
+-  34.08 s (f1022) shot whoosh -16 dB
+-  34.30 s (f1029) grillos -22 dB
+-  35.96 s (f1079) shot whoosh -16 dB
+-  36.23 s (f1087) ojos de la señal -12 dB
+-  36.54 s (f1096) shot whoosh -16 dB
+-  36.86 s (f1106) hola -14 dB
+-  37.72 s (f1132) shot whoosh -16 dB
+-  38.04 s (f1141) duda -17 dB
+-  39.63 s (f1189) shot whoosh -16 dB
+-  39.90 s (f1197) enojo -11 dB
+-  39.95 s (f1198) temblor -18 dB
+-  41.13 s (f1234) shot whoosh -16 dB
+-  42.25 s (f1268) ronquido largo -12 dB
+-  44.16 s (f1325) shot whoosh -16 dB
+-  44.25 s (f1328) ronquido largo -13 dB
+-  44.43 s (f1333) despierta feliz -13 dB
+-  46.08 s (f1382) shot whoosh -16 dB
+-  46.40 s (f1392) laboratorio -22 dB
+-  48.84 s (f1465) shot whoosh -16 dB
+-  49.11 s (f1473) rata asustada -12 dB
+-  50.96 s (f1529) shot whoosh -16 dB
+-  51.23 s (f1537) trofeo -12 dB
+-  53.05 s (f1592) shot whoosh -16 dB
+-  53.32 s (f1600) prohibido -10 dB
+-  54.61 s (f1638) shot whoosh -16 dB
+-  55.33 s (f1660) click de la luz -12 dB
+-  55.43 s (f1663) noche -24 dB
+-  56.14 s (f1684) shot whoosh -16 dB
+-  56.56 s (f1697) ronquido -14 dB
+-  58.21 s (f1746) shot whoosh -16 dB
+-  58.53 s (f1756) limpieza -16 dB
+-  59.99 s (f1800) shot whoosh -16 dB
+-  60.26 s (f1808) dias -15 dB
+-  60.38 s (f1811) dias -15 dB
+-  60.50 s (f1815) dias -15 dB
+-  60.62 s (f1819) dias -15 dB
+-  60.74 s (f1822) dias -15 dB
+-  60.86 s (f1826) dias -15 dB
+-  60.98 s (f1829) dias -15 dB
+-  61.10 s (f1833) dias -15 dB
+-  61.22 s (f1837) dias -15 dB
+-  61.34 s (f1840) dias -15 dB
+-  61.46 s (f1844) dias -15 dB
+-  61.46 s (f1844) shot whoosh -16 dB
+-  61.73 s (f1852) señal sonrie -12 dB
+-  62.88 s (f1886) shot whoosh -16 dB
+-  63.15 s (f1894) loop noche -24 dB

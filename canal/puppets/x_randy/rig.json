@@ -150,6 +150,22 @@
     96.0
    ],
    "diameter": 250.0
+  },
+  "dormido": {
+   "file": "faces/dormido.png",
+   "size": [
+    252,
+    216
+   ],
+   "pivot": [
+    118.0,
+    216.0
+   ],
+   "center": [
+    125.5,
+    96.0
+   ],
+   "diameter": 250.0
   }
  }
 }
