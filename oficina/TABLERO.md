@@ -10,6 +10,6 @@ Estados: `1-TEMA ELEGIDO` → `2-GUION LISTO (esperando visto bueno y voz)` → 
 | Video | Carpeta | Estado | Nota |
 |---|---|---|---|
 | ¿Qué pasaría si la Tierra dejara de girar? | `ESPANOL/tierra-quieta-short` | 6-PUBLICADO (2026-12-03: YouTube, TikTok, Instagram, Facebook vía Blotato) | Ganó por catástrofe de planeta en 1 imagen + datos claros (space.com, astronomy.com, universetoday). |
-| ¿Qué pasaría si te quedaras despierto 11 días? | `ESPANOL/sin-dormir-short` | 3-VOZ LISTA (64,25 s) | Cuerpo, objeto nuevo; caso real con fuentes (NPR, Guinness, CDC). |
+| ¿Qué pasaría si te quedaras despierto 11 días? | `ESPANOL/sin-dormir-short` | 5-LISTO PARA SUBIR (64,27 s; video + miniatura, 2026-12-03) | Cuerpo, objeto nuevo; caso real con fuentes (NPR, Guinness, CDC). |
 
 ## Ya hechos (no repetir el tema)
