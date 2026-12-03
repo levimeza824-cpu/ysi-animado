@@ -1,0 +1,15 @@
+{
+ "titulo": "¿Quién pasa el LIMBO? 🦒 Olimpiadas Salvajes",
+ "tomas": [
+  {"n": 5, "desde": 6.0, "dur": 2.2, "texto": "¿QUIÉN ROMPIÓ\nEL LIMBO?", "y": 0.62, "sfx": [["whoa", 0.1], ["whoosh", 2.05]]},
+  {"n": 1, "dur": 9.0, "etiqueta": "RONDA 1: FLAMENCO", "sfx": [["applause", 5.0], ["hurrah", 6.0], ["whoosh", 8.85]]},
+  {"n": 2, "dur": 9.0, "etiqueta": "RONDA 2: JABALÍ", "sfx": [["whoosh", 1.0], ["whoa", 2.0], ["applause", 5.5], ["whoosh", 8.85]]},
+  {"n": 3, "dur": 9.0, "etiqueta": "RONDA 3: ELEFANTE", "texto": "¡TRAMPA!", "texto_t": 5.0, "y": 0.62, "sfx": [["boing", 2.5], ["whoa", 5.0], ["whoosh", 8.85]]},
+  {"n": 7, "dur": 2.5, "sfx": [["whoosh", 2.35]]},
+  {"n": 4, "dur": 8.0, "etiqueta": "RONDA 4: SERPIENTE", "texto": "DEMASIADO\nFÁCIL", "texto_t": 4.0, "y": 0.62, "sfx": [["whoosh", 7.85]]},
+  {"n": 5, "dur": 10.0, "etiqueta": "RONDA 5: HIPOPÓTAMO", "sfx": [["creak", 1.0], ["snare_roll", 3.0], ["boing_big", 6.0], ["cymbal", 6.05], ["hurrah", 6.5], ["applause", 7.0], ["whoosh", 9.85]]},
+  {"n": 8, "dur": 2.5, "sfx": [["hurrah", 0.2], ["whoosh", 2.35]]},
+  {"n": 6, "dur": 10.0, "etiqueta": "RONDA 6: JIRAFA", "texto": "¡GANA LA\nJIRAFA!", "texto_t": 6.0, "y": 0.62, "sfx": [["snare_roll", 1.0], ["cymbal", 5.5], ["hurrah", 5.6], ["applause", 6.0], ["whoa", 2.0]]}
+ ],
+ "final": "¿QUIÉN SIGUE? 👇"
+}

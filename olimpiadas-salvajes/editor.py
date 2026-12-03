@@ -26,8 +26,8 @@ def fit(fr, extra=1.0):
     return fr[y:y + H, x:x + W]
 
 class Src:
-    def __init__(self, n, dur):
-        self.dur, f = dur, P("clips", f"{n}.mp4")
+    def __init__(self, n, dur, desde=0.0):
+        self.dur, self.desde, f = dur, desde, P("clips", f"{n}.mp4")
         self.frames = None
         if os.path.exists(f):
             cap = cv2.VideoCapture(f); self.fps = cap.get(cv2.CAP_PROP_FPS) or 24; self.frames = []
@@ -41,13 +41,14 @@ class Src:
 
     def get(self, t):
         if self.frames:
-            i = min(int(t * self.fps * min(1.0, len(self.frames) / self.fps / self.dur)), len(self.frames) - 1)
+            libre = len(self.frames) / self.fps - self.desde
+            i = min(int((self.desde + t * min(1.0, libre / self.dur)) * self.fps), len(self.frames) - 1)
             return self.frames[i]
         z = 1 + 0.025 * t
         M = cv2.getRotationMatrix2D((W / 2, H / 2), 0, z)
         return cv2.warpAffine(self.img, M, (W, H), borderMode=cv2.BORDER_REFLECT)
 
-srcs = [Src(t["n"], t["dur"]) for t in tomas]
+srcs = [Src(t["n"], t["dur"], t.get("desde", 0.0)) for t in tomas]
 
 # ---------------- textos (blanco, contorno negro grueso, pop) ----------------
 FONT = os.path.join(ROOT, "..", "ESPANOL", "lago-cdmx-short", "fonts", "ArchivoBlack-Regular.ttf")
@@ -84,6 +85,17 @@ def overlay(img, txt, t_in, cy=0.2):
     img[ya:yb, xa:xb] = img[ya:yb, xa:xb] * (1 - sa) + rgb[ya - y0:yb - y0, xa - x0:xb - x0] * sa
     return img
 
+fnt_s = ImageFont.truetype(FONT, round(H * 0.026))
+def label(img, txt):
+    if ("L", txt) not in cache:
+        l, t, r, b = fnt_s.getbbox(txt); pw, ph = round(H * 0.012), round(H * 0.008)
+        im = Image.new("RGBA", (r - l + 2 * pw, b - t + 2 * ph), (0, 0, 0, 170)); d = ImageDraw.Draw(im)
+        d.text((pw - l, ph - t), txt, font=fnt_s, fill=(255, 255, 255, 255))
+        a = np.array(im).astype(np.float32); cache[("L", txt)] = (a[..., 2::-1].copy(), a[..., 3:] / 255)
+    rgb, a = cache[("L", txt)]; h, w = a.shape[:2]; x0, y0 = (W - w) // 2, round(H * 0.085)
+    img[y0:y0 + h, x0:x0 + w] = img[y0:y0 + h, x0:x0 + w] * (1 - a) + rgb * a
+    return img
+
 def render_video(out):
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}",
                            "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "18",
@@ -96,6 +108,7 @@ def render_video(out):
         if lt < 2 / FPS and k > 0:                                    # corte seco con un golpe de zoom de 2 cuadros
             img = cv2.warpAffine(img, cv2.getRotationMatrix2D((W / 2, H / 2), 0, 1.06 - 0.03 * f % 2), (W, H),
                                  borderMode=cv2.BORDER_REFLECT)
+        if tomas[k].get("etiqueta"): img = label(img, tomas[k]["etiqueta"])
         tin = tomas[k].get("texto_t", 0.0)
         if tomas[k].get("texto") and lt >= tin:
             img = overlay(img, tomas[k]["texto"], lt - tin, cy=tomas[k].get("y", 0.2))
