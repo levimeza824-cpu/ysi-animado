@@ -1,0 +1,147 @@
+{
+ "titulo": "¡El HIPOPÓTAMO saltó en el trampolín! 🦛",
+ "tomas": [
+  {
+   "n": 0,
+   "dur": 2.6,
+   "texto": "¿QUIÉN LO DEJÓ\nSALTAR?",
+   "sfx": [
+    [
+     "whoa",
+     0.3
+    ],
+    [
+     "whoosh",
+     2.45
+    ]
+   ],
+   "y": 0.5
+  },
+  {
+   "n": 1,
+   "dur": 2.4,
+   "texto": "OLIMPIADAS\nSALVAJES",
+   "sfx": [
+    [
+     "hurrah",
+     0.1
+    ],
+    [
+     "applause",
+     0.0
+    ],
+    [
+     "whoosh",
+     2.25
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "dur": 2.2,
+   "texto": "JUECES MUY\nEXIGENTES",
+   "sfx": [
+    [
+     "whoosh",
+     2.05
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "dur": 3.0,
+   "texto": "EL MONO:\nPERFECTO",
+   "sfx": [
+    [
+     "boing",
+     0.6
+    ],
+    [
+     "applause",
+     1.2
+    ],
+    [
+     "whoosh",
+     2.85
+    ]
+   ],
+   "y": 0.5
+  },
+  {
+   "n": 4,
+   "dur": 3.4,
+   "texto": "TURNO DEL\nHIPOPÓTAMO...",
+   "sfx": [
+    [
+     "creak",
+     0.2
+    ],
+    [
+     "snare_roll",
+     0.6
+    ],
+    [
+     "whoosh",
+     3.25
+    ]
+   ],
+   "y": 0.1
+  },
+  {
+   "n": 5,
+   "dur": 2.4,
+   "texto": "¡¡DESPEGUE!!",
+   "sfx": [
+    [
+     "boing_big",
+     0.0
+    ],
+    [
+     "cymbal",
+     0.05
+    ],
+    [
+     "whoosh",
+     2.25
+    ]
+   ],
+   "y": 0.62
+  },
+  {
+   "n": 6,
+   "dur": 2.3,
+   "texto": "¿Y AHORA?",
+   "sfx": [
+    [
+     "whoa",
+     0.1
+    ],
+    [
+     "whoosh_down",
+     1.5
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "dur": 4.2,
+   "texto": "¡10 DE 10!",
+   "texto_t": 1.2,
+   "sfx": [
+    [
+     "splash",
+     0.0
+    ],
+    [
+     "hurrah",
+     1.0
+    ],
+    [
+     "applause",
+     1.0
+    ]
+   ]
+  }
+ ],
+ "final": "¿QUIÉN SIGUE? 👇"
+}

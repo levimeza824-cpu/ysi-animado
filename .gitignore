@@ -13,3 +13,7 @@ ESPANOL/lago-cdmx-short/clips/
 ESPANOL/lago-cdmx-short/img/
 ESPANOL/lago-cdmx-short/sound/*.wav
 ESPANOL/lago-cdmx-short/voice/*.wav
+olimpiadas-salvajes/*/img/
+olimpiadas-salvajes/*/clips/
+olimpiadas-salvajes/*/*.mp4
+olimpiadas-salvajes/*/_audio.wav
