@@ -9,6 +9,6 @@ Estados: `1-TEMA ELEGIDO` → `2-GUION LISTO (esperando visto bueno y voz)` → 
 ## En curso
 | Video | Carpeta | Estado | Nota |
 |---|---|---|---|
-| ¿Qué pasaría si la Tierra dejara de girar? | `ESPANOL/tierra-quieta-short` | 5-LISTO PARA SUBIR | Ganó por catástrofe de planeta en 1 imagen + datos claros (space.com, astronomy.com, universetoday). |
+| ¿Qué pasaría si la Tierra dejara de girar? | `ESPANOL/tierra-quieta-short` | 6-PUBLICADO (2026-12-03: YouTube, TikTok, Instagram, Facebook vía Blotato) | Ganó por catástrofe de planeta en 1 imagen + datos claros (space.com, astronomy.com, universetoday). |
 
 ## Ya hechos (no repetir el tema)
