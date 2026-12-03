@@ -1,0 +1,164 @@
+[
+ {
+  "clip": 0,
+  "inicio": 0.0,
+  "fin": 3.403,
+  "salida": "destello"
+ },
+ {
+  "clip": 1,
+  "inicio": 3.403,
+  "fin": 4.592,
+  "salida": "empuje"
+ },
+ {
+  "clip": 2,
+  "inicio": 4.592,
+  "fin": 7.392,
+  "salida": "negro"
+ },
+ {
+  "clip": 3,
+  "inicio": 7.392,
+  "fin": 9.627,
+  "salida": "empuje"
+ },
+ {
+  "clip": 4,
+  "inicio": 9.627,
+  "fin": 13.298,
+  "salida": "negro"
+ },
+ {
+  "clip": 5,
+  "inicio": 13.298,
+  "fin": 16.166,
+  "salida": "destello"
+ },
+ {
+  "clip": 6,
+  "inicio": 16.166,
+  "fin": 18.412,
+  "salida": "negro"
+ },
+ {
+  "clip": 7,
+  "inicio": 18.412,
+  "fin": 20.502,
+  "salida": "empuje"
+ },
+ {
+  "clip": 9,
+  "inicio": 20.502,
+  "fin": 22.864,
+  "salida": "giro"
+ },
+ {
+  "clip": 8,
+  "inicio": 22.864,
+  "fin": 24.198,
+  "salida": "negro"
+ },
+ {
+  "clip": 10,
+  "inicio": 24.198,
+  "fin": 25.861,
+  "salida": "negro"
+ },
+ {
+  "clip": 11,
+  "inicio": 25.861,
+  "fin": 28.748,
+  "salida": "empuje"
+ },
+ {
+  "clip": 12,
+  "inicio": 28.748,
+  "fin": 32.862,
+  "salida": "negro"
+ },
+ {
+  "clip": 13,
+  "inicio": 32.862,
+  "fin": 35.888,
+  "salida": "destello"
+ },
+ {
+  "clip": 14,
+  "inicio": 35.888,
+  "fin": 38.728,
+  "salida": "negro"
+ },
+ {
+  "clip": 15,
+  "inicio": 38.728,
+  "fin": 40.702,
+  "salida": "empuje"
+ },
+ {
+  "clip": 16,
+  "inicio": 40.702,
+  "fin": 42.561,
+  "salida": "negro"
+ },
+ {
+  "clip": 17,
+  "inicio": 42.561,
+  "fin": 45.773,
+  "salida": "destello"
+ },
+ {
+  "clip": 18,
+  "inicio": 45.773,
+  "fin": 47.2,
+  "salida": "negro"
+ },
+ {
+  "clip": 19,
+  "inicio": 47.2,
+  "fin": 49.169,
+  "salida": "empuje"
+ },
+ {
+  "clip": 20,
+  "inicio": 49.169,
+  "fin": 50.792,
+  "salida": "negro"
+ },
+ {
+  "clip": 21,
+  "inicio": 50.792,
+  "fin": 52.142,
+  "salida": "giro"
+ },
+ {
+  "clip": 22,
+  "inicio": 52.142,
+  "fin": 54.348,
+  "salida": "negro"
+ },
+ {
+  "clip": 23,
+  "inicio": 54.348,
+  "fin": 56.276,
+  "salida": "destello"
+ },
+ {
+  "clip": 24,
+  "inicio": 56.276,
+  "fin": 58.134,
+  "salida": "negro"
+ },
+ {
+  "clip": 25,
+  "inicio": 58.134,
+  "fin": 59.395,
+  "salida": "empuje"
+ },
+ {
+  "clip": 26,
+  "inicio": 59.395,
+  "fin": 61.85,
+  "salida": null
+ }
+]
