@@ -1,0 +1,71 @@
+# Sound cues (time s, what, dB)
+
+-   0.00 s (f0) beach waves -22 dB
+-   0.00 s (f0) gulls -26 dB
+-   1.62 s (f49) shot whoosh -16 dB
+-   1.89 s (f57) brake screech -10 dB
+-   2.74 s (f82) brake hit -10 dB
+-   3.86 s (f116) shot whoosh -16 dB
+-   4.18 s (f125) fly off -9 dB
+-   4.18 s (f125) launch -14 dB
+-   8.09 s (f243) shot whoosh -16 dB
+-   8.36 s (f251) ground groans -14 dB
+-   9.53 s (f286) shot whoosh -16 dB
+-   9.80 s (f294) whoa -12 dB
+-  10.46 s (f314) shot whoosh -16 dB
+-  10.68 s (f320) wind -16 dB
+-  11.27 s (f338) shot whoosh -16 dB
+-  11.54 s (f346) sea -12 dB
+-  12.05 s (f361) shot whoosh -16 dB
+-  12.27 s (f368) storm wind -15 dB
+-  12.87 s (f386) people fly -14 dB
+-  13.12 s (f394) people fly -14 dB
+-  13.37 s (f401) people fly -14 dB
+-  17.10 s (f513) shot whoosh -16 dB
+-  17.42 s (f523) pass the plane -11 dB
+-  20.03 s (f601) shot whoosh -16 dB
+-  20.30 s (f609) wave roar -12 dB
+-  20.55 s (f616) wave hit -11 dB
+-  22.52 s (f676) shot whoosh -16 dB
+-  22.84 s (f685) slow down -17 dB
+-  24.95 s (f749) shot whoosh -16 dB
+-  25.37 s (f761) clock tick -15 dB
+-  25.87 s (f776) clock tick -15 dB
+-  26.37 s (f791) clock tick -15 dB
+-  26.87 s (f806) clock tick -15 dB
+-  27.37 s (f821) clock tick -15 dB
+-  27.80 s (f834) shot whoosh -16 dB
+-  28.07 s (f842) pages -14 dB
+-  28.32 s (f850) 365 -14 dB
+-  29.13 s (f874) shot whoosh -16 dB
+-  29.55 s (f886) sun rises -17 dB
+-  30.76 s (f923) shot whoosh -16 dB
+-  30.98 s (f929) hot air -24 dB
+-  32.73 s (f982) shot whoosh -16 dB
+-  32.95 s (f989) night crickets -22 dB
+-  34.77 s (f1043) shot whoosh -16 dB
+-  35.99 s (f1080) ice cream melts -14 dB
+-  36.29 s (f1089) hop -15 dB
+-  37.45 s (f1124) shot whoosh -16 dB
+-  37.67 s (f1130) freezing wind -17 dB
+-  37.77 s (f1133) teeth chatter -18 dB
+-  40.11 s (f1203) shot whoosh -16 dB
+-  40.43 s (f1213) side eye -14 dB
+-  42.50 s (f1275) shot whoosh -16 dB
+-  42.82 s (f1285) water moves -18 dB
+-  44.78 s (f1343) shot whoosh -16 dB
+-  45.10 s (f1353) continent -12 dB
+-  47.97 s (f1439) shot whoosh -16 dB
+-  48.29 s (f1449) oceans -18 dB
+-  50.98 s (f1529) shot whoosh -16 dB
+-  51.30 s (f1539) no sea -14 dB
+-  52.10 s (f1563) empty wind -24 dB
+-  52.85 s (f1586) shot whoosh -16 dB
+-  54.80 s (f1644) shot whoosh -16 dB
+-  55.12 s (f1654) sweat -14 dB
+-  58.04 s (f1741) shot whoosh -16 dB
+-  58.36 s (f1751) number -12 dB
+-  58.36 s (f1751) number hit -12 dB
+-  61.26 s (f1838) shot whoosh -16 dB
+-  61.48 s (f1844) beach again -22 dB
+-  61.78 s (f1853) hop -14 dB

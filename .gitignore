@@ -1,0 +1,8 @@
+# se regeneran solos
+node_modules/
+__pycache__/
+canal/*/out/v*_stills/
+canal/*/out/picture.mp4
+ESPANOL/*/voice/*.wav
+ESPANOL/*/sound/*.wav
+ESPANOL/*/qc/

@@ -1,0 +1,14 @@
+# Tablero de la oficina: ¿Y Si...? Animado
+
+Estados: `1-TEMA ELEGIDO` → `2-GUION LISTO (esperando visto bueno y voz)` → `3-VOZ LISTA` → `4-VIDEO LISTO` → `5-LISTO PARA SUBIR` → `6-PUBLICADO (fecha)` → `7-MEDIDO (REVENTÓ / NORMAL / FALLÓ)`.
+
+**Lo único que hace el usuario:** dar el visto bueno al guion, generar la voz (dejar `voice/original.mp3`) y subir los videos cuando estén en 5.
+
+**Créditos autorizados:** preguntar siempre. Gastado: ElevenLabs 796 (toma 1, corta) + 1.013 (toma 2) = 1.809 créditos en el short tierra-quieta.
+
+## En curso
+| Video | Carpeta | Estado | Nota |
+|---|---|---|---|
+| ¿Qué pasaría si la Tierra dejara de girar? | `ESPANOL/tierra-quieta-short` | 5-LISTO PARA SUBIR | Ganó por catástrofe de planeta en 1 imagen + datos claros (space.com, astronomy.com, universetoday). |
+
+## Ya hechos (no repetir el tema)
