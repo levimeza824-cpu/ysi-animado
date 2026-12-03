@@ -1,0 +1,36 @@
+  0.100s  empuje con desenfoque (zoom/whip)
+  6.333s  destello de luz
+  7.533s  empuje con desenfoque (zoom/whip)
+  9.433s  fundido a negro
+ 11.567s  otro (giro/deslizamiento)
+ 14.150s  fundido a negro
+ 14.800s  otro (giro/deslizamiento)
+ 15.133s  otro (giro/deslizamiento)
+ 15.467s  otro (giro/deslizamiento)
+ 16.600s  destello de luz
+ 18.450s  fundido a negro
+ 21.133s  empuje con desenfoque (zoom/whip)
+ 23.900s  fundido a negro
+ 26.233s  empuje con desenfoque (zoom/whip)
+ 28.550s  fundido a negro
+ 31.283s  fundido a negro
+ 32.983s  fundido a negro
+ 35.667s  empuje con desenfoque (zoom/whip)
+ 37.733s  fundido a negro
+ 39.333s  empuje con desenfoque (zoom/whip)
+ 40.700s  destello de luz
+ 43.233s  fundido a negro
+ 45.933s  destello de luz
+ 47.433s  fundido a negro
+ 51.633s  destello de luz
+ 53.750s  fundido a negro
+ 56.833s  fundido a negro
+ 58.567s  fundido a negro
+ 60.200s  empuje con desenfoque (zoom/whip)
+ 62.300s  fundido a negro
+ 65.267s  otro (giro/deslizamiento)
+ 67.583s  fundido a negro
+ 69.833s  destello de luz
+ 72.533s  otro (giro/deslizamiento)
+ 73.033s  fundido a negro
+ 75.767s  empuje con desenfoque (zoom/whip)
