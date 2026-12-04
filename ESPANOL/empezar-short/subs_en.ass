@@ -1,0 +1,39 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: EN,Archivo Black,64,&H00FFFFFF,&H00FFFFFF,&H00251927,&H80000000,0,0,0,0,100,100,0,0,1,7,3,2,80,80,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.02,0:00:02.48,EN,,0,0,0,,{\fad(60,60)}TWO FRIENDS SAVE THE SAME EVERY MONTH:
+Dialogue: 0,0:00:02.48,0:00:03.76,EN,,0,0,0,,{\fad(60,60)}TWO THOUSAND PESOS.
+Dialogue: 0,0:00:03.76,0:00:07.33,EN,,0,0,0,,{\fad(60,60)}THE ONLY DIFFERENCE IS ONE STARTS TEN YEARS EARLIER.
+Dialogue: 0,0:00:07.33,0:00:09.37,EN,,0,0,0,,{\fad(60,60)}ANA STARTS AT TWENTY-FIVE.
+Dialogue: 0,0:00:09.37,0:00:10.33,EN,,0,0,0,,{\fad(60,60)}BETO SAYS:
+Dialogue: 0,0:00:10.33,0:00:11.55,EN,,0,0,0,,{\fad(60,60)}I'M STILL YOUNG,
+Dialogue: 0,0:00:11.55,0:00:13.32,EN,,0,0,0,,{\fad(60,60)}I'LL START AT THIRTY-FIVE.
+Dialogue: 0,0:00:13.37,0:00:15.79,EN,,0,0,0,,{\fad(60,60)}BOTH INVEST AT EIGHT PERCENT A YEAR,
+Dialogue: 0,0:00:15.79,0:00:17.35,EN,,0,0,0,,{\fad(60,60)}UNTIL SIXTY-FIVE.
+Dialogue: 0,0:00:17.35,0:00:19.87,EN,,0,0,0,,{\fad(60,60)}BETO PUTS MONEY IN FOR THIRTY YEARS.
+Dialogue: 0,0:00:19.87,0:00:20.20,EN,,0,0,0,,{\fad(60,60)}ANA,
+Dialogue: 0,0:00:20.20,0:00:21.52,EN,,0,0,0,,{\fad(60,60)}FOR FORTY.
+Dialogue: 0,0:00:21.52,0:00:23.77,EN,,0,0,0,,{\fad(60,60)}IT LOOKS LIKE ANA PUTS IN JUST A BIT MORE:
+Dialogue: 0,0:00:23.77,0:00:26.16,EN,,0,0,0,,{\fad(60,60)}TWO HUNDRED FORTY THOUSAND PESOS MORE.
+Dialogue: 0,0:00:26.16,0:00:27.54,EN,,0,0,0,,{\fad(60,60)}BUT AT SIXTY-FIVE,
+Dialogue: 0,0:00:27.54,0:00:29.94,EN,,0,0,0,,{\fad(60,60)}BETO HAS ALMOST THREE MILLION.
+Dialogue: 0,0:00:29.94,0:00:32.43,EN,,0,0,0,,{\fad(60,60)}AND ANA HAS ALMOST SEVEN MILLION.
+Dialogue: 0,0:00:32.45,0:00:33.14,EN,,0,0,0,,{\fad(60,60)}AND LOOK:
+Dialogue: 0,0:00:33.14,0:00:37.00,EN,,0,0,0,,{\fad(60,60)}THOSE TEN YEARS ARE WORTH FOUR MILLION PESOS.
+Dialogue: 0,0:00:37.00,0:00:39.59,EN,,0,0,0,,{\fad(60,60)}MORE THAN BETO SAVED IN HIS WHOLE LIFE.
+Dialogue: 0,0:00:39.59,0:00:41.94,EN,,0,0,0,,{\fad(60,60)}THE FIRST YEARS WORK THE HARDEST,
+Dialogue: 0,0:00:41.94,0:00:44.08,EN,,0,0,0,,{\fad(60,60)}BECAUSE THEY HAVE MORE TIME TO GROW.
+Dialogue: 0,0:00:44.08,0:00:46.67,EN,,0,0,0,,{\fad(60,60)}SEVEN MILLION VERSUS THREE MILLION,
+Dialogue: 0,0:00:46.67,0:00:48.83,EN,,0,0,0,,{\fad(60,60)}JUST FOR WAITING TEN YEARS.
+Dialogue: 0,0:00:48.83,0:00:52.32,EN,,0,0,0,,{\fad(60,60)}TAG THAT FRIEND WHO ALWAYS SAYS HE'LL START ON MONDAY.
+Dialogue: 0,0:00:52.32,0:00:54.64,EN,,0,0,0,,{\fad(60,60)}AND TOMORROW I'LL TELL YOU HOW MANY YEARS IT WOULD TAKE
+Dialogue: 0,0:00:54.64,0:00:57.78,EN,,0,0,0,,{\fad(60,60)}TO WIN THE LOTTERY BUYING ONE TICKET A WEEK.

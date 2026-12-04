@@ -1,0 +1,42 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: EN,Archivo Black,64,&H00FFFFFF,&H00FFFFFF,&H00251927,&H80000000,0,0,0,0,100,100,0,0,1,7,3,2,80,80,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.03,0:00:02.39,EN,,0,0,0,,{\fad(60,60)}IF YOU KEEP YOUR MONEY UNDER THE MATTRESS,
+Dialogue: 0,0:00:02.39,0:00:04.27,EN,,0,0,0,,{\fad(60,60)}SOMEONE IS STEALING IT.
+Dialogue: 0,0:00:04.27,0:00:05.71,EN,,0,0,0,,{\fad(60,60)}AND IT'S NOT A THIEF.
+Dialogue: 0,0:00:05.73,0:00:07.31,EN,,0,0,0,,{\fad(60,60)}IT'S INFLATION.
+Dialogue: 0,0:00:07.41,0:00:10.59,EN,,0,0,0,,{\fad(60,60)}SAY PRICES GO UP FOUR PERCENT A YEAR.
+Dialogue: 0,0:00:10.59,0:00:10.79,EN,,0,0,0,,{\fad(60,60)}TODAY,
+Dialogue: 0,0:00:10.79,0:00:13.95,EN,,0,0,0,,{\fad(60,60)}A HUNDRED PESOS BUYS YOU A SMALL BAG OF GROCERIES.
+Dialogue: 0,0:00:13.95,0:00:14.92,EN,,0,0,0,,{\fad(60,60)}NEXT YEAR,
+Dialogue: 0,0:00:14.92,0:00:17.76,EN,,0,0,0,,{\fad(60,60)}THOSE SAME GROCERIES COST A HUNDRED AND FOUR.
+Dialogue: 0,0:00:17.76,0:00:19.49,EN,,0,0,0,,{\fad(60,60)}YOUR HUNDRED PESOS ARE STILL THERE,
+Dialogue: 0,0:00:19.49,0:00:20.47,EN,,0,0,0,,{\fad(60,60)}ALL OF THEM.
+Dialogue: 0,0:00:20.47,0:00:22.08,EN,,0,0,0,,{\fad(60,60)}BUT THEY'RE NOT ENOUGH ANYMORE.
+Dialogue: 0,0:00:22.08,0:00:22.82,EN,,0,0,0,,{\fad(60,60)}AND LOOK:
+Dialogue: 0,0:00:22.82,0:00:24.51,EN,,0,0,0,,{\fad(60,60)}THIS HAPPENS IN SILENCE.
+Dialogue: 0,0:00:24.51,0:00:26.21,EN,,0,0,0,,{\fad(60,60)}NOBODY TAKES A SINGLE BILL FROM YOU.
+Dialogue: 0,0:00:26.21,0:00:28.95,EN,,0,0,0,,{\fad(60,60)}WHAT YOU CAN BUY WITH IT JUST SHRINKS.
+Dialogue: 0,0:00:28.96,0:00:29.91,EN,,0,0,0,,{\fad(60,60)}IN TEN YEARS,
+Dialogue: 0,0:00:29.91,0:00:33.16,EN,,0,0,0,,{\fad(60,60)}YOUR HUNDRED PESOS BUY WHAT COSTS SIXTY-EIGHT TODAY.
+Dialogue: 0,0:00:33.16,0:00:34.10,EN,,0,0,0,,{\fad(60,60)}IN TWENTY YEARS,
+Dialogue: 0,0:00:34.10,0:00:36.42,EN,,0,0,0,,{\fad(60,60)}WHAT COSTS FORTY-FIVE TODAY.
+Dialogue: 0,0:00:36.42,0:00:39.49,EN,,0,0,0,,{\fad(60,60)}YOU LOST MORE THAN HALF WITHOUT SPENDING ANYTHING.
+Dialogue: 0,0:00:39.49,0:00:41.81,EN,,0,0,0,,{\fad(60,60)}THAT'S WHY SAVING ISN'T ENOUGH.
+Dialogue: 0,0:00:41.81,0:00:43.32,EN,,0,0,0,,{\fad(60,60)}YOUR MONEY HAS TO GROW
+Dialogue: 0,0:00:43.32,0:00:45.09,EN,,0,0,0,,{\fad(60,60)}AT LEAST AS FAST AS PRICES.
+Dialogue: 0,0:00:45.09,0:00:45.73,EN,,0,0,0,,{\fad(60,60)}IF NOT,
+Dialogue: 0,0:00:45.73,0:00:48.32,EN,,0,0,0,,{\fad(60,60)}EVERY YEAR YOU'RE A LITTLE POORER.
+Dialogue: 0,0:00:48.38,0:00:50.17,EN,,0,0,0,,{\fad(60,60)}DO YOU KEEP MONEY AT HOME?
+Dialogue: 0,0:00:50.17,0:00:52.34,EN,,0,0,0,,{\fad(60,60)}COMMENT HOW LONG IT'S BEEN THERE.
+Dialogue: 0,0:00:52.34,0:00:54.46,EN,,0,0,0,,{\fad(60,60)}AND TOMORROW I'LL TELL YOU WHY TWO FRIENDS WHO SAVE THE SAME
+Dialogue: 0,0:00:54.46,0:00:58.27,EN,,0,0,0,,{\fad(60,60)}END UP FOUR MILLION APART.

@@ -55,6 +55,7 @@ def vertical(name, t, l1, l2, cta, col):
     shade = Image.new("RGBA", bg.size, (25, 10, 45, 255)); shade.putalpha(g.resize(bg.size)); bg.alpha_composite(shade)
     d = ImageDraw.Draw(bg)
     px = fit([l1, l2], 980, 150)
+    while F(int(px * 1.12)).getlength(l2) > 980: px -= 4
     d.text((540, 300), l1, font=F(px), fill=WHITE, stroke_width=px // 9, stroke_fill=LINE, anchor="mm")
     d.text((540, 300 + px * 1.18), l2, font=F(int(px * 1.12)), fill=YEL, stroke_width=px // 8, stroke_fill=LINE, anchor="mm")
     y = 300 + px * 1.18 + px * 0.95
@@ -77,6 +78,7 @@ def horizontal(name, vert, l1, l2, cta, col):
     bg.alpha_composite(sh.filter(ImageFilter.GaussianBlur(12)), (W - crop.width - 30, 12)); bg.paste(crop, (W - crop.width - 20, 22), m)
     d = ImageDraw.Draw(bg)
     px = fit([l1, l2], 560, 96)
+    while F(int(px * 1.1)).getlength(l2) > 560: px -= 4
     d.text((310, 190), l1, font=F(px), fill=WHITE, stroke_width=px // 9, stroke_fill=LINE, anchor="mm")
     d.text((310, 190 + px * 1.2), l2, font=F(int(px * 1.1)), fill=YEL, stroke_width=px // 8, stroke_fill=LINE, anchor="mm")
     pill(d, 310, 520, cta, fit([cta], 520, 40), col)
