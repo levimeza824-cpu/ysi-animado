@@ -14,7 +14,7 @@
 - **Escenario 3D:** `node /root/.claude/skills/ricksclips-short-style/scripts/stage/render.mjs` (esta fábrica corre en la nube de Claude Code, Linux, sin Google Chrome: renderizar **sin** `--chrome`, usa el Chromium instalado)
 - **Python del entorno (PY):** `/root/shorts-env/bin/python`
 - **Dónde trabaja:** computadora en la nube (temporal). El usuario trabaja desde una tableta: los videos e imágenes se le entregan en la conversación. Guardar el trabajo antes de cerrar la sesión.
-- **Créditos autorizados:** ninguno (preguntar siempre)
+- **Créditos autorizados:** voz de ElevenLabs para los shorts diarios de finanzas (voz Fernando Martínez `dlGxemPxFMTY7iXagmOj`, `eleven_v4`, 1 toma, ~912 créditos por short), autorizado por el usuario el 4 dic 2026. Todo lo demás: preguntar.
 
 ---
 

@@ -9,3 +9,6 @@
 | 5 | Un millón en el banco | lun 8 dic | b36e1ae9 | 5120ef61 | c4a49651 | 11425849 |
 
 Días 6–10: guiones listos en `oficina/guiones/`. Falta la voz (créditos de ElevenLabs agotados: plan Starter $6/mes o esperar al reinicio ~2 ene 2027).
+
+## ElevenLabs
+- Desde el 4 dic 2026 la cuenta conectada tiene plan **Creator** (121,733 créditos/mes). Cada short ≈ 912 créditos.
