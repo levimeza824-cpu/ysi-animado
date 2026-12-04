@@ -68,6 +68,8 @@ def main():
     hook = os.path.join(HERE, "out", "hook.png")
     fh = ImageFont.truetype(BLACK, 104)
     lines = ["¿TSUNAMI DE 100 M", "EN LIMA?"]
+    while max(fh.getlength(l) for l in lines) > VW * 0.88:
+        fh = ImageFont.truetype(BLACK, fh.size - 4)
     w = int(max(fh.getlength(l) for l in lines)) + 60
     im = Image.new("RGBA", (w, 2 * 130 + 40), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     for i, ln in enumerate(lines):
@@ -95,7 +97,12 @@ def main():
             PH.append(cur); cur = []
     if cur:
         PH.append(cur)
-    ev = [(a, b, t.replace("1.746", "1746")) for a, b, t in es_events(W, PH)]
+    FIX = {"1.746": "1746", "imagina 1 de 100": "imagina uno de 100", "entre 35 minutos": "entre 15 y 20 minutos"}
+    ev = []
+    for a, b, t in es_events(W, PH):
+        for k_, v_ in FIX.items():
+            t = re.sub(k_, v_, t, flags=re.I)
+        ev.append((a, b, t))
     ts = lambda x: "%d:%02d:%05.2f" % (x // 3600, x % 3600 // 60, x % 60)
     rows = []
     for i, (a, b, t) in enumerate(ev):
@@ -114,7 +121,7 @@ def main():
            "-loop", "1", "-t", "2.8", "-i", hook, "-loop", "1", "-t", str(TOTAL), "-i", tag]
     for t, dur, p in stk:
         cmd += ["-loop", "1", "-t", f"{dur:.2f}", "-i", p]
-    f = ["[0:v]eq=contrast=1.06:saturation=0.92,vignette=PI/5,noise=alls=5:allf=t[g]",
+    f = ["[0:v]eq=contrast=1.06:saturation=0.92,vignette=PI/5,noise=alls=2:allf=t[g]",
          "[2:v]format=rgba,fade=t=out:st=2.4:d=0.4:alpha=1[h]", "[g][h]overlay=x=(W-w)/2:y=250:eof_action=pass[v0]",
          "[v0][3:v]overlay=x=W-w-36:y=H-h-150[v1]"]
     for j, (t, dur, p) in enumerate(stk):
@@ -124,7 +131,7 @@ def main():
     n = len(stk) + 1
     f.append(f"[v{n}]subtitles={ass}:fontsdir={os.path.dirname(BLACK)}[vout]")
     cmd += ["-filter_complex", ";".join(f), "-map", "[vout]", "-map", "1:a:0", "-t", str(TOTAL),
-            "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
+            "-c:v", "libx264", "-crf", "20", "-maxrate", "9M", "-bufsize", "18M", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
             "-movflags", "+faststart", out]
     run(cmd)
     print("->", out)
