@@ -1,0 +1,62 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: ES,Archivo Black,64,&H00FFFFFF,&H00FFFFFF,&H00251927,&H80000000,0,0,0,0,100,100,0,0,1,7,3,2,80,80,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.08,0:00:01.82,ES,,0,0,0,,{\fad(60,60)}PIDES $3.000 EN UNA APP
+Dialogue: 0,0:00:01.82,0:00:02.72,ES,,0,0,0,,{\fad(60,60)}Y TE DICEN
+Dialogue: 0,0:00:02.72,0:00:04.96,ES,,0,0,0,,{\fad(60,60)}PÁGAME 4.500 EN UN MES
+Dialogue: 0,0:00:04.96,0:00:05.96,ES,,0,0,0,,{\fad(60,60)}PARECE POCO
+Dialogue: 0,0:00:05.96,0:00:07.10,ES,,0,0,0,,{\fad(60,60)}MIL 500 DE INTERÉS
+Dialogue: 0,0:00:07.10,0:00:07.68,ES,,0,0,0,,{\fad(60,60)}Y YA
+Dialogue: 0,0:00:07.68,0:00:08.86,ES,,0,0,0,,{\fad(60,60)}PERO ESO ES LA MITAD
+Dialogue: 0,0:00:08.86,0:00:09.97,ES,,0,0,0,,{\fad(60,60)}DE LO QUE PEDISTE
+Dialogue: 0,0:00:09.97,0:00:11.78,ES,,0,0,0,,{\fad(60,60)}EN SOLO 30 DÍAS
+Dialogue: 0,0:00:11.81,0:00:13.07,ES,,0,0,0,,{\fad(60,60)}LLEGA EL DÍA DE PAGAR
+Dialogue: 0,0:00:13.07,0:00:14.06,ES,,0,0,0,,{\fad(60,60)}Y NO TIENES
+Dialogue: 0,0:00:14.06,0:00:14.94,ES,,0,0,0,,{\fad(60,60)}LA APP TE OFRECE
+Dialogue: 0,0:00:14.94,0:00:16.26,ES,,0,0,0,,{\fad(60,60)}OTRO PRÉSTAMO PARA CUBRIR
+Dialogue: 0,0:00:16.26,0:00:17.08,ES,,0,0,0,,{\fad(60,60)}EL PRIMERO
+Dialogue: 0,0:00:17.08,0:00:18.21,ES,,0,0,0,,{\fad(60,60)}MUY AMABLE
+Dialogue: 0,0:00:18.21,0:00:19.24,ES,,0,0,0,,{\fad(60,60)}LA APP LO SABE
+Dialogue: 0,0:00:19.24,0:00:20.21,ES,,0,0,0,,{\fad(60,60)}POR ESO TE PRESTA
+Dialogue: 0,0:00:20.21,0:00:21.14,ES,,0,0,0,,{\fad(60,60)}TAN RÁPIDO
+Dialogue: 0,0:00:21.14,0:00:22.35,ES,,0,0,0,,{\fad(60,60)}ASÍ QUE EL SEGUNDO
+Dialogue: 0,0:00:22.35,0:00:24.85,ES,,0,0,0,,{\fad(60,60)}MES YA DEBES 6.750
+Dialogue: 0,0:00:24.85,0:00:25.80,ES,,0,0,0,,{\fad(60,60)}EL TERCERO
+Dialogue: 0,0:00:25.80,0:00:26.54,ES,,0,0,0,,{\fad(60,60)}10.000
+Dialogue: 0,0:00:26.54,0:00:27.16,ES,,0,0,0,,{\fad(60,60)}Y OJO
+Dialogue: 0,0:00:27.16,0:00:28.54,ES,,0,0,0,,{\fad(60,60)}YA DEBES MÁS DEL TRIPLE
+Dialogue: 0,0:00:28.54,0:00:30.58,ES,,0,0,0,,{\fad(60,60)}Y NO COMPRASTE NADA NUEVO
+Dialogue: 0,0:00:30.58,0:00:31.54,ES,,0,0,0,,{\fad(60,60)}EL CUARTO MES
+Dialogue: 0,0:00:31.54,0:00:32.51,ES,,0,0,0,,{\fad(60,60)}15.000
+Dialogue: 0,0:00:32.51,0:00:33.23,ES,,0,0,0,,{\fad(60,60)}EL QUINTO
+Dialogue: 0,0:00:33.23,0:00:34.48,ES,,0,0,0,,{\fad(60,60)}22.000
+Dialogue: 0,0:00:34.48,0:00:35.45,ES,,0,0,0,,{\fad(60,60)}CADA MES LA DEUDA
+Dialogue: 0,0:00:35.45,0:00:36.91,ES,,0,0,0,,{\fad(60,60)}CRECE LA MITAD DE LO QUE YA
+Dialogue: 0,0:00:36.91,0:00:37.51,ES,,0,0,0,,{\fad(60,60)}ERA
+Dialogue: 0,0:00:37.51,0:00:37.91,ES,,0,0,0,,{\fad(60,60)}Y LA APP
+Dialogue: 0,0:00:37.91,0:00:38.17,ES,,0,0,0,,{\fad(60,60)}FELIZ
+Dialogue: 0,0:00:38.17,0:00:38.95,ES,,0,0,0,,{\fad(60,60)}EN 6 MESES
+Dialogue: 0,0:00:38.95,0:00:41.35,ES,,0,0,0,,{\fad(60,60)}TUS $3.000 YA SON UNA DEUDA
+Dialogue: 0,0:00:41.35,0:00:43.20,ES,,0,0,0,,{\fad(60,60)}DE 34.000
+Dialogue: 0,0:00:43.20,0:00:44.10,ES,,0,0,0,,{\fad(60,60)}ANTES DE PEDIR
+Dialogue: 0,0:00:44.10,0:00:45.60,ES,,0,0,0,,{\fad(60,60)}BUSCA LA PALABRA CAT
+Dialogue: 0,0:00:45.60,0:00:46.65,ES,,0,0,0,,{\fad(60,60)}ES EL COSTO TOTAL
+Dialogue: 0,0:00:46.65,0:00:47.43,ES,,0,0,0,,{\fad(60,60)}AL AÑO
+Dialogue: 0,0:00:47.43,0:00:48.28,ES,,0,0,0,,{\fad(60,60)}SI VES UN CAT
+Dialogue: 0,0:00:48.28,0:00:49.35,ES,,0,0,0,,{\fad(60,60)}DE 3 CIFRAS
+Dialogue: 0,0:00:49.35,0:00:50.08,ES,,0,0,0,,{\fad(60,60)}CORRE
+Dialogue: 0,0:00:50.08,0:00:50.88,ES,,0,0,0,,{\fad(60,60)}¿CONOCES A ALGUIEN
+Dialogue: 0,0:00:50.88,0:00:51.87,ES,,0,0,0,,{\fad(60,60)}QUE CAYÓ EN ESTO?
+Dialogue: 0,0:00:51.87,0:00:53.23,ES,,0,0,0,,{\fad(60,60)}MÁNDALE ESTE VIDEO
+Dialogue: 0,0:00:53.23,0:00:54.29,ES,,0,0,0,,{\fad(60,60)}Y MAÑANA TE CUENTO
+Dialogue: 0,0:00:54.29,0:00:55.96,ES,,0,0,0,,{\fad(60,60)}CÓMO TU CAFÉ DE CADA MAÑANA
+Dialogue: 0,0:00:55.96,0:00:57.82,ES,,0,0,0,,{\fad(60,60)}TE ESTÁ COSTANDO UNA CASA
