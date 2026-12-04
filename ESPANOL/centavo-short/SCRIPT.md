@@ -3,6 +3,7 @@
 - **Por qué este tema:** finanzas personales, el nicho mejor pagado. Es la categoría "dinero", distinta a la del short anterior (cuerpo: 11 días sin dormir). Obliga a elegir en el segundo 0, la tensión crece y el final sorprende.
 - **Gancho:** te ofrecen elegir entre dos cosas y casi todos eligen la que parece lógica.
 - **Duración:** 1:00–1:05 (159 palabras).
+- **Voz:** Fernando Martínez (voice_id `dlGxemPxFMTY7iXagmOj`, eleven_v4), 883 créditos, 58,7 s. Sin recortar pausas + 2 s de cierre visual = ≈61 s.
 - **Gancho en pantalla:** "¿UN MILLÓN|O UN CENTAVO?"
 
 ## Guion (grabar esto)
