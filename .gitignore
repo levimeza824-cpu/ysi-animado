@@ -24,3 +24,7 @@ ESPANOL/centavo-short/voice/*.wav
 ESPANOL/centavo-short/*.mp4
 ESPANOL/centavo-short/sound/mix.wav
 canal/centavo/out/
+ESPANOL/*/sound/*.wav
+ESPANOL/*/voice/*.wav
+ESPANOL/*-short/*.mp4
+canal/*/out/

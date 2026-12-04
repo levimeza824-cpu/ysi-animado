@@ -1,0 +1,49 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: EN,Archivo Black,64,&H00FFFFFF,&H00FFFFFF,&H00251927,&H80000000,0,0,0,0,100,100,0,0,1,7,3,2,80,80,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.07,0:00:02.59,EN,,0,0,0,,{\fad(60,60)}I'LL GIVE YOU A MILLION PESOS RIGHT NOW,
+Dialogue: 0,0:00:02.59,0:00:04.44,EN,,0,0,0,,{\fad(60,60)}OR ONE PENNY THAT DOUBLES
+Dialogue: 0,0:00:04.44,0:00:06.46,EN,,0,0,0,,{\fad(60,60)}EVERY DAY FOR THIRTY DAYS.
+Dialogue: 0,0:00:06.46,0:00:07.93,EN,,0,0,0,,{\fad(60,60)}YOU HAVE THREE SECONDS.
+Dialogue: 0,0:00:08.13,0:00:09.48,EN,,0,0,0,,{\fad(60,60)}IF YOU PICKED THE MILLION,
+Dialogue: 0,0:00:09.48,0:00:10.22,EN,,0,0,0,,{\fad(60,60)}RELAX,
+Dialogue: 0,0:00:10.22,0:00:12.48,EN,,0,0,0,,{\fad(60,60)}IT SEEMS LOGICAL.
+Dialogue: 0,0:00:12.48,0:00:13.48,EN,,0,0,0,,{\fad(60,60)}DAY ONE:
+Dialogue: 0,0:00:13.48,0:00:14.37,EN,,0,0,0,,{\fad(60,60)}ONE PENNY.
+Dialogue: 0,0:00:14.37,0:00:15.54,EN,,0,0,0,,{\fad(60,60)}DAY TEN: FIVE PESOS.
+Dialogue: 0,0:00:15.54,0:00:16.98,EN,,0,0,0,,{\fad(60,60)}NOT EVEN ENOUGH FOR GUM.
+Dialogue: 0,0:00:16.98,0:00:17.90,EN,,0,0,0,,{\fad(60,60)}DAY FIFTEEN:
+Dialogue: 0,0:00:17.90,0:00:19.80,EN,,0,0,0,,{\fad(60,60)}ONE HUNDRED SIXTY-THREE PESOS.
+Dialogue: 0,0:00:19.80,0:00:22.34,EN,,0,0,0,,{\fad(60,60)}AND LOOK: HALF THE MONTH IS GONE.
+Dialogue: 0,0:00:22.34,0:00:23.29,EN,,0,0,0,,{\fad(60,60)}DAY TWENTY:
+Dialogue: 0,0:00:23.29,0:00:24.86,EN,,0,0,0,,{\fad(60,60)}FIVE THOUSAND PESOS.
+Dialogue: 0,0:00:24.86,0:00:27.04,EN,,0,0,0,,{\fad(60,60)}THE MILLION GUY IS LAUGHING AT YOU.
+Dialogue: 0,0:00:27.04,0:00:28.64,EN,,0,0,0,,{\fad(60,60)}BUT HERE'S THE WEIRD PART:
+Dialogue: 0,0:00:28.64,0:00:29.59,EN,,0,0,0,,{\fad(60,60)}EACH DAY YOU GAIN
+Dialogue: 0,0:00:29.59,0:00:31.12,EN,,0,0,0,,{\fad(60,60)}EVERYTHING YOU ALREADY HAD.
+Dialogue: 0,0:00:31.12,0:00:33.00,EN,,0,0,0,,{\fad(60,60)}SO THE LAST DAY IS WORTH MORE
+Dialogue: 0,0:00:33.00,0:00:34.96,EN,,0,0,0,,{\fad(60,60)}THAN ALL THE DAYS BEFORE IT COMBINED.
+Dialogue: 0,0:00:34.96,0:00:36.11,EN,,0,0,0,,{\fad(60,60)}DAY TWENTY-FIVE:
+Dialogue: 0,0:00:36.11,0:00:37.88,EN,,0,0,0,,{\fad(60,60)}ONE HUNDRED SIXTY-SEVEN THOUSAND.
+Dialogue: 0,0:00:37.88,0:00:38.96,EN,,0,0,0,,{\fad(60,60)}DAY TWENTY-EIGHT:
+Dialogue: 0,0:00:38.96,0:00:40.74,EN,,0,0,0,,{\fad(60,60)}ONE MILLION THREE HUNDRED THOUSAND.
+Dialogue: 0,0:00:40.74,0:00:41.88,EN,,0,0,0,,{\fad(60,60)}YOU BEAT HIM.
+Dialogue: 0,0:00:41.88,0:00:43.05,EN,,0,0,0,,{\fad(60,60)}AND DAY THIRTY:
+Dialogue: 0,0:00:43.05,0:00:45.79,EN,,0,0,0,,{\fad(60,60)}FIVE MILLION THREE HUNDRED THOUSAND PESOS.
+Dialogue: 0,0:00:45.79,0:00:48.02,EN,,0,0,0,,{\fad(60,60)}THAT'S THE IDEA OF COMPOUND INTEREST:
+Dialogue: 0,0:00:48.02,0:00:49.73,EN,,0,0,0,,{\fad(60,60)}AT FIRST, NOTHING HAPPENS,
+Dialogue: 0,0:00:49.73,0:00:50.56,EN,,0,0,0,,{\fad(60,60)}AND AT THE END, EVERYTHING HAPPENS.
+Dialogue: 0,0:00:50.56,0:00:51.59,EN,,0,0,0,,{\fad(60,60)}THAT'S WHY
+Dialogue: 0,0:00:51.59,0:00:53.71,EN,,0,0,0,,{\fad(60,60)}WHOEVER QUITS ON DAY TWENTY
+Dialogue: 0,0:00:53.71,0:00:55.37,EN,,0,0,0,,{\fad(60,60)}NEVER SEES DAY THIRTY.
+Dialogue: 0,0:00:55.37,0:00:56.93,EN,,0,0,0,,{\fad(60,60)}AND WHOEVER PICKED THE MILLION
+Dialogue: 0,0:00:56.93,0:00:58.84,EN,,0,0,0,,{\fad(60,60)}LOST MORE THAN FOUR MILLION.
