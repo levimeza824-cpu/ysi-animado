@@ -1,0 +1,59 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: ES,Archivo Black,64,&H00FFFFFF,&H00FFFFFF,&H00251927,&H80000000,0,0,0,0,100,100,0,0,1,7,3,2,80,80,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.03,0:00:01.25,ES,,0,0,0,,{\fad(60,60)}SI MAÑANA TODOS FUERAN
+Dialogue: 0,0:00:01.25,0:00:02.17,ES,,0,0,0,,{\fad(60,60)}AL BANCO A SACAR
+Dialogue: 0,0:00:02.17,0:00:03.82,ES,,0,0,0,,{\fad(60,60)}SU DINERO AL MISMO TIEMPO
+Dialogue: 0,0:00:03.82,0:00:05.72,ES,,0,0,0,,{\fad(60,60)}TU DINERO NO ESTARÍA AHÍ
+Dialogue: 0,0:00:05.72,0:00:07.16,ES,,0,0,0,,{\fad(60,60)}NO PORQUE TE LO ROBEN
+Dialogue: 0,0:00:07.16,0:00:09.23,ES,,0,0,0,,{\fad(60,60)}PORQUE EL BANCO NO LO GUARDA
+Dialogue: 0,0:00:09.26,0:00:10.19,ES,,0,0,0,,{\fad(60,60)}CUANDO DEPOSITAS
+Dialogue: 0,0:00:10.19,0:00:11.42,ES,,0,0,0,,{\fad(60,60)}EL BANCO PRESTA LA MAYOR
+Dialogue: 0,0:00:11.42,0:00:12.65,ES,,0,0,0,,{\fad(60,60)}PARTE DE ESE DINERO
+Dialogue: 0,0:00:12.65,0:00:13.88,ES,,0,0,0,,{\fad(60,60)}A OTRAS PERSONAS
+Dialogue: 0,0:00:13.88,0:00:14.74,ES,,0,0,0,,{\fad(60,60)}PARA CASAS
+Dialogue: 0,0:00:14.74,0:00:16.36,ES,,0,0,0,,{\fad(60,60)}AUTOS Y NEGOCIOS
+Dialogue: 0,0:00:16.36,0:00:17.38,ES,,0,0,0,,{\fad(60,60)}EN LA BÓVEDA SOLO
+Dialogue: 0,0:00:17.38,0:00:19.02,ES,,0,0,0,,{\fad(60,60)}QUEDA UNA PARTE PEQUEÑA
+Dialogue: 0,0:00:19.02,0:00:20.11,ES,,0,0,0,,{\fad(60,60)}MIENTRAS LA GENTE SACA
+Dialogue: 0,0:00:20.11,0:00:21.69,ES,,0,0,0,,{\fad(60,60)}SU DINERO POCO A POCO
+Dialogue: 0,0:00:21.69,0:00:22.77,ES,,0,0,0,,{\fad(60,60)}TODO FUNCIONA
+Dialogue: 0,0:00:22.77,0:00:23.93,ES,,0,0,0,,{\fad(60,60)}PERO SI TODOS LLEGAN
+Dialogue: 0,0:00:23.93,0:00:24.74,ES,,0,0,0,,{\fad(60,60)}EL MISMO DÍA
+Dialogue: 0,0:00:24.74,0:00:26.45,ES,,0,0,0,,{\fad(60,60)}EL DINERO NO ALCANZA
+Dialogue: 0,0:00:26.45,0:00:28.67,ES,,0,0,0,,{\fad(60,60)}ESO SE LLAMA CORRIDA BANCARIA
+Dialogue: 0,0:00:28.68,0:00:29.34,ES,,0,0,0,,{\fad(60,60)}Y OJO
+Dialogue: 0,0:00:29.34,0:00:30.82,ES,,0,0,0,,{\fad(60,60)}NO ES SOLO TEORÍA
+Dialogue: 0,0:00:30.82,0:00:32.36,ES,,0,0,0,,{\fad(60,60)}EN MARZO DE 2023
+Dialogue: 0,0:00:32.36,0:00:33.55,ES,,0,0,0,,{\fad(60,60)}LOS CLIENTES DE UN BANCO
+Dialogue: 0,0:00:33.55,0:00:35.26,ES,,0,0,0,,{\fad(60,60)}DE ESTADOS UNIDOS SACARON
+Dialogue: 0,0:00:35.26,0:00:37.48,ES,,0,0,0,,{\fad(60,60)}US$42.000 MILLONES
+Dialogue: 0,0:00:37.48,0:00:38.66,ES,,0,0,0,,{\fad(60,60)}EN UN SOLO DÍA
+Dialogue: 0,0:00:38.66,0:00:39.81,ES,,0,0,0,,{\fad(60,60)}AL DÍA SIGUIENTE
+Dialogue: 0,0:00:39.81,0:00:41.12,ES,,0,0,0,,{\fad(60,60)}EL BANCO CERRÓ
+Dialogue: 0,0:00:41.12,0:00:42.48,ES,,0,0,0,,{\fad(60,60)}POR ESO EXISTEN LOS SEGUROS
+Dialogue: 0,0:00:42.48,0:00:43.42,ES,,0,0,0,,{\fad(60,60)}DE DEPÓSITO
+Dialogue: 0,0:00:43.42,0:00:44.26,ES,,0,0,0,,{\fad(60,60)}EN MUCHOS PAÍSES
+Dialogue: 0,0:00:44.26,0:00:45.44,ES,,0,0,0,,{\fad(60,60)}EL GOBIERNO PROTEGE
+Dialogue: 0,0:00:45.44,0:00:46.79,ES,,0,0,0,,{\fad(60,60)}TUS AHORROS HASTA CIERTO
+Dialogue: 0,0:00:46.79,0:00:48.59,ES,,0,0,0,,{\fad(60,60)}LÍMITE SI TU BANCO QUIEBRA
+Dialogue: 0,0:00:48.59,0:00:49.73,ES,,0,0,0,,{\fad(60,60)}BUSCA CUÁNTO PROTEGE
+Dialogue: 0,0:00:49.73,0:00:51.19,ES,,0,0,0,,{\fad(60,60)}EL SEGURO DE DEPÓSITO
+Dialogue: 0,0:00:51.19,0:00:52.03,ES,,0,0,0,,{\fad(60,60)}EN TU PAÍS
+Dialogue: 0,0:00:52.05,0:00:54.33,ES,,0,0,0,,{\fad(60,60)}US$42.000 MILLONES
+Dialogue: 0,0:00:54.33,0:00:55.47,ES,,0,0,0,,{\fad(60,60)}EN UN SOLO DÍA
+Dialogue: 0,0:00:55.47,0:00:56.50,ES,,0,0,0,,{\fad(60,60)}Y CERRÓ
+Dialogue: 0,0:00:56.50,0:00:58.11,ES,,0,0,0,,{\fad(60,60)}COMENTA SI SABÍAS ESTO
+Dialogue: 0,0:00:58.11,0:00:59.00,ES,,0,0,0,,{\fad(60,60)}Y MAÑANA
+Dialogue: 0,0:00:59.00,0:01:00.40,ES,,0,0,0,,{\fad(60,60)}CUÁNTO CUESTA EN REALIDAD
+Dialogue: 0,0:01:00.40,0:01:01.95,ES,,0,0,0,,{\fad(60,60)}UNA CAJETILLA DE CIGARROS
+Dialogue: 0,0:01:01.95,0:01:02.61,ES,,0,0,0,,{\fad(60,60)}AL DÍA
