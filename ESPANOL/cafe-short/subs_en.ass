@@ -1,0 +1,42 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: EN,Archivo Black,64,&H00FFFFFF,&H00FFFFFF,&H00251927,&H80000000,0,0,0,0,100,100,0,0,1,7,3,2,80,80,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.04,0:00:02.08,EN,,0,0,0,,{\fad(60,60)}THE FIFTY-PESO COFFEE YOU BUY EVERY MORNING
+Dialogue: 0,0:00:02.08,0:00:04.93,EN,,0,0,0,,{\fad(60,60)}IS COSTING YOU A HOUSE.
+Dialogue: 0,0:00:04.93,0:00:06.56,EN,,0,0,0,,{\fad(60,60)}AND IT'S NO EXAGGERATION.
+Dialogue: 0,0:00:06.56,0:00:08.05,EN,,0,0,0,,{\fad(60,60)}FIFTY PESOS A DAY
+Dialogue: 0,0:00:08.05,0:00:09.79,EN,,0,0,0,,{\fad(60,60)}IS 1,520 A MONTH.
+Dialogue: 0,0:00:09.79,0:00:10.39,EN,,0,0,0,,{\fad(60,60)}IN A YEAR,
+Dialogue: 0,0:00:10.39,0:00:12.68,EN,,0,0,0,,{\fad(60,60)}EIGHTEEN THOUSAND TWO HUNDRED FIFTY.
+Dialogue: 0,0:00:12.68,0:00:13.62,EN,,0,0,0,,{\fad(60,60)}SOUNDS SMALL,
+Dialogue: 0,0:00:13.62,0:00:15.35,EN,,0,0,0,,{\fad(60,60)}BECAUSE YOU NEVER SEE IT ALL TOGETHER.
+Dialogue: 0,0:00:15.35,0:00:17.37,EN,,0,0,0,,{\fad(60,60)}IT LEAVES YOUR POCKET LITTLE BY LITTLE,
+Dialogue: 0,0:00:17.37,0:00:18.51,EN,,0,0,0,,{\fad(60,60)}LIKE ANTS.
+Dialogue: 0,0:00:18.52,0:00:21.54,EN,,0,0,0,,{\fad(60,60)}NOW SAY THOSE 1,520 GO EVERY MONTH
+Dialogue: 0,0:00:21.54,0:00:24.34,EN,,0,0,0,,{\fad(60,60)}INTO AN INVESTMENT PAYING EIGHT PERCENT A YEAR.
+Dialogue: 0,0:00:24.34,0:00:26.03,EN,,0,0,0,,{\fad(60,60)}IN TEN YEARS YOU'D HAVE
+Dialogue: 0,0:00:26.03,0:00:27.97,EN,,0,0,0,,{\fad(60,60)}TWO HUNDRED SEVENTY-EIGHT THOUSAND PESOS.
+Dialogue: 0,0:00:27.97,0:00:28.68,EN,,0,0,0,,{\fad(60,60)}AND LOOK:
+Dialogue: 0,0:00:28.68,0:00:30.36,EN,,0,0,0,,{\fad(60,60)}HERE THE INTEREST STARTS
+Dialogue: 0,0:00:30.36,0:00:32.27,EN,,0,0,0,,{\fad(60,60)}EARNING ITS OWN INTEREST.
+Dialogue: 0,0:00:32.27,0:00:34.61,EN,,0,0,0,,{\fad(60,60)}IN TWENTY YEARS YOU WOULDN'T HAVE DOUBLE.
+Dialogue: 0,0:00:34.61,0:00:37.28,EN,,0,0,0,,{\fad(60,60)}YOU'D HAVE EIGHT HUNDRED NINETY-FIVE THOUSAND.
+Dialogue: 0,0:00:37.28,0:00:39.84,EN,,0,0,0,,{\fad(60,60)}YOU PUT IN THREE HUNDRED SIXTY-FIVE THOUSAND.
+Dialogue: 0,0:00:39.84,0:00:41.89,EN,,0,0,0,,{\fad(60,60)}TIME PUT IN THE REST.
+Dialogue: 0,0:00:41.89,0:00:43.68,EN,,0,0,0,,{\fad(60,60)}IT'S NOT ABOUT GIVING UP COFFEE.
+Dialogue: 0,0:00:43.68,0:00:46.45,EN,,0,0,0,,{\fad(60,60)}IT'S ABOUT KNOWING WHAT IT REALLY COSTS.
+Dialogue: 0,0:00:46.45,0:00:47.83,EN,,0,0,0,,{\fad(60,60)}TWENTY YEARS OF COFFEE,
+Dialogue: 0,0:00:47.83,0:00:48.66,EN,,0,0,0,,{\fad(60,60)}INVESTED,
+Dialogue: 0,0:00:48.66,0:00:51.22,EN,,0,0,0,,{\fad(60,60)}WERE ALMOST NINE HUNDRED THOUSAND PESOS.
+Dialogue: 0,0:00:51.22,0:00:53.27,EN,,0,0,0,,{\fad(60,60)}COMMENT: WHAT'S YOUR MONEY LEAK?
+Dialogue: 0,0:00:53.27,0:00:55.67,EN,,0,0,0,,{\fad(60,60)}AND TOMORROW I'LL TELL YOU HOW MUCH THE BANK
+Dialogue: 0,0:00:55.67,0:00:58.59,EN,,0,0,0,,{\fad(60,60)}WOULD PAY YOU A DAY IF YOU HAD A MILLION SAVED.

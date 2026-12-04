@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: EN,Archivo Black,64,&H00FFFFFF,&H00FFFFFF,&H00251927,&H80000000,0,0,0,0,100,100,0,0,1,7,3,2,80,80,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.02,0:00:02.45,EN,,0,0,0,,{\fad(60,60)}IF YOU HAD A MILLION PESOS SAVED,
+Dialogue: 0,0:00:02.45,0:00:03.94,EN,,0,0,0,,{\fad(60,60)}HOW MUCH WOULD THE BANK PAY YOU
+Dialogue: 0,0:00:03.94,0:00:05.62,EN,,0,0,0,,{\fad(60,60)}EVERY DAY FOR DOING NOTHING?
+Dialogue: 0,0:00:05.73,0:00:07.54,EN,,0,0,0,,{\fad(60,60)}SAY AN INVESTMENT PAYS
+Dialogue: 0,0:00:07.54,0:00:08.85,EN,,0,0,0,,{\fad(60,60)}TEN PERCENT A YEAR.
+Dialogue: 0,0:00:08.85,0:00:10.36,EN,,0,0,0,,{\fad(60,60)}TEN PERCENT OF A MILLION
+Dialogue: 0,0:00:10.36,0:00:12.09,EN,,0,0,0,,{\fad(60,60)}IS A HUNDRED THOUSAND PESOS A YEAR.
+Dialogue: 0,0:00:12.09,0:00:13.68,EN,,0,0,0,,{\fad(60,60)}SO EVERY MONTH YOU GET
+Dialogue: 0,0:00:13.68,0:00:16.02,EN,,0,0,0,,{\fad(60,60)}EIGHT THOUSAND THREE HUNDRED THIRTY-THREE PESOS.
+Dialogue: 0,0:00:16.02,0:00:16.71,EN,,0,0,0,,{\fad(60,60)}NO BOSS,
+Dialogue: 0,0:00:16.71,0:00:17.62,EN,,0,0,0,,{\fad(60,60)}NO SCHEDULE,
+Dialogue: 0,0:00:17.62,0:00:19.04,EN,,0,0,0,,{\fad(60,60)}NO ALARM CLOCK.
+Dialogue: 0,0:00:19.04,0:00:19.72,EN,,0,0,0,,{\fad(60,60)}AND LOOK:
+Dialogue: 0,0:00:19.72,0:00:21.97,EN,,0,0,0,,{\fad(60,60)}YOU DIDN'T SPEND A SINGLE PESO OF THE MILLION.
+Dialogue: 0,0:00:21.97,0:00:23.28,EN,,0,0,0,,{\fad(60,60)}IT'S ALL STILL THERE.
+Dialogue: 0,0:00:23.28,0:00:23.93,EN,,0,0,0,,{\fad(60,60)}AND THAT'S
+Dialogue: 0,0:00:23.93,0:00:25.41,EN,,0,0,0,,{\fad(60,60)}BEFORE TAXES.
+Dialogue: 0,0:00:25.41,0:00:26.82,EN,,0,0,0,,{\fad(60,60)}LOTS OF PEOPLE WORK ALL MONTH
+Dialogue: 0,0:00:26.82,0:00:28.61,EN,,0,0,0,,{\fad(60,60)}TO EARN ABOUT THAT MUCH.
+Dialogue: 0,0:00:28.61,0:00:31.08,EN,,0,0,0,,{\fad(60,60)}THE MILLION WORKS THE SAME HOURS YOU DO,
+Dialogue: 0,0:00:31.08,0:00:32.44,EN,,0,0,0,,{\fad(60,60)}BUT ALSO ON SUNDAYS,
+Dialogue: 0,0:00:32.44,0:00:34.67,EN,,0,0,0,,{\fad(60,60)}ON VACATION AND WHILE YOU SLEEP.
+Dialogue: 0,0:00:34.67,0:00:36.74,EN,,0,0,0,,{\fad(60,60)}THAT'S THE DIFFERENCE BETWEEN WORKING FOR MONEY
+Dialogue: 0,0:00:36.74,0:00:39.24,EN,,0,0,0,,{\fad(60,60)}AND MONEY WORKING FOR YOU.
+Dialogue: 0,0:00:39.24,0:00:41.55,EN,,0,0,0,,{\fad(60,60)}THE HARD PART IS SAVING THE FIRST MILLION.
+Dialogue: 0,0:00:41.55,0:00:43.91,EN,,0,0,0,,{\fad(60,60)}BUT IT STARTS WITH THE FIRST PESO YOU SAVE.
+Dialogue: 0,0:00:43.91,0:00:46.34,EN,,0,0,0,,{\fad(60,60)}TWO HUNDRED SEVENTY-FOUR PESOS A DAY,
+Dialogue: 0,0:00:46.34,0:00:47.52,EN,,0,0,0,,{\fad(60,60)}WHILE YOU SLEEP.
+Dialogue: 0,0:00:47.52,0:00:48.92,EN,,0,0,0,,{\fad(60,60)}WHAT WOULD YOU DO WITH THEM?
+Dialogue: 0,0:00:48.92,0:00:49.70,EN,,0,0,0,,{\fad(60,60)}COMMENT.
+Dialogue: 0,0:00:49.70,0:00:51.92,EN,,0,0,0,,{\fad(60,60)}AND TOMORROW I'LL SHOW YOU THE SMALL-PAYMENTS TRICK
+Dialogue: 0,0:00:51.92,0:00:54.78,EN,,0,0,0,,{\fad(60,60)}THAT MAKES YOU PAY FOR TWO PHONES.

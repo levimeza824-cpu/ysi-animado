@@ -1,0 +1,52 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: EN,Archivo Black,64,&H00FFFFFF,&H00FFFFFF,&H00251927,&H80000000,0,0,0,0,100,100,0,0,1,7,3,2,80,80,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.08,0:00:01.29,EN,,0,0,0,,{\fad(60,60)}YOU BORROW THREE THOUSAND PESOS ON AN APP
+Dialogue: 0,0:00:01.29,0:00:02.72,EN,,0,0,0,,{\fad(60,60)}AND THEY TELL YOU:
+Dialogue: 0,0:00:02.72,0:00:04.96,EN,,0,0,0,,{\fad(60,60)}PAY ME BACK FOUR THOUSAND FIVE HUNDRED IN A MONTH.
+Dialogue: 0,0:00:04.96,0:00:05.96,EN,,0,0,0,,{\fad(60,60)}SOUNDS SMALL:
+Dialogue: 0,0:00:05.96,0:00:07.68,EN,,0,0,0,,{\fad(60,60)}FIFTEEN HUNDRED IN INTEREST, THAT'S IT.
+Dialogue: 0,0:00:07.68,0:00:09.97,EN,,0,0,0,,{\fad(60,60)}BUT THAT'S HALF OF WHAT YOU BORROWED,
+Dialogue: 0,0:00:09.97,0:00:11.78,EN,,0,0,0,,{\fad(60,60)}IN JUST THIRTY DAYS.
+Dialogue: 0,0:00:11.81,0:00:14.06,EN,,0,0,0,,{\fad(60,60)}PAYDAY COMES AND YOU DON'T HAVE IT.
+Dialogue: 0,0:00:14.06,0:00:15.23,EN,,0,0,0,,{\fad(60,60)}THE APP OFFERS YOU ANOTHER LOAN
+Dialogue: 0,0:00:15.23,0:00:17.08,EN,,0,0,0,,{\fad(60,60)}TO COVER THE FIRST ONE.
+Dialogue: 0,0:00:17.08,0:00:18.21,EN,,0,0,0,,{\fad(60,60)}HOW KIND.
+Dialogue: 0,0:00:18.21,0:00:19.24,EN,,0,0,0,,{\fad(60,60)}THE APP KNOWS IT,
+Dialogue: 0,0:00:19.24,0:00:21.14,EN,,0,0,0,,{\fad(60,60)}THAT'S WHY IT LENDS SO FAST.
+Dialogue: 0,0:00:21.14,0:00:22.52,EN,,0,0,0,,{\fad(60,60)}SO BY THE SECOND MONTH
+Dialogue: 0,0:00:22.52,0:00:24.85,EN,,0,0,0,,{\fad(60,60)}YOU ALREADY OWE 6,750.
+Dialogue: 0,0:00:24.85,0:00:25.80,EN,,0,0,0,,{\fad(60,60)}THE THIRD,
+Dialogue: 0,0:00:25.80,0:00:26.54,EN,,0,0,0,,{\fad(60,60)}TEN THOUSAND.
+Dialogue: 0,0:00:26.54,0:00:27.16,EN,,0,0,0,,{\fad(60,60)}AND LOOK:
+Dialogue: 0,0:00:27.16,0:00:28.54,EN,,0,0,0,,{\fad(60,60)}YOU ALREADY OWE MORE THAN TRIPLE,
+Dialogue: 0,0:00:28.54,0:00:30.58,EN,,0,0,0,,{\fad(60,60)}AND YOU DIDN'T BUY ANYTHING NEW.
+Dialogue: 0,0:00:30.58,0:00:31.54,EN,,0,0,0,,{\fad(60,60)}THE FOURTH MONTH,
+Dialogue: 0,0:00:31.54,0:00:32.51,EN,,0,0,0,,{\fad(60,60)}FIFTEEN THOUSAND.
+Dialogue: 0,0:00:32.51,0:00:33.23,EN,,0,0,0,,{\fad(60,60)}THE FIFTH,
+Dialogue: 0,0:00:33.23,0:00:34.48,EN,,0,0,0,,{\fad(60,60)}TWENTY-TWO THOUSAND.
+Dialogue: 0,0:00:34.48,0:00:35.94,EN,,0,0,0,,{\fad(60,60)}EVERY MONTH THE DEBT GROWS
+Dialogue: 0,0:00:35.94,0:00:37.51,EN,,0,0,0,,{\fad(60,60)}BY HALF OF WHAT IT WAS.
+Dialogue: 0,0:00:37.51,0:00:37.91,EN,,0,0,0,,{\fad(60,60)}AND THE APP,
+Dialogue: 0,0:00:37.91,0:00:38.17,EN,,0,0,0,,{\fad(60,60)}HAPPY.
+Dialogue: 0,0:00:38.17,0:00:38.95,EN,,0,0,0,,{\fad(60,60)}IN SIX MONTHS,
+Dialogue: 0,0:00:38.95,0:00:40.47,EN,,0,0,0,,{\fad(60,60)}YOUR THREE THOUSAND PESOS
+Dialogue: 0,0:00:40.47,0:00:43.20,EN,,0,0,0,,{\fad(60,60)}ARE A DEBT OF THIRTY-FOUR THOUSAND.
+Dialogue: 0,0:00:43.20,0:00:44.10,EN,,0,0,0,,{\fad(60,60)}BEFORE YOU BORROW,
+Dialogue: 0,0:00:44.10,0:00:45.60,EN,,0,0,0,,{\fad(60,60)}LOOK FOR THE WORD CAT:
+Dialogue: 0,0:00:45.60,0:00:47.43,EN,,0,0,0,,{\fad(60,60)}IT'S THE TOTAL YEARLY COST.
+Dialogue: 0,0:00:47.43,0:00:49.35,EN,,0,0,0,,{\fad(60,60)}IF YOU SEE A CAT WITH THREE DIGITS,
+Dialogue: 0,0:00:49.35,0:00:50.08,EN,,0,0,0,,{\fad(60,60)}RUN.
+Dialogue: 0,0:00:50.08,0:00:51.87,EN,,0,0,0,,{\fad(60,60)}DO YOU KNOW SOMEONE WHO FELL FOR THIS?
+Dialogue: 0,0:00:51.87,0:00:53.23,EN,,0,0,0,,{\fad(60,60)}SEND THEM THIS VIDEO.
+Dialogue: 0,0:00:53.23,0:00:55.05,EN,,0,0,0,,{\fad(60,60)}AND TOMORROW I'LL TELL YOU HOW YOUR DAILY COFFEE
+Dialogue: 0,0:00:55.05,0:00:57.82,EN,,0,0,0,,{\fad(60,60)}IS COSTING YOU A HOUSE.
