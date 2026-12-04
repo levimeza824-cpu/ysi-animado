@@ -93,6 +93,12 @@ D = {
   cta="👇 ¿Sabías esto? Comenta SÍ o NO.\n🔁 Compártelo con alguien que guarda todo su dinero en un solo banco.",
   manana="⏭️ Mañana: cuánto cuesta DE VERDAD una cajetilla de cigarros al día 🚬",
   tags="#finanzaspersonales #dinero #bancos #ahorro"),
+"cajetilla": dict(
+  title="Una cajetilla al día te cuesta MÁS de un millón 🚬💸 Hicimos la cuenta",
+  body="\"Es solo una cajetilla\" 🚬\n\nPero hicimos la cuenta de 20 años… y lo que se va en humo alcanzaba para vivir muy distinto. El número final no te lo esperas 😳",
+  cta="👇 Comenta cuánto cuesta la cajetilla en tu país.\n🔁 Compártelo con alguien que fuma, puede cambiarle la vida.",
+  manana="⏭️ En el próximo video: ¿cuánto le pagas al dueño si rentas 30 años? 🏠",
+  tags="#finanzaspersonales #dinero #ahorro #invertir"),
 }
 
 COVER_MS = 100  # TikTok: la miniatura va en los primeros 0,2 s

@@ -26,10 +26,13 @@ M = {
     "regla72": (0.8, "¿CUÁNDO SE DUPLICA", "TU DINERO?", "SOLO DIVIDE ENTRE 72", GRN),
     "auto": (0.8, "AUTO A CRÉDITO", "+$128.000", "NO FIRMES SIN VER ESTO", RED),
     "banco": (0.8, "¿Y SI TODOS VAN", "AL BANCO HOY?", "TU DINERO NO ESTÁ AHÍ", RED),
+    "cajetilla": (21.6, "1 CAJETILLA AL DÍA", "= $1.600.000", "HAZ LA CUENTA AQUÍ", RED),
 }
+# shorts hiperrealistas: el fondo sale del montaje sin textos
+HIPER = {"cajetilla": "cajetilla"}
 
 def frame(name, t):
-    src = os.path.join(ROOT, "canal", name, "out", "v1.mp4"); tmp = os.path.join(OUT, f"_{name}.png")
+    src = os.path.join(ROOT, "HIPERREAL", HIPER[name], "out", "pic.mp4") if name in HIPER else os.path.join(ROOT, "canal", name, "out", "v1.mp4"); tmp = os.path.join(OUT, f"_{name}.png")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(t), "-i", src, "-frames:v", "1", "-vf", "scale=1080:1920", tmp], check=True)
     im = Image.open(tmp).convert("RGBA"); os.remove(tmp); return im
 

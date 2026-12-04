@@ -1,0 +1,55 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: ES,Archivo Black,70,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,1,7,4,2,80,80,520,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.32,ES,,0,0,0,,{\fad(60,60)}UNA CAJETILLA AL DÍA
+Dialogue: 0,0:00:01.32,0:00:02.80,ES,,0,0,0,,{\fad(60,60)}PARECE UN GASTO CHICO
+Dialogue: 0,0:00:02.80,0:00:04.08,ES,,0,0,0,,{\fad(60,60)}HAGAMOS LA CUENTA
+Dialogue: 0,0:00:04.08,0:00:06.40,ES,,0,0,0,,{\fad(60,60)}SUPONGAMOS QUE CUESTA $90
+Dialogue: 0,0:00:06.40,0:00:09.04,ES,,0,0,0,,{\fad(60,60)}AL MES SON CASI $2.700
+Dialogue: 0,0:00:09.04,0:00:09.64,ES,,0,0,0,,{\fad(60,60)}AL AÑO
+Dialogue: 0,0:00:09.64,0:00:12.32,ES,,0,0,0,,{\fad(60,60)}$32.850
+Dialogue: 0,0:00:12.32,0:00:14.24,ES,,0,0,0,,{\fad(60,60)}LO QUE CUESTA UNA MOTO SENCILLA
+Dialogue: 0,0:00:14.24,0:00:15.36,ES,,0,0,0,,{\fad(60,60)}Y ESO ES SOLO
+Dialogue: 0,0:00:15.36,0:00:16.08,ES,,0,0,0,,{\fad(60,60)}UN AÑO
+Dialogue: 0,0:00:16.08,0:00:17.16,ES,,0,0,0,,{\fad(60,60)}EN 20 AÑOS
+Dialogue: 0,0:00:17.16,0:00:18.24,ES,,0,0,0,,{\fad(60,60)}FUMANDO LO MISMO
+Dialogue: 0,0:00:18.24,0:00:21.12,ES,,0,0,0,,{\fad(60,60)}SON $657.000 CONVERTIDOS
+Dialogue: 0,0:00:21.12,0:00:21.76,ES,,0,0,0,,{\fad(60,60)}EN HUMO
+Dialogue: 0,0:00:21.76,0:00:23.84,ES,,0,0,0,,{\fad(60,60)}SIN DEJARTE NADA A CAMBIO
+Dialogue: 0,0:00:23.84,0:00:25.60,ES,,0,0,0,,{\fad(60,60)}AHORA IMAGINA LO CONTRARIO
+Dialogue: 0,0:00:25.60,0:00:26.40,ES,,0,0,0,,{\fad(60,60)}CADA DÍA
+Dialogue: 0,0:00:26.40,0:00:27.16,ES,,0,0,0,,{\fad(60,60)}EN VEZ DE COMPRAR
+Dialogue: 0,0:00:27.16,0:00:28.12,ES,,0,0,0,,{\fad(60,60)}LA CAJETILLA
+Dialogue: 0,0:00:28.12,0:00:30.60,ES,,0,0,0,,{\fad(60,60)}GUARDAS ESOS $90 EN UN FRASCO
+Dialogue: 0,0:00:30.60,0:00:31.36,ES,,0,0,0,,{\fad(60,60)}A FIN DE MES
+Dialogue: 0,0:00:31.36,0:00:32.56,ES,,0,0,0,,{\fad(60,60)}LOS INVIERTES
+Dialogue: 0,0:00:32.56,0:00:33.60,ES,,0,0,0,,{\fad(60,60)}SUPONGAMOS QUE GANAN
+Dialogue: 0,0:00:33.60,0:00:35.32,ES,,0,0,0,,{\fad(60,60)}UN 8% AL AÑO
+Dialogue: 0,0:00:35.32,0:00:36.08,ES,,0,0,0,,{\fad(60,60)}Y OJO
+Dialogue: 0,0:00:36.08,0:00:37.24,ES,,0,0,0,,{\fad(60,60)}LOS INTERESES EMPIEZAN
+Dialogue: 0,0:00:37.24,0:00:39.12,ES,,0,0,0,,{\fad(60,60)}A GANAR SUS PROPIOS INTERESES
+Dialogue: 0,0:00:39.12,0:00:40.84,ES,,0,0,0,,{\fad(60,60)}SIN QUE HAGAS NADA MÁS
+Dialogue: 0,0:00:40.84,0:00:41.84,ES,,0,0,0,,{\fad(60,60)}A LOS 10 AÑOS
+Dialogue: 0,0:00:41.84,0:00:44.28,ES,,0,0,0,,{\fad(60,60)}YA TENDRÍAS UNOS $500.000
+Dialogue: 0,0:00:44.28,0:00:45.24,ES,,0,0,0,,{\fad(60,60)}Y A LOS 20
+Dialogue: 0,0:00:45.24,0:00:47.63,ES,,0,0,0,,{\fad(60,60)}$1.600.000
+Dialogue: 0,0:00:47.63,0:00:49.92,ES,,0,0,0,,{\fad(60,60)}CASI UN MILLÓN MÁS DE LO QUE PUSISTE
+Dialogue: 0,0:00:49.92,0:00:51.36,ES,,0,0,0,,{\fad(60,60)}TODO POR DEJAR UNA SOLA
+Dialogue: 0,0:00:51.36,0:00:52.72,ES,,0,0,0,,{\fad(60,60)}CAJETILLA AL DÍA
+Dialogue: 0,0:00:52.72,0:00:53.64,ES,,0,0,0,,{\fad(60,60)}Y ESO SIN CONTAR
+Dialogue: 0,0:00:53.64,0:00:54.52,ES,,0,0,0,,{\fad(60,60)}LO QUE TE COSTARÍA
+Dialogue: 0,0:00:54.52,0:00:55.44,ES,,0,0,0,,{\fad(60,60)}EN SALUD
+Dialogue: 0,0:00:55.44,0:00:56.52,ES,,0,0,0,,{\fad(60,60)}COMENTA CUÁNTO CUESTA
+Dialogue: 0,0:00:56.52,0:00:58.11,ES,,0,0,0,,{\fad(60,60)}LA CAJETILLA EN TU PAÍS
+Dialogue: 0,0:00:58.11,0:00:59.52,ES,,0,0,0,,{\fad(60,60)}Y EN EL PRÓXIMO VIDEO
+Dialogue: 0,0:00:59.52,0:01:00.80,ES,,0,0,0,,{\fad(60,60)}CUÁNTO LE PAGAS AL DUEÑO
+Dialogue: 0,0:01:00.80,0:01:02.83,ES,,0,0,0,,{\fad(60,60)}SI RENTAS 30 AÑOS
