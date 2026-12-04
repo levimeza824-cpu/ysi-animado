@@ -1,0 +1,147 @@
+1
+00:00:00,070 --> 00:00:02,590
+I'll give you a million pesos right now,
+
+2
+00:00:02,590 --> 00:00:04,440
+or one penny that doubles
+
+3
+00:00:04,440 --> 00:00:06,460
+every day for thirty days.
+
+4
+00:00:06,460 --> 00:00:07,930
+You have three seconds.
+
+5
+00:00:08,130 --> 00:00:09,480
+If you picked the million,
+
+6
+00:00:09,480 --> 00:00:10,220
+relax,
+
+7
+00:00:10,220 --> 00:00:12,480
+it seems logical.
+
+8
+00:00:12,480 --> 00:00:13,480
+Day one:
+
+9
+00:00:13,480 --> 00:00:14,370
+one penny.
+
+10
+00:00:14,370 --> 00:00:15,540
+Day ten: five pesos.
+
+11
+00:00:15,540 --> 00:00:16,980
+Not even enough for gum.
+
+12
+00:00:16,980 --> 00:00:17,900
+Day fifteen:
+
+13
+00:00:17,900 --> 00:00:19,800
+one hundred sixty-three pesos.
+
+14
+00:00:19,800 --> 00:00:22,340
+And look: half the month is gone.
+
+15
+00:00:22,340 --> 00:00:23,290
+Day twenty:
+
+16
+00:00:23,290 --> 00:00:24,860
+five thousand pesos.
+
+17
+00:00:24,860 --> 00:00:27,040
+The million guy is laughing at you.
+
+18
+00:00:27,040 --> 00:00:28,640
+But here's the weird part:
+
+19
+00:00:28,640 --> 00:00:29,590
+each day you gain
+
+20
+00:00:29,590 --> 00:00:31,120
+everything you already had.
+
+21
+00:00:31,120 --> 00:00:33,000
+So the last day is worth more
+
+22
+00:00:33,000 --> 00:00:34,960
+than all the days before it combined.
+
+23
+00:00:34,960 --> 00:00:36,110
+Day twenty-five:
+
+24
+00:00:36,110 --> 00:00:37,880
+one hundred sixty-seven thousand.
+
+25
+00:00:37,880 --> 00:00:38,960
+Day twenty-eight:
+
+26
+00:00:38,960 --> 00:00:40,740
+one million three hundred thousand.
+
+27
+00:00:40,740 --> 00:00:41,880
+You beat him.
+
+28
+00:00:41,880 --> 00:00:43,050
+And day thirty:
+
+29
+00:00:43,050 --> 00:00:45,790
+five million three hundred thousand pesos.
+
+30
+00:00:45,790 --> 00:00:48,020
+That's the idea of compound interest:
+
+31
+00:00:48,020 --> 00:00:49,730
+at first, nothing happens,
+
+32
+00:00:49,730 --> 00:00:50,560
+and at the end, everything happens.
+
+33
+00:00:50,560 --> 00:00:51,590
+That's why
+
+34
+00:00:51,590 --> 00:00:53,710
+whoever quits on day twenty
+
+35
+00:00:53,710 --> 00:00:55,370
+never sees day thirty.
+
+36
+00:00:55,370 --> 00:00:56,930
+And whoever picked the million
+
+37
+00:00:56,930 --> 00:00:58,840
+lost more than four million.

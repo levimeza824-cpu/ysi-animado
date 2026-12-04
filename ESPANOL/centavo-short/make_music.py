@@ -13,8 +13,8 @@ P = lambda *a: os.path.join(HERE, *a)
 os.makedirs(P("sound"), exist_ok=True)
 VOZ = 58.64
 TOTAL = 61.2
-# momentos (s) aproximados de la voz
-T_ELIGE, T_DIAS, T_VEINTE, T_RARO, T_25, T_28, T_30, T_IDEA, T_FINAL = 8.13, 11.57, 19.81, 24.86, 34.97, 36.12, 40.75, 45.80, 55.37
+# momentos (s) de la voz, medidos con el alineador (voice/words_raw.json)
+T_ELIGE, T_DIAS, T_VEINTE, T_RARO, T_25, T_28, T_30, T_IDEA, T_FINAL = 8.13, 12.48, 22.34, 27.04, 34.96, 37.88, 41.88, 45.79, 55.37
 BPM = 100.0
 B = 60 / BPM
 r = rng(11)
@@ -47,7 +47,7 @@ for k, t in beats(T_ELIGE, T_VEINTE):
     place(mus, pluck(m2f(ch[1]), 0.35, r, 0.4), t + B / 2, 0.5)
     place(mus, pluck(m2f(ch[2]), 0.35, r, 0.4), t + B / 2, 0.5)
     if k % 2 == 0: place(mus, glock(m2f(mel[(k // 2) % len(mel)]), 0.35, r, 1.0), t, 0.35)
-for t in (T_DIAS, 15.55):                                      # cada "día" un tilín
+for t in (T_DIAS, 14.37, 16.98):                                      # cada "día" un tilín
     place(mus, triangle(0.4, r, 1.0), t, 0.5)
 
 # --- C (19,8 - 35 s): empieza a crecer: pad + caja + bajo más firme
