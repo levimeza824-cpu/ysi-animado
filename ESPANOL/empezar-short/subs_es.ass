@@ -1,0 +1,54 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: ES,Archivo Black,64,&H00FFFFFF,&H00FFFFFF,&H00251927,&H80000000,0,0,0,0,100,100,0,0,1,7,3,2,80,80,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.02,0:00:01.74,ES,,0,0,0,,{\fad(60,60)}2 AMIGOS AHORRAN LO MISMO
+Dialogue: 0,0:00:01.74,0:00:02.48,ES,,0,0,0,,{\fad(60,60)}CADA MES
+Dialogue: 0,0:00:02.48,0:00:03.76,ES,,0,0,0,,{\fad(60,60)}$2.000
+Dialogue: 0,0:00:03.76,0:00:05.06,ES,,0,0,0,,{\fad(60,60)}LA ÚNICA DIFERENCIA
+Dialogue: 0,0:00:05.06,0:00:06.19,ES,,0,0,0,,{\fad(60,60)}ES QUE 1 EMPIEZA
+Dialogue: 0,0:00:06.19,0:00:07.33,ES,,0,0,0,,{\fad(60,60)}10 AÑOS ANTES
+Dialogue: 0,0:00:07.33,0:00:09.37,ES,,0,0,0,,{\fad(60,60)}ANA EMPIEZA A LOS 25
+Dialogue: 0,0:00:09.37,0:00:10.33,ES,,0,0,0,,{\fad(60,60)}BETO DICE
+Dialogue: 0,0:00:10.33,0:00:11.55,ES,,0,0,0,,{\fad(60,60)}TODAVÍA ESTOY JOVEN
+Dialogue: 0,0:00:11.55,0:00:13.32,ES,,0,0,0,,{\fad(60,60)}EMPIEZO A LOS 35
+Dialogue: 0,0:00:13.37,0:00:15.15,ES,,0,0,0,,{\fad(60,60)}LOS 2 INVIERTEN AL 8%
+Dialogue: 0,0:00:15.15,0:00:15.79,ES,,0,0,0,,{\fad(60,60)}AL AÑO
+Dialogue: 0,0:00:15.79,0:00:17.35,ES,,0,0,0,,{\fad(60,60)}HASTA LOS 65
+Dialogue: 0,0:00:17.35,0:00:18.97,ES,,0,0,0,,{\fad(60,60)}BETO PONE DINERO DURANTE
+Dialogue: 0,0:00:18.97,0:00:19.87,ES,,0,0,0,,{\fad(60,60)}30 AÑOS
+Dialogue: 0,0:00:19.87,0:00:20.20,ES,,0,0,0,,{\fad(60,60)}ANA
+Dialogue: 0,0:00:20.20,0:00:21.52,ES,,0,0,0,,{\fad(60,60)}DURANTE 40
+Dialogue: 0,0:00:21.52,0:00:22.67,ES,,0,0,0,,{\fad(60,60)}PARECE QUE ANA SOLO
+Dialogue: 0,0:00:22.67,0:00:23.77,ES,,0,0,0,,{\fad(60,60)}PONE UN POCO MÁS
+Dialogue: 0,0:00:23.77,0:00:26.16,ES,,0,0,0,,{\fad(60,60)}$240.000 MÁS
+Dialogue: 0,0:00:26.16,0:00:27.54,ES,,0,0,0,,{\fad(60,60)}PERO A LOS 65
+Dialogue: 0,0:00:27.54,0:00:29.94,ES,,0,0,0,,{\fad(60,60)}BETO TIENE CASI 3 MILLONES
+Dialogue: 0,0:00:29.94,0:00:32.43,ES,,0,0,0,,{\fad(60,60)}Y ANA TIENE CASI 7 MILLONES
+Dialogue: 0,0:00:32.45,0:00:33.14,ES,,0,0,0,,{\fad(60,60)}Y OJO
+Dialogue: 0,0:00:33.14,0:00:34.98,ES,,0,0,0,,{\fad(60,60)}ESOS 10 AÑOS DE DIFERENCIA
+Dialogue: 0,0:00:34.98,0:00:37.00,ES,,0,0,0,,{\fad(60,60)}VALEN 4 MILLONES DE PESOS
+Dialogue: 0,0:00:37.00,0:00:37.99,ES,,0,0,0,,{\fad(60,60)}MÁS DE LO QUE BETO
+Dialogue: 0,0:00:37.99,0:00:39.59,ES,,0,0,0,,{\fad(60,60)}JUNTÓ EN TODA SU VIDA
+Dialogue: 0,0:00:39.59,0:00:41.30,ES,,0,0,0,,{\fad(60,60)}LOS PRIMEROS AÑOS SON LOS QUE MÁS
+Dialogue: 0,0:00:41.30,0:00:41.94,ES,,0,0,0,,{\fad(60,60)}TRABAJAN
+Dialogue: 0,0:00:41.94,0:00:43.12,ES,,0,0,0,,{\fad(60,60)}PORQUE TIENEN MÁS TIEMPO
+Dialogue: 0,0:00:43.12,0:00:44.08,ES,,0,0,0,,{\fad(60,60)}PARA CRECER
+Dialogue: 0,0:00:44.08,0:00:46.67,ES,,0,0,0,,{\fad(60,60)}7 MILLONES CONTRA 3 MILLONES
+Dialogue: 0,0:00:46.67,0:00:48.83,ES,,0,0,0,,{\fad(60,60)}SOLO POR ESPERAR 10 AÑOS
+Dialogue: 0,0:00:48.83,0:00:50.27,ES,,0,0,0,,{\fad(60,60)}ETIQUETA A ESE AMIGO
+Dialogue: 0,0:00:50.27,0:00:51.56,ES,,0,0,0,,{\fad(60,60)}QUE SIEMPRE DICE QUE EMPIEZA
+Dialogue: 0,0:00:51.56,0:00:52.32,ES,,0,0,0,,{\fad(60,60)}EL LUNES
+Dialogue: 0,0:00:52.32,0:00:53.40,ES,,0,0,0,,{\fad(60,60)}Y MAÑANA TE DIGO
+Dialogue: 0,0:00:53.40,0:00:54.49,ES,,0,0,0,,{\fad(60,60)}CUÁNTOS AÑOS TARDARÍAS
+Dialogue: 0,0:00:54.49,0:00:55.57,ES,,0,0,0,,{\fad(60,60)}EN GANAR LA LOTERÍA
+Dialogue: 0,0:00:55.57,0:00:56.66,ES,,0,0,0,,{\fad(60,60)}COMPRANDO UN BOLETO
+Dialogue: 0,0:00:56.66,0:00:57.78,ES,,0,0,0,,{\fad(60,60)}CADA SEMANA

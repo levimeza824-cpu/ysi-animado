@@ -1,0 +1,52 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: ES,Archivo Black,64,&H00FFFFFF,&H00FFFFFF,&H00251927,&H80000000,0,0,0,0,100,100,0,0,1,7,3,2,80,80,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.04,0:00:01.57,ES,,0,0,0,,{\fad(60,60)}EL CAFÉ DE $50
+Dialogue: 0,0:00:01.57,0:00:02.94,ES,,0,0,0,,{\fad(60,60)}QUE COMPRAS CADA MAÑANA
+Dialogue: 0,0:00:02.94,0:00:04.93,ES,,0,0,0,,{\fad(60,60)}TE ESTÁ COSTANDO UNA CASA
+Dialogue: 0,0:00:04.93,0:00:06.56,ES,,0,0,0,,{\fad(60,60)}Y NO ES EXAGERACIÓN
+Dialogue: 0,0:00:06.56,0:00:08.24,ES,,0,0,0,,{\fad(60,60)}$50 AL DÍA SON MIL
+Dialogue: 0,0:00:08.24,0:00:09.79,ES,,0,0,0,,{\fad(60,60)}520 AL MES
+Dialogue: 0,0:00:09.79,0:00:10.39,ES,,0,0,0,,{\fad(60,60)}AL AÑO
+Dialogue: 0,0:00:10.39,0:00:12.68,ES,,0,0,0,,{\fad(60,60)}18.250
+Dialogue: 0,0:00:12.68,0:00:13.62,ES,,0,0,0,,{\fad(60,60)}PARECE POCO
+Dialogue: 0,0:00:13.62,0:00:15.35,ES,,0,0,0,,{\fad(60,60)}PORQUE NUNCA LOS VES JUNTOS
+Dialogue: 0,0:00:15.35,0:00:16.32,ES,,0,0,0,,{\fad(60,60)}SALEN DE TU BOLSA
+Dialogue: 0,0:00:16.32,0:00:17.37,ES,,0,0,0,,{\fad(60,60)}DE A POQUITO
+Dialogue: 0,0:00:17.37,0:00:18.51,ES,,0,0,0,,{\fad(60,60)}COMO HORMIGAS
+Dialogue: 0,0:00:18.52,0:00:20.11,ES,,0,0,0,,{\fad(60,60)}AHORA SUPONGAMOS QUE ESOS
+Dialogue: 0,0:00:20.11,0:00:21.70,ES,,0,0,0,,{\fad(60,60)}MIL 520 VAN CADA MES
+Dialogue: 0,0:00:21.70,0:00:23.60,ES,,0,0,0,,{\fad(60,60)}A UNA INVERSIÓN DEL 8%
+Dialogue: 0,0:00:23.60,0:00:24.34,ES,,0,0,0,,{\fad(60,60)}AL AÑO
+Dialogue: 0,0:00:24.34,0:00:27.97,ES,,0,0,0,,{\fad(60,60)}EN 10 AÑOS TENDRÍAS $278.000
+Dialogue: 0,0:00:27.97,0:00:28.68,ES,,0,0,0,,{\fad(60,60)}Y OJO
+Dialogue: 0,0:00:28.68,0:00:29.86,ES,,0,0,0,,{\fad(60,60)}AQUÍ LOS INTERESES
+Dialogue: 0,0:00:29.86,0:00:31.03,ES,,0,0,0,,{\fad(60,60)}EMPIEZAN A GANAR SUS
+Dialogue: 0,0:00:31.03,0:00:32.27,ES,,0,0,0,,{\fad(60,60)}PROPIOS INTERESES
+Dialogue: 0,0:00:32.27,0:00:33.80,ES,,0,0,0,,{\fad(60,60)}EN 20 AÑOS NO TENDRÍAS
+Dialogue: 0,0:00:33.80,0:00:34.61,ES,,0,0,0,,{\fad(60,60)}EL DOBLE
+Dialogue: 0,0:00:34.61,0:00:37.28,ES,,0,0,0,,{\fad(60,60)}TENDRÍAS 895.000
+Dialogue: 0,0:00:37.28,0:00:39.84,ES,,0,0,0,,{\fad(60,60)}TÚ PUSISTE 365.000
+Dialogue: 0,0:00:39.84,0:00:41.01,ES,,0,0,0,,{\fad(60,60)}EL RESTO LO PUSO
+Dialogue: 0,0:00:41.01,0:00:41.89,ES,,0,0,0,,{\fad(60,60)}EL TIEMPO
+Dialogue: 0,0:00:41.89,0:00:42.98,ES,,0,0,0,,{\fad(60,60)}NO SE TRATA DE DEJAR
+Dialogue: 0,0:00:42.98,0:00:43.68,ES,,0,0,0,,{\fad(60,60)}EL CAFÉ
+Dialogue: 0,0:00:43.68,0:00:44.84,ES,,0,0,0,,{\fad(60,60)}SE TRATA DE SABER
+Dialogue: 0,0:00:44.84,0:00:46.45,ES,,0,0,0,,{\fad(60,60)}CUÁNTO CUESTA DE VERDAD
+Dialogue: 0,0:00:46.45,0:00:47.83,ES,,0,0,0,,{\fad(60,60)}20 AÑOS DE CAFÉ
+Dialogue: 0,0:00:47.83,0:00:48.66,ES,,0,0,0,,{\fad(60,60)}INVERTIDOS
+Dialogue: 0,0:00:48.66,0:00:51.22,ES,,0,0,0,,{\fad(60,60)}ERAN CASI $900.000
+Dialogue: 0,0:00:51.22,0:00:53.27,ES,,0,0,0,,{\fad(60,60)}COMENTA CUÁL ES TU GASTO HORMIGA
+Dialogue: 0,0:00:53.27,0:00:54.47,ES,,0,0,0,,{\fad(60,60)}Y MAÑANA TE DIGO
+Dialogue: 0,0:00:54.47,0:00:56.01,ES,,0,0,0,,{\fad(60,60)}CUÁNTO TE PAGARÍA EL BANCO
+Dialogue: 0,0:00:56.01,0:00:57.21,ES,,0,0,0,,{\fad(60,60)}CADA DÍA SI TUVIERAS
+Dialogue: 0,0:00:57.21,0:00:58.59,ES,,0,0,0,,{\fad(60,60)}1 MILLÓN GUARDADO

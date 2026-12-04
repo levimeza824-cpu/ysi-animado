@@ -1,0 +1,54 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: ES,Archivo Black,64,&H00FFFFFF,&H00FFFFFF,&H00251927,&H80000000,0,0,0,0,100,100,0,0,1,7,3,2,80,80,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.02,0:00:02.45,ES,,0,0,0,,{\fad(60,60)}SI TUVIERAS $1 MILLÓN GUARDADO
+Dialogue: 0,0:00:02.45,0:00:03.44,ES,,0,0,0,,{\fad(60,60)}¿CUÁNTO TE PAGARÍA
+Dialogue: 0,0:00:03.44,0:00:04.44,ES,,0,0,0,,{\fad(60,60)}EL BANCO CADA DÍA
+Dialogue: 0,0:00:04.44,0:00:05.62,ES,,0,0,0,,{\fad(60,60)}SIN HACER NADA?
+Dialogue: 0,0:00:05.73,0:00:07.09,ES,,0,0,0,,{\fad(60,60)}SUPONGAMOS UNA INVERSIÓN
+Dialogue: 0,0:00:07.09,0:00:08.85,ES,,0,0,0,,{\fad(60,60)}QUE PAGA 10% AL AÑO
+Dialogue: 0,0:00:08.85,0:00:11.30,ES,,0,0,0,,{\fad(60,60)}10% DE 1 MILLÓN SON $100.000
+Dialogue: 0,0:00:11.30,0:00:12.09,ES,,0,0,0,,{\fad(60,60)}AL AÑO
+Dialogue: 0,0:00:12.09,0:00:13.15,ES,,0,0,0,,{\fad(60,60)}ASÍ QUE CADA MES
+Dialogue: 0,0:00:13.15,0:00:16.02,ES,,0,0,0,,{\fad(60,60)}TE LLEGAN $8.333
+Dialogue: 0,0:00:16.02,0:00:16.71,ES,,0,0,0,,{\fad(60,60)}SIN JEFE
+Dialogue: 0,0:00:16.71,0:00:17.62,ES,,0,0,0,,{\fad(60,60)}SIN HORARIO
+Dialogue: 0,0:00:17.62,0:00:19.04,ES,,0,0,0,,{\fad(60,60)}SIN DESPERTADOR
+Dialogue: 0,0:00:19.04,0:00:19.72,ES,,0,0,0,,{\fad(60,60)}Y OJO
+Dialogue: 0,0:00:19.72,0:00:21.23,ES,,0,0,0,,{\fad(60,60)}NO GASTASTE NI UN PESO
+Dialogue: 0,0:00:21.23,0:00:21.97,ES,,0,0,0,,{\fad(60,60)}DEL MILLÓN
+Dialogue: 0,0:00:21.97,0:00:23.28,ES,,0,0,0,,{\fad(60,60)}SIGUE COMPLETO
+Dialogue: 0,0:00:23.28,0:00:23.93,ES,,0,0,0,,{\fad(60,60)}Y ESO
+Dialogue: 0,0:00:23.93,0:00:25.41,ES,,0,0,0,,{\fad(60,60)}ANTES DE IMPUESTOS
+Dialogue: 0,0:00:25.41,0:00:26.40,ES,,0,0,0,,{\fad(60,60)}MUCHA GENTE TRABAJA
+Dialogue: 0,0:00:26.40,0:00:27.52,ES,,0,0,0,,{\fad(60,60)}TODO EL MES PARA GANAR
+Dialogue: 0,0:00:27.52,0:00:28.61,ES,,0,0,0,,{\fad(60,60)}ALGO PARECIDO
+Dialogue: 0,0:00:28.61,0:00:30.21,ES,,0,0,0,,{\fad(60,60)}EL MILLÓN TRABAJA LAS MISMAS
+Dialogue: 0,0:00:30.21,0:00:31.08,ES,,0,0,0,,{\fad(60,60)}HORAS QUE TÚ
+Dialogue: 0,0:00:31.08,0:00:32.44,ES,,0,0,0,,{\fad(60,60)}PERO TAMBIÉN LOS DOMINGOS
+Dialogue: 0,0:00:32.44,0:00:34.67,ES,,0,0,0,,{\fad(60,60)}EN VACACIONES Y MIENTRAS DUERMES
+Dialogue: 0,0:00:34.67,0:00:35.85,ES,,0,0,0,,{\fad(60,60)}ESA ES LA DIFERENCIA
+Dialogue: 0,0:00:35.85,0:00:37.18,ES,,0,0,0,,{\fad(60,60)}ENTRE TRABAJAR POR DINERO
+Dialogue: 0,0:00:37.18,0:00:38.06,ES,,0,0,0,,{\fad(60,60)}Y QUE EL DINERO
+Dialogue: 0,0:00:38.06,0:00:39.24,ES,,0,0,0,,{\fad(60,60)}TRABAJE PARA TI
+Dialogue: 0,0:00:39.24,0:00:40.44,ES,,0,0,0,,{\fad(60,60)}EL PROBLEMA ES JUNTAR
+Dialogue: 0,0:00:40.44,0:00:41.55,ES,,0,0,0,,{\fad(60,60)}EL PRIMER MILLÓN
+Dialogue: 0,0:00:41.55,0:00:42.93,ES,,0,0,0,,{\fad(60,60)}PERO EMPIEZA CON EL PRIMER
+Dialogue: 0,0:00:42.93,0:00:43.91,ES,,0,0,0,,{\fad(60,60)}PESO QUE GUARDAS
+Dialogue: 0,0:00:43.91,0:00:46.34,ES,,0,0,0,,{\fad(60,60)}$274 DIARIOS
+Dialogue: 0,0:00:46.34,0:00:47.52,ES,,0,0,0,,{\fad(60,60)}MIENTRAS DUERMES
+Dialogue: 0,0:00:47.52,0:00:48.92,ES,,0,0,0,,{\fad(60,60)}¿TÚ QUÉ HARÍAS CON ELLOS?
+Dialogue: 0,0:00:48.92,0:00:49.70,ES,,0,0,0,,{\fad(60,60)}COMENTA
+Dialogue: 0,0:00:49.70,0:00:50.88,ES,,0,0,0,,{\fad(60,60)}Y MAÑANA TE ENSEÑO
+Dialogue: 0,0:00:50.88,0:00:51.92,ES,,0,0,0,,{\fad(60,60)}EL TRUCO DE LOS PAGOS
+Dialogue: 0,0:00:51.92,0:00:52.95,ES,,0,0,0,,{\fad(60,60)}CHIQUITOS QUE TE HACE
+Dialogue: 0,0:00:52.95,0:00:54.78,ES,,0,0,0,,{\fad(60,60)}PAGAR 2 CELULARES POR 1

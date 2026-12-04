@@ -1,0 +1,54 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: ES,Archivo Black,64,&H00FFFFFF,&H00FFFFFF,&H00251927,&H80000000,0,0,0,0,100,100,0,0,1,7,3,2,80,80,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.02,0:00:00.94,ES,,0,0,0,,{\fad(60,60)}ESTE MES TE LLEGA
+Dialogue: 0,0:00:00.94,0:00:01.98,ES,,0,0,0,,{\fad(60,60)}EL AGUINALDO
+Dialogue: 0,0:00:01.98,0:00:02.98,ES,,0,0,0,,{\fad(60,60)}Y EN ENERO YA
+Dialogue: 0,0:00:02.98,0:00:03.81,ES,,0,0,0,,{\fad(60,60)}NO VAS A SABER
+Dialogue: 0,0:00:03.81,0:00:04.73,ES,,0,0,0,,{\fad(60,60)}EN QUÉ SE FUE
+Dialogue: 0,0:00:04.73,0:00:05.33,ES,,0,0,0,,{\fad(60,60)}REGALOS
+Dialogue: 0,0:00:05.33,0:00:05.92,ES,,0,0,0,,{\fad(60,60)}LA CENA
+Dialogue: 0,0:00:05.92,0:00:07.86,ES,,0,0,0,,{\fad(60,60)}UNA PANTALLA EN OFERTA
+Dialogue: 0,0:00:07.86,0:00:08.76,ES,,0,0,0,,{\fad(60,60)}Y LISTO
+Dialogue: 0,0:00:08.86,0:00:10.43,ES,,0,0,0,,{\fad(60,60)}SUPONGAMOS QUE TU AGUINALDO
+Dialogue: 0,0:00:10.43,0:00:11.68,ES,,0,0,0,,{\fad(60,60)}ES DE $6.000
+Dialogue: 0,0:00:11.68,0:00:13.06,ES,,0,0,0,,{\fad(60,60)}PARECE POCO PARA CAMBIARTE
+Dialogue: 0,0:00:13.06,0:00:13.76,ES,,0,0,0,,{\fad(60,60)}LA VIDA
+Dialogue: 0,0:00:13.76,0:00:15.73,ES,,0,0,0,,{\fad(60,60)}PERO IMAGINA QUE CADA DICIEMBRE
+Dialogue: 0,0:00:15.73,0:00:16.88,ES,,0,0,0,,{\fad(60,60)}INVIERTES ESOS 6.000
+Dialogue: 0,0:00:16.88,0:00:18.67,ES,,0,0,0,,{\fad(60,60)}AL 8% AL AÑO
+Dialogue: 0,0:00:18.67,0:00:21.55,ES,,0,0,0,,{\fad(60,60)}EN 10 AÑOS TENDRÍAS 86.000
+Dialogue: 0,0:00:21.55,0:00:22.12,ES,,0,0,0,,{\fad(60,60)}EN 20
+Dialogue: 0,0:00:22.12,0:00:24.25,ES,,0,0,0,,{\fad(60,60)}274.000
+Dialogue: 0,0:00:24.25,0:00:25.52,ES,,0,0,0,,{\fad(60,60)}Y EN 30 AÑOS
+Dialogue: 0,0:00:25.52,0:00:27.68,ES,,0,0,0,,{\fad(60,60)}CASI $700.000
+Dialogue: 0,0:00:27.68,0:00:29.95,ES,,0,0,0,,{\fad(60,60)}TÚ SOLO PUSISTE 180.000
+Dialogue: 0,0:00:29.95,0:00:31.11,ES,,0,0,0,,{\fad(60,60)}EL RESTO LO HIZO
+Dialogue: 0,0:00:31.11,0:00:31.95,ES,,0,0,0,,{\fad(60,60)}EL TIEMPO
+Dialogue: 0,0:00:31.95,0:00:32.60,ES,,0,0,0,,{\fad(60,60)}Y OJO
+Dialogue: 0,0:00:32.60,0:00:34.33,ES,,0,0,0,,{\fad(60,60)}NO TIENES QUE INVERTIRLO TODO
+Dialogue: 0,0:00:34.33,0:00:35.08,ES,,0,0,0,,{\fad(60,60)}CON LA MITAD
+Dialogue: 0,0:00:35.08,0:00:37.64,ES,,0,0,0,,{\fad(60,60)}YA SERÍAN CASI 340.000
+Dialogue: 0,0:00:37.64,0:00:38.94,ES,,0,0,0,,{\fad(60,60)}DICIEMBRE ES EL ÚNICO
+Dialogue: 0,0:00:38.94,0:00:39.92,ES,,0,0,0,,{\fad(60,60)}MES EN QUE TE LLEGA
+Dialogue: 0,0:00:39.92,0:00:41.65,ES,,0,0,0,,{\fad(60,60)}DINERO EXTRA SIN PEDIRLO
+Dialogue: 0,0:00:41.65,0:00:42.62,ES,,0,0,0,,{\fad(60,60)}LA PREGUNTA ES SI
+Dialogue: 0,0:00:42.62,0:00:43.91,ES,,0,0,0,,{\fad(60,60)}SE VA EN UNA SEMANA
+Dialogue: 0,0:00:43.91,0:00:45.04,ES,,0,0,0,,{\fad(60,60)}O SI TRABAJA 30
+Dialogue: 0,0:00:45.04,0:00:46.20,ES,,0,0,0,,{\fad(60,60)}AÑOS PARA TI
+Dialogue: 0,0:00:46.24,0:00:47.32,ES,,0,0,0,,{\fad(60,60)}COMENTA QUÉ VAS A HACER
+Dialogue: 0,0:00:47.32,0:00:48.96,ES,,0,0,0,,{\fad(60,60)}CON TU AGUINALDO ESTE AÑO
+Dialogue: 0,0:00:48.96,0:00:50.22,ES,,0,0,0,,{\fad(60,60)}Y MAÑANA TE ENSEÑO
+Dialogue: 0,0:00:50.22,0:00:51.32,ES,,0,0,0,,{\fad(60,60)}CUÁNTO VALE DE VERDAD
+Dialogue: 0,0:00:51.32,0:00:53.04,ES,,0,0,0,,{\fad(60,60)}UNA HORA DE TU TRABAJO
+Dialogue: 0,0:00:53.04,0:00:53.85,ES,,0,0,0,,{\fad(60,60)}SPOILER
+Dialogue: 0,0:00:53.85,0:00:55.46,ES,,0,0,0,,{\fad(60,60)}MENOS DE LO QUE CREES

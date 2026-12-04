@@ -1,0 +1,50 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: ES,Archivo Black,64,&H00FFFFFF,&H00FFFFFF,&H00251927,&H80000000,0,0,0,0,100,100,0,0,1,7,3,2,80,80,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.03,0:00:01.89,ES,,0,0,0,,{\fad(60,60)}UN CELULAR DE $12.000
+Dialogue: 0,0:00:01.89,0:00:04.08,ES,,0,0,0,,{\fad(60,60)}POR SOLO 400 A LA SEMANA
+Dialogue: 0,0:00:04.08,0:00:05.18,ES,,0,0,0,,{\fad(60,60)}SUENA FÁCIL
+Dialogue: 0,0:00:05.18,0:00:07.24,ES,,0,0,0,,{\fad(60,60)}$400 SON MENOS QUE UNA SALIDA
+Dialogue: 0,0:00:07.24,0:00:07.88,ES,,0,0,0,,{\fad(60,60)}AL CINE
+Dialogue: 0,0:00:07.88,0:00:09.72,ES,,0,0,0,,{\fad(60,60)}FIRMAS Y TE LO LLEVAS HOY
+Dialogue: 0,0:00:09.76,0:00:12.51,ES,,0,0,0,,{\fad(60,60)}PERO EL PLAN ES DE 52 SEMANAS
+Dialogue: 0,0:00:12.51,0:00:13.83,ES,,0,0,0,,{\fad(60,60)}UN AÑO ENTERO
+Dialogue: 0,0:00:13.83,0:00:16.14,ES,,0,0,0,,{\fad(60,60)}ASÍ QUE 400 POR 52
+Dialogue: 0,0:00:16.14,0:00:18.15,ES,,0,0,0,,{\fad(60,60)}SON $20.800
+Dialogue: 0,0:00:18.15,0:00:20.00,ES,,0,0,0,,{\fad(60,60)}8.800 MÁS QUE EL PRECIO
+Dialogue: 0,0:00:20.00,0:00:20.85,ES,,0,0,0,,{\fad(60,60)}DE CONTADO
+Dialogue: 0,0:00:20.85,0:00:23.21,ES,,0,0,0,,{\fad(60,60)}73% EXTRA
+Dialogue: 0,0:00:23.21,0:00:23.86,ES,,0,0,0,,{\fad(60,60)}Y OJO
+Dialogue: 0,0:00:23.86,0:00:25.02,ES,,0,0,0,,{\fad(60,60)}EL TRUCO ES QUE NUNCA
+Dialogue: 0,0:00:25.02,0:00:26.26,ES,,0,0,0,,{\fad(60,60)}TE DICEN EL TOTAL
+Dialogue: 0,0:00:26.26,0:00:27.58,ES,,0,0,0,,{\fad(60,60)}SOLO EL PAGO CHIQUITO
+Dialogue: 0,0:00:27.58,0:00:28.54,ES,,0,0,0,,{\fad(60,60)}PARA QUE TU CEREBRO
+Dialogue: 0,0:00:28.54,0:00:29.72,ES,,0,0,0,,{\fad(60,60)}NO HAGA LA CUENTA
+Dialogue: 0,0:00:29.72,0:00:31.70,ES,,0,0,0,,{\fad(60,60)}$400 NO DUELEN
+Dialogue: 0,0:00:31.70,0:00:33.19,ES,,0,0,0,,{\fad(60,60)}20.000 SÍ
+Dialogue: 0,0:00:33.19,0:00:34.17,ES,,0,0,0,,{\fad(60,60)}SI EN VEZ DE ESO
+Dialogue: 0,0:00:34.17,0:00:35.00,ES,,0,0,0,,{\fad(60,60)}GUARDAS LOS MISMOS
+Dialogue: 0,0:00:35.00,0:00:36.45,ES,,0,0,0,,{\fad(60,60)}400 POR SEMANA
+Dialogue: 0,0:00:36.45,0:00:37.70,ES,,0,0,0,,{\fad(60,60)}EN 30 SEMANAS YA
+Dialogue: 0,0:00:37.70,0:00:38.99,ES,,0,0,0,,{\fad(60,60)}TIENES LOS 12.000
+Dialogue: 0,0:00:38.99,0:00:40.58,ES,,0,0,0,,{\fad(60,60)}7 MESES DE ESPERA
+Dialogue: 0,0:00:40.58,0:00:42.80,ES,,0,0,0,,{\fad(60,60)}Y TE AHORRAS 8.800
+Dialogue: 0,0:00:42.80,0:00:44.75,ES,,0,0,0,,{\fad(60,60)}PAGASTE 20.800
+Dialogue: 0,0:00:44.75,0:00:45.76,ES,,0,0,0,,{\fad(60,60)}EL PRECIO DE CASI
+Dialogue: 0,0:00:45.76,0:00:46.86,ES,,0,0,0,,{\fad(60,60)}2 CELULARES
+Dialogue: 0,0:00:46.86,0:00:48.76,ES,,0,0,0,,{\fad(60,60)}GUARDA ESTE VIDEO PARA LA PRÓXIMA
+Dialogue: 0,0:00:48.76,0:00:49.64,ES,,0,0,0,,{\fad(60,60)}VEZ QUE TE OFREZCAN
+Dialogue: 0,0:00:49.64,0:00:50.72,ES,,0,0,0,,{\fad(60,60)}PAGOS CHIQUITOS
+Dialogue: 0,0:00:50.75,0:00:51.59,ES,,0,0,0,,{\fad(60,60)}Y MAÑANA
+Dialogue: 0,0:00:51.59,0:00:52.84,ES,,0,0,0,,{\fad(60,60)}POR QUÉ GUARDAR DINERO
+Dialogue: 0,0:00:52.84,0:00:53.90,ES,,0,0,0,,{\fad(60,60)}DEBAJO DEL COLCHÓN
+Dialogue: 0,0:00:53.90,0:00:55.32,ES,,0,0,0,,{\fad(60,60)}TE HACE MÁS POBRE

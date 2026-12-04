@@ -1,0 +1,54 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: ES,Archivo Black,64,&H00FFFFFF,&H00FFFFFF,&H00251927,&H80000000,0,0,0,0,100,100,0,0,1,7,3,2,80,80,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.03,0:00:01.18,ES,,0,0,0,,{\fad(60,60)}SI GUARDAS TU DINERO
+Dialogue: 0,0:00:01.18,0:00:02.39,ES,,0,0,0,,{\fad(60,60)}DEBAJO DEL COLCHÓN
+Dialogue: 0,0:00:02.39,0:00:04.27,ES,,0,0,0,,{\fad(60,60)}ALGUIEN TE LO ESTÁ ROBANDO
+Dialogue: 0,0:00:04.27,0:00:05.71,ES,,0,0,0,,{\fad(60,60)}Y NO ES UN LADRÓN
+Dialogue: 0,0:00:05.73,0:00:07.31,ES,,0,0,0,,{\fad(60,60)}ES LA INFLACIÓN
+Dialogue: 0,0:00:07.41,0:00:08.67,ES,,0,0,0,,{\fad(60,60)}SUPONGAMOS QUE LOS PRECIOS
+Dialogue: 0,0:00:08.67,0:00:10.59,ES,,0,0,0,,{\fad(60,60)}SUBEN 4% AL AÑO
+Dialogue: 0,0:00:10.59,0:00:10.79,ES,,0,0,0,,{\fad(60,60)}HOY
+Dialogue: 0,0:00:10.79,0:00:13.95,ES,,0,0,0,,{\fad(60,60)}CON $100 COMPRAS UNA DESPENSA CHIQUITA
+Dialogue: 0,0:00:13.95,0:00:14.92,ES,,0,0,0,,{\fad(60,60)}EL AÑO QUE VIENE
+Dialogue: 0,0:00:14.92,0:00:16.30,ES,,0,0,0,,{\fad(60,60)}ESA MISMA DESPENSA
+Dialogue: 0,0:00:16.30,0:00:17.76,ES,,0,0,0,,{\fad(60,60)}CUESTA 104
+Dialogue: 0,0:00:17.76,0:00:19.49,ES,,0,0,0,,{\fad(60,60)}TUS $100 SIGUEN AHÍ
+Dialogue: 0,0:00:19.49,0:00:20.47,ES,,0,0,0,,{\fad(60,60)}COMPLETOS
+Dialogue: 0,0:00:20.47,0:00:22.08,ES,,0,0,0,,{\fad(60,60)}PERO YA NO ALCANZAN
+Dialogue: 0,0:00:22.08,0:00:22.82,ES,,0,0,0,,{\fad(60,60)}Y OJO
+Dialogue: 0,0:00:22.82,0:00:24.51,ES,,0,0,0,,{\fad(60,60)}ESTO PASA EN SILENCIO
+Dialogue: 0,0:00:24.51,0:00:26.21,ES,,0,0,0,,{\fad(60,60)}NADIE TE QUITA UN BILLETE
+Dialogue: 0,0:00:26.21,0:00:27.92,ES,,0,0,0,,{\fad(60,60)}SOLO SE ENCOGE LO QUE PUEDES
+Dialogue: 0,0:00:27.92,0:00:28.95,ES,,0,0,0,,{\fad(60,60)}COMPRAR CON ÉL
+Dialogue: 0,0:00:28.96,0:00:29.91,ES,,0,0,0,,{\fad(60,60)}EN 10 AÑOS
+Dialogue: 0,0:00:29.91,0:00:31.47,ES,,0,0,0,,{\fad(60,60)}TUS $100 COMPRAN LO QUE HOY
+Dialogue: 0,0:00:31.47,0:00:33.16,ES,,0,0,0,,{\fad(60,60)}CUESTAN 68
+Dialogue: 0,0:00:33.16,0:00:34.10,ES,,0,0,0,,{\fad(60,60)}EN 20 AÑOS
+Dialogue: 0,0:00:34.10,0:00:36.42,ES,,0,0,0,,{\fad(60,60)}LO QUE HOY CUESTAN 45
+Dialogue: 0,0:00:36.42,0:00:38.11,ES,,0,0,0,,{\fad(60,60)}PERDISTE MÁS DE LA MITAD
+Dialogue: 0,0:00:38.11,0:00:39.49,ES,,0,0,0,,{\fad(60,60)}SIN GASTAR NADA
+Dialogue: 0,0:00:39.49,0:00:41.81,ES,,0,0,0,,{\fad(60,60)}POR ESO GUARDAR NO ES SUFICIENTE
+Dialogue: 0,0:00:41.81,0:00:43.32,ES,,0,0,0,,{\fad(60,60)}EL DINERO TIENE QUE CRECER
+Dialogue: 0,0:00:43.32,0:00:45.09,ES,,0,0,0,,{\fad(60,60)}AL MENOS IGUAL QUE LOS PRECIOS
+Dialogue: 0,0:00:45.09,0:00:45.73,ES,,0,0,0,,{\fad(60,60)}SI NO
+Dialogue: 0,0:00:45.73,0:00:47.41,ES,,0,0,0,,{\fad(60,60)}CADA AÑO ERES UN POCO
+Dialogue: 0,0:00:47.41,0:00:48.32,ES,,0,0,0,,{\fad(60,60)}MÁS POBRE
+Dialogue: 0,0:00:48.38,0:00:49.49,ES,,0,0,0,,{\fad(60,60)}¿TIENES DINERO GUARDADO
+Dialogue: 0,0:00:49.49,0:00:50.17,ES,,0,0,0,,{\fad(60,60)}EN CASA?
+Dialogue: 0,0:00:50.17,0:00:51.38,ES,,0,0,0,,{\fad(60,60)}COMENTA CUÁNTO TIEMPO
+Dialogue: 0,0:00:51.38,0:00:52.34,ES,,0,0,0,,{\fad(60,60)}LLEVA AHÍ
+Dialogue: 0,0:00:52.34,0:00:53.40,ES,,0,0,0,,{\fad(60,60)}Y MAÑANA TE CUENTO
+Dialogue: 0,0:00:53.40,0:00:54.31,ES,,0,0,0,,{\fad(60,60)}POR QUÉ 2 AMIGOS
+Dialogue: 0,0:00:54.31,0:00:55.52,ES,,0,0,0,,{\fad(60,60)}QUE AHORRAN LO MISMO
+Dialogue: 0,0:00:55.52,0:00:57.06,ES,,0,0,0,,{\fad(60,60)}TERMINAN CON 4 MILLONES
+Dialogue: 0,0:00:57.06,0:00:58.27,ES,,0,0,0,,{\fad(60,60)}DE DIFERENCIA

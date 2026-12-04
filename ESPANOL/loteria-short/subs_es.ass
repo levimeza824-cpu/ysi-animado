@@ -1,0 +1,52 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: ES,Archivo Black,64,&H00FFFFFF,&H00FFFFFF,&H00251927,&H80000000,0,0,0,0,100,100,0,0,1,7,3,2,80,80,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.03,0:00:01.11,ES,,0,0,0,,{\fad(60,60)}SI COMPRAS UN BOLETO
+Dialogue: 0,0:00:01.11,0:00:02.76,ES,,0,0,0,,{\fad(60,60)}DE LOTERÍA CADA SEMANA
+Dialogue: 0,0:00:02.76,0:00:03.72,ES,,0,0,0,,{\fad(60,60)}¿CUÁNDO TE TOCARÍA
+Dialogue: 0,0:00:03.72,0:00:05.19,ES,,0,0,0,,{\fad(60,60)}GANAR EL PREMIO MAYOR?
+Dialogue: 0,0:00:05.28,0:00:06.66,ES,,0,0,0,,{\fad(60,60)}SUPONGAMOS UNA LOTERÍA
+Dialogue: 0,0:00:06.66,0:00:08.05,ES,,0,0,0,,{\fad(60,60)}DONDE ELIGES 6 NÚMEROS
+Dialogue: 0,0:00:08.05,0:00:09.32,ES,,0,0,0,,{\fad(60,60)}DE 56
+Dialogue: 0,0:00:09.32,0:00:11.00,ES,,0,0,0,,{\fad(60,60)}LAS COMBINACIONES POSIBLES
+Dialogue: 0,0:00:11.00,0:00:13.22,ES,,0,0,0,,{\fad(60,60)}SON MÁS DE 32 MILLONES
+Dialogue: 0,0:00:13.25,0:00:14.78,ES,,0,0,0,,{\fad(60,60)}SOLO UNA GANA
+Dialogue: 0,0:00:14.82,0:00:16.00,ES,,0,0,0,,{\fad(60,60)}SI COMPRAS UN BOLETO
+Dialogue: 0,0:00:16.00,0:00:16.67,ES,,0,0,0,,{\fad(60,60)}POR SEMANA
+Dialogue: 0,0:00:16.67,0:00:18.53,ES,,0,0,0,,{\fad(60,60)}SON 52 AL AÑO
+Dialogue: 0,0:00:18.53,0:00:19.08,ES,,0,0,0,,{\fad(60,60)}ASÍ QUE
+Dialogue: 0,0:00:19.08,0:00:19.95,ES,,0,0,0,,{\fad(60,60)}EN PROMEDIO
+Dialogue: 0,0:00:19.95,0:00:22.68,ES,,0,0,0,,{\fad(60,60)}TARDARÍAS 624.000 AÑOS
+Dialogue: 0,0:00:22.68,0:00:23.66,ES,,0,0,0,,{\fad(60,60)}EN GANAR
+Dialogue: 0,0:00:23.73,0:00:24.92,ES,,0,0,0,,{\fad(60,60)}PARA DARTE UNA IDEA
+Dialogue: 0,0:00:24.92,0:00:26.42,ES,,0,0,0,,{\fad(60,60)}HACE 600.000 AÑOS NI
+Dialogue: 0,0:00:26.42,0:00:27.59,ES,,0,0,0,,{\fad(60,60)}SIQUIERA EXISTÍAMOS
+Dialogue: 0,0:00:27.59,0:00:28.75,ES,,0,0,0,,{\fad(60,60)}COMO ESPECIE
+Dialogue: 0,0:00:28.75,0:00:29.47,ES,,0,0,0,,{\fad(60,60)}Y OJO
+Dialogue: 0,0:00:29.47,0:00:30.85,ES,,0,0,0,,{\fad(60,60)}ES MÁS FÁCIL QUE TE CAIGA
+Dialogue: 0,0:00:30.85,0:00:32.06,ES,,0,0,0,,{\fad(60,60)}UN RAYO QUE ACERTAR
+Dialogue: 0,0:00:32.06,0:00:33.28,ES,,0,0,0,,{\fad(60,60)}LOS 6 NÚMEROS
+Dialogue: 0,0:00:33.41,0:00:35.61,ES,,0,0,0,,{\fad(60,60)}SI CADA BOLETO CUESTA $30
+Dialogue: 0,0:00:35.61,0:00:38.20,ES,,0,0,0,,{\fad(60,60)}AL AÑO GASTAS MIL 560
+Dialogue: 0,0:00:38.21,0:00:39.16,ES,,0,0,0,,{\fad(60,60)}EN 30 AÑOS
+Dialogue: 0,0:00:39.16,0:00:41.49,ES,,0,0,0,,{\fad(60,60)}CASI $47.000
+Dialogue: 0,0:00:41.49,0:00:43.38,ES,,0,0,0,,{\fad(60,60)}INVERTIDOS AL 8%
+Dialogue: 0,0:00:43.38,0:00:45.62,ES,,0,0,0,,{\fad(60,60)}SERÍAN MÁS DE 170.000
+Dialogue: 0,0:00:45.70,0:00:47.73,ES,,0,0,0,,{\fad(60,60)}LA LOTERÍA NO ES UN PLAN
+Dialogue: 0,0:00:47.73,0:00:49.60,ES,,0,0,0,,{\fad(60,60)}ES UN GASTO CON ILUSIÓN
+Dialogue: 0,0:00:49.70,0:00:50.48,ES,,0,0,0,,{\fad(60,60)}COMENTA
+Dialogue: 0,0:00:50.48,0:00:51.59,ES,,0,0,0,,{\fad(60,60)}¿ALGUNA VEZ HAS GANADO
+Dialogue: 0,0:00:51.59,0:00:52.90,ES,,0,0,0,,{\fad(60,60)}ALGO EN LA LOTERÍA?
+Dialogue: 0,0:00:52.90,0:00:53.99,ES,,0,0,0,,{\fad(60,60)}Y MAÑANA TE CUENTO
+Dialogue: 0,0:00:53.99,0:00:55.09,ES,,0,0,0,,{\fad(60,60)}QUÉ PASA SI INVIERTES
+Dialogue: 0,0:00:55.09,0:00:56.18,ES,,0,0,0,,{\fad(60,60)}TU AGUINALDO EN VEZ
+Dialogue: 0,0:00:56.18,0:00:57.78,ES,,0,0,0,,{\fad(60,60)}DE GASTARLO EN ENERO
