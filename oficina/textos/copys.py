@@ -12,7 +12,7 @@ D = {
 "tarjeta": dict(
   title="Pagas SOLO el mínimo de tu tarjeta… mira cuánto terminas pagando 💳😱",
   body="Debes $10,000 en tu tarjeta y pagas solo el mínimo cada mes. Parece responsable, ¿verdad? 🤔\n\nEl banco hizo la cuenta por ti… y el número final es tan grande que nadie te lo dice en voz alta 😬",
-  cta="👇 Comenta cuánto es tu pago mínimo y te digo si estás atrapado.\n📌 Guárdalo antes de tu próximo pago.",
+  cta="👇 ¿Cuánto es tu pago mínimo? Escríbelo en los comentarios.\n📌 Guárdalo antes de tu próximo pago.",
   manana="⏭️ Mañana: pides $3,000 en una APP… y terminas debiendo más de DIEZ veces eso 📱",
   tags="#finanzaspersonales #dinero #tarjetadecredito #deudas"),
 "app": dict(
@@ -66,7 +66,7 @@ D = {
 "hora": dict(
   title="¿Cuánto vale DE VERDAD una hora de tu trabajo? ⏰ Es menos de lo que crees",
   body="Divides tu sueldo entre tus horas y crees que ya sabes cuánto vale tu hora ⏰\n\nPero hay horas que trabajas para tu empleo… y que nadie te paga. Cuando las cuentas, tu hora vale bastante menos 😬",
-  cta="👇 Comenta cuánto tardas en llegar a tu trabajo y te digo cuánto vale tu hora real.\n🔁 Compártelo con quien hace 2 horas de camino.",
+  cta="👇 Comenta cuánto tardas en llegar a tu trabajo: ¿cuánto vale TU hora real?\n🔁 Compártelo con quien hace 2 horas de camino.",
   manana="⏭️ Mañana: las suscripciones que olvidaste… y que te cuestan una FORTUNA 📺",
   tags="#finanzaspersonales #dinero #sueldo #ahorro"),
 "suscripciones": dict(
