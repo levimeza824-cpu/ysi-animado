@@ -15,6 +15,7 @@
 | 11 | Hora | dom 14 dic | f81ff919 | 8d7776d0 | 63d3447b | 240dd538 |
 | 12 | Suscripciones | lun 15 dic | 37d207db | f7c37f77 | 4ff4d6b7 | 6e07d424 |
 | 13 | Regla 72 | mar 16 dic | 47fa0bf4 | 58438a44 | 60caf6b0 | b2f3a90d |
+| 14 | Auto a crédito | mié 17 dic | 38746211 | 357be136 | 8da2465a | e837fce6 |
 
 Días 6–10: guiones listos en `oficina/guiones/`. Falta la voz (créditos de ElevenLabs agotados: plan Starter $6/mes o esperar al reinicio ~2 ene 2027).
 
