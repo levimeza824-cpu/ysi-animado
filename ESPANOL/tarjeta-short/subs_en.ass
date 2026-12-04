@@ -1,0 +1,40 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: EN,Archivo Black,64,&H00FFFFFF,&H00FFFFFF,&H00251927,&H80000000,0,0,0,0,100,100,0,0,1,7,3,2,80,80,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.02,0:00:01.35,EN,,0,0,0,,{\fad(60,60)}IF YOU OWE TEN THOUSAND PESOS ON YOUR CARD
+Dialogue: 0,0:00:01.35,0:00:03.73,EN,,0,0,0,,{\fad(60,60)}AND ONLY PAY THE MINIMUM,
+Dialogue: 0,0:00:03.73,0:00:06.68,EN,,0,0,0,,{\fad(60,60)}THE BANK JUST WON THE LOTTERY WITH YOU.
+Dialogue: 0,0:00:06.73,0:00:09.06,EN,,0,0,0,,{\fad(60,60)}SAY THE INTEREST IS FOUR PERCENT A MONTH
+Dialogue: 0,0:00:09.06,0:00:11.51,EN,,0,0,0,,{\fad(60,60)}AND THE MINIMUM PAYMENT IS FIVE PERCENT.
+Dialogue: 0,0:00:11.51,0:00:14.81,EN,,0,0,0,,{\fad(60,60)}THE FIRST MONTH YOUR DEBT GROWS TO 10,400.
+Dialogue: 0,0:00:14.81,0:00:16.32,EN,,0,0,0,,{\fad(60,60)}YOU PAY 520.
+Dialogue: 0,0:00:16.32,0:00:18.59,EN,,0,0,0,,{\fad(60,60)}AND IT ONLY DROPPED 120 PESOS.
+Dialogue: 0,0:00:18.59,0:00:21.18,EN,,0,0,0,,{\fad(60,60)}THE BANK KEPT THE REST AS INTEREST.
+Dialogue: 0,0:00:21.20,0:00:23.18,EN,,0,0,0,,{\fad(60,60)}AFTER A WHOLE YEAR OF PAYING,
+Dialogue: 0,0:00:23.18,0:00:25.57,EN,,0,0,0,,{\fad(60,60)}YOU STILL OWE 8,600.
+Dialogue: 0,0:00:25.57,0:00:26.27,EN,,0,0,0,,{\fad(60,60)}AND LOOK:
+Dialogue: 0,0:00:26.27,0:00:28.06,EN,,0,0,0,,{\fad(60,60)}THE MINIMUM DROPS EVERY MONTH,
+Dialogue: 0,0:00:28.06,0:00:29.74,EN,,0,0,0,,{\fad(60,60)}SO YOU FEEL LIKE YOU'RE DOING FINE,
+Dialogue: 0,0:00:29.74,0:00:31.56,EN,,0,0,0,,{\fad(60,60)}BUT THE DEBT DRAGS ON.
+Dialogue: 0,0:00:31.57,0:00:34.30,EN,,0,0,0,,{\fad(60,60)}AFTER FIVE YEARS YOU'VE PAID 22,000,
+Dialogue: 0,0:00:34.30,0:00:36.63,EN,,0,0,0,,{\fad(60,60)}AND YOU STILL OWE ALMOST 5,000.
+Dialogue: 0,0:00:36.63,0:00:38.19,EN,,0,0,0,,{\fad(60,60)}WHEN YOU FINALLY FINISH,
+Dialogue: 0,0:00:38.19,0:00:40.69,EN,,0,0,0,,{\fad(60,60)}NINE YEARS AND NINE MONTHS HAVE PASSED.
+Dialogue: 0,0:00:40.69,0:00:42.38,EN,,0,0,0,,{\fad(60,60)}TEN THOUSAND PESOS
+Dialogue: 0,0:00:42.38,0:00:44.05,EN,,0,0,0,,{\fad(60,60)}TURNED INTO THIRTY-FOUR THOUSAND.
+Dialogue: 0,0:00:44.06,0:00:46.01,EN,,0,0,0,,{\fad(60,60)}THE TRICK TO GET OUT IS SIMPLE:
+Dialogue: 0,0:00:46.01,0:00:47.49,EN,,0,0,0,,{\fad(60,60)}PAY MORE THAN THE MINIMUM,
+Dialogue: 0,0:00:47.49,0:00:49.23,EN,,0,0,0,,{\fad(60,60)}EVEN IF IT'S JUST A HUNDRED PESOS.
+Dialogue: 0,0:00:49.23,0:00:50.60,EN,,0,0,0,,{\fad(60,60)}TELL ME IN THE COMMENTS
+Dialogue: 0,0:00:50.60,0:00:52.24,EN,,0,0,0,,{\fad(60,60)}HOW MUCH YOUR MINIMUM IS.
+Dialogue: 0,0:00:52.24,0:00:55.24,EN,,0,0,0,,{\fad(60,60)}AND TOMORROW I'LL SHOW YOU AN EVEN WORSE TRAP:
+Dialogue: 0,0:00:55.24,0:00:58.04,EN,,0,0,0,,{\fad(60,60)}THE APP THAT LENDS YOU MONEY IN FIVE MINUTES.
