@@ -19,6 +19,7 @@ Desde el lun 7 dic 2026: **2 shorts diarios** — 13:00 Lima / 12:00 CDMX (18:00
 | 13 | Regla 72 | vie 11 dic 8 PM (Lima) | 47fa0bf4 | 58438a44 | 60caf6b0 | b2f3a90d |
 | 14 | Auto a crédito | sáb 12 dic 1 PM (Lima) | 38746211 | 357be136 | 8da2465a | e837fce6 |
 | 15 | Corrida bancaria | sáb 12 dic 8 PM (Lima) | 5d003146 | 3a1603b8 | de3383aa | 041ba170 |
+| 16 | Cajetilla al día (HIPERREALISTA, prueba A/B) | dom 13 dic 1 PM (Lima) | aa7e8dd1 | deac9c45 | 3b00a35b | 40467229 |
 
 Días 6–10: guiones listos en `oficina/guiones/`. Falta la voz (créditos de ElevenLabs agotados: plan Starter $6/mes o esperar al reinicio ~2 ene 2027).
 
