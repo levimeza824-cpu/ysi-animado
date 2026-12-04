@@ -14,8 +14,8 @@ Dialogue: 0,0:00:00.04,0:00:01.57,ES,,0,0,0,,{\fad(60,60)}EL CAFÉ DE $50
 Dialogue: 0,0:00:01.57,0:00:02.94,ES,,0,0,0,,{\fad(60,60)}QUE COMPRAS CADA MAÑANA
 Dialogue: 0,0:00:02.94,0:00:04.93,ES,,0,0,0,,{\fad(60,60)}TE ESTÁ COSTANDO UNA CASA
 Dialogue: 0,0:00:04.93,0:00:06.56,ES,,0,0,0,,{\fad(60,60)}Y NO ES EXAGERACIÓN
-Dialogue: 0,0:00:06.56,0:00:08.24,ES,,0,0,0,,{\fad(60,60)}$50 AL DÍA SON MIL
-Dialogue: 0,0:00:08.24,0:00:09.79,ES,,0,0,0,,{\fad(60,60)}520 AL MES
+Dialogue: 0,0:00:06.56,0:00:09.18,ES,,0,0,0,,{\fad(60,60)}$50 AL DÍA SON 1.520
+Dialogue: 0,0:00:09.18,0:00:09.79,ES,,0,0,0,,{\fad(60,60)}AL MES
 Dialogue: 0,0:00:09.79,0:00:10.39,ES,,0,0,0,,{\fad(60,60)}AL AÑO
 Dialogue: 0,0:00:10.39,0:00:12.68,ES,,0,0,0,,{\fad(60,60)}18.250
 Dialogue: 0,0:00:12.68,0:00:13.62,ES,,0,0,0,,{\fad(60,60)}PARECE POCO
@@ -24,7 +24,7 @@ Dialogue: 0,0:00:15.35,0:00:16.32,ES,,0,0,0,,{\fad(60,60)}SALEN DE TU BOLSA
 Dialogue: 0,0:00:16.32,0:00:17.37,ES,,0,0,0,,{\fad(60,60)}DE A POQUITO
 Dialogue: 0,0:00:17.37,0:00:18.51,ES,,0,0,0,,{\fad(60,60)}COMO HORMIGAS
 Dialogue: 0,0:00:18.52,0:00:20.11,ES,,0,0,0,,{\fad(60,60)}AHORA SUPONGAMOS QUE ESOS
-Dialogue: 0,0:00:20.11,0:00:21.70,ES,,0,0,0,,{\fad(60,60)}MIL 520 VAN CADA MES
+Dialogue: 0,0:00:20.11,0:00:21.70,ES,,0,0,0,,{\fad(60,60)}1.520 VAN CADA MES
 Dialogue: 0,0:00:21.70,0:00:23.60,ES,,0,0,0,,{\fad(60,60)}A UNA INVERSIÓN DEL 8%
 Dialogue: 0,0:00:23.60,0:00:24.34,ES,,0,0,0,,{\fad(60,60)}AL AÑO
 Dialogue: 0,0:00:24.34,0:00:27.97,ES,,0,0,0,,{\fad(60,60)}EN 10 AÑOS TENDRÍAS $278.000

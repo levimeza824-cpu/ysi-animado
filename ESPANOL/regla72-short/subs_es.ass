@@ -1,0 +1,56 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: ES,Archivo Black,64,&H00FFFFFF,&H00FFFFFF,&H00251927,&H80000000,0,0,0,0,100,100,0,0,1,7,3,2,80,80,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:01.71,ES,,0,0,0,,{\fad(60,60)}EXISTE UN TRUCO DE UNA SOLA
+Dialogue: 0,0:00:01.71,0:00:02.76,ES,,0,0,0,,{\fad(60,60)}DIVISIÓN PARA SABER
+Dialogue: 0,0:00:02.76,0:00:04.60,ES,,0,0,0,,{\fad(60,60)}CUÁNDO SE DUPLICA TU DINERO
+Dialogue: 0,0:00:04.60,0:00:05.72,ES,,0,0,0,,{\fad(60,60)}SE LLAMA LA REGLA
+Dialogue: 0,0:00:05.72,0:00:07.19,ES,,0,0,0,,{\fad(60,60)}DEL 72
+Dialogue: 0,0:00:07.25,0:00:08.81,ES,,0,0,0,,{\fad(60,60)}TOMAS EL NÚMERO 72
+Dialogue: 0,0:00:08.81,0:00:09.81,ES,,0,0,0,,{\fad(60,60)}Y LO DIVIDES ENTRE
+Dialogue: 0,0:00:09.81,0:00:10.94,ES,,0,0,0,,{\fad(60,60)}EL INTERÉS QUE TE PAGAN
+Dialogue: 0,0:00:10.94,0:00:11.71,ES,,0,0,0,,{\fad(60,60)}AL AÑO
+Dialogue: 0,0:00:11.71,0:00:13.08,ES,,0,0,0,,{\fad(60,60)}EL RESULTADO SON LOS AÑOS
+Dialogue: 0,0:00:13.08,0:00:14.14,ES,,0,0,0,,{\fad(60,60)}QUE TARDA TU DINERO
+Dialogue: 0,0:00:14.14,0:00:15.25,ES,,0,0,0,,{\fad(60,60)}EN DUPLICARSE
+Dialogue: 0,0:00:15.28,0:00:17.01,ES,,0,0,0,,{\fad(60,60)}SI TE PAGAN 6%
+Dialogue: 0,0:00:17.01,0:00:19.49,ES,,0,0,0,,{\fad(60,60)}72 ENTRE 6 DA 12
+Dialogue: 0,0:00:19.49,0:00:20.33,ES,,0,0,0,,{\fad(60,60)}EN 12 AÑOS
+Dialogue: 0,0:00:20.33,0:00:22.03,ES,,0,0,0,,{\fad(60,60)}TU DINERO SE DUPLICA
+Dialogue: 0,0:00:22.06,0:00:23.80,ES,,0,0,0,,{\fad(60,60)}SI TE PAGAN 12%
+Dialogue: 0,0:00:23.80,0:00:26.35,ES,,0,0,0,,{\fad(60,60)}72 ENTRE 12 DA 6
+Dialogue: 0,0:00:26.35,0:00:27.57,ES,,0,0,0,,{\fad(60,60)}6 AÑOS
+Dialogue: 0,0:00:27.59,0:00:28.32,ES,,0,0,0,,{\fad(60,60)}Y OJO
+Dialogue: 0,0:00:28.32,0:00:30.43,ES,,0,0,0,,{\fad(60,60)}FUNCIONA AL REVÉS CON LAS DEUDAS
+Dialogue: 0,0:00:30.43,0:00:31.79,ES,,0,0,0,,{\fad(60,60)}SI UNA TARJETA TE COBRA
+Dialogue: 0,0:00:31.79,0:00:33.46,ES,,0,0,0,,{\fad(60,60)}36% AL AÑO
+Dialogue: 0,0:00:33.46,0:00:36.28,ES,,0,0,0,,{\fad(60,60)}72 ENTRE 36 DA 2
+Dialogue: 0,0:00:36.28,0:00:37.46,ES,,0,0,0,,{\fad(60,60)}EN SOLO 2 AÑOS
+Dialogue: 0,0:00:37.46,0:00:39.17,ES,,0,0,0,,{\fad(60,60)}TU DEUDA SE DUPLICA
+Dialogue: 0,0:00:39.17,0:00:41.42,ES,,0,0,0,,{\fad(60,60)}CON $100.000 AL 8%
+Dialogue: 0,0:00:41.42,0:00:42.49,ES,,0,0,0,,{\fad(60,60)}A LOS 9 AÑOS
+Dialogue: 0,0:00:42.49,0:00:43.83,ES,,0,0,0,,{\fad(60,60)}TIENES 200.000
+Dialogue: 0,0:00:43.83,0:00:44.81,ES,,0,0,0,,{\fad(60,60)}A LOS 18
+Dialogue: 0,0:00:44.81,0:00:46.21,ES,,0,0,0,,{\fad(60,60)}400.000
+Dialogue: 0,0:00:46.21,0:00:47.31,ES,,0,0,0,,{\fad(60,60)}A LOS 27
+Dialogue: 0,0:00:47.31,0:00:48.72,ES,,0,0,0,,{\fad(60,60)}800.000
+Dialogue: 0,0:00:48.72,0:00:50.36,ES,,0,0,0,,{\fad(60,60)}NO NECESITAS CALCULADORA
+Dialogue: 0,0:00:50.36,0:00:51.65,ES,,0,0,0,,{\fad(60,60)}SOLO DIVIDIR
+Dialogue: 0,0:00:51.65,0:00:52.80,ES,,0,0,0,,{\fad(60,60)}AL 8%
+Dialogue: 0,0:00:52.80,0:00:54.11,ES,,0,0,0,,{\fad(60,60)}TU DINERO SE DUPLICA
+Dialogue: 0,0:00:54.11,0:00:55.44,ES,,0,0,0,,{\fad(60,60)}CADA 9 AÑOS
+Dialogue: 0,0:00:55.46,0:00:57.14,ES,,0,0,0,,{\fad(60,60)}GUARDA ESTE VIDEO PARA HACER
+Dialogue: 0,0:00:57.14,0:00:58.84,ES,,0,0,0,,{\fad(60,60)}LA CUENTA ANTES DE INVERTIR
+Dialogue: 0,0:00:58.84,0:00:59.71,ES,,0,0,0,,{\fad(60,60)}Y MAÑANA
+Dialogue: 0,0:00:59.71,0:01:00.57,ES,,0,0,0,,{\fad(60,60)}POR QUÉ UN AUTO
+Dialogue: 0,0:01:00.57,0:01:01.77,ES,,0,0,0,,{\fad(60,60)}A CRÉDITO TE HACE
+Dialogue: 0,0:01:01.77,0:01:03.15,ES,,0,0,0,,{\fad(60,60)}PAGAR OTRO AUTO
