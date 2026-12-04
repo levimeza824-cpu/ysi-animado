@@ -14,6 +14,7 @@
 | 10 | Aguinaldo | sáb 13 dic | ff80bf8e | cbe9438f | 42cb0b4a | 8511c976 |
 | 11 | Hora | dom 14 dic | f81ff919 | 8d7776d0 | 63d3447b | 240dd538 |
 | 12 | Suscripciones | lun 15 dic | 37d207db | f7c37f77 | 4ff4d6b7 | 6e07d424 |
+| 13 | Regla 72 | mar 16 dic | 47fa0bf4 | 58438a44 | 60caf6b0 | b2f3a90d |
 
 Días 6–10: guiones listos en `oficina/guiones/`. Falta la voz (créditos de ElevenLabs agotados: plan Starter $6/mes o esperar al reinicio ~2 ene 2027).
 
@@ -28,3 +29,5 @@ Días 6–10: guiones listos en `oficina/guiones/`. Falta la voz (créditos de E
 - Shorts nuevos: agregar el texto a `M` en el script, generar, subir y poner coverImageUrl/videoCoverTimestamp al programar.
 
 **Miniaturas en todas las redes (4 dic 2026):** TikTok y Facebook usan `publicados/<n>_tiktok.mp4` / `<n>_facebook.mp4` (miniatura como primeros 0,2 s; TikTok videoCoverTimestamp 100). Días 1–10 actualizados en Blotato. YouTube: falta thumbnailUrl hasta verificar el canal.
+
+**4 dic 2026 (tarde):** días 1–11 rehechos con subtítulos en español y con títulos/descripciones nuevos (`oficina/textos/copys.py`); las 44 publicaciones de Blotato actualizadas (video + texto). Las subidas a Blotato usan la URL de GitHub fijada a un commit (evita la caché de raw.githubusercontent).
