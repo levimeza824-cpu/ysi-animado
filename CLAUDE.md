@@ -122,3 +122,5 @@ Las escenas viven en `canal/<nombre>.json`, con sus archivos en `canal/<nombre>/
 - **Carpeta `oficina/`:** `TABLERO.md` (estado de cada short; lo actualizan todos), `IDEAS.md`, `APRENDIZAJES.md` (lecciones medidas; el guionista las aplica), `CALENDARIO.md` y `YOUTUBE_2026.md`.
 - **Lo humano no se automatiza:** el visto bueno del guion, la voz en ElevenLabs y subir los videos.
 - **Trabajo por lotes:** se producen varios shorts seguidos y se programan las subidas en YouTube Studio. Así se publica todos los días aunque la computadora esté apagada.
+
+**Miniaturas (pedido del usuario, 4 dic 2026):** por cada short nuevo, generar con `oficina/miniaturas/make_miniaturas.py` las 4 miniaturas (instagram, tiktok, facebook 1080x1920 con CTA propio de cada red; youtube 1280x720), copiarlas a `publicados/miniaturas/<red>/` y ENVIÁRSELAS AL USUARIO automáticamente (SendUserFile) junto con el video, sin que lo pida. Instagram lleva coverImageUrl; TikTok videoCoverTimestamp; YouTube/Facebook las sube el usuario a mano.

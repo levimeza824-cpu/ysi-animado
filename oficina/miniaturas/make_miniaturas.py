@@ -47,23 +47,45 @@ def badge(d, x, y, px):
     d.rounded_rectangle([x, y, x + F(px).getlength("DINERO EN 1 MINUTO") + px * 1.2, y + px * 1.8], px * 0.5, fill=(40, 170, 90, 235), outline=LINE, width=4)
     d.text((x + px * 0.6, y + px * 0.9), "DINERO EN 1 MINUTO", font=F(px), fill=WHITE, anchor="lm")
 
+# llamado a la acción propio de cada red (va en una etiqueta abajo)
+REDES = {"instagram": ("GUÁRDALO Y COMPÁRTELO", (225, 48, 108, 255)),
+         "tiktok":    ("SÍGUEME PARA MÁS", (20, 20, 25, 255)),
+         "facebook":  ("COMPÁRTELO CON ALGUIEN", (24, 119, 242, 255)),
+         "youtube":   ("SUSCRÍBETE", (230, 30, 35, 255))}
+
+def etiqueta(d, cx, cy, txt, col, px):
+    f = F(px); w = f.getlength(txt) + px * 1.2; h = px * 1.8
+    d.rounded_rectangle([cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2], px * 0.45, fill=col, outline=WHITE, width=max(3, px // 10))
+    d.text((cx, cy + 1), txt, font=f, fill=WHITE, anchor="mm")
+
 def vertical(name, t, l1, l2, cta, col):
-    bg = frame(name, t)
+    """Base 9:16. Todo el texto queda dentro de la franja central 3:4 (y 240-1680),
+    que es lo que se ve en la cuadrícula del perfil de Instagram/TikTok/Facebook."""
+    fr = frame(name, t)
+    # bajamos la escena 120 px para dejar sitio al texto sin tapar al personaje
+    bg = fr.crop((0, 0, 1080, 1)).resize((1080, 1920)); bg.paste(fr.crop((0, 0, 1080, 1800)), (0, 120))
     bg = ImageEnhance.Color(bg).enhance(1.25)
-    # degradado oscuro arriba para que el texto se lea
-    g = Image.new("L", (1, 1920)); [g.putpixel((0, y), int(200 * max(0, 1 - y / 900) ** 1.3)) for y in range(1920)]
+    g = Image.new("L", (1, 1920)); [g.putpixel((0, y), int(200 * max(0, 1 - y / 1000) ** 1.3)) for y in range(1920)]
     shade = Image.new("RGBA", bg.size, (25, 10, 45, 255)); shade.putalpha(g.resize(bg.size)); bg.alpha_composite(shade)
     d = ImageDraw.Draw(bg)
     px = fit([l1, l2], 980, 150)
     while F(int(px * 1.12)).getlength(l2) > 980: px -= 4
-    d.text((540, 300), l1, font=F(px), fill=WHITE, stroke_width=px // 9, stroke_fill=LINE, anchor="mm")
-    d.text((540, 300 + px * 1.18), l2, font=F(int(px * 1.12)), fill=YEL, stroke_width=px // 8, stroke_fill=LINE, anchor="mm")
-    y = 300 + px * 1.18 + px * 0.95
+    y0 = 400
+    d.text((540, y0), l1, font=F(px), fill=WHITE, stroke_width=px // 9, stroke_fill=LINE, anchor="mm")
+    d.text((540, y0 + px * 1.18), l2, font=F(int(px * 1.12)), fill=YEL, stroke_width=px // 8, stroke_fill=LINE, anchor="mm")
+    y = y0 + px * 1.18 + px * 0.95
     pill(d, 540, y + 60, cta, fit([cta], 820, 62), col)
     flecha(d, 540, y + 150, 110)
-    badge(d, 60, 1300, 40)
-    bg.convert("RGB").save(os.path.join(OUT, f"{name}_vertical.jpg"), quality=92)
-    return bg
+    base = bg
+    for red, (txt, rc) in REDES.items():
+        if red == "youtube": continue
+        im = base.copy(); dd = ImageDraw.Draw(im)
+        badge(dd, 60, 1440, 36)
+        etiqueta(dd, 540, 1580, txt, rc, 46)
+        im.convert("RGB").save(os.path.join(OUT, f"{name}_{red}.jpg"), quality=92)
+        if red == "instagram":  # nombre usado por las portadas ya programadas
+            im.convert("RGB").save(os.path.join(OUT, f"{name}_vertical.jpg"), quality=92)
+    return base
 
 def horizontal(name, vert, l1, l2, cta, col):
     W, H = 1280, 720
@@ -83,6 +105,7 @@ def horizontal(name, vert, l1, l2, cta, col):
     d.text((310, 190 + px * 1.2), l2, font=F(int(px * 1.1)), fill=YEL, stroke_width=px // 8, stroke_fill=LINE, anchor="mm")
     pill(d, 310, 520, cta, fit([cta], 520, 40), col)
     badge(d, 30, 640, 26)
+    etiqueta(d, 500, 657, *REDES['youtube'], 26)
     bg.convert("RGB").save(os.path.join(OUT, f"{name}_youtube.jpg"), quality=90)
 
 names = sys.argv[1:] or list(M)
