@@ -7,6 +7,7 @@
 | 3 | App que te presta | sáb 6 dic | 98f984cd | 989ee686 | c8263923 | c85aa67d |
 | 4 | Tu café te cuesta una casa | dom 7 dic | db1bca17 | 529c42b3 | 0ec259a8 | 1479934e |
 | 5 | Un millón en el banco | lun 8 dic | b36e1ae9 | 5120ef61 | c4a49651 | 11425849 |
+| 6 | Celular a pagos | mar 9 dic | 08f86e00 | cf7517f7 | dcc5cdb8 | 28b0e2bd |
 
 Días 6–10: guiones listos en `oficina/guiones/`. Falta la voz (créditos de ElevenLabs agotados: plan Starter $6/mes o esperar al reinicio ~2 ene 2027).
 
