@@ -4,9 +4,9 @@ Desde el lun 7 dic 2026: **2 shorts diarios** — 13:00 Lima / 12:00 CDMX (18:00
 
 | # | Short | Fecha (hora Lima) | YouTube | TikTok | Instagram | Facebook |
 |---|---|---|---|---|---|---|
-| 1 | Un millón o un centavo | jue 4 dic 8 PM (Lima) | 4edb1ba4 | 642f7ca5 | 1f04e7b4 | c9df5b8c |
-| 2 | Pago mínimo tarjeta | vie 5 dic 8 PM (Lima) | 486517ac | 6441b67e | 70388299 | 41ea2aa9 |
-| 3 | App que te presta | sáb 6 dic 8 PM (Lima) | 98f984cd | 989ee686 | c8263923 | c85aa67d |
+| 1 | Un millón o un centavo | vie 4 dic 8 PM (Lima) | 4edb1ba4 | 642f7ca5 | 1f04e7b4 | c9df5b8c |
+| 2 | Pago mínimo tarjeta | sáb 5 dic 8 PM (Lima) | 486517ac | 6441b67e | 70388299 | 41ea2aa9 |
+| 3 | App que te presta | dom 6 dic 8 PM (Lima) | 98f984cd | 989ee686 | c8263923 | c85aa67d |
 | 4 | Tu café te cuesta una casa | lun 7 dic 1 PM (Lima) | db1bca17 | 529c42b3 | 0ec259a8 | 1479934e |
 | 5 | Un millón en el banco | lun 7 dic 8 PM (Lima) | b36e1ae9 | 5120ef61 | c4a49651 | 11425849 |
 | 6 | Celular a pagos | mar 8 dic 1 PM (Lima) | 08f86e00 | cf7517f7 | dcc5cdb8 | 28b0e2bd |
