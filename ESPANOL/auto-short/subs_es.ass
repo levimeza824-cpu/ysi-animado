@@ -1,0 +1,53 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: ES,Archivo Black,64,&H00FFFFFF,&H00FFFFFF,&H00251927,&H80000000,0,0,0,0,100,100,0,0,1,7,3,2,80,80,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.06,0:00:02.20,ES,,0,0,0,,{\fad(60,60)}COMPRAS UN AUTO DE $300.000
+Dialogue: 0,0:00:02.20,0:00:03.30,ES,,0,0,0,,{\fad(60,60)}A 5 AÑOS
+Dialogue: 0,0:00:03.30,0:00:04.58,ES,,0,0,0,,{\fad(60,60)}Y EN REALIDAD PAGAS
+Dialogue: 0,0:00:04.58,0:00:06.02,ES,,0,0,0,,{\fad(60,60)}OTRO AUTO MÁS CHICO
+Dialogue: 0,0:00:06.02,0:00:07.33,ES,,0,0,0,,{\fad(60,60)}EN LA AGENCIA TE DICEN
+Dialogue: 0,0:00:07.33,0:00:08.02,ES,,0,0,0,,{\fad(60,60)}SIN ENGANCHE
+Dialogue: 0,0:00:08.02,0:00:11.12,ES,,0,0,0,,{\fad(60,60)}SOLO $7.137 AL MES
+Dialogue: 0,0:00:11.12,0:00:12.03,ES,,0,0,0,,{\fad(60,60)}SUENA BIEN
+Dialogue: 0,0:00:12.03,0:00:13.16,ES,,0,0,0,,{\fad(60,60)}CABE EN TU SUELDO
+Dialogue: 0,0:00:13.16,0:00:14.05,ES,,0,0,0,,{\fad(60,60)}FIRMAS
+Dialogue: 0,0:00:14.15,0:00:15.50,ES,,0,0,0,,{\fad(60,60)}SUPONGAMOS QUE EL CRÉDITO
+Dialogue: 0,0:00:15.50,0:00:17.26,ES,,0,0,0,,{\fad(60,60)}COBRA 15% AL AÑO
+Dialogue: 0,0:00:17.26,0:00:19.20,ES,,0,0,0,,{\fad(60,60)}EL PLAN ES DE 60 MESES
+Dialogue: 0,0:00:19.20,0:00:21.76,ES,,0,0,0,,{\fad(60,60)}7.137 POR 60
+Dialogue: 0,0:00:21.76,0:00:24.13,ES,,0,0,0,,{\fad(60,60)}$428.000
+Dialogue: 0,0:00:24.13,0:00:26.03,ES,,0,0,0,,{\fad(60,60)}EL AUTO COSTABA 300.000
+Dialogue: 0,0:00:26.03,0:00:28.32,ES,,0,0,0,,{\fad(60,60)}PAGASTE 128.000 MÁS
+Dialogue: 0,0:00:28.32,0:00:28.99,ES,,0,0,0,,{\fad(60,60)}Y OJO
+Dialogue: 0,0:00:28.99,0:00:30.05,ES,,0,0,0,,{\fad(60,60)}EL AUTO PIERDE VALOR
+Dialogue: 0,0:00:30.05,0:00:31.81,ES,,0,0,0,,{\fad(60,60)}DESDE QUE SALE DE LA AGENCIA
+Dialogue: 0,0:00:31.81,0:00:32.86,ES,,0,0,0,,{\fad(60,60)}A LOS 5 AÑOS
+Dialogue: 0,0:00:32.86,0:00:34.22,ES,,0,0,0,,{\fad(60,60)}CUANDO POR FIN ES TUYO
+Dialogue: 0,0:00:34.22,0:00:36.33,ES,,0,0,0,,{\fad(60,60)}VALE MUCHO MENOS DE LO QUE PAGASTE
+Dialogue: 0,0:00:36.33,0:00:38.10,ES,,0,0,0,,{\fad(60,60)}CON ESOS 128.000 PODÍAS
+Dialogue: 0,0:00:38.10,0:00:39.59,ES,,0,0,0,,{\fad(60,60)}COMPRAR UN AUTO USADO
+Dialogue: 0,0:00:39.59,0:00:40.60,ES,,0,0,0,,{\fad(60,60)}COMPLETO
+Dialogue: 0,0:00:40.60,0:00:41.65,ES,,0,0,0,,{\fad(60,60)}SI DAS MÁS ENGANCHE
+Dialogue: 0,0:00:41.65,0:00:42.88,ES,,0,0,0,,{\fad(60,60)}O ELIGES UN PLAZO
+Dialogue: 0,0:00:42.88,0:00:43.56,ES,,0,0,0,,{\fad(60,60)}MÁS CORTO
+Dialogue: 0,0:00:43.56,0:00:45.33,ES,,0,0,0,,{\fad(60,60)}LOS INTERESES BAJAN MUCHO
+Dialogue: 0,0:00:45.33,0:00:46.19,ES,,0,0,0,,{\fad(60,60)}ANTES DE FIRMAR
+Dialogue: 0,0:00:46.19,0:00:47.39,ES,,0,0,0,,{\fad(60,60)}PIDE EL TOTAL QUE VAS
+Dialogue: 0,0:00:47.39,0:00:47.91,ES,,0,0,0,,{\fad(60,60)}A PAGAR
+Dialogue: 0,0:00:47.91,0:00:49.50,ES,,0,0,0,,{\fad(60,60)}NO SOLO LA MENSUALIDAD
+Dialogue: 0,0:00:49.50,0:00:52.74,ES,,0,0,0,,{\fad(60,60)}$128.000 SOLO EN INTERESES
+Dialogue: 0,0:00:52.74,0:00:53.99,ES,,0,0,0,,{\fad(60,60)}COMPARTE ESTE VIDEO
+Dialogue: 0,0:00:53.99,0:00:55.62,ES,,0,0,0,,{\fad(60,60)}CON QUIEN ESTÁ POR COMPRAR AUTO
+Dialogue: 0,0:00:55.62,0:00:56.53,ES,,0,0,0,,{\fad(60,60)}Y MAÑANA
+Dialogue: 0,0:00:56.53,0:00:57.68,ES,,0,0,0,,{\fad(60,60)}QUÉ PASARÍA SI TODOS
+Dialogue: 0,0:00:57.68,0:00:59.00,ES,,0,0,0,,{\fad(60,60)}FUERAN AL BANCO A SACAR
+Dialogue: 0,0:00:59.00,0:01:00.67,ES,,0,0,0,,{\fad(60,60)}SU DINERO EL MISMO DÍA
