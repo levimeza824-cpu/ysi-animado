@@ -21,6 +21,11 @@ M = {
     "empezar":   (44.5, "MISMO AHORRO", "+$4 MILLONES", "¿QUIÉN ERES TÚ?", GRN),
     "loteria":   (0.8,  "¿CUÁNDO GANAS", "LA LOTERÍA?", "LA RESPUESTA TE VA A DOLER", RED),
     "aguinaldo": (0.8,  "TU AGUINALDO", "= $700.000", "¿EN QUÉ LO GASTAS?", GRN),
+    "hora": (18.2, "TU HORA NO VALE", "$57", "¿CUÁNTO VALE LA TUYA?", RED),
+    "suscripciones": (6.9, "5 SUSCRIPCIONES", "= $120.000", "REVISA TU CUENTA HOY", RED),
+    "regla72": (0.8, "¿CUÁNDO SE DUPLICA", "TU DINERO?", "SOLO DIVIDE ENTRE 72", GRN),
+    "auto": (0.8, "AUTO A CRÉDITO", "+$128.000", "NO FIRMES SIN VER ESTO", RED),
+    "banco": (0.8, "¿Y SI TODOS VAN", "AL BANCO HOY?", "TU DINERO NO ESTÁ AHÍ", RED),
 }
 
 def frame(name, t):

@@ -202,7 +202,7 @@ class Drawer:
         self.save(im, "banco.png", w, h)
         self.faces("banco", 0.5, 0.62, 0.5, ("sobrado", "feliz"))
 
-    def telefono(self, txt="PRESTA\nYA"):
+    def telefono(self, txt="PRESTA\nYA", precio="$3.000"):
         w, h = 420, 760
         im, d = new(w, h)
         d.rounded_rectangle(B([20, 20, 400, 740]), 60 * S, fill=(40, 40, 52, 255), outline=LINE, width=LW)
@@ -213,7 +213,7 @@ class Drawer:
             d.text(B([210 - ft.getlength(ln) / S / 2, 150 + i * 80]), ln, font=ft, fill=WHITE, stroke_width=4 * S, stroke_fill=LINE)
         d.rounded_rectangle(B([90, 520, 330, 600]), 20 * S, fill=GOLD, outline=LINE, width=4 * S)
         fb = font(40, BLACK)
-        d.text(B([210 - fb.getlength("$3.000") / S / 2, 534]), "$3.000", font=fb, fill=LINE)
+        d.text(B([210 - fb.getlength(precio) / S / 2, 534]), precio, font=fb, fill=LINE)
         self.save(im, "telefono.png", w, h)
         self.faces("telefono", 0.5, 0.48, 0.6, ("sobrado", "feliz"))
 
@@ -319,6 +319,48 @@ class Drawer:
         for k in range(5):
             bill(d, 90 + k * 150, 80, 110, 52)
         self.save(im, "manta.png", w2, h2)
+
+    def reloj(self):
+        w, h = 600, 640
+        im, d = new(w, h)
+        for x in (150, 450):
+            d.ellipse(B([x - 70, 20, x + 70, 130]), fill=(230, 60, 70, 255), outline=LINE, width=LW)
+        d.ellipse(B([40, 60, 560, 580]), fill=(250, 250, 250, 255), outline=LINE, width=LW)
+        d.ellipse(B([80, 100, 520, 540]), outline=(230, 60, 70, 255), width=10 * S)
+        for k in range(12):
+            a = k * math.pi / 6
+            d.line(B([300 + 190 * math.cos(a), 320 + 190 * math.sin(a), 300 + 215 * math.cos(a), 320 + 215 * math.sin(a)]), fill=LINE, width=6 * S)
+        d.line(B([300, 320, 300, 170]), fill=LINE, width=10 * S)
+        d.line(B([300, 320, 410, 320]), fill=LINE, width=10 * S)
+        d.line(B([120, 560, 90, 630, 510, 630, 480, 560]), fill=LINE, width=8 * S)
+        self.save(im, "reloj.png", w, h)
+        self.faces("reloj", 0.5, 0.62, 0.42, ("susto", "feliz", "sobrado", "dormido"))
+
+    def auto(self):
+        w, h = 900, 520
+        im, d = new(w, h)
+        d.polygon(B([220, 90, 640, 90, 760, 250, 120, 250]), fill=(230, 60, 70, 255))
+        d.line(B([220, 90, 640, 90, 760, 250, 120, 250, 220, 90]), fill=LINE, width=LW, joint="curve")
+        d.polygon(B([250, 120, 420, 120, 420, 240, 170, 240]), fill=(170, 220, 250, 255), outline=LINE)
+        d.polygon(B([450, 120, 620, 120, 710, 240, 450, 240]), fill=(170, 220, 250, 255), outline=LINE)
+        d.rounded_rectangle(B([30, 230, 870, 400]), 50 * S, fill=(230, 60, 70, 255), outline=LINE, width=LW)
+        d.ellipse(B([820, 270, 860, 310]), fill=(255, 240, 160, 255), outline=LINE, width=4 * S)
+        for x in (210, 690):
+            d.ellipse(B([x - 95, 320, x + 95, 510]), fill=(40, 40, 52, 255), outline=LINE, width=LW)
+            d.ellipse(B([x - 45, 370, x + 45, 460]), fill=(200, 200, 210, 255), outline=LINE, width=4 * S)
+        self.save(im, "auto.png", w, h)
+        self.faces("auto", 0.5, 0.6, 0.3, ("susto", "feliz", "sobrado"))
+
+    def boveda(self):
+        w, h = 700, 700
+        im, d = new(w, h)
+        d.rounded_rectangle(B([20, 20, 680, 680]), 40 * S, fill=(150, 155, 170, 255), outline=LINE, width=LW)
+        d.ellipse(B([110, 110, 590, 590]), fill=(190, 195, 210, 255), outline=LINE, width=LW)
+        d.ellipse(B([290, 290, 410, 410]), fill=(120, 125, 140, 255), outline=LINE, width=LW)
+        for k in range(4):
+            a = k * math.pi / 2 + math.pi / 4
+            d.line(B([350, 350, 350 + 190 * math.cos(a), 350 + 190 * math.sin(a)]), fill=LINE, width=14 * S)
+        self.save(im, "boveda.png", w, h)
 
     def sticker(self, name, text, col=WHITE, icon="moneda"):
         fb = font(64, BLACK)
