@@ -7,6 +7,7 @@
 |---|---|---|---|
 | ¿Y Si...? Animado (es) | es | Todo público, hispanohablantes (país/región: por confirmar) | El usuario, desde su tableta |
 
+- **Nombre nuevo (finanzas):** Dinero en 1 Minuto (@DineroEn1Minuto, por confirmar). Imagen de marca elegida: `oficina/marca/salida/perfil_2.png` y `portada_2.jpg` (se generan con `oficina/marca/make_marca.py`).
 - **Nicho y promesa del canal:** "¿Qué pasaría si…?": situaciones locas explicadas con ciencia real, para todo público.
 - **Voz de ElevenLabs:** Orozco - Narrador Joven Redes Sociales (voice_id `MFczlrjgpEos5t8Rwlto`, modelo `eleven_v4`). Claude la genera con el conector de ElevenLabs, con permiso del usuario para cada gasto. Plan gratis: 10.000 créditos al mes (~800 por short); no permite uso comercial, así que hay que pasar a un plan de pago antes de monetizar.
 - **Mascota:** `canal/puppets/hero` (por ahora, el muñeco de ejemplo del escenario, con 6 caras: happy, nervous, shocked, shouting, confused, neutral). Cuando el canal tenga su mascota propia, ponla con ese mismo nombre o cambia el nombre en las escenas.
