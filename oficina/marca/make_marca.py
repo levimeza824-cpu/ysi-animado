@@ -170,3 +170,34 @@ pv = fb.convert("RGB").copy(); g = ImageDraw.Draw(pv)
 g.rectangle([0, FY0, FW - 1, FY1], outline=(0, 255, 255), width=5)
 g.ellipse([40, FY1 - 140, 300, FY1 + 120], outline=(255, 0, 0), width=5)
 pv.resize((820, 462)).save(os.path.join(OUT, "_guia_portada_facebook.jpg"), quality=80)
+
+# ---------------- MARCA DE AGUA DE YOUTUBE (150x150, PNG transparente, sale abajo a la derecha)
+def agua(fn, name):
+    big = Image.new("RGBA", (600, 600), (0, 0, 0, 0)); fn(big)
+    big = big.crop(big.getbbox()); s = 600 / max(big.size)
+    sq = Image.new("RGBA", (600, 600), (0, 0, 0, 0)); big = big.resize((int(big.width * s * 0.96), int(big.height * s * 0.96)), Image.LANCZOS)
+    sq.alpha_composite(big, ((600 - big.width) // 2, (600 - big.height) // 2))
+    sq.resize((150, 150), Image.LANCZOS).save(os.path.join(OUT, f"marca_agua_{name}.png"), optimize=True)
+    return sq
+
+def a1(im):   # cronómetro con $ (igual que la foto de perfil 2)
+    im.alpha_composite(cronometro(560, "$"), (20, 0))
+def a2(im):   # moneda sonriente + "SUSCRÍBETE"
+    c = coin.resize((440, int(coin.height * 440 / coin.width)), Image.LANCZOS); im.alpha_composite(c, (80, 10))
+    boton(im, 300, 500, "SUSCRÍBETE", 62)
+def a3(im):   # círculo verde con "DINERO EN 1 MIN"
+    d = ImageDraw.Draw(im); d.ellipse([20, 20, 580, 580], fill=GREEN, outline=LINE, width=18)
+    d.ellipse([60, 60, 540, 540], outline=WHITE, width=8)
+    text(d, (300, 215), "DINERO", 104, WHITE); text(d, (300, 325), "EN 1", 118, GOLD); text(d, (300, 432), "MIN", 104, WHITE)
+
+marcas = [agua(a1, "1_cronometro"), agua(a2, "2_suscribete"), agua(a3, "3_logo")]
+# vista previa: cada marca sobre un cuadro de video, en la esquina como la pone YouTube
+frame = os.path.join(ROOT, "ESPANOL", "cafe-short", "Cafe_casa.mp4")
+import subprocess
+fpng = os.path.join(OUT, "_frame.png")
+subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "20", "-i", frame, "-frames:v", "1", "-vf", "scale=540:960", fpng], check=True)
+pv = Image.new("RGB", (3 * 560 + 20, 1000), (240, 240, 240))
+for i, m in enumerate(marcas):
+    f = Image.open(fpng).convert("RGBA"); w = m.resize((110, 110), Image.LANCZOS)
+    f.alpha_composite(w, (540 - 110 - 20, 960 - 110 - 150)); pv.paste(f.convert("RGB"), (20 + i * 560, 20))
+pv.save(os.path.join(OUT, "marca_agua_vista_previa.jpg"), quality=85); os.remove(fpng)
