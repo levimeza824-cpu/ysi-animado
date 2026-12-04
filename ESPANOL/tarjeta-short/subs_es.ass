@@ -1,0 +1,50 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: ES,Archivo Black,64,&H00FFFFFF,&H00FFFFFF,&H00251927,&H80000000,0,0,0,0,100,100,0,0,1,7,3,2,80,80,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.02,0:00:02.02,ES,,0,0,0,,{\fad(60,60)}SI DEBES $10.000 EN TU TARJETA
+Dialogue: 0,0:00:02.02,0:00:03.73,ES,,0,0,0,,{\fad(60,60)}Y SOLO PAGAS EL MÍNIMO
+Dialogue: 0,0:00:03.73,0:00:05.26,ES,,0,0,0,,{\fad(60,60)}EL BANCO ACABA DE GANARSE
+Dialogue: 0,0:00:05.26,0:00:06.68,ES,,0,0,0,,{\fad(60,60)}LA LOTERÍA CONTIGO
+Dialogue: 0,0:00:06.73,0:00:07.97,ES,,0,0,0,,{\fad(60,60)}SUPONGAMOS UN INTERÉS
+Dialogue: 0,0:00:07.97,0:00:09.22,ES,,0,0,0,,{\fad(60,60)}DE 4% AL MES
+Dialogue: 0,0:00:09.22,0:00:10.31,ES,,0,0,0,,{\fad(60,60)}Y UN PAGO MÍNIMO
+Dialogue: 0,0:00:10.31,0:00:11.51,ES,,0,0,0,,{\fad(60,60)}DEL 5%
+Dialogue: 0,0:00:11.51,0:00:12.84,ES,,0,0,0,,{\fad(60,60)}EL PRIMER MES TU DEUDA
+Dialogue: 0,0:00:12.84,0:00:14.81,ES,,0,0,0,,{\fad(60,60)}SUBE A 10.400
+Dialogue: 0,0:00:14.81,0:00:16.32,ES,,0,0,0,,{\fad(60,60)}PAGAS 520
+Dialogue: 0,0:00:16.32,0:00:18.59,ES,,0,0,0,,{\fad(60,60)}Y SOLO BAJÓ $120
+Dialogue: 0,0:00:18.59,0:00:19.64,ES,,0,0,0,,{\fad(60,60)}EL RESTO SE LO QUEDÓ
+Dialogue: 0,0:00:19.64,0:00:21.18,ES,,0,0,0,,{\fad(60,60)}EL BANCO COMO INTERÉS
+Dialogue: 0,0:00:21.20,0:00:22.12,ES,,0,0,0,,{\fad(60,60)}DESPUÉS DE UN AÑO
+Dialogue: 0,0:00:22.12,0:00:23.18,ES,,0,0,0,,{\fad(60,60)}ENTERO PAGANDO
+Dialogue: 0,0:00:23.18,0:00:25.57,ES,,0,0,0,,{\fad(60,60)}TODAVÍA DEBES 8.600
+Dialogue: 0,0:00:25.57,0:00:26.27,ES,,0,0,0,,{\fad(60,60)}Y OJO
+Dialogue: 0,0:00:26.27,0:00:28.06,ES,,0,0,0,,{\fad(60,60)}EL MÍNIMO BAJA CADA MES
+Dialogue: 0,0:00:28.06,0:00:29.74,ES,,0,0,0,,{\fad(60,60)}ASÍ QUE SIENTES QUE VAS BIEN
+Dialogue: 0,0:00:29.74,0:00:31.56,ES,,0,0,0,,{\fad(60,60)}PERO LA DEUDA SE ARRASTRA
+Dialogue: 0,0:00:31.57,0:00:32.64,ES,,0,0,0,,{\fad(60,60)}A LOS 5 AÑOS
+Dialogue: 0,0:00:32.64,0:00:34.30,ES,,0,0,0,,{\fad(60,60)}YA PAGASTE 22.000
+Dialogue: 0,0:00:34.30,0:00:36.63,ES,,0,0,0,,{\fad(60,60)}Y TODAVÍA DEBES CASI 5.000
+Dialogue: 0,0:00:36.63,0:00:38.19,ES,,0,0,0,,{\fad(60,60)}CUANDO POR FIN TERMINAS
+Dialogue: 0,0:00:38.19,0:00:40.69,ES,,0,0,0,,{\fad(60,60)}PASARON 9 AÑOS Y 9 MESES
+Dialogue: 0,0:00:40.69,0:00:42.38,ES,,0,0,0,,{\fad(60,60)}$10.000 SE CONVIRTIERON
+Dialogue: 0,0:00:42.38,0:00:44.05,ES,,0,0,0,,{\fad(60,60)}EN 34.000
+Dialogue: 0,0:00:44.06,0:00:45.25,ES,,0,0,0,,{\fad(60,60)}EL TRUCO PARA SALIR
+Dialogue: 0,0:00:45.25,0:00:46.01,ES,,0,0,0,,{\fad(60,60)}ES SIMPLE
+Dialogue: 0,0:00:46.01,0:00:47.49,ES,,0,0,0,,{\fad(60,60)}PAGA MÁS QUE EL MÍNIMO
+Dialogue: 0,0:00:47.49,0:00:49.23,ES,,0,0,0,,{\fad(60,60)}AUNQUE SEAN $100
+Dialogue: 0,0:00:49.23,0:00:50.60,ES,,0,0,0,,{\fad(60,60)}ESCRIBE EN LOS COMENTARIOS
+Dialogue: 0,0:00:50.60,0:00:52.24,ES,,0,0,0,,{\fad(60,60)}CUÁNTO PAGAS TÚ DE MÍNIMO
+Dialogue: 0,0:00:52.24,0:00:53.55,ES,,0,0,0,,{\fad(60,60)}Y MAÑANA TE ENSEÑO
+Dialogue: 0,0:00:53.55,0:00:55.24,ES,,0,0,0,,{\fad(60,60)}UNA TRAMPA TODAVÍA PEOR
+Dialogue: 0,0:00:55.24,0:00:56.47,ES,,0,0,0,,{\fad(60,60)}LA APP QUE TE PRESTA
+Dialogue: 0,0:00:56.47,0:00:58.04,ES,,0,0,0,,{\fad(60,60)}EN 5 MINUTOS
