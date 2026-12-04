@@ -1,0 +1,16 @@
+# Higgsfield results (d8j0ntlcm91z4.cloudfront.net, blocked by the environment network until the domain is allowed)
+B=https://d8j0ntlcm91z4.cloudfront.net/user_3MhEZWjRE9CLDzIA9JcoAFEQQmE
+00 hf_20261204_221626_309357ce-476a-4538-8da3-69979070c009.png  mar retirado (start video A)
+01 hf_20261204_221627_6a693491-b08c-4634-b4b2-99526ddce22f.png  peces y bote varado
+02 hf_20261204_221627_ca2f997a-4207-4800-97ab-2108e1827974.png  gente grabando
+03 hf_20261204_221625_4f90d0ee-8fe7-4628-b374-9ea6cb272d49.png  pared de agua en el horizonte
+04 hf_20261204_221626_1d2314bb-91b2-4112-9b01-5a7745deae0b.png  ola vs edificio 30 pisos
+05 hf_20261204_221833_af506fc6-6cc8-4f8e-97e1-2b189292b1b9.png  ventana de avión
+06 hf_20261204_221833_af651873-ce8a-4dbb-849a-78a44adb307a.png  ola sobre acantilados (start video B)
+07 hf_20261204_221626_9aafd769-33b4-4093-ac0b-8169a8c2e3d4.png  parque del faro, gente corre
+08 hf_20261204_221832_44d02083-87eb-42b9-83f1-7b975b772434.png  avenida inundada (start video C)
+09 hf_20261204_221627_9782dee6-cb68-4615-9ed5-6890736c6e49.png  puerto del Callao bajo el agua
+10 hf_20261204_221833_f6a0510b-eb0d-4ee9-be03-a128fe4e68c5.png  puerto colonial 1746
+11 hf_20261204_221626_f4627cd8-e16c-46be-979a-2cff48d2ed37.png  sobrevivientes 1746
+12 hf_20261204_221833_4aed9045-32ee-453e-ba12-024ad2b4d61a.png  señal ruta de evacuación
+video A (magi_2 6s): job a3a62121-d109-4129-a963-e8a7c6aa5db3
