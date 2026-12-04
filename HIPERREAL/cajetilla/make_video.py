@@ -134,7 +134,7 @@ def main():
         cmd += ["-loop", "1", "-t", f"{dur:.2f}", "-i", p]
     f = ["[0:v]eq=contrast=1.06:saturation=0.92,vignette=PI/5,noise=alls=2:allf=t[g]",
          "[2:v]format=rgba,fade=t=out:st=2.4:d=0.4:alpha=1[h]", "[g][h]overlay=x=(W-w)/2:y=250:eof_action=pass[v0]",
-         "[v0][3:v]overlay=x=W-w-36:y=H-h-150[v1]"]
+         "[v0]null[v1]"]
     for j, (t, dur, p) in enumerate(stk):
         f.append(f"[{j + 4}:v]format=rgba,scale=w='iw*min(1,0.75+t/0.5)':h=-1:eval=frame,fade=t=in:st=0:d=0.12:alpha=1,"
                  f"fade=t=out:st={dur - 0.25:.2f}:d=0.25:alpha=1,setpts=PTS+{t:.2f}/TB[s{j}]")
