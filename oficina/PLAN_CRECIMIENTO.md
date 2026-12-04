@@ -12,7 +12,7 @@ Meta 2: 1,000 suscriptores + 10 M vistas de Shorts en 90 días (ingresos por anu
 - [ ] Vínculos a TikTok, Instagram y Facebook en el perfil
 - [ ] Descripción del canal con el horario nuevo (1 PM y 8 PM hora de Perú)
 - [ ] Sección Shorts en la pestaña principal
-- [ ] Reconectar YouTube en Blotato → miniaturas en los 15 videos programados
+- [x] Reconectar YouTube en Blotato → miniaturas en los 15 videos programados
 
 ## Fase 1: reto de 30 videos (7–20 dic)
 - 2 shorts diarios: 1 PM y 8 PM (Lima), en las 4 redes.
