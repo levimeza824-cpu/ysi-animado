@@ -8,10 +8,10 @@ Meta 2: 1,000 suscriptores + 10 M vistas de Shorts en 90 días (ingresos por anu
 - [x] Verificación en 2 pasos de Google
 - [x] Audiencia: no dirigido a niños
 - [x] Valores de subida: Educación, Español, comentarios activados
-- [ ] País: Perú
-- [ ] Vínculos a TikTok, Instagram y Facebook en el perfil
-- [ ] Descripción del canal con el horario nuevo (1 PM y 8 PM hora de Perú)
-- [ ] Sección Shorts en la pestaña principal
+- [x] País: Perú
+- [x] Vínculos a TikTok, Instagram y Facebook en el perfil (usuarios nuevos: @dinero_en_1_minuto)
+- [x] Descripción del canal con el horario nuevo (1 PM y 8 PM hora de Perú)
+- [x] Sección Shorts en la pestaña principal
 - [x] Reconectar YouTube en Blotato → miniaturas en los 15 videos programados
 
 ## Fase 1: reto de 30 videos (7–20 dic)
