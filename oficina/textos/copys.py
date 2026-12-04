@@ -1,0 +1,114 @@
+"""Títulos y descripciones llamativas (pedido del usuario, 4 dic 2026): gancho de curiosidad + llamada a la acción + adelanto de mañana.
+Uso: python copys.py  -> escribe copys.json con el texto por red de cada short."""
+import json
+
+D = {
+"centavo": dict(
+  title="¿$1 MILLÓN hoy o 1 CENTAVO que se duplica? 🤯 Casi todos eligen MAL",
+  body="Te doy a elegir: un millón de pesos HOY… o un centavo que se duplica cada día durante 30 días 🪙\n\nEl día 20 apenas tienes unos $5,000 y parece que perdiste. Pero lo que pasa en los últimos 10 días lo cambia TODO 😳",
+  cta="👇 Antes de ver el final: ¿cuál elegiste tú? Escríbelo en los comentarios.\n🔁 Mándaselo al amigo que siempre elige rápido.",
+  manana="⏭️ Mañana: lo que de verdad te cuesta pagar solo el MÍNIMO de tu tarjeta 💳",
+  tags="#finanzaspersonales #dinero #interescompuesto #ahorro"),
+"tarjeta": dict(
+  title="Pagas SOLO el mínimo de tu tarjeta… mira cuánto terminas pagando 💳😱",
+  body="Debes $10,000 en tu tarjeta y pagas solo el mínimo cada mes. Parece responsable, ¿verdad? 🤔\n\nEl banco hizo la cuenta por ti… y el número final es tan grande que nadie te lo dice en voz alta 😬",
+  cta="👇 Comenta cuánto es tu pago mínimo y te digo si estás atrapado.\n📌 Guárdalo antes de tu próximo pago.",
+  manana="⏭️ Mañana: pides $3,000 en una APP… y terminas debiendo más de DIEZ veces eso 📱",
+  tags="#finanzaspersonales #dinero #tarjetadecredito #deudas"),
+"app": dict(
+  title="Pidió $3,000 en una APP y terminó debiendo $34,000 📱🚨",
+  body="Te prestan $3,000 en 5 minutos, sin buró, sin papeles. Suena perfecto… hasta que llega el primer cobro 😰\n\nEn este video ves mes a mes cómo una deuda chiquita se convierte en una bola de nieve.",
+  cta="👇 ¿Conoces a alguien que cayó en esto? Etiquétalo o mándale este video, puede salvarle el mes.\n💬 Comenta \"YO\" si te han ofrecido uno.",
+  manana="⏭️ Mañana: tu café de cada mañana… ¿te está costando una CASA? ☕🏠",
+  tags="#finanzaspersonales #dinero #prestamos #deudas"),
+"cafe": dict(
+  title="Tu CAFÉ de cada mañana te está costando una CASA ☕🏠 (haz la cuenta)",
+  body="$50 al día no es nada… ¿o sí? ☕\n\nHicimos la cuenta de cuánto vale ese café si en vez de tomártelo lo pones a trabajar 20 años. El resultado te va a hacer mirar tu taza diferente 👀",
+  cta="👇 ¿Cuál es TU gasto hormiga? Confiésalo en los comentarios.\n🔁 Compártelo con quien no vive sin su café.",
+  manana="⏭️ Mañana: si tuvieras UN MILLÓN en el banco, ¿cuánto te pagaría cada día sin trabajar? 💰",
+  tags="#finanzaspersonales #dinero #ahorro #gastohormiga"),
+"millon": dict(
+  title="Si tuvieras UN MILLÓN en el banco… ¿cuánto ganarías cada día SIN trabajar? 💰",
+  body="Imagina que mañana tienes un millón de pesos guardado y no lo tocas 💰\n\n¿Cuánto te pagaría cada día mientras duermes? La respuesta es la diferencia entre trabajar por dinero… y que el dinero trabaje por ti 😏",
+  cta="👇 Adivina el número ANTES de ver el video y escríbelo en los comentarios.\n💬 ¿Qué harías tú con ese dinero diario?",
+  manana="⏭️ Mañana: un celular \"en pagos chiquitos\"… ¿trampa o ganga? 📲",
+  tags="#finanzaspersonales #dinero #invertir #libertadfinanciera"),
+"celular": dict(
+  title="Celular de $12,000 por \"solo\" $400 a la semana… ¿TRAMPA? 📲🤔",
+  body="\"Llévatelo hoy por solo $400 a la semana\" 📲\n\nSuena a ganga, pero nadie te dice cuántas semanas son ni cuánto pagas al final. Hicimos la cuenta… y casi te alcanzaba para DOS celulares 😳",
+  cta="👇 ¿Te ha pasado? Cuéntanos qué compraste en \"pagos chiquitos\".\n📌 Guárdalo para la próxima vez que te ofrezcan uno.",
+  manana="⏭️ Mañana: por qué guardar dinero bajo el colchón te hace más POBRE cada año 🛏️🔥",
+  tags="#finanzaspersonales #dinero #ahorro #compras"),
+"inflacion": dict(
+  title="Guardar dinero bajo el COLCHÓN te hace más POBRE 🛏️🔥 (sin gastar nada)",
+  body="No lo tocas, no lo gastas, nadie te lo roba… y aun así cada año vale menos 🛏️\n\nHay un ladrón silencioso que se lleva tu dinero sin abrir el colchón. En este video ves cuánto se lleva en 10 y 20 años 😬",
+  cta="👇 ¿Tienes dinero guardado en casa? Comenta cuánto tiempo lleva ahí.\n🔁 Mándaselo a tu mamá o abuela, seguro guardan dinero así.",
+  manana="⏭️ Mañana: dos amigos ahorran LO MISMO… pero uno termina con 4 millones más ⏳",
+  tags="#finanzaspersonales #dinero #inflacion #ahorro"),
+"empezar": dict(
+  title="Dos amigos ahorran LO MISMO… uno termina con 4 MILLONES más ⏳🤯",
+  body="Ana y Beto ahorran exactamente lo mismo cada mes. La única diferencia: Ana empieza 10 años antes ⏳\n\n¿Cuánto pueden valer 10 años? Spoiler: mucho más de lo que imaginas 😳",
+  cta="👇 ¿Tú eres Ana o Beto? Dinos a qué edad empezaste a ahorrar.\n🏷️ Etiqueta al amigo que siempre dice \"empiezo el lunes\".",
+  manana="⏭️ Mañana: si compras UN boleto de lotería cada semana… ¿cuándo ganarías? 🎟️",
+  tags="#finanzaspersonales #dinero #interescompuesto #invertir"),
+"loteria": dict(
+  title="Compras UN boleto de lotería cada semana… ¿cuándo ganarías? 🎟️ (te va a doler)",
+  body="Un boleto por semana, todas las semanas, sin fallar 🎟️\n\nHicimos la cuenta de cuánto tardarías en ganar en promedio… y de lo que tendrías si ese dinero lo hubieras invertido. Las dos respuestas te van a sorprender 😳",
+  cta="👇 ¿Alguna vez has ganado algo en la lotería? Cuéntanos.\n🔁 Compártelo con quien juega cada semana.",
+  manana="⏭️ Mañana: en qué se te va el AGUINALDO… y cuánto podría valer 🎁",
+  tags="#finanzaspersonales #dinero #loteria #ahorro"),
+"aguinaldo": dict(
+  title="¿En qué se te va el AGUINALDO? 🎁 Invertido podría valer casi $700,000",
+  body="Llega diciembre, llega el aguinaldo… y en enero ya no queda nada 🎁\n\n¿Y si cada año pusieras ese aguinaldo a trabajar? Hicimos la cuenta a 10, 20 y 30 años. El último número no te lo vas a creer 👀",
+  cta="👇 ¿En qué se te va a ti el aguinaldo? Sé honesto en los comentarios.\n📌 Guárdalo para cuando te llegue este año.",
+  manana="⏭️ Mañana: cuánto vale DE VERDAD una hora de tu trabajo ⏰",
+  tags="#finanzaspersonales #dinero #aguinaldo #invertir"),
+"hora": dict(
+  title="¿Cuánto vale DE VERDAD una hora de tu trabajo? ⏰ Es menos de lo que crees",
+  body="Divides tu sueldo entre tus horas y crees que ya sabes cuánto vale tu hora ⏰\n\nPero hay horas que trabajas para tu empleo… y que nadie te paga. Cuando las cuentas, tu hora vale bastante menos 😬",
+  cta="👇 Comenta cuánto tardas en llegar a tu trabajo y te digo cuánto vale tu hora real.\n🔁 Compártelo con quien hace 2 horas de camino.",
+  manana="⏭️ Mañana: las suscripciones que olvidaste… y que te cuestan una FORTUNA 📺",
+  tags="#finanzaspersonales #dinero #sueldo #ahorro"),
+"suscripciones": dict(
+  title="5 suscripciones de $200 \"no son nada\"… hasta que ves esta cuenta 📺💸",
+  body="Música, películas, una app de ejercicio que abriste dos veces… 📺\n\nComo se cobran solas, nunca las ves salir. Hicimos la cuenta a 10 años y el número asusta. Al final te dejo el truco para recuperar ese dinero ✂️",
+  cta="👇 ¿Cuántas suscripciones pagas tú? Cuéntalas y escríbelo.\n📌 Guárdalo y revisa tu estado de cuenta hoy.",
+  manana="⏭️ Mañana: el truco de UNA sola división para saber cuándo se duplica tu dinero 🧮",
+  tags="#finanzaspersonales #dinero #suscripciones #ahorro"),
+"regla72": dict(
+  title="El truco de UNA división para saber cuándo se DUPLICA tu dinero 🧮",
+  body="Los bancos lo saben, los inversionistas lo usan… y casi nadie te lo enseña 🧮\n\nCon UNA división sabes en cuántos años se duplica tu dinero (o tu deuda 😬). Sin calculadora, en 5 segundos.",
+  cta="📌 GUÁRDALO para hacer la cuenta antes de invertir.\n👇 Prueba: ¿en cuántos años se duplica al 8%? Responde antes de ver el video.",
+  manana="⏭️ Mañana: compras un auto a crédito… y pagas OTRO auto en intereses 🚗",
+  tags="#finanzaspersonales #dinero #invertir #interescompuesto"),
+"auto": dict(
+  title="Compras un auto a crédito… y pagas OTRO auto en intereses 🚗💸",
+  body="\"Sin enganche, cabe en tu sueldo\" 🚗\n\nFirmas feliz… pero nadie te dice el total que vas a pagar. Hicimos la cuenta de un crédito a 5 años y lo que pagas de más alcanzaba para OTRO auto completo 😳",
+  cta="🔁 Compártelo con quien está por comprar auto, le puede ahorrar miles.\n👇 ¿Tu auto es a crédito o de contado?",
+  manana="⏭️ Mañana: ¿qué pasaría si TODOS sacan su dinero del banco el mismo día? 🏦",
+  tags="#finanzaspersonales #dinero #auto #credito"),
+"banco": dict(
+  title="¿Qué pasa si TODOS sacan su dinero del banco el mismo día? 🏦😱",
+  body="Vas al banco, pides tu dinero… y no está 🏦\n\nNo es un robo: es cómo funcionan los bancos. Y no es teoría: en 2023 un banco de Estados Unidos cerró al día siguiente por esto 😱",
+  cta="👇 ¿Sabías esto? Comenta SÍ o NO.\n🔁 Compártelo con alguien que guarda todo su dinero en un solo banco.",
+  manana="⏭️ Mañana: cuánto cuesta DE VERDAD una cajetilla de cigarros al día 🚬",
+  tags="#finanzaspersonales #dinero #bancos #ahorro"),
+}
+
+COVER_MS = 100  # TikTok: la miniatura va en los primeros 0,2 s
+
+def textos(n):
+    c = D[n]
+    yt = f"{c['body']}\n\n{c['cta']}\n\n{c['manana']}\n\n🔔 Suscríbete a @Dinero_En_1_Minuto: un short nuevo cada día a las 7 PM.\n\n(Ejemplo ilustrativo, antes de impuestos.) {c['tags']} #shorts"
+    tk = f"{c['body']}\n\n{c['cta']}\n\n{c['manana']}\n➕ Sígueme para no perdértelo.\n\n{c['tags']} #parati"
+    ig = f"{c['title']}\n\n{c['body']}\n\n{c['cta']}\n\n{c['manana']}\n➕ Sígueme para no perdértelo.\n\n{c['tags']} #reels"
+    fb = f"{c['title']}\n\n{c['body']}\n\n{c['cta']}\n\n{c['manana']}\n👍 Sigue la página para no perdértelo.\n\n{c['tags']}"
+    return dict(title=c["title"], youtube=yt, tiktok=tk, instagram=ig, facebook=fb)
+
+if __name__ == "__main__":
+    out = {n: textos(n) for n in D}
+    for n, t in out.items():
+        assert len(t["title"]) <= 100, n
+        assert len(t["tiktok"]) <= 2200 and len(t["instagram"]) <= 2200, n
+    json.dump(out, open("copys.json", "w"), ensure_ascii=False, indent=1)
+    print("ok", len(out))
