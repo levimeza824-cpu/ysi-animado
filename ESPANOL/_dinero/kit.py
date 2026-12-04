@@ -433,6 +433,11 @@ def scene(cfg):
             if st.get("flip"):
                 c["flip"] = True
             chars.append(c)
+        for cid, pup, hx2, face2, *fl in st.get("extra", []):   # segundo personaje en la misma estación
+            c2 = {"id": cid, "puppet": "puppets/" + pup, "pos": [x + hx2, 0, 0.2], "height": 1.75 if pup != "hero" else 1.8, "face": face2}
+            if fl and fl[0]:
+                c2["flip"] = True
+            chars.append(c2)
     for L in (0, 80, 160):
         props += [{"type": "box", "pos": [L, 0, -1], "size": [46, 0.04, 22], "color": "#7a48be"},
                   card("set_wall.png", L - 11, 0, -4.5, 24, 9), card("set_wall.png", L + 11, 0, -4.5, 24, 9)]
@@ -482,7 +487,7 @@ def scene(cfg):
             img = sh[1] + ".png"
             w, h = size_of(img, 2.3 if img.startswith("chart") or img == "curva.png" else 1.9)
             s = {"start": start, "anchor": [wall_pos[img], 0.9 + h / 2, -3.0], "distance": o.pop("dist", 4.3 * h / 1.9),
-                 "yaw": o.pop("yaw", 4 * sgn), "zoom": o.pop("zoom", 6), "pan": o.pop("pan", [0, 6]), "frameY": 0.0}
+                 "yaw": o.pop("yaw", 4 * sgn), "zoom": o.pop("zoom", 4), "pan": o.pop("pan", [0, 6]), "frameY": 0.0}
         else:
             raise ValueError(kind)
         s.update(o)
