@@ -89,3 +89,10 @@ L1 "¿UN MILLÓN" · L2 "O 1 CENTAVO?". Cuadro 0: el maletín y la moneda, uno a
 - **Redondeado en la voz:** "cinco pesos", "cinco mil", "ciento sesenta y siete mil", "un millón trescientos mil" y "cinco millones trescientos mil". Los stickers muestran el número exacto.
 - **Interés compuesto:** duplicar cada día equivale a un interés compuesto del 100 % diario. En el guion se usa como ejemplo de la idea, no como una tasa real de un banco.
 - **Sin datos de encuestas ni de terceros:** todo sale de la cuenta. No hace falta fuente externa.
+
+## Publicación (programada)
+Jueves 4 dic 2026, 19:00 CDMX (2026-12-05T01:00Z) en Blotato:
+- YouTube: 4edb1ba4-d39e-47e2-a232-3d6efa8276f4
+- TikTok: 642f7ca5-37fe-4c0c-8c5b-a40cd9798872
+- Instagram: 1f04e7b4-372a-4546-a456-d70c8e557323
+- Facebook: c9df5b8c-7a96-4a91-b33e-882cd6a5c011

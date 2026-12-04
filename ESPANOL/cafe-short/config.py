@@ -34,7 +34,7 @@ STATIONS = {
     "millon": {"props": [("maletin_sobrado.png", 0.8, 1.5, -0.6, "rosa")], "face": "confused"},
 }
 SHOTS = [
-    ("st", "taza", {"dist": 7.4, "dx": -0.1, "acts": [(0, "taza", {"face": "happy", "pose": {"armR": -60}}), (2.4, "taza", {"face": "shocked", "shake": 0.5})]}),
+    ("st", "taza", {"dist": 9.2, "dx": -0.1, "zoom": 3, "acts": [(0, "taza", {"face": "happy", "pose": {"armR": -60}}), (2.4, "taza", {"face": "shocked", "shake": 0.5})]}),
     ("face", "taza", {"acts": [(0, "taza", {"face": "shocked"})]}),
     ("wall", "b_mes", {}),
     ("wall", "b_ano", {}),
@@ -43,8 +43,8 @@ SHOTS = [
     ("st", "juntos", {"acts": [(0, "juntos", {"face": "shocked", "pose": {"armL": 150, "armR": -150}, "shake": 0.4})]}),
     ("st", "hormigas", {"acts": [(0, "hormigas", {"face": "nervous", "pose": {"head": -10}})]}),
     ("prop", "hormigas", {"dx": 1.4, "ay": 0.35, "az": -0.3, "dist": 2.4}),
-    ("wall", "b_inv", {}),
-    ("wall", "b_10", {}),
+    ("wall", "b_inv", {"dist": 5.2, "zoom": 2}),
+    ("wall", "b_10", {"zoom": 3}),
     ("face", "poco", {"acts": [(0, "poco", {"face": "nervous"})]}),
     ("wall", "curva", {}),
     ("st", "alcancia", {"acts": [(0, "alcancia", {"face": "confused", "pose": {"head": 10}})]}),
@@ -53,11 +53,11 @@ SHOTS = [
     ("=",),
     ("st", "toma", {"acts": [(0, "toma", {"face": "happy", "pose": {"armR": -150}, "hop": 0.12})]}),
     ("prop", "taza", {"dx": 1.5, "ay": 1.7, "dist": 2.6}),
-    ("st", "casa", {"dist": 8.2, "ay": 1.4, "acts": [(0, "casa", {"face": "happy", "pose": {"armL": 150, "armR": -150}, "hop": 0.15})]}),
+    ("st", "casa", {"dist": 9.8, "ay": 1.4, "acts": [(0, "casa", {"face": "happy", "pose": {"armL": 150, "armR": -150}, "hop": 0.15})]}),
     ("=",),
     ("wall", "b_casa", {}),
     ("wall", "b_coment", {}),
-    ("st", "millon", {"acts": [(0, "millon", {"face": "confused", "pose": {"head": 10}}), (2.5, "millon", {"face": "shocked", "hop": 0.1})]}),
+    ("st", "millon", {"zoom": 2, "dist": 7.2, "dx": 0.6, "acts": [(0, "millon", {"face": "confused", "pose": {"head": 10}}), (2.5, "millon", {"face": "shocked", "hop": 0.1})]}),
 ]
 EN = [
     "The fifty-peso coffee you buy every morning|is costing you a house.",
