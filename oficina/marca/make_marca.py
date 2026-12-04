@@ -152,3 +152,21 @@ for i, im in enumerate(ports, 1):
     pv = im.convert("RGB").copy(); ImageDraw.Draw(pv).rectangle([SX0, SY0, SX1, SY1], outline=(0, 255, 255), width=6)
     pv.resize((1280, 720)).save(os.path.join(OUT, f"_guia_portada_{i}.jpg"), quality=80)
 print("listo:", sorted(os.listdir(OUT)))
+
+# ---------------- PORTADA DE FACEBOOK 1640x924
+# Computadora: se ve la franja central de 1640x624. Celular: se ve todo (16:9).
+# Abajo a la izquierda va la foto de perfil de la página: ahí no va nada importante.
+FW, FH = 1640, 924; FY0, FY1 = (FH - 624) // 2, (FH + 624) // 2
+fb = rays(FW, FH, GREEN, (60, 200, 115, 255), n=28, cx=FW / 2, cy=FH * 0.6)
+d = ImageDraw.Draw(fb)
+paste(fb, sz(H_SHOCK, 430), 360, FY1 - 20)
+paste(fb, sz(maletin, 230), FW - 250, FY1 - 40)
+text(d, (FW / 2 + 60, FY0 + 120), "DINERO EN", 104, WHITE)
+text(d, (FW / 2 + 60, FY0 + 240), "1 MINUTO", 140, GOLD)
+text(d, (FW / 2 + 60, FY0 + 340), "AHORRA · INVIERTE · SAL DE DEUDAS", 38, WHITE, sw=5)
+boton(fb, FW / 2 + 60, FY0 + 440, "SÍGUENOS… O SIGUES PAGANDO EL MÍNIMO", 34)
+fb.convert("RGB").save(os.path.join(OUT, "portada_facebook.jpg"), quality=92)
+pv = fb.convert("RGB").copy(); g = ImageDraw.Draw(pv)
+g.rectangle([0, FY0, FW - 1, FY1], outline=(0, 255, 255), width=5)
+g.ellipse([40, FY1 - 140, 300, FY1 + 120], outline=(255, 0, 0), width=5)
+pv.resize((820, 462)).save(os.path.join(OUT, "_guia_portada_facebook.jpg"), quality=80)
