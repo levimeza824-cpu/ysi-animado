@@ -12,6 +12,7 @@
 | 8 | Empezar a los 25 o 35 | jue 11 dic | 60a2d721 | eeb0525e | 930aa5c7 | 56f34fdb |
 | 9 | Lotería | vie 12 dic | 16885f2b | 2749919a | b6fa84a0 | 08a177c4 |
 | 10 | Aguinaldo | sáb 13 dic | ff80bf8e | cbe9438f | 42cb0b4a | 8511c976 |
+| 11 | Hora | dom 14 dic | f81ff919 | 8d7776d0 | 63d3447b | 240dd538 |
 
 Días 6–10: guiones listos en `oficina/guiones/`. Falta la voz (créditos de ElevenLabs agotados: plan Starter $6/mes o esperar al reinicio ~2 ene 2027).
 
@@ -24,3 +25,5 @@ Días 6–10: guiones listos en `oficina/guiones/`. Falta la voz (créditos de E
 - YouTube: la miniatura propia necesita el canal verificado por teléfono; mientras, subirla a mano en Studio (archivo `<nombre>_youtube.jpg`).
 - Facebook: Blotato no tiene opción de portada; se elige a mano en la página si se quiere.
 - Shorts nuevos: agregar el texto a `M` en el script, generar, subir y poner coverImageUrl/videoCoverTimestamp al programar.
+
+**Miniaturas en todas las redes (4 dic 2026):** TikTok y Facebook usan `publicados/<n>_tiktok.mp4` / `<n>_facebook.mp4` (miniatura como primeros 0,2 s; TikTok videoCoverTimestamp 100). Días 1–10 actualizados en Blotato. YouTube: falta thumbnailUrl hasta verificar el canal.
