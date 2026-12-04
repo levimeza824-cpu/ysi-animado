@@ -1,0 +1,89 @@
+"""Miniaturas: vertical 1080x1920 (portada de Instagram/TikTok/Facebook) y horizontal 1280x720 (YouTube).
+Uso: python make_miniaturas.py [nombre ...]"""
+import os, sys, subprocess, math
+from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
+BLACK = os.path.join(ROOT, "ESPANOL", "centavo-short", "fonts", "ArchivoBlack-Regular.ttf")
+OUT = os.path.join(HERE, "salida"); os.makedirs(OUT, exist_ok=True)
+F = lambda px: ImageFont.truetype(BLACK, px)
+LINE = (39, 25, 37, 255); WHITE = (255, 255, 255, 255); YEL = (255, 214, 64, 255); RED = (230, 40, 50, 255); GRN = (60, 200, 110, 255)
+
+# nombre: (segundo del cuadro de fondo, línea 1, línea 2 (amarilla), llamado a la acción, color del botón)
+M = {
+    "centavo":   (43.5, "¿$1 MILLÓN O", "1 CENTAVO?", "¿CUÁL ELIGES TÚ?", RED),
+    "tarjeta":   (43.0, "¿SOLO PAGAS", "EL MÍNIMO?", "MIRA CUÁNTO PIERDES", RED),
+    "app":       (41.5, "PEDÍ $3.000…", "DEBO $34.000", "NO PIDAS SIN VER ESTO", RED),
+    "cafe":      (0.8,  "TU CAFÉ", "= UNA CASA", "HAZ LA CUENTA AQUÍ", RED),
+    "millon":    (0.8,  "$1 MILLÓN EN", "EL BANCO", "¿CUÁNTO TE PAGA AL DÍA?", GRN),
+    "celular":   (44.0, "$400 A LA SEMANA", "= 2 CELULARES", "NO FIRMES SIN VER ESTO", RED),
+    "inflacion": (0.8,  "TU DINERO", "SE ENCOGE", "¿CUÁNTO PIERDES?", RED),
+    "empezar":   (44.5, "MISMO AHORRO", "+$4 MILLONES", "¿QUIÉN ERES TÚ?", GRN),
+    "loteria":   (0.8,  "¿CUÁNDO GANAS", "LA LOTERÍA?", "LA RESPUESTA TE VA A DOLER", RED),
+    "aguinaldo": (0.8,  "TU AGUINALDO", "= $700.000", "¿EN QUÉ LO GASTAS?", GRN),
+}
+
+def frame(name, t):
+    src = os.path.join(ROOT, "canal", name, "out", "v1.mp4"); tmp = os.path.join(OUT, f"_{name}.png")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(t), "-i", src, "-frames:v", "1", "-vf", "scale=1080:1920", tmp], check=True)
+    im = Image.open(tmp).convert("RGBA"); os.remove(tmp); return im
+
+def fit(lines, maxw, px):
+    while max(F(px).getlength(l) for l in lines) > maxw: px -= 4
+    return px
+
+def pill(d, cx, cy, s, px, col):
+    f = F(px); w = f.getlength(s) + px * 1.4; h = px * 1.9
+    d.rounded_rectangle([cx - w / 2 + 8, cy - h / 2 + 10, cx + w / 2 + 8, cy + h / 2 + 10], h / 2, fill=(20, 10, 30, 170))
+    d.rounded_rectangle([cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2], h / 2, fill=col, outline=LINE, width=max(5, px // 9))
+    d.text((cx, cy + 2), s, font=f, fill=WHITE, anchor="mm")
+    return h
+
+def flecha(d, cx, top, s, col=YEL):
+    d.polygon([(cx - s * 0.35, top), (cx + s * 0.35, top), (cx + s * 0.35, top + s * 0.5), (cx + s * 0.7, top + s * 0.5),
+               (cx, top + s * 1.1), (cx - s * 0.7, top + s * 0.5), (cx - s * 0.35, top + s * 0.5)], fill=col, outline=LINE, width=8)
+
+def badge(d, x, y, px):
+    d.rounded_rectangle([x, y, x + F(px).getlength("DINERO EN 1 MINUTO") + px * 1.2, y + px * 1.8], px * 0.5, fill=(40, 170, 90, 235), outline=LINE, width=4)
+    d.text((x + px * 0.6, y + px * 0.9), "DINERO EN 1 MINUTO", font=F(px), fill=WHITE, anchor="lm")
+
+def vertical(name, t, l1, l2, cta, col):
+    bg = frame(name, t)
+    bg = ImageEnhance.Color(bg).enhance(1.25)
+    # degradado oscuro arriba para que el texto se lea
+    g = Image.new("L", (1, 1920)); [g.putpixel((0, y), int(200 * max(0, 1 - y / 900) ** 1.3)) for y in range(1920)]
+    shade = Image.new("RGBA", bg.size, (25, 10, 45, 255)); shade.putalpha(g.resize(bg.size)); bg.alpha_composite(shade)
+    d = ImageDraw.Draw(bg)
+    px = fit([l1, l2], 980, 150)
+    d.text((540, 300), l1, font=F(px), fill=WHITE, stroke_width=px // 9, stroke_fill=LINE, anchor="mm")
+    d.text((540, 300 + px * 1.18), l2, font=F(int(px * 1.12)), fill=YEL, stroke_width=px // 8, stroke_fill=LINE, anchor="mm")
+    y = 300 + px * 1.18 + px * 0.95
+    pill(d, 540, y + 60, cta, fit([cta], 820, 62), col)
+    flecha(d, 540, y + 150, 110)
+    badge(d, 60, 1300, 40)
+    bg.convert("RGB").save(os.path.join(OUT, f"{name}_vertical.jpg"), quality=92)
+    return bg
+
+def horizontal(name, vert, l1, l2, cta, col):
+    W, H = 1280, 720
+    bg = Image.new("RGBA", (W, H), (59, 42, 128, 255)); d = ImageDraw.Draw(bg)
+    for k in range(24):
+        a0, a1 = 2 * math.pi * k / 24, 2 * math.pi * (k + 0.5) / 24
+        d.polygon([(900, 380), (900 + 3000 * math.cos(a0), 380 + 3000 * math.sin(a0)), (900 + 3000 * math.cos(a1), 380 + 3000 * math.sin(a1))], fill=(95, 60, 190, 255))
+    # el cuadro del video, recortado a la zona del personaje, a la derecha
+    crop = frame(name, M[name][0]).crop((0, 560, 1080, 1700)).resize((640, 676))
+    m = Image.new("L", crop.size, 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, crop.width - 1, crop.height - 1], 36, fill=255)
+    sh = Image.new("RGBA", (crop.width + 40, crop.height + 40), (0, 0, 0, 0)); ImageDraw.Draw(sh).rounded_rectangle([20, 20, crop.width + 20, crop.height + 20], 36, fill=(10, 5, 20, 160))
+    bg.alpha_composite(sh.filter(ImageFilter.GaussianBlur(12)), (W - crop.width - 30, 12)); bg.paste(crop, (W - crop.width - 20, 22), m)
+    d = ImageDraw.Draw(bg)
+    px = fit([l1, l2], 560, 96)
+    d.text((310, 190), l1, font=F(px), fill=WHITE, stroke_width=px // 9, stroke_fill=LINE, anchor="mm")
+    d.text((310, 190 + px * 1.2), l2, font=F(int(px * 1.1)), fill=YEL, stroke_width=px // 8, stroke_fill=LINE, anchor="mm")
+    pill(d, 310, 520, cta, fit([cta], 520, 40), col)
+    badge(d, 30, 640, 26)
+    bg.convert("RGB").save(os.path.join(OUT, f"{name}_youtube.jpg"), quality=90)
+
+names = sys.argv[1:] or list(M)
+for n in names:
+    t, l1, l2, cta, col = M[n]
+    v = vertical(n, t, l1, l2, cta, col); horizontal(n, v, l1, l2, cta, col); print("listo:", n)
