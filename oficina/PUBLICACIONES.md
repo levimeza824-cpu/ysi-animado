@@ -12,3 +12,10 @@ Días 6–10: guiones listos en `oficina/guiones/`. Falta la voz (créditos de E
 
 ## ElevenLabs
 - Desde el 4 dic 2026 la cuenta conectada tiene plan **Creator** (121,733 créditos/mes). Cada short ≈ 912 créditos.
+
+## Miniaturas (4 dic 2026)
+- Script: `oficina/miniaturas/make_miniaturas.py` (vertical 1080x1920 + YouTube 1280x720), copias públicas en `publicados/miniaturas/`.
+- Shorts 1–5: portada de Instagram (`coverImageUrl`) y cuadro de portada de TikTok (`videoCoverTimestamp`) ya actualizados en los posts programados.
+- YouTube: la miniatura propia necesita el canal verificado por teléfono; mientras, subirla a mano en Studio (archivo `<nombre>_youtube.jpg`).
+- Facebook: Blotato no tiene opción de portada; se elige a mano en la página si se quiere.
+- Shorts nuevos: agregar el texto a `M` en el script, generar, subir y poner coverImageUrl/videoCoverTimestamp al programar.
