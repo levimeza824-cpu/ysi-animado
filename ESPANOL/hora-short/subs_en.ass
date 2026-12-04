@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: EN,Archivo Black,64,&H00FFFFFF,&H00FFFFFF,&H00251927,&H80000000,0,0,0,0,100,100,0,0,1,7,3,2,80,80,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.03,0:00:02.08,EN,,0,0,0,,{\fad(60,60)}IF YOU EARN TWELVE THOUSAND PESOS A MONTH,
+Dialogue: 0,0:00:02.08,0:00:04.81,EN,,0,0,0,,{\fad(60,60)}YOU THINK YOUR HOUR IS WORTH FIFTY-SEVEN PESOS.
+Dialogue: 0,0:00:04.81,0:00:06.05,EN,,0,0,0,,{\fad(60,60)}IT'S WORTH LESS.
+Dialogue: 0,0:00:06.05,0:00:07.19,EN,,0,0,0,,{\fad(60,60)}LET'S DO THE MATH.
+Dialogue: 0,0:00:07.19,0:00:09.55,EN,,0,0,0,,{\fad(60,60)}YOU WORK FORTY-EIGHT HOURS A WEEK.
+Dialogue: 0,0:00:09.55,0:00:12.07,EN,,0,0,0,,{\fad(60,60)}THAT'S ABOUT TWO HUNDRED EIGHT HOURS A MONTH.
+Dialogue: 0,0:00:12.07,0:00:14.15,EN,,0,0,0,,{\fad(60,60)}TWELVE THOUSAND DIVIDED BY TWO HUNDRED EIGHT:
+Dialogue: 0,0:00:14.15,0:00:16.20,EN,,0,0,0,,{\fad(60,60)}FIFTY-SEVEN PESOS AN HOUR.
+Dialogue: 0,0:00:16.20,0:00:16.95,EN,,0,0,0,,{\fad(60,60)}SO FAR,
+Dialogue: 0,0:00:16.95,0:00:17.79,EN,,0,0,0,,{\fad(60,60)}SO GOOD.
+Dialogue: 0,0:00:17.79,0:00:18.62,EN,,0,0,0,,{\fad(60,60)}BUT LOOK:
+Dialogue: 0,0:00:18.62,0:00:20.56,EN,,0,0,0,,{\fad(60,60)}YOUR BOSS DOESN'T PAY FOR THE COMMUTE.
+Dialogue: 0,0:00:20.56,0:00:23.35,EN,,0,0,0,,{\fad(60,60)}IF IT TAKES AN HOUR THERE AND AN HOUR BACK,
+Dialogue: 0,0:00:23.35,0:00:25.22,EN,,0,0,0,,{\fad(60,60)}THAT'S TEN MORE HOURS EVERY WEEK.
+Dialogue: 0,0:00:25.22,0:00:27.30,EN,,0,0,0,,{\fad(60,60)}THOSE HOURS ARE YOUR LIFE TOO.
+Dialogue: 0,0:00:27.30,0:00:28.69,EN,,0,0,0,,{\fad(60,60)}AND YOU DON'T GET PAID FOR THEM.
+Dialogue: 0,0:00:28.69,0:00:29.56,EN,,0,0,0,,{\fad(60,60)}WITH THE COMMUTE,
+Dialogue: 0,0:00:29.56,0:00:31.87,EN,,0,0,0,,{\fad(60,60)}IT'S NO LONGER TWO HUNDRED EIGHT HOURS A MONTH.
+Dialogue: 0,0:00:31.87,0:00:33.83,EN,,0,0,0,,{\fad(60,60)}IT'S TWO HUNDRED FIFTY-ONE.
+Dialogue: 0,0:00:33.83,0:00:36.28,EN,,0,0,0,,{\fad(60,60)}TWELVE THOUSAND DIVIDED BY TWO HUNDRED FIFTY-ONE:
+Dialogue: 0,0:00:36.28,0:00:37.92,EN,,0,0,0,,{\fad(60,60)}FORTY-EIGHT PESOS.
+Dialogue: 0,0:00:37.92,0:00:38.66,EN,,0,0,0,,{\fad(60,60)}AND LOOK:
+Dialogue: 0,0:00:38.66,0:00:40.87,EN,,0,0,0,,{\fad(60,60)}THAT'S BEFORE PAYING THE FARE.
+Dialogue: 0,0:00:40.87,0:00:44.63,EN,,0,0,0,,{\fad(60,60)}SO NEXT TIME SOMETHING COSTS FIVE HUNDRED PESOS,
+Dialogue: 0,0:00:44.63,0:00:44.97,EN,,0,0,0,,{\fad(60,60)}THINK:
+Dialogue: 0,0:00:44.97,0:00:46.93,EN,,0,0,0,,{\fad(60,60)}THAT'S MORE THAN TEN HOURS OF MY LIFE.
+Dialogue: 0,0:00:46.93,0:00:48.30,EN,,0,0,0,,{\fad(60,60)}COUNTING THE COMMUTE,
+Dialogue: 0,0:00:48.30,0:00:50.89,EN,,0,0,0,,{\fad(60,60)}YOUR REAL HOUR IS WORTH FORTY-EIGHT PESOS.
+Dialogue: 0,0:00:50.89,0:00:53.44,EN,,0,0,0,,{\fad(60,60)}COMMENT HOW LONG IT TAKES YOU TO GET TO WORK.
+Dialogue: 0,0:00:53.44,0:00:54.23,EN,,0,0,0,,{\fad(60,60)}AND TOMORROW:
+Dialogue: 0,0:00:54.23,0:00:56.19,EN,,0,0,0,,{\fad(60,60)}THE SUBSCRIPTIONS YOU FORGOT
+Dialogue: 0,0:00:56.19,0:00:58.14,EN,,0,0,0,,{\fad(60,60)}THAT ARE COSTING YOU A FORTUNE.
