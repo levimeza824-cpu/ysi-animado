@@ -1,0 +1,56 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: ES,Archivo Black,64,&H00FFFFFF,&H00FFFFFF,&H00251927,&H80000000,0,0,0,0,100,100,0,0,1,7,3,2,80,80,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.07,0:00:02.59,ES,,0,0,0,,{\fad(60,60)}TE DOY $1 MILLÓN AHORA MISMO
+Dialogue: 0,0:00:02.59,0:00:04.44,ES,,0,0,0,,{\fad(60,60)}O UN CENTAVO QUE SE DUPLICA
+Dialogue: 0,0:00:04.44,0:00:06.46,ES,,0,0,0,,{\fad(60,60)}CADA DÍA DURANTE 30 DÍAS
+Dialogue: 0,0:00:06.46,0:00:07.93,ES,,0,0,0,,{\fad(60,60)}TIENES 3 SEGUNDOS
+Dialogue: 0,0:00:08.13,0:00:09.48,ES,,0,0,0,,{\fad(60,60)}SI ELEGISTE EL MILLÓN
+Dialogue: 0,0:00:09.48,0:00:10.22,ES,,0,0,0,,{\fad(60,60)}TRANQUILO
+Dialogue: 0,0:00:10.22,0:00:12.48,ES,,0,0,0,,{\fad(60,60)}PARECE LO LÓGICO
+Dialogue: 0,0:00:12.48,0:00:13.48,ES,,0,0,0,,{\fad(60,60)}DÍA 1
+Dialogue: 0,0:00:13.48,0:00:14.37,ES,,0,0,0,,{\fad(60,60)}UN CENTAVO
+Dialogue: 0,0:00:14.37,0:00:14.69,ES,,0,0,0,,{\fad(60,60)}DÍA 10
+Dialogue: 0,0:00:14.69,0:00:15.54,ES,,0,0,0,,{\fad(60,60)}$5
+Dialogue: 0,0:00:15.54,0:00:16.98,ES,,0,0,0,,{\fad(60,60)}NI PARA UN CHICLE
+Dialogue: 0,0:00:16.98,0:00:17.90,ES,,0,0,0,,{\fad(60,60)}DÍA 15
+Dialogue: 0,0:00:17.90,0:00:19.80,ES,,0,0,0,,{\fad(60,60)}$163
+Dialogue: 0,0:00:19.80,0:00:20.42,ES,,0,0,0,,{\fad(60,60)}Y OJO
+Dialogue: 0,0:00:20.42,0:00:21.65,ES,,0,0,0,,{\fad(60,60)}YA SE FUE LA MITAD
+Dialogue: 0,0:00:21.65,0:00:22.34,ES,,0,0,0,,{\fad(60,60)}DEL MES
+Dialogue: 0,0:00:22.34,0:00:23.29,ES,,0,0,0,,{\fad(60,60)}DÍA 20
+Dialogue: 0,0:00:23.29,0:00:24.86,ES,,0,0,0,,{\fad(60,60)}$5.000
+Dialogue: 0,0:00:24.86,0:00:26.09,ES,,0,0,0,,{\fad(60,60)}EL DEL MILLÓN SE ESTÁ
+Dialogue: 0,0:00:26.09,0:00:27.04,ES,,0,0,0,,{\fad(60,60)}RIENDO DE TI
+Dialogue: 0,0:00:27.04,0:00:28.64,ES,,0,0,0,,{\fad(60,60)}PERO AQUÍ PASA ALGO RARO
+Dialogue: 0,0:00:28.64,0:00:29.96,ES,,0,0,0,,{\fad(60,60)}CADA DÍA GANAS TODO
+Dialogue: 0,0:00:29.96,0:00:31.12,ES,,0,0,0,,{\fad(60,60)}LO QUE YA TENÍAS
+Dialogue: 0,0:00:31.12,0:00:32.32,ES,,0,0,0,,{\fad(60,60)}ASÍ QUE EL ÚLTIMO
+Dialogue: 0,0:00:32.32,0:00:33.51,ES,,0,0,0,,{\fad(60,60)}DÍA VALE MÁS QUE TODOS
+Dialogue: 0,0:00:33.51,0:00:34.96,ES,,0,0,0,,{\fad(60,60)}LOS ANTERIORES JUNTOS
+Dialogue: 0,0:00:34.96,0:00:36.11,ES,,0,0,0,,{\fad(60,60)}DÍA 25
+Dialogue: 0,0:00:36.11,0:00:37.88,ES,,0,0,0,,{\fad(60,60)}167.000
+Dialogue: 0,0:00:37.88,0:00:38.96,ES,,0,0,0,,{\fad(60,60)}DÍA 28
+Dialogue: 0,0:00:38.96,0:00:40.74,ES,,0,0,0,,{\fad(60,60)}1.300.000
+Dialogue: 0,0:00:40.74,0:00:41.88,ES,,0,0,0,,{\fad(60,60)}YA LE GANASTE
+Dialogue: 0,0:00:41.88,0:00:43.05,ES,,0,0,0,,{\fad(60,60)}Y EL DÍA 30
+Dialogue: 0,0:00:43.05,0:00:45.79,ES,,0,0,0,,{\fad(60,60)}$5.300.000
+Dialogue: 0,0:00:45.79,0:00:46.80,ES,,0,0,0,,{\fad(60,60)}ESA ES LA IDEA
+Dialogue: 0,0:00:46.80,0:00:48.02,ES,,0,0,0,,{\fad(60,60)}DEL INTERÉS COMPUESTO
+Dialogue: 0,0:00:48.02,0:00:49.73,ES,,0,0,0,,{\fad(60,60)}AL PRINCIPIO NO PASA NADA
+Dialogue: 0,0:00:49.73,0:00:50.56,ES,,0,0,0,,{\fad(60,60)}Y AL FINAL PASA TODO
+Dialogue: 0,0:00:50.56,0:00:51.59,ES,,0,0,0,,{\fad(60,60)}POR ESO
+Dialogue: 0,0:00:51.59,0:00:52.65,ES,,0,0,0,,{\fad(60,60)}EL QUE SE RINDE
+Dialogue: 0,0:00:52.65,0:00:53.71,ES,,0,0,0,,{\fad(60,60)}EN EL DÍA 20
+Dialogue: 0,0:00:53.71,0:00:55.37,ES,,0,0,0,,{\fad(60,60)}NUNCA VE EL DÍA 30
+Dialogue: 0,0:00:55.37,0:00:56.41,ES,,0,0,0,,{\fad(60,60)}Y EL QUE ELIGIÓ
+Dialogue: 0,0:00:56.41,0:00:58.84,ES,,0,0,0,,{\fad(60,60)}EL MILLÓN PERDIÓ MÁS DE 4 MILLONES

@@ -25,7 +25,7 @@ Este archivo es la base del `CLAUDE.md` de cada canal. Habla con el usuario en p
 ## 1. Reglas fijas
 - **Duración: 1:00–1:05.** Tiene que pasar de 60 s, porque TikTok solo paga videos de más de 1 minuto. Son unas 155 palabras en español; en inglés y en francés, unas 150–165.
 - **Voz:** la genera el usuario en ElevenLabs con una voz de la biblioteca (no la voz de una persona real). Claude escribe el guion y espera el mp3.
-- **Subtítulos quemados**, de 1 palabra a la vez (`"captions": {"wordsPer": 1}`).
+- **Subtítulos quemados EN ESPAÑOL (pedido del usuario, 4 dic 2026; reemplaza a los de inglés):** las mismas palabras de la voz, en bloques de hasta 4 palabras, con los números en cifras ($12.000, 8 %), los arma `kit.py final` (`es_events`). Nunca subtítulos en inglés. El campo EN de config.py ya no se usa.
 - **Datos reales con fuentes**, anotadas en el `SCRIPT.md` de cada short. No se dibujan logos reales.
 - **Inspiración:** de otros canales se copia solo la estructura y el ritmo, nunca sus historias, personajes ni estilo visual.
 - **Créditos:** preguntar siempre antes de gastar créditos de cualquier servicio. Si el usuario autoriza un tope (por ejemplo, "hasta 2 créditos por short"), anotarlo en el `CLAUDE.md`.

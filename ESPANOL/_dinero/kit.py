@@ -672,12 +672,101 @@ def music(cfg):
 
 
 # =============================================================== final
+_U = {"cero": 0, "uno": 1, "un": 1, "una": 1, "dos": 2, "tres": 3, "cuatro": 4, "cinco": 5, "seis": 6, "siete": 7, "ocho": 8, "nueve": 9,
+      "diez": 10, "once": 11, "doce": 12, "trece": 13, "catorce": 14, "quince": 15, "dieciséis": 16, "diecisiete": 17, "dieciocho": 18,
+      "diecinueve": 19, "veinte": 20, "veintiuno": 21, "veintiún": 21, "veintiuna": 21, "veintidós": 22, "veintitrés": 23, "veinticuatro": 24,
+      "veinticinco": 25, "veintiséis": 26, "veintisiete": 27, "veintiocho": 28, "veintinueve": 29, "treinta": 30, "cuarenta": 40,
+      "cincuenta": 50, "sesenta": 60, "setenta": 70, "ochenta": 80, "noventa": 90, "cien": 100, "ciento": 100, "doscientos": 200,
+      "doscientas": 200, "trescientos": 300, "trescientas": 300, "cuatrocientos": 400, "cuatrocientas": 400, "quinientos": 500,
+      "quinientas": 500, "seiscientos": 600, "seiscientas": 600, "setecientos": 700, "setecientas": 700, "ochocientos": 800,
+      "ochocientas": 800, "novecientos": 900, "novecientas": 900}
+_M = {"mil": 1000, "millón": 10 ** 6, "millones": 10 ** 6}
+
+
+def _bare(w):
+    return re.sub(r"[^\wáéíóúñü]", "", w.lower())
+
+
+def sub_tokens(ws):
+    """Junta las palabras de un número dicho en letras ("doscientas cincuenta y una") en una sola ficha con cifras ("251")."""
+    out, i, n = [], 0, len(ws)
+    isnum = lambda k: k < n and (_bare(ws[k]["w"]) in _U or _bare(ws[k]["w"]) in _M)
+    while i < n:
+        b = _bare(ws[i]["w"])
+        start_ok = b in _U and b not in ("un", "una") or (b in ("un", "una") and i + 1 < n and _bare(ws[i + 1]["w"]) in _M) \
+            or (b == "mil" and False)
+        if not start_ok:
+            out.append(dict(ws[i])); i += 1; continue
+        j, total, part = i, 0, 0
+        while j < n:
+            bj = _bare(ws[j]["w"])
+            if bj in _U:
+                part += _U[bj]
+            elif bj == "mil":
+                total += max(part, 1) * 1000; part = 0
+            elif bj in _M:
+                total = (total + max(part, 0 if total else 1)) * 10 ** 6; part = 0
+            elif bj == "y" and isnum(j + 1) and j > i and ws[j - 1]["w"][-1].isalpha():
+                pass
+            else:
+                break
+            if not ws[j]["w"][-1].isalpha():   # la frase sigue con coma o punto: el número termina aquí
+                j += 1; break
+            j += 1
+        val = total + part
+        words_used = ws[i:j]
+        tail = words_used[-1]["w"]
+        punct = tail[len(tail.rstrip(",.:;!?")):]
+        prev = _bare(ws[i - 1]["w"]) if i else ""
+        if 1900 <= val <= 2100 and prev == "de":
+            txt = str(val)
+        elif val >= 10 ** 6 and val % 10 ** 6 == 0:
+            m = val // 10 ** 6
+            txt = f"{m:,}".replace(",", ".") + (" MILLÓN" if m == 1 else " MILLONES")
+        else:
+            txt = f"{val:,}".replace(",", ".")
+        k = j
+        if k + 1 < n and _bare(ws[k]["w"]) == "por" and _bare(ws[k + 1]["w"]) == "ciento":
+            txt += "%"; t2 = ws[k + 1]["w"]; punct = t2[len(t2.rstrip(",.:;!?")):]; k += 2
+            words_used = ws[i:k]
+        elif k < n and _bare(ws[k]["w"]) in ("pesos", "dólares"):
+            sym = "$" if _bare(ws[k]["w"]) == "pesos" else "US$"
+            t2 = ws[k]["w"]; punct = t2[len(t2.rstrip(",.:;!?")):]
+            txt = sym + txt; k += 1; words_used = ws[i:k]
+        elif k + 2 < n and _bare(ws[k]["w"]) == "de" and _bare(ws[k + 1]["w"]) in ("pesos", "dólares") and "MILL" in txt:
+            sym = "$" if _bare(ws[k + 1]["w"]) == "pesos" else "US$"
+            t2 = ws[k + 1]["w"]; punct = t2[len(t2.rstrip(",.:;!?")):]
+            txt = sym + txt; k += 2; words_used = ws[i:k]
+        out.append({"w": txt + punct, "s": words_used[0]["s"], "e": words_used[-1]["e"]})
+        i = k
+    return out
+
+
+
+def es_events(W, PH):
+    """Subtítulos en español: bloques cortos (≤4 palabras) atados a las palabras de la voz, con números en cifras."""
+    ev = []
+    for idx in PH:
+        toks = sub_tokens([W[i] for i in idx])          # números ya en cifras, sin cortarlos
+        cur = []
+        for j, tk in enumerate(toks):
+            cur.append(tk)
+            txt = " ".join(t["w"] for t in cur)
+            last = re.sub(r"[^\wáéíóúñü]", "", tk["w"].lower())
+            weak = last in ("y", "e", "o", "de", "del", "a", "al", "en", "la", "el", "los", "las", "lo", "que", "por", "un", "una",
+                            "con", "su", "tu", "mi", "se", "te", "no", "para", "cada", "más", "menos", "es", "son")
+            if j == len(toks) - 1 or ((len(cur) >= 4 or len(txt) >= 18) and not weak and len(toks) - 1 - j != 1) or len(cur) >= 7:
+                clean = " ".join(re.sub(r"[,.:;!]+$", "", t["w"].strip()) for t in cur)
+                ev.append((cur[0]["s"], cur[-1]["e"], clean))
+                cur = []
+    return ev
+
+
 def final(cfg):
     W = words(cfg)
     PH = phrases(cfg)
     TOTAL = end_time(cfg)
     VOZ = voice_dur(cfg)
-    assert len(cfg.EN) == len(PH), f"{len(cfg.EN)} frases en inglés para {len(PH)}"
     pic = os.path.join(CANAL, cfg.NAME, "out", "v1.mp4")
     mix = os.path.join(cfg.HERE, "sound", "mix.wav")
     out = os.path.join(cfg.HERE, cfg.OUTFILE)
@@ -719,26 +808,18 @@ def final(cfg):
     for i, ln in enumerate(l2):
         d.text(((bw - f2.getlength(ln)) / 2, 40 * k + 110 * k + i * f2s * 1.25), ln, font=f2, fill=WHITE)
     im.save(tease)
-    # subtítulos en inglés
-    ass = os.path.join(cfg.HERE, "subs_en.ass")
+    # subtítulos en español (pedido del usuario, 4 dic 2026): las mismas palabras de la voz, en bloques cortos atados a cada palabra
+    ass = os.path.join(cfg.HERE, "subs_es.ass")
     ts = lambda x: "%d:%02d:%05.2f" % (x // 3600, x % 3600 // 60, x % 60)
-    ev = []
-    for idx, en in zip(PH, cfg.EN):
-        parts = en.split("|")
-        a, b = W[idx[0]]["s"], W[idx[-1]]["e"]
-        if len(parts) == 2:
-            mid = W[idx[len(idx) // 2]]["s"]
-            ev += [(a, mid, parts[0].strip()), (mid, b, parts[1].strip())]
-        else:
-            ev.append((a, b, en.strip()))
+    ev = es_events(W, PH)
     rows = []
     for i, (a, b, t) in enumerate(ev):
         nxt = ev[i + 1][0] if i + 1 < len(ev) else b + 1.2
-        rows.append(f"Dialogue: 0,{ts(a)},{ts(min(nxt, b + 0.35))},EN,,0,0,0,,{{\\fad(60,60)}}{t.upper()}")
+        rows.append(f"Dialogue: 0,{ts(a)},{ts(min(nxt, b + 0.35))},ES,,0,0,0,,{{\\fad(60,60)}}{t.upper()}")
     hdr = ["[Script Info]", "ScriptType: v4.00+", f"PlayResX: {vw}", f"PlayResY: {vh}", "WrapStyle: 0", "", "[V4+ Styles]",
            "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, "
            "ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
-           f"Style: EN,Archivo Black,{int(64 * k)},&H00FFFFFF,&H00FFFFFF,&H00251927,&H80000000,0,0,0,0,100,100,0,0,1,{int(7 * k)},{int(3 * k)},2,"
+           f"Style: ES,Archivo Black,{int(64 * k)},&H00FFFFFF,&H00FFFFFF,&H00251927,&H80000000,0,0,0,0,100,100,0,0,1,{int(7 * k)},{int(3 * k)},2,"
            f"{int(80 * k)},{int(80 * k)},{int(560 * k)},1", "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
     open(ass, "w", encoding="utf-8").write("\n".join(hdr + rows) + "\n")
     # stickers

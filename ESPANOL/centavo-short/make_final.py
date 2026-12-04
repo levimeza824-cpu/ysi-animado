@@ -7,11 +7,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
 BLACK = os.path.join(HERE, "fonts", "ArchivoBlack-Regular.ttf")
 W = json.load(open(os.path.join(HERE, "voice", "words_raw.json"), encoding="utf-8"))
-SUBS = json.load(open(os.path.join(HERE, "subs_en.json"), encoding="utf-8"))
+SUBS = json.load(open(os.path.join(HERE, "subs_es.json"), encoding="utf-8"))
 PIC = os.path.join(ROOT, "canal", "centavo", "out", "v1.mp4")
 MIX = os.path.join(HERE, "sound", "mix.wav")
 HOOK = os.path.join(HERE, "hook.png")
-ASS = os.path.join(HERE, "subs_en.ass")
+ASS = os.path.join(HERE, "subs_es.ass")
 OUT = os.path.join(HERE, "Un_millon_o_un_centavo.mp4")
 
 vw, vh = map(int, subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
@@ -39,13 +39,13 @@ ass = [
     "[V4+ Styles]",
     "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, "
     "ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
-    f"Style: EN,Archivo Black,{int(64 * k)},&H00FFFFFF,&H00FFFFFF,&H00251927,&H80000000,0,0,0,0,100,100,0,0,1,{int(7 * k)},{int(3 * k)},2,"
+    f"Style: ES,Archivo Black,{int(64 * k)},&H00FFFFFF,&H00FFFFFF,&H00251927,&H80000000,0,0,0,0,100,100,0,0,1,{int(7 * k)},{int(3 * k)},2,"
     f"{int(80 * k)},{int(80 * k)},{int(560 * k)},1",
     "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
 ]
 for s in SUBS:
     t = s["t"].upper()
-    ass.append(f"Dialogue: 0,{ts(s['s'])},{ts(s['e'])},EN,,0,0,0,,{{\\fad(60,60)}}{t}")
+    ass.append(f"Dialogue: 0,{ts(s['s'])},{ts(s['e'])},ES,,0,0,0,,{{\\fad(60,60)}}{t}")
 open(ASS, "w", encoding="utf-8").write("\n".join(ass) + "\n")
 
 # stickers: (número de palabra, sticker, segundos)
