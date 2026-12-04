@@ -1,22 +1,24 @@
-# Shorts programados (Blotato, 19:00 CDMX)
+# Shorts programados (Blotato)
 
-| # | Short | Fecha | YouTube | TikTok | Instagram | Facebook |
+Desde el lun 7 dic 2026: **2 shorts diarios** — 13:00 Lima / 12:00 CDMX (18:00Z) y 20:00 Lima / 19:00 CDMX (01:00Z del día siguiente). Días 1–3: uno diario a las 20:00 Lima.
+
+| # | Short | Fecha (hora Lima) | YouTube | TikTok | Instagram | Facebook |
 |---|---|---|---|---|---|---|
-| 1 | Un millón o un centavo | jue 4 dic | 4edb1ba4 | 642f7ca5 | 1f04e7b4 | c9df5b8c |
-| 2 | Pago mínimo tarjeta | vie 5 dic | 486517ac | 6441b67e | 70388299 | 41ea2aa9 |
-| 3 | App que te presta | sáb 6 dic | 98f984cd | 989ee686 | c8263923 | c85aa67d |
-| 4 | Tu café te cuesta una casa | dom 7 dic | db1bca17 | 529c42b3 | 0ec259a8 | 1479934e |
-| 5 | Un millón en el banco | lun 8 dic | b36e1ae9 | 5120ef61 | c4a49651 | 11425849 |
-| 6 | Celular a pagos | mar 9 dic | 08f86e00 | cf7517f7 | dcc5cdb8 | 28b0e2bd |
-| 7 | Inflación / colchón | mié 10 dic | fa6e173d | 485a3499 | 36fab797 | e7e1f0e7 |
-| 8 | Empezar a los 25 o 35 | jue 11 dic | 60a2d721 | eeb0525e | 930aa5c7 | 56f34fdb |
-| 9 | Lotería | vie 12 dic | 16885f2b | 2749919a | b6fa84a0 | 08a177c4 |
-| 10 | Aguinaldo | sáb 13 dic | ff80bf8e | cbe9438f | 42cb0b4a | 8511c976 |
-| 11 | Hora | dom 14 dic | f81ff919 | 8d7776d0 | 63d3447b | 240dd538 |
-| 12 | Suscripciones | lun 15 dic | 37d207db | f7c37f77 | 4ff4d6b7 | 6e07d424 |
-| 13 | Regla 72 | mar 16 dic | 47fa0bf4 | 58438a44 | 60caf6b0 | b2f3a90d |
-| 14 | Auto a crédito | mié 17 dic | 38746211 | 357be136 | 8da2465a | e837fce6 |
-| 15 | Corrida bancaria | jue 18 dic | 5d003146 | 3a1603b8 | de3383aa | 041ba170 |
+| 1 | Un millón o un centavo | jue 4 dic 8 PM (Lima) | 4edb1ba4 | 642f7ca5 | 1f04e7b4 | c9df5b8c |
+| 2 | Pago mínimo tarjeta | vie 5 dic 8 PM (Lima) | 486517ac | 6441b67e | 70388299 | 41ea2aa9 |
+| 3 | App que te presta | sáb 6 dic 8 PM (Lima) | 98f984cd | 989ee686 | c8263923 | c85aa67d |
+| 4 | Tu café te cuesta una casa | lun 7 dic 1 PM (Lima) | db1bca17 | 529c42b3 | 0ec259a8 | 1479934e |
+| 5 | Un millón en el banco | lun 7 dic 8 PM (Lima) | b36e1ae9 | 5120ef61 | c4a49651 | 11425849 |
+| 6 | Celular a pagos | mar 8 dic 1 PM (Lima) | 08f86e00 | cf7517f7 | dcc5cdb8 | 28b0e2bd |
+| 7 | Inflación / colchón | mar 8 dic 8 PM (Lima) | fa6e173d | 485a3499 | 36fab797 | e7e1f0e7 |
+| 8 | Empezar a los 25 o 35 | mié 9 dic 1 PM (Lima) | 60a2d721 | eeb0525e | 930aa5c7 | 56f34fdb |
+| 9 | Lotería | mié 9 dic 8 PM (Lima) | 16885f2b | 2749919a | b6fa84a0 | 08a177c4 |
+| 10 | Aguinaldo | jue 10 dic 1 PM (Lima) | ff80bf8e | cbe9438f | 42cb0b4a | 8511c976 |
+| 11 | Hora | jue 10 dic 8 PM (Lima) | f81ff919 | 8d7776d0 | 63d3447b | 240dd538 |
+| 12 | Suscripciones | vie 11 dic 1 PM (Lima) | 37d207db | f7c37f77 | 4ff4d6b7 | 6e07d424 |
+| 13 | Regla 72 | vie 11 dic 8 PM (Lima) | 47fa0bf4 | 58438a44 | 60caf6b0 | b2f3a90d |
+| 14 | Auto a crédito | sáb 12 dic 1 PM (Lima) | 38746211 | 357be136 | 8da2465a | e837fce6 |
+| 15 | Corrida bancaria | sáb 12 dic 8 PM (Lima) | 5d003146 | 3a1603b8 | de3383aa | 041ba170 |
 
 Días 6–10: guiones listos en `oficina/guiones/`. Falta la voz (créditos de ElevenLabs agotados: plan Starter $6/mes o esperar al reinicio ~2 ene 2027).
 

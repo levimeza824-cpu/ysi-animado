@@ -99,7 +99,7 @@ COVER_MS = 100  # TikTok: la miniatura va en los primeros 0,2 s
 
 def textos(n):
     c = D[n]
-    yt = f"{c['body']}\n\n{c['cta']}\n\n{c['manana']}\n\n🔔 Suscríbete a @Dinero_En_1_Minuto: un short nuevo cada día a las 7 PM.\n\n(Ejemplo ilustrativo, antes de impuestos.) {c['tags']} #shorts"
+    yt = f"{c['body']}\n\n{c['cta']}\n\n{c['manana']}\n\n🔔 Suscríbete a @Dinero_En_1_Minuto: 2 shorts nuevos cada día.\n\n(Ejemplo ilustrativo, antes de impuestos.) {c['tags']} #shorts"
     tk = f"{c['body']}\n\n{c['cta']}\n\n{c['manana']}\n➕ Sígueme para no perdértelo.\n\n{c['tags']} #parati"
     ig = f"{c['title']}\n\n{c['body']}\n\n{c['cta']}\n\n{c['manana']}\n➕ Sígueme para no perdértelo.\n\n{c['tags']} #reels"
     fb = f"{c['title']}\n\n{c['body']}\n\n{c['cta']}\n\n{c['manana']}\n👍 Sigue la página para no perdértelo.\n\n{c['tags']}"
