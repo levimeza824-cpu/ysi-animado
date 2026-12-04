@@ -118,5 +118,7 @@ write_wav(P("sound", "_prueba.wav"), mix)
 for src, dst in (("musica.wav", "musica.mp3"), ("_prueba.wav", "prueba_con_voz.mp3")):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", P("sound", src), "-af", "loudnorm=I=-14:TP=-1",
                     "-ar", "44100", "-b:a", "192k", P("sound", dst)], check=True)
+subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", P("sound", "_prueba.wav"), "-af", "loudnorm=I=-14:TP=-1",
+                "-ar", "48000", P("sound", "mix.wav")], check=True)
 os.remove(P("sound", "_voz.wav")); os.remove(P("sound", "_prueba.wav"))
 print("listo: sound/musica.mp3 y sound/prueba_con_voz.mp3")

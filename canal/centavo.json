@@ -1,0 +1,1796 @@
+{
+ "fps": 30,
+ "audio": {
+  "voice": "centavo/audio/voice.mp3"
+ },
+ "words": "centavo/audio/words.json",
+ "captions": false,
+ "moods": {
+  "show": {
+   "sun": {
+    "azimuth": 30,
+    "elevation": 55,
+    "color": "#fff0d8",
+    "intensity": 2.4
+   },
+   "sky": {
+    "top": "#2a1a6e",
+    "horizon": "#ff8ac2"
+   },
+   "fill": {
+    "sky": "#b8a6ff",
+    "ground": "#6a3b6e",
+    "intensity": 1.5
+   },
+   "exposure": 1.1
+  },
+  "day": {
+   "sun": {
+    "azimuth": 35,
+    "elevation": 55,
+    "color": "#fff0c8",
+    "intensity": 2.6
+   },
+   "sky": {
+    "top": "#3fa9e6",
+    "horizon": "#ffd9a0"
+   },
+   "fill": {
+    "sky": "#8ea2ff",
+    "ground": "#6a3b6e",
+    "intensity": 1.1
+   }
+  }
+ },
+ "lighting": [
+  {
+   "t": 0.0,
+   "mood": "show",
+   "fade": 0.2
+  },
+  {
+   "t": 15.46,
+   "mood": "day",
+   "fade": 0.2
+  },
+  {
+   "t": 16.9,
+   "mood": "show",
+   "fade": 0.2
+  }
+ ],
+ "ground": {
+  "texture": "textures/piso_concurso.jpg",
+  "repeat": [
+   120,
+   120
+  ]
+ },
+ "backdrop": {
+  "image": "bg/town.jpg",
+  "blur": 3
+ },
+ "ink": {
+  "set": 4
+ },
+ "characters": [
+  {
+   "id": "hS",
+   "puppet": "puppets/hero",
+   "pos": [
+    0,
+    0.0,
+    0.4
+   ],
+   "height": 1.8,
+   "face": "confused"
+  },
+  {
+   "id": "hM",
+   "puppet": "puppets/hero",
+   "pos": [
+    -8.1,
+    0.0,
+    0.0
+   ],
+   "height": 1.8,
+   "face": "happy",
+   "flip": true
+  },
+  {
+   "id": "rS",
+   "puppet": "puppets/x_town0",
+   "pos": [
+    20.0,
+    0.0,
+    0.0
+   ],
+   "height": 1.75,
+   "face": "happy"
+  },
+  {
+   "id": "h1",
+   "puppet": "puppets/hero",
+   "pos": [
+    68,
+    0.0,
+    0.2
+   ],
+   "height": 1.8,
+   "face": "neutral"
+  },
+  {
+   "id": "h10",
+   "puppet": "puppets/hero",
+   "pos": [
+    75,
+    0.0,
+    0.2
+   ],
+   "height": 1.8,
+   "face": "confused"
+  },
+  {
+   "id": "h15",
+   "puppet": "puppets/hero",
+   "pos": [
+    81,
+    0.0,
+    0.2
+   ],
+   "height": 1.8,
+   "face": "neutral"
+  },
+  {
+   "id": "h20",
+   "puppet": "puppets/hero",
+   "pos": [
+    88,
+    0.0,
+    0.2
+   ],
+   "height": 1.8,
+   "face": "nervous"
+  },
+  {
+   "id": "hD",
+   "puppet": "puppets/hero",
+   "pos": [
+    95,
+    0.0,
+    0.4
+   ],
+   "height": 1.8,
+   "face": "shocked"
+  },
+  {
+   "id": "hP",
+   "puppet": "puppets/hero",
+   "pos": [
+    100.4,
+    0.0,
+    -0.4
+   ],
+   "height": 1.8,
+   "face": "nervous",
+   "flip": true
+  },
+  {
+   "id": "hT",
+   "puppet": "puppets/hero",
+   "pos": [
+    -160.4,
+    0.0,
+    0.2
+   ],
+   "height": 1.8,
+   "face": "happy",
+   "flip": true
+  },
+  {
+   "id": "kT",
+   "puppet": "puppets/x_town2",
+   "pos": [
+    -158.9,
+    0.0,
+    -1.4
+   ],
+   "height": 1.7,
+   "face": "neutral"
+  },
+  {
+   "id": "h25",
+   "puppet": "puppets/hero",
+   "pos": [
+    152,
+    0.0,
+    0.2
+   ],
+   "height": 1.8,
+   "face": "shocked"
+  },
+  {
+   "id": "h28",
+   "puppet": "puppets/hero",
+   "pos": [
+    156.4,
+    0.0,
+    0.3
+   ],
+   "height": 1.8,
+   "face": "happy"
+  },
+  {
+   "id": "hTop",
+   "puppet": "puppets/hero",
+   "pos": [
+    170,
+    4.0,
+    -1.0
+   ],
+   "height": 1.8,
+   "face": "happy"
+  },
+  {
+   "id": "rF",
+   "puppet": "puppets/x_town0",
+   "pos": [
+    177.3,
+    0.0,
+    0.3
+   ],
+   "height": 1.75,
+   "face": "shocked"
+  }
+ ],
+ "props": [
+  {
+   "type": "box",
+   "pos": [
+    0,
+    0,
+    -1
+   ],
+   "size": [
+    46,
+    0.04,
+    22
+   ],
+   "color": "#7a48be"
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/set_wall.png",
+   "pos": [
+    0,
+    0,
+    -4.5
+   ],
+   "size": [
+    24,
+    9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/set_wall.png",
+   "pos": [
+    22,
+    0,
+    -4.5
+   ],
+   "size": [
+    24,
+    9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/pedestal_azul.png",
+   "pos": [
+    -1.55,
+    0,
+    -0.7
+   ],
+   "size": [
+    1.2,
+    1.4
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/maletin.png",
+   "pos": [
+    -1.55,
+    1.3199999999999998,
+    -0.6799999999999999
+   ],
+   "size": [
+    1.5,
+    1.14
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/pedestal_rosa.png",
+   "pos": [
+    1.55,
+    0,
+    -0.7
+   ],
+   "size": [
+    1.2,
+    1.4
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/moneda.png",
+   "pos": [
+    1.55,
+    1.3199999999999998,
+    -0.6799999999999999
+   ],
+   "size": [
+    0.75,
+    0.75
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/pedestal_rosa.png",
+   "pos": [
+    9.0,
+    0,
+    -0.7
+   ],
+   "size": [
+    1.2,
+    1.4
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/moneda_feliz.png",
+   "pos": [
+    9.0,
+    1.3199999999999998,
+    -0.6799999999999999
+   ],
+   "size": [
+    0.75,
+    0.75
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/pedestal_azul.png",
+   "pos": [
+    -9.0,
+    0,
+    -0.7
+   ],
+   "size": [
+    1.2,
+    1.4
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/maletin_feliz.png",
+   "pos": [
+    -9.0,
+    1.3199999999999998,
+    -0.6799999999999999
+   ],
+   "size": [
+    1.5,
+    1.14
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/pedestal_rosa.png",
+   "pos": [
+    15.0,
+    0,
+    -0.7
+   ],
+   "size": [
+    1.2,
+    1.4
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/moneda_dormido.png",
+   "pos": [
+    15.0,
+    1.3199999999999998,
+    -0.6799999999999999
+   ],
+   "size": [
+    0.75,
+    0.75
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/pedestal_azul.png",
+   "pos": [
+    21.0,
+    0,
+    -0.7
+   ],
+   "size": [
+    1.2,
+    1.4
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/maletin_feliz.png",
+   "pos": [
+    21.0,
+    1.3199999999999998,
+    -0.6799999999999999
+   ],
+   "size": [
+    1.5,
+    1.14
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "box",
+   "pos": [
+    80,
+    0,
+    -1
+   ],
+   "size": [
+    46,
+    0.04,
+    22
+   ],
+   "color": "#7a48be"
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/set_wall.png",
+   "pos": [
+    70,
+    0,
+    -4.5
+   ],
+   "size": [
+    24,
+    9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/set_wall.png",
+   "pos": [
+    92,
+    0,
+    -4.5
+   ],
+   "size": [
+    24,
+    9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/pila_1.png",
+   "pos": [
+    68.9,
+    0,
+    -0.4
+   ],
+   "size": [
+    0.48,
+    0.36
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/pila_10.png",
+   "pos": [
+    76.0,
+    0,
+    -0.5
+   ],
+   "size": [
+    0.9,
+    0.48
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/pila_15.png",
+   "pos": [
+    82.3,
+    0,
+    -0.6
+   ],
+   "size": [
+    1.56,
+    0.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/pila_20.png",
+   "pos": [
+    89.7,
+    0,
+    -0.7
+   ],
+   "size": [
+    2.28,
+    1.26
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/pila_20.png",
+   "pos": [
+    93.7,
+    0,
+    -0.8
+   ],
+   "size": [
+    2.28,
+    1.26
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/pila_20.png",
+   "pos": [
+    96.3,
+    0,
+    -0.8
+   ],
+   "size": [
+    2.28,
+    1.26
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/puerta.png",
+   "pos": [
+    101.5,
+    0,
+    -1.6
+   ],
+   "size": [
+    1.3,
+    2.35
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "box",
+   "pos": [
+    160,
+    0,
+    -1
+   ],
+   "size": [
+    46,
+    0.04,
+    22
+   ],
+   "color": "#7a48be"
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/set_wall.png",
+   "pos": [
+    152,
+    0,
+    -4.5
+   ],
+   "size": [
+    24,
+    9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/set_wall.png",
+   "pos": [
+    174,
+    0,
+    -4.5
+   ],
+   "size": [
+    24,
+    9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/pila_25.png",
+   "pos": [
+    154.0,
+    0,
+    -1.0
+   ],
+   "size": [
+    3.3,
+    2.1
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/montana.png",
+   "pos": [
+    161.5,
+    0,
+    -1.6
+   ],
+   "size": [
+    6.0,
+    4.33
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/pedestal_azul.png",
+   "pos": [
+    158.2,
+    0,
+    -0.3
+   ],
+   "size": [
+    1.2,
+    1.4
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/maletin_susto.png",
+   "pos": [
+    158.2,
+    1.3199999999999998,
+    -0.27999999999999997
+   ],
+   "size": [
+    1.5,
+    1.14
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/montana.png",
+   "pos": [
+    170,
+    0,
+    -1.4
+   ],
+   "size": [
+    6.0,
+    4.33
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/montana.png",
+   "pos": [
+    180.5,
+    0,
+    -1.8
+   ],
+   "size": [
+    6.0,
+    4.33
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/pedestal_azul.png",
+   "pos": [
+    178.6,
+    0,
+    -0.3
+   ],
+   "size": [
+    1.2,
+    1.4
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/maletin_susto.png",
+   "pos": [
+    178.6,
+    1.3199999999999998,
+    -0.27999999999999997
+   ],
+   "size": [
+    1.5,
+    1.14
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -80,
+    0,
+    -1
+   ],
+   "size": [
+    46,
+    0.04,
+    22
+   ],
+   "color": "#7a48be"
+  },
+  {
+   "type": "wall",
+   "pos": [
+    -80,
+    0,
+    -3.2
+   ],
+   "size": [
+    40,
+    5.0,
+    0.3
+   ],
+   "color": "#3b2a80"
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/cal_1.png",
+   "pos": [
+    -92,
+    1.2,
+    -3.0
+   ],
+   "size": [
+    1.3,
+    1.42
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/cal_10.png",
+   "pos": [
+    -89,
+    1.2,
+    -3.0
+   ],
+   "size": [
+    1.3,
+    1.42
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/cal_15.png",
+   "pos": [
+    -86,
+    1.2,
+    -3.0
+   ],
+   "size": [
+    1.3,
+    1.42
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/cal_20.png",
+   "pos": [
+    -83,
+    1.2,
+    -3.0
+   ],
+   "size": [
+    1.3,
+    1.42
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/cal_25.png",
+   "pos": [
+    -80,
+    1.2,
+    -3.0
+   ],
+   "size": [
+    1.3,
+    1.42
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/cal_28.png",
+   "pos": [
+    -77,
+    1.2,
+    -3.0
+   ],
+   "size": [
+    1.3,
+    1.42
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/cal_30.png",
+   "pos": [
+    -74,
+    1.2,
+    -3.0
+   ],
+   "size": [
+    1.3,
+    1.42
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/reloj.png",
+   "pos": [
+    -70.5,
+    1.3,
+    -3.0
+   ],
+   "size": [
+    1.3,
+    1.3
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/curva.png",
+   "pos": [
+    -65.5,
+    0.9,
+    -3.0
+   ],
+   "size": [
+    1.85,
+    2.6
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -160,
+    0,
+    -1
+   ],
+   "size": [
+    30,
+    0.04,
+    20
+   ],
+   "color": "#c9c9d2"
+  },
+  {
+   "type": "plane",
+   "image": "centavo/cards/tiendita.png",
+   "pos": [
+    -159.4,
+    0,
+    -2.2
+   ],
+   "size": [
+    3.2,
+    2.49
+   ],
+   "rotY": 0
+  }
+ ],
+ "shots": [
+  {
+   "start": 0.0,
+   "anchor": [
+    0,
+    1.2,
+    -0.3
+   ],
+   "distance": 11.0,
+   "yaw": 0,
+   "pitch": 4,
+   "zoom": 8,
+   "pan": [
+    0,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "hS",
+     "face": "confused",
+     "pose": {
+      "armL": 60,
+      "armR": -60
+     }
+    },
+    {
+     "at": 1.2,
+     "who": "hS",
+     "pose": {
+      "head": -12
+     }
+    },
+    {
+     "at": 2.0,
+     "who": "hS",
+     "pose": {
+      "head": 12
+     }
+    }
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 2.51,
+   "anchor": [
+    9.0,
+    1.7799999999999998,
+    -0.7
+   ],
+   "distance": 2.2,
+   "yaw": -6,
+   "frameY": 0.0,
+   "zoom": 14,
+   "pan": [
+    -8,
+    0
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 4.36,
+   "target": "hS",
+   "headWidth": 0.32,
+   "yaw": 8,
+   "zoom": 10,
+   "pan": [
+    -8,
+    0
+   ],
+   "out": "cut",
+   "actions": [
+    {
+     "at": 0,
+     "who": "hS",
+     "face": "confused",
+     "pose": {
+      "armL": 0,
+      "armR": -120,
+      "head": 10
+     }
+    }
+   ]
+  },
+  {
+   "start": 6.38,
+   "anchor": [
+    -70.5,
+    1.95,
+    -3.0
+   ],
+   "distance": 2.4,
+   "yaw": 0,
+   "frameY": 0.0,
+   "zoom": 16,
+   "pan": [
+    0,
+    0
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 8.05,
+   "anchor": [
+    -8.6,
+    1.3,
+    -0.3
+   ],
+   "distance": 4.6,
+   "yaw": -10,
+   "frameY": 0.0,
+   "pitch": 3,
+   "zoom": 10,
+   "pan": [
+    10,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "hM",
+     "face": "happy",
+     "pose": {
+      "armL": 150,
+      "armR": -150
+     },
+     "hop": 0.15
+    },
+    {
+     "at": 0.8,
+     "who": "hM",
+     "pose": {
+      "armL": 60,
+      "armR": -60
+     }
+    }
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 10.14,
+   "anchor": [
+    15.0,
+    1.7799999999999998,
+    -0.7
+   ],
+   "distance": 2.2,
+   "yaw": 8,
+   "frameY": 0.0,
+   "zoom": 12,
+   "pan": [
+    8,
+    0
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 12.4,
+   "anchor": [
+    -92,
+    1.91,
+    -3.0
+   ],
+   "distance": 2.5,
+   "yaw": 0,
+   "frameY": 0.0,
+   "zoom": 14,
+   "pan": [
+    0,
+    6
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 13.4,
+   "anchor": [
+    68.6,
+    0.9,
+    -0.2
+   ],
+   "distance": 4.2,
+   "yaw": -8,
+   "frameY": 0.0,
+   "pitch": 6,
+   "zoom": 10,
+   "pan": [
+    10,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "h1",
+     "face": "neutral",
+     "pose": {
+      "head": 16,
+      "armR": -40
+     }
+    }
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 14.29,
+   "anchor": [
+    75.4,
+    1.0,
+    -0.2
+   ],
+   "distance": 4.4,
+   "yaw": 6,
+   "frameY": 0.0,
+   "pitch": 5,
+   "zoom": 10,
+   "pan": [
+    -10,
+    0
+   ],
+   "out": "cut",
+   "actions": [
+    {
+     "at": 0,
+     "who": "h10",
+     "face": "confused",
+     "pose": {
+      "armL": 50,
+      "armR": -50
+     }
+    }
+   ]
+  },
+  {
+   "start": 15.46,
+   "anchor": [
+    -159.7,
+    1.3,
+    -0.6
+   ],
+   "distance": 5.2,
+   "yaw": -6,
+   "frameY": 0.0,
+   "pitch": 3,
+   "zoom": 10,
+   "pan": [
+    10,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "hT",
+     "face": "happy",
+     "pose": {
+      "armR": -100
+     }
+    },
+    {
+     "at": 0.2,
+     "who": "kT",
+     "face": "neutral",
+     "pose": {
+      "head": -14
+     }
+    },
+    {
+     "at": 0.5,
+     "who": "kT",
+     "pose": {
+      "head": 14
+     }
+    },
+    {
+     "at": 0.8,
+     "who": "kT",
+     "pose": {
+      "head": -14
+     }
+    },
+    {
+     "at": 1.0,
+     "who": "hT",
+     "face": "nervous",
+     "pose": {
+      "armR": 0
+     }
+    }
+   ],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 16.9,
+   "anchor": [
+    -86,
+    1.91,
+    -3.0
+   ],
+   "distance": 2.5,
+   "yaw": -6,
+   "frameY": 0.0,
+   "zoom": 14,
+   "pan": [
+    0,
+    6
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 17.82,
+   "anchor": [
+    81.8,
+    1.0,
+    -0.3
+   ],
+   "distance": 4.8,
+   "yaw": -6,
+   "frameY": 0.0,
+   "pitch": 5,
+   "zoom": 8,
+   "pan": [
+    10,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "h15",
+     "face": "neutral",
+     "pose": {
+      "armR": -60
+     }
+    }
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 19.72,
+   "target": "h15",
+   "headWidth": 0.32,
+   "yaw": -10,
+   "zoom": 12,
+   "pan": [
+    8,
+    0
+   ],
+   "out": "cut",
+   "actions": [
+    {
+     "at": 0,
+     "who": "h15",
+     "face": "nervous",
+     "pose": {
+      "armR": 0,
+      "head": 8
+     }
+    }
+   ]
+  },
+  {
+   "start": 22.26,
+   "anchor": [
+    -83,
+    1.91,
+    -3.0
+   ],
+   "distance": 2.5,
+   "yaw": 6,
+   "frameY": 0.0,
+   "zoom": 14,
+   "pan": [
+    0,
+    6
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 23.21,
+   "anchor": [
+    89.0,
+    1.1,
+    -0.4
+   ],
+   "distance": 5.6,
+   "yaw": 6,
+   "frameY": 0.0,
+   "pitch": 4,
+   "zoom": 8,
+   "pan": [
+    -10,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "h20",
+     "face": "nervous",
+     "pose": {
+      "armL": 40,
+      "armR": -40
+     }
+    }
+   ],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 24.78,
+   "anchor": [
+    20.4,
+    1.4,
+    -0.4
+   ],
+   "distance": 4.4,
+   "yaw": -8,
+   "frameY": 0.0,
+   "pitch": 3,
+   "zoom": 10,
+   "pan": [
+    10,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "rS",
+     "face": "happy",
+     "pose": {
+      "armR": -150,
+      "armL": 40
+     },
+     "hop": 0.12
+    },
+    {
+     "at": 0.6,
+     "who": "rS",
+     "hop": 0.12,
+     "pose": {
+      "body": 10
+     }
+    },
+    {
+     "at": 1.2,
+     "who": "rS",
+     "hop": 0.12,
+     "pose": {
+      "body": -10
+     }
+    }
+   ],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 26.96,
+   "target": "h20",
+   "headWidth": 0.32,
+   "yaw": 10,
+   "zoom": 14,
+   "pan": [
+    -6,
+    0
+   ],
+   "out": "cut",
+   "actions": [
+    {
+     "at": 0,
+     "who": "h20",
+     "face": "shocked",
+     "pose": {
+      "armL": 0,
+      "armR": 0
+     },
+     "shake": 0.6
+    }
+   ]
+  },
+  {
+   "start": 28.56,
+   "anchor": [
+    95,
+    1.0,
+    -0.5
+   ],
+   "distance": 6.2,
+   "yaw": 0,
+   "frameY": 0.0,
+   "pitch": 5,
+   "zoom": 8,
+   "pan": [
+    0,
+    4
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "hD",
+     "face": "shocked",
+     "pose": {
+      "armL": 120,
+      "armR": -120
+     },
+     "hop": 0.15
+    }
+   ],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 31.04,
+   "anchor": [
+    -65.5,
+    2.2,
+    -3.0
+   ],
+   "distance": 5.4,
+   "yaw": -6,
+   "frameY": 0.0,
+   "zoom": 8,
+   "pan": [
+    10,
+    0
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 34.88,
+   "anchor": [
+    -80,
+    1.91,
+    -3.0
+   ],
+   "distance": 2.5,
+   "yaw": 0,
+   "frameY": 0.0,
+   "zoom": 14,
+   "pan": [
+    0,
+    6
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 36.03,
+   "anchor": [
+    153.4,
+    1.3,
+    -0.4
+   ],
+   "distance": 6.6,
+   "yaw": -6,
+   "frameY": 0.0,
+   "pitch": 4,
+   "zoom": 8,
+   "pan": [
+    10,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "h25",
+     "face": "shocked",
+     "pose": {
+      "armL": 150,
+      "armR": -150
+     }
+    }
+   ],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 37.8,
+   "anchor": [
+    -77,
+    1.91,
+    -3.0
+   ],
+   "distance": 2.5,
+   "yaw": -6,
+   "frameY": 0.0,
+   "zoom": 14,
+   "pan": [
+    0,
+    6
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 38.88,
+   "anchor": [
+    159.4,
+    2.0,
+    -0.6
+   ],
+   "distance": 9.0,
+   "yaw": 4,
+   "frameY": 0.0,
+   "pitch": 6,
+   "zoom": 8,
+   "pan": [
+    -8,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "h28",
+     "face": "happy",
+     "pose": {
+      "armL": 150,
+      "armR": -150
+     },
+     "hop": 0.15
+    }
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 40.66,
+   "anchor": [
+    158.2,
+    2.0,
+    -0.3
+   ],
+   "distance": 2.6,
+   "yaw": 8,
+   "frameY": 0.0,
+   "zoom": 14,
+   "pan": [
+    -8,
+    0
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 41.8,
+   "anchor": [
+    -74,
+    1.91,
+    -3.0
+   ],
+   "distance": 2.5,
+   "yaw": 0,
+   "frameY": 0.0,
+   "zoom": 18,
+   "pan": [
+    0,
+    6
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 42.97,
+   "anchor": [
+    170,
+    3.4,
+    -1.2
+   ],
+   "distance": 11.0,
+   "yaw": 0,
+   "frameY": 0.0,
+   "pitch": 2,
+   "zoom": 10,
+   "pan": [
+    0,
+    6
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "hTop",
+     "face": "happy",
+     "pose": {
+      "armL": 160,
+      "armR": -160
+     },
+     "hop": 0.25
+    },
+    {
+     "at": 0.9,
+     "who": "hTop",
+     "hop": 0.25
+    },
+    {
+     "at": 1.8,
+     "who": "hTop",
+     "hop": 0.25
+    }
+   ],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 45.71,
+   "anchor": [
+    -65.5,
+    2.2,
+    -3.0
+   ],
+   "distance": 4.8,
+   "yaw": 6,
+   "frameY": 0.0,
+   "zoom": 10,
+   "pan": [
+    -8,
+    0
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 47.94,
+   "anchor": [
+    68.6,
+    0.9,
+    -0.2
+   ],
+   "distance": 3.8,
+   "yaw": 8,
+   "frameY": 0.0,
+   "pitch": 6,
+   "zoom": 8,
+   "pan": [
+    -8,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "h1",
+     "face": "dormido",
+     "pose": {
+      "head": 16,
+      "armR": 0
+     }
+    }
+   ],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 49.65,
+   "anchor": [
+    170,
+    3.6,
+    -1.2
+   ],
+   "distance": 10.0,
+   "yaw": -6,
+   "frameY": 0.0,
+   "pitch": 2,
+   "zoom": 12,
+   "pan": [
+    8,
+    0
+   ],
+   "out": "cut",
+   "actions": [
+    {
+     "at": 0,
+     "who": "hTop",
+     "face": "happy",
+     "pose": {
+      "armL": 160,
+      "armR": -160
+     },
+     "hop": 0.25
+    }
+   ]
+  },
+  {
+   "start": 50.48,
+   "anchor": [
+    100.8,
+    1.2,
+    -0.8
+   ],
+   "distance": 4.4,
+   "yaw": -8,
+   "frameY": 0.0,
+   "pitch": 3,
+   "zoom": 8,
+   "pan": [
+    10,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "hP",
+     "face": "nervous",
+     "pose": {
+      "armL": 20,
+      "armR": -20
+     }
+    },
+    {
+     "at": 1.0,
+     "who": "hP",
+     "pose": {
+      "head": 14
+     }
+    }
+   ],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 53.63,
+   "anchor": [
+    -74,
+    1.91,
+    -3.0
+   ],
+   "distance": 2.5,
+   "yaw": 8,
+   "frameY": 0.0,
+   "zoom": 10,
+   "pan": [
+    0,
+    6
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 55.29,
+   "anchor": [
+    178.5,
+    2.2,
+    -0.6
+   ],
+   "distance": 13.0,
+   "yaw": 0,
+   "frameY": 0.0,
+   "pitch": 4,
+   "zoom": 6,
+   "pan": [
+    0,
+    4
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "rF",
+     "face": "shocked",
+     "pose": {
+      "armL": 150,
+      "armR": -150
+     },
+     "shake": 0.8
+    },
+    {
+     "at": 2.0,
+     "who": "rF",
+     "pose": {
+      "head": 12
+     }
+    }
+   ]
+  }
+ ],
+ "end": 61.2
+}
