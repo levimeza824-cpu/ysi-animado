@@ -1,0 +1,19 @@
+Existe un truco de una sola división para saber cuándo se duplica tu dinero.
+
+Se llama la regla del setenta y dos.
+
+Tomas el número setenta y dos y lo divides entre el interés que te pagan al año. El resultado son los años que tarda tu dinero en duplicarse.
+
+Si te pagan seis por ciento, setenta y dos entre seis da doce. En doce años, tu dinero se duplica.
+
+Si te pagan doce por ciento, setenta y dos entre doce da seis. Seis años.
+
+Y ojo: funciona al revés con las deudas. Si una tarjeta te cobra treinta y seis por ciento al año, setenta y dos entre treinta y seis da dos. En solo dos años, tu deuda se duplica.
+
+Con cien mil pesos al ocho por ciento: a los nueve años tienes doscientos mil. A los dieciocho, cuatrocientos mil. A los veintisiete, ochocientos mil.
+
+No necesitas calculadora. Solo dividir.
+
+Al ocho por ciento, tu dinero se duplica cada nueve años.
+
+Guarda este video para hacer la cuenta antes de invertir. Y mañana: por qué un auto a crédito te hace pagar otro auto.
