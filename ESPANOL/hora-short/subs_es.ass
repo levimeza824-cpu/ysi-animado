@@ -1,0 +1,55 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: ES,Archivo Black,64,&H00FFFFFF,&H00FFFFFF,&H00251927,&H80000000,0,0,0,0,100,100,0,0,1,7,3,2,80,80,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.03,0:00:02.08,ES,,0,0,0,,{\fad(60,60)}SI GANAS $12.000 AL MES
+Dialogue: 0,0:00:02.08,0:00:02.99,ES,,0,0,0,,{\fad(60,60)}CREES QUE TU HORA
+Dialogue: 0,0:00:02.99,0:00:04.81,ES,,0,0,0,,{\fad(60,60)}VALE $57
+Dialogue: 0,0:00:04.81,0:00:06.05,ES,,0,0,0,,{\fad(60,60)}VALE MENOS
+Dialogue: 0,0:00:06.05,0:00:07.19,ES,,0,0,0,,{\fad(60,60)}HAGAMOS LA CUENTA
+Dialogue: 0,0:00:07.19,0:00:09.55,ES,,0,0,0,,{\fad(60,60)}TRABAJAS 48 HORAS A LA SEMANA
+Dialogue: 0,0:00:09.55,0:00:10.50,ES,,0,0,0,,{\fad(60,60)}AL MES SON UNAS
+Dialogue: 0,0:00:10.50,0:00:12.07,ES,,0,0,0,,{\fad(60,60)}208 HORAS
+Dialogue: 0,0:00:12.07,0:00:14.15,ES,,0,0,0,,{\fad(60,60)}12.000 ENTRE 208
+Dialogue: 0,0:00:14.15,0:00:16.20,ES,,0,0,0,,{\fad(60,60)}$57 POR HORA
+Dialogue: 0,0:00:16.20,0:00:16.95,ES,,0,0,0,,{\fad(60,60)}HASTA AHÍ
+Dialogue: 0,0:00:16.95,0:00:17.79,ES,,0,0,0,,{\fad(60,60)}TODO BIEN
+Dialogue: 0,0:00:17.79,0:00:18.62,ES,,0,0,0,,{\fad(60,60)}PERO OJO
+Dialogue: 0,0:00:18.62,0:00:19.71,ES,,0,0,0,,{\fad(60,60)}TU JEFE NO TE PAGA
+Dialogue: 0,0:00:19.71,0:00:20.56,ES,,0,0,0,,{\fad(60,60)}EL CAMINO
+Dialogue: 0,0:00:20.56,0:00:21.71,ES,,0,0,0,,{\fad(60,60)}SI TARDAS UNA HORA
+Dialogue: 0,0:00:21.71,0:00:23.35,ES,,0,0,0,,{\fad(60,60)}DE IDA Y UNA DE REGRESO
+Dialogue: 0,0:00:23.35,0:00:25.22,ES,,0,0,0,,{\fad(60,60)}SON 10 HORAS MÁS CADA SEMANA
+Dialogue: 0,0:00:25.22,0:00:26.30,ES,,0,0,0,,{\fad(60,60)}ESAS HORAS TAMBIÉN
+Dialogue: 0,0:00:26.30,0:00:27.30,ES,,0,0,0,,{\fad(60,60)}SON TU VIDA
+Dialogue: 0,0:00:27.30,0:00:28.69,ES,,0,0,0,,{\fad(60,60)}Y NO LAS COBRAS
+Dialogue: 0,0:00:28.69,0:00:29.56,ES,,0,0,0,,{\fad(60,60)}CON EL TRANSPORTE
+Dialogue: 0,0:00:29.56,0:00:30.95,ES,,0,0,0,,{\fad(60,60)}YA NO SON 208
+Dialogue: 0,0:00:30.95,0:00:31.87,ES,,0,0,0,,{\fad(60,60)}HORAS AL MES
+Dialogue: 0,0:00:31.87,0:00:33.83,ES,,0,0,0,,{\fad(60,60)}SON 251
+Dialogue: 0,0:00:33.83,0:00:36.28,ES,,0,0,0,,{\fad(60,60)}12.000 ENTRE 251
+Dialogue: 0,0:00:36.28,0:00:37.92,ES,,0,0,0,,{\fad(60,60)}$48
+Dialogue: 0,0:00:37.92,0:00:38.66,ES,,0,0,0,,{\fad(60,60)}Y OJO
+Dialogue: 0,0:00:38.66,0:00:39.88,ES,,0,0,0,,{\fad(60,60)}ESO ANTES DE PAGAR
+Dialogue: 0,0:00:39.88,0:00:40.87,ES,,0,0,0,,{\fad(60,60)}EL PASAJE
+Dialogue: 0,0:00:40.87,0:00:42.24,ES,,0,0,0,,{\fad(60,60)}ASÍ QUE LA PRÓXIMA
+Dialogue: 0,0:00:42.24,0:00:44.63,ES,,0,0,0,,{\fad(60,60)}VEZ QUE ALGO CUESTE $500
+Dialogue: 0,0:00:44.63,0:00:44.97,ES,,0,0,0,,{\fad(60,60)}PIENSA
+Dialogue: 0,0:00:44.97,0:00:45.64,ES,,0,0,0,,{\fad(60,60)}SON MÁS DE 10
+Dialogue: 0,0:00:45.64,0:00:46.93,ES,,0,0,0,,{\fad(60,60)}HORAS DE MI VIDA
+Dialogue: 0,0:00:46.93,0:00:48.30,ES,,0,0,0,,{\fad(60,60)}CONTANDO EL TRANSPORTE
+Dialogue: 0,0:00:48.30,0:00:50.89,ES,,0,0,0,,{\fad(60,60)}TU HORA REAL VALE $48
+Dialogue: 0,0:00:50.89,0:00:51.95,ES,,0,0,0,,{\fad(60,60)}COMENTA CUÁNTO TARDAS
+Dialogue: 0,0:00:51.95,0:00:53.44,ES,,0,0,0,,{\fad(60,60)}EN LLEGAR A TU TRABAJO
+Dialogue: 0,0:00:53.44,0:00:54.23,ES,,0,0,0,,{\fad(60,60)}Y MAÑANA
+Dialogue: 0,0:00:54.23,0:00:56.01,ES,,0,0,0,,{\fad(60,60)}LAS SUSCRIPCIONES QUE OLVIDASTE
+Dialogue: 0,0:00:56.01,0:00:56.90,ES,,0,0,0,,{\fad(60,60)}Y QUE TE CUESTAN
+Dialogue: 0,0:00:56.90,0:00:58.14,ES,,0,0,0,,{\fad(60,60)}UNA FORTUNA
