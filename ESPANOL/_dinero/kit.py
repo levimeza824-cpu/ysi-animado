@@ -694,7 +694,7 @@ def sub_tokens(ws):
     while i < n:
         b = _bare(ws[i]["w"])
         start_ok = b in _U and b not in ("un", "una") or (b in ("un", "una") and i + 1 < n and _bare(ws[i + 1]["w"]) in _M) \
-            or (b == "mil" and False)
+            or b == "mil"
         if not start_ok:
             out.append(dict(ws[i])); i += 1; continue
         j, total, part = i, 0, 0

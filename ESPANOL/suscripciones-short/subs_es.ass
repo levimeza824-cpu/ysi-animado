@@ -1,0 +1,58 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: ES,Archivo Black,64,&H00FFFFFF,&H00FFFFFF,&H00251927,&H80000000,0,0,0,0,100,100,0,0,1,7,3,2,80,80,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:01.38,ES,,0,0,0,,{\fad(60,60)}TIENES 5 SUSCRIPCIONES
+Dialogue: 0,0:00:01.38,0:00:02.99,ES,,0,0,0,,{\fad(60,60)}DE $200 Y CREES
+Dialogue: 0,0:00:02.99,0:00:04.14,ES,,0,0,0,,{\fad(60,60)}QUE NO ES NADA
+Dialogue: 0,0:00:04.14,0:00:04.77,ES,,0,0,0,,{\fad(60,60)}MÚSICA
+Dialogue: 0,0:00:04.77,0:00:05.76,ES,,0,0,0,,{\fad(60,60)}PELÍCULAS
+Dialogue: 0,0:00:05.76,0:00:07.00,ES,,0,0,0,,{\fad(60,60)}UNA APP DE EJERCICIO
+Dialogue: 0,0:00:07.00,0:00:08.27,ES,,0,0,0,,{\fad(60,60)}QUE ABRISTE 2 VECES
+Dialogue: 0,0:00:08.27,0:00:09.80,ES,,0,0,0,,{\fad(60,60)}ALMACENAMIENTO EN LA NUBE
+Dialogue: 0,0:00:09.80,0:00:10.94,ES,,0,0,0,,{\fad(60,60)}Y ESA PRUEBA GRATIS
+Dialogue: 0,0:00:10.94,0:00:12.40,ES,,0,0,0,,{\fad(60,60)}QUE SE VOLVIÓ DE PAGO
+Dialogue: 0,0:00:12.40,0:00:14.62,ES,,0,0,0,,{\fad(60,60)}5 POR 200 SON $1.000
+Dialogue: 0,0:00:14.62,0:00:15.41,ES,,0,0,0,,{\fad(60,60)}AL MES
+Dialogue: 0,0:00:15.41,0:00:16.01,ES,,0,0,0,,{\fad(60,60)}AL AÑO
+Dialogue: 0,0:00:16.01,0:00:17.08,ES,,0,0,0,,{\fad(60,60)}12.000
+Dialogue: 0,0:00:17.08,0:00:18.44,ES,,0,0,0,,{\fad(60,60)}Y COMO SE COBRAN SOLAS
+Dialogue: 0,0:00:18.44,0:00:20.06,ES,,0,0,0,,{\fad(60,60)}NUNCA LAS VES SALIR
+Dialogue: 0,0:00:20.06,0:00:21.56,ES,,0,0,0,,{\fad(60,60)}NO SACAS LA CARTERA
+Dialogue: 0,0:00:21.56,0:00:22.68,ES,,0,0,0,,{\fad(60,60)}NO HAY TICKET
+Dialogue: 0,0:00:22.68,0:00:24.10,ES,,0,0,0,,{\fad(60,60)}NADA DUELE
+Dialogue: 0,0:00:24.13,0:00:24.87,ES,,0,0,0,,{\fad(60,60)}Y OJO
+Dialogue: 0,0:00:24.87,0:00:26.11,ES,,0,0,0,,{\fad(60,60)}MUCHAS PERSONAS PAGAN
+Dialogue: 0,0:00:26.11,0:00:27.35,ES,,0,0,0,,{\fad(60,60)}AL MENOS UNA QUE YA
+Dialogue: 0,0:00:27.35,0:00:28.23,ES,,0,0,0,,{\fad(60,60)}NO USAN
+Dialogue: 0,0:00:28.23,0:00:29.07,ES,,0,0,0,,{\fad(60,60)}EN 10 AÑOS
+Dialogue: 0,0:00:29.07,0:00:30.76,ES,,0,0,0,,{\fad(60,60)}ESAS 5 SUSCRIPCIONES
+Dialogue: 0,0:00:30.76,0:00:32.79,ES,,0,0,0,,{\fad(60,60)}SON $120.000
+Dialogue: 0,0:00:32.82,0:00:34.41,ES,,0,0,0,,{\fad(60,60)}AHORA IMAGINA QUE ESOS
+Dialogue: 0,0:00:34.41,0:00:35.83,ES,,0,0,0,,{\fad(60,60)}$1.000 AL MES LOS INVIERTES
+Dialogue: 0,0:00:35.83,0:00:37.57,ES,,0,0,0,,{\fad(60,60)}AL 8% AL AÑO
+Dialogue: 0,0:00:37.57,0:00:40.19,ES,,0,0,0,,{\fad(60,60)}EN 10 AÑOS NO TENDRÍAS 120.000
+Dialogue: 0,0:00:40.19,0:00:42.98,ES,,0,0,0,,{\fad(60,60)}TENDRÍAS CASI 183.000
+Dialogue: 0,0:00:42.99,0:00:44.28,ES,,0,0,0,,{\fad(60,60)}EL TRUCO ES FÁCIL
+Dialogue: 0,0:00:44.28,0:00:45.77,ES,,0,0,0,,{\fad(60,60)}ABRE TU ESTADO DE CUENTA
+Dialogue: 0,0:00:45.77,0:00:47.26,ES,,0,0,0,,{\fad(60,60)}BUSCA TODO LO QUE SE COBRA
+Dialogue: 0,0:00:47.26,0:00:48.34,ES,,0,0,0,,{\fad(60,60)}SOLO CADA MES
+Dialogue: 0,0:00:48.34,0:00:50.17,ES,,0,0,0,,{\fad(60,60)}Y CANCELA LO QUE NO USASTE
+Dialogue: 0,0:00:50.17,0:00:51.24,ES,,0,0,0,,{\fad(60,60)}EN 30 DÍAS
+Dialogue: 0,0:00:51.24,0:00:53.76,ES,,0,0,0,,{\fad(60,60)}$120.000 EN 10 AÑOS
+Dialogue: 0,0:00:53.76,0:00:55.82,ES,,0,0,0,,{\fad(60,60)}Y CASI 183.000 SI
+Dialogue: 0,0:00:55.82,0:00:56.86,ES,,0,0,0,,{\fad(60,60)}LOS INVERTÍAS
+Dialogue: 0,0:00:56.88,0:00:58.44,ES,,0,0,0,,{\fad(60,60)}COMENTA CUÁNTAS SUSCRIPCIONES
+Dialogue: 0,0:00:58.44,0:00:59.29,ES,,0,0,0,,{\fad(60,60)}PAGAS TÚ
+Dialogue: 0,0:00:59.29,0:01:00.15,ES,,0,0,0,,{\fad(60,60)}Y MAÑANA
+Dialogue: 0,0:01:00.15,0:01:01.34,ES,,0,0,0,,{\fad(60,60)}EL TRUCO DE UNA SOLA
+Dialogue: 0,0:01:01.34,0:01:02.39,ES,,0,0,0,,{\fad(60,60)}DIVISIÓN PARA SABER
+Dialogue: 0,0:01:02.39,0:01:04.23,ES,,0,0,0,,{\fad(60,60)}CUÁNDO SE DUPLICA TU DINERO
