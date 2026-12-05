@@ -11,7 +11,7 @@ LINE = (39, 25, 37, 255); WHITE = (255, 255, 255, 255); YEL = (255, 214, 64, 255
 
 # nombre: (segundo del cuadro de fondo, línea 1, línea 2 (amarilla), llamado a la acción, color del botón)
 M = {
-    "centavo":   (43.5, "¿$1 MILLÓN O", "1 CENTAVO?", "¿CUÁL ELIGES TÚ?", RED),
+    "centavo":   (45.0, "¿$1 MILLÓN O", "1 CENTAVO?", "¿CUÁL ELIGES TÚ?", RED),
     "tarjeta":   (43.0, "¿SOLO PAGAS", "EL MÍNIMO?", "MIRA CUÁNTO PIERDES", RED),
     "app":       (41.5, "PEDÍ $3.000…", "DEBO $34.000", "NO PIDAS SIN VER ESTO", RED),
     "cafe":      (0.8,  "TU CAFÉ", "= UNA CASA", "HAZ LA CUENTA AQUÍ", RED),
@@ -38,6 +38,7 @@ M = {
 }
 # shorts hiperrealistas: el fondo sale del montaje sin textos
 HIPER = {"cajetilla": "cajetilla", "renta": "renta"}
+YTOP = {"centavo": 120}  # dónde empieza el recorte de la miniatura de YouTube (por defecto 560)
 
 def frame(name, t):
     src = os.path.join(ROOT, "HIPERREAL", HIPER[name], "out", "pic.mp4") if name in HIPER else os.path.join(ROOT, "canal", name, "out", "v1.mp4"); tmp = os.path.join(OUT, f"_{name}.png")
@@ -110,7 +111,7 @@ def horizontal(name, vert, l1, l2, cta, col):
         a0, a1 = 2 * math.pi * k / 24, 2 * math.pi * (k + 0.5) / 24
         d.polygon([(900, 380), (900 + 3000 * math.cos(a0), 380 + 3000 * math.sin(a0)), (900 + 3000 * math.cos(a1), 380 + 3000 * math.sin(a1))], fill=(95, 60, 190, 255))
     # el cuadro del video, recortado a la zona del personaje, a la derecha
-    crop = frame(name, M[name][0]).crop((0, 560, 1080, 1700)).resize((640, 676))
+    y0 = YTOP.get(name, 560); crop = frame(name, M[name][0]).crop((0, y0, 1080, y0 + 1140)).resize((640, 676))
     m = Image.new("L", crop.size, 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, crop.width - 1, crop.height - 1], 36, fill=255)
     sh = Image.new("RGBA", (crop.width + 40, crop.height + 40), (0, 0, 0, 0)); ImageDraw.Draw(sh).rounded_rectangle([20, 20, crop.width + 20, crop.height + 20], 36, fill=(10, 5, 20, 160))
     bg.alpha_composite(sh.filter(ImageFilter.GaussianBlur(12)), (W - crop.width - 30, 12)); bg.paste(crop, (W - crop.width - 20, 22), m)
