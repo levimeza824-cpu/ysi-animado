@@ -117,6 +117,12 @@ D = {
   cta="👇 Comenta: ¿alguna vez dejaste crecer una deuda?\n🔁 Compártelo con quien dice \"luego la pago\".",
   manana="⏭️ En el próximo video: ¿qué pasaría si compras una casa a crédito y terminas pagando DOS casas y media? 🏡",
   tags="#finanzaspersonales #dinero #deudas #tarjetadecredito"),
+"hipoteca": dict(
+  title="¿Qué pasaría si compras una casa a crédito? Pagas DOS casas y media 🏡😱",
+  body="Una casa de 2 millones… y terminas pagando casi 5 millones 🏦\n\nHicimos la cuenta de un crédito a 20 años y te mostramos a dónde se va tu primer pago. Al final, un truco sencillo que te ahorra más de 800 mil 💡",
+  cta="👇 Comenta: ¿tienes o quieres un crédito de casa?\n🔁 Compártelo con quien está por firmar uno.",
+  manana="⏭️ En el próximo video: ¿qué pasaría si te pagan UN MILLÓN de pesos en billetes de veinte? 💵",
+  tags="#finanzaspersonales #dinero #hipoteca #creditohipotecario"),
 }
 
 COVER_MS = 100  # TikTok: la miniatura va en los primeros 0,2 s
