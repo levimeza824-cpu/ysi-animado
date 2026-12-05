@@ -27,6 +27,7 @@ M = {
     "auto": (0.8, "AUTO A CRÉDITO", "+$128.000", "NO FIRMES SIN VER ESTO", RED),
     "banco": (0.8, "¿Y SI TODOS VAN", "AL BANCO HOY?", "TU DINERO NO ESTÁ AHÍ", RED),
     "cajetilla": (21.6, "1 CAJETILLA AL DÍA", "= $1.600.000", "HAZ LA CUENTA AQUÍ", RED),
+    "billetes": (18.0, "$20 DIARIOS", "= 137 AÑOS", "¿Y SI TE PAGAN $1 MILLÓN?", RED),
     "hipoteca": (29.0, "CASA DE $2 MILLONES", "PAGAS $4.954.504", "¿Y SI LA COMPRAS A CRÉDITO?", RED),
     "deuda": (29.5, "DEBÍAS $10.000", "= $105.196", "¿Y SI NO LA PAGAS?", RED),
     "despido": (1.0, "¿Y SI MAÑANA", "TE DESPIDEN?", "¿CUÁNTOS DÍAS AGUANTAS?", RED),

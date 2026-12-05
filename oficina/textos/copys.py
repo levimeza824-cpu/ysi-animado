@@ -123,6 +123,12 @@ D = {
   cta="👇 Comenta: ¿tienes o quieres un crédito de casa?\n🔁 Compártelo con quien está por firmar uno.",
   manana="⏭️ En el próximo video: ¿qué pasaría si te pagan UN MILLÓN de pesos en billetes de veinte? 💵",
   tags="#finanzaspersonales #dinero #hipoteca #creditohipotecario"),
+"billetes": dict(
+  title="¿Qué pasaría si te pagan UN MILLÓN en billetes de $20? 💵😱",
+  body="50.000 billetes, 14 horas contando sin parar 💵\n\nPero lo loco viene después: le dimos la vuelta a la cuenta con un solo billete de 20 al día… y el resultado cambia según dónde lo guardes 😳",
+  cta="👇 Comenta cuántos años tienes y cuánto te faltaría.\n📌 Guárdalo para empezar hoy.",
+  manana="⏭️ En el próximo video: ¿qué pasaría si tu jefe te sube el sueldo cada año… y aun así eres más pobre? 📉",
+  tags="#finanzaspersonales #dinero #ahorro #invertir"),
 }
 
 COVER_MS = 100  # TikTok: la miniatura va en los primeros 0,2 s
