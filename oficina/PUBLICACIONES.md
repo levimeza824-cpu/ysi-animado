@@ -23,6 +23,7 @@ Desde el lun 7 dic 2026: **2 shorts diarios** — 13:00 Lima / 12:00 CDMX (18:00
 | 17 | Rentar 30 años (TOTALMENTE ANIMADO IA, prueba A/B) | dom 13 dic 8 PM (Lima) | 86d9befd | 54d92bad | 1ec4ae3e | c3275b13 |
 | 18 | ¿Y si mañana te despiden? (subtítulos de 1 palabra) | lun 14 dic 1 PM (Lima) | b142923f | c4436261 | 274de5ff | e0059573 |
 | 19 | ¿Y si no pagas tu deuda? (100 % figuritas animadas, 0 fotos) | lun 14 dic 8 PM (Lima) | 1e0a3518 | adf35891 | c2df0dbf | 6262195e |
+| 20 | ¿Y si compras casa a crédito? | 15 dic 1 PM | 6ae5aa18 | 992a1f7f | 00a8c4f0 | f817b3b4 |
 
 Días 6–10: guiones listos en `oficina/guiones/`. Falta la voz (créditos de ElevenLabs agotados: plan Starter $6/mes o esperar al reinicio ~2 ene 2027).
 
