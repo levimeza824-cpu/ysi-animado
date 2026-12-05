@@ -141,6 +141,12 @@ D = {
   cta="👇 Comenta cuánto necesitarías al mes para vivir tranquilo.\n📌 Guárdalo para hacer tu cuenta.",
   manana="⏭️ En el próximo video: ¿qué pasaría si tienes dos deudas y solo $3.000 para pagar? Elegir mal te cuesta caro ⚔️",
   tags="#finanzaspersonales #dinero #invertir #libertadfinanciera"),
+"deudas2": dict(
+  title="¿Qué pasaría si tienes DOS deudas y solo $3.000? Elegir mal te cuesta $9.000 ⚔️💸",
+  body="Dos deudas, poco dinero… ¿a cuál le pagas primero? 🤔\n\nCasi todos eligen la equivocada. Hicimos la cuenta con el mismo dinero y la diferencia son meses y miles de pesos 😳",
+  cta="👇 Comenta cuántas deudas tienes.\n📌 Guárdalo para cuando te toque decidir.",
+  manana="⏭️ En el próximo video: ¿qué pasaría si guardas $100 cada día? ¿Cuántos años tardas en tener un millón? 💯",
+  tags="#finanzaspersonales #dinero #deudas #salirdedeudas"),
 }
 
 COVER_MS = 100  # TikTok: la miniatura va en los primeros 0,2 s
