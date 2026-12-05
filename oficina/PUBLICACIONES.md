@@ -25,6 +25,7 @@ Desde el lun 7 dic 2026: **2 shorts diarios** — 13:00 Lima / 12:00 CDMX (18:00
 | 19 | ¿Y si no pagas tu deuda? (100 % figuritas animadas, 0 fotos) | lun 14 dic 8 PM (Lima) | 1e0a3518 | adf35891 | c2df0dbf | 6262195e |
 | 20 | ¿Y si compras casa a crédito? | 15 dic 1 PM | 6ae5aa18 | 992a1f7f | 00a8c4f0 | f817b3b4 |
 | 21 | ¿Y si te pagan $1 millón en billetes de $20? | 15 dic 8 PM | ff3fdb94 | d9ceccdd | fb41a721 | b3676a94 |
+| 22 | ¿Y si te suben el sueldo y eres más pobre? | 16 dic 1 PM | 828cca53 | d2c99c62 | 9cf5684b | 92456b87 |
 
 Días 6–10: guiones listos en `oficina/guiones/`. Falta la voz (créditos de ElevenLabs agotados: plan Starter $6/mes o esperar al reinicio ~2 ene 2027).
 
