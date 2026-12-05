@@ -125,7 +125,27 @@ def horizontal(name, vert, l1, l2, cta, col):
     etiqueta(d, 500, 657, *REDES['youtube'], 26)
     bg.convert("RGB").save(os.path.join(OUT, f"{name}_youtube.jpg"), quality=90)
 
+SHIFT = {}  # cuánto se baja la escena en la portada de YouTube Shorts (por defecto 420 px)
+
+def short_yt(name, t, l1, l2, cta, col):
+    """Portada vertical para YouTube Shorts: texto arriba, personaje completo al centro, sin tapar la cara."""
+    fr = frame(name, t); sh = SHIFT.get(name, 420)
+    bg = fr.crop((0, 0, 1080, 1)).resize((1080, 1920)); bg.paste(fr.crop((0, 0, 1080, 1920 - sh)), (0, sh))
+    bg = ImageEnhance.Color(bg).enhance(1.25)
+    g = Image.new("L", (1, 1920)); [g.putpixel((0, y), int(215 * max(0, 1 - y / 640) ** 1.2)) for y in range(1920)]
+    shade = Image.new("RGBA", bg.size, (25, 10, 45, 255)); shade.putalpha(g.resize(bg.size)); bg.alpha_composite(shade)
+    d = ImageDraw.Draw(bg)
+    px = fit([l1, l2], 980, 140)
+    while F(int(px * 1.12)).getlength(l2) > 980: px -= 4
+    y0 = 200
+    d.text((540, y0), l1, font=F(px), fill=WHITE, stroke_width=px // 9, stroke_fill=LINE, anchor="mm")
+    d.text((540, y0 + px * 1.18), l2, font=F(int(px * 1.12)), fill=YEL, stroke_width=px // 8, stroke_fill=LINE, anchor="mm")
+    pill(d, 540, 1560, cta, fit([cta], 860, 64), col)
+    badge(d, 60, 1700, 36)
+    etiqueta(d, 820, 1733, "SUSCRÍBETE", (230, 30, 35, 255), 40)
+    bg.convert("RGB").save(os.path.join(OUT, f"{name}_short_youtube.jpg"), quality=92)
+
 names = sys.argv[1:] or list(M)
 for n in names:
     t, l1, l2, cta, col = M[n]
-    v = vertical(n, t, l1, l2, cta, col); horizontal(n, v, l1, l2, cta, col); print("listo:", n)
+    v = vertical(n, t, l1, l2, cta, col); horizontal(n, v, l1, l2, cta, col); short_yt(n, t, l1, l2, cta, col); print("listo:", n)
