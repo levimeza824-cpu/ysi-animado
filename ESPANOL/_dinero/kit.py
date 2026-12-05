@@ -762,6 +762,23 @@ def es_events(W, PH):
     return ev
 
 
+def es_words(W, PH, fix=None):
+    """Subtítulos de UNA palabra (pedido del usuario, 5 dic 2026): [(inicio, fin, TEXTO)], números en cifras."""
+    fix = fix or {}
+    toks = []
+    for idx in PH:
+        toks += sub_tokens([W[i] for i in idx])
+    out = []
+    for i, tk in enumerate(toks):
+        txt = re.sub(r"[,.:;!]+$", "", tk["w"].strip()).upper()
+        txt = fix.get(txt, txt)
+        if not txt:
+            continue
+        nxt = toks[i + 1]["s"] if i + 1 < len(toks) else tk["e"] + 0.6
+        out.append((tk["s"], max(tk["s"] + 0.08, min(nxt, tk["e"] + 0.5)), txt))
+    return out
+
+
 def final(cfg):
     W = words(cfg)
     PH = phrases(cfg)
@@ -808,19 +825,21 @@ def final(cfg):
     for i, ln in enumerate(l2):
         d.text(((bw - f2.getlength(ln)) / 2, 40 * k + 110 * k + i * f2s * 1.25), ln, font=f2, fill=WHITE)
     im.save(tease)
-    # subtítulos en español (pedido del usuario, 4 dic 2026): las mismas palabras de la voz, en bloques cortos atados a cada palabra
+    # subtítulos en español, UNA PALABRA a la vez (pedido del usuario, 5 dic 2026); números en cifras y en amarillo
     ass = os.path.join(cfg.HERE, "subs_es.ass")
     ts = lambda x: "%d:%02d:%05.2f" % (x // 3600, x % 3600 // 60, x % 60)
-    ev = es_events(W, PH)
+    toks = es_words(W, PH, getattr(cfg, "SUB_FIX", {}))
     rows = []
-    for i, (a, b, t) in enumerate(ev):
-        nxt = ev[i + 1][0] if i + 1 < len(ev) else b + 1.2
-        rows.append(f"Dialogue: 0,{ts(a)},{ts(min(nxt, b + 0.35))},ES,,0,0,0,,{{\\fad(60,60)}}{t.upper()}")
+    for i, (a, b, txt) in enumerate(toks):
+        num = bool(re.search(r"\d", txt))
+        col = "\\c&H40D6FF&" if num else ""
+        big = 112 if num else 100
+        rows.append(f"Dialogue: 0,{ts(a)},{ts(b)},ES,,0,0,0,,{{\\fscx80\\fscy80\\t(0,90,\\fscx{big}\\fscy{big}){col}}}{txt}")
     hdr = ["[Script Info]", "ScriptType: v4.00+", f"PlayResX: {vw}", f"PlayResY: {vh}", "WrapStyle: 0", "", "[V4+ Styles]",
            "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, "
            "ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
-           f"Style: ES,Archivo Black,{int(64 * k)},&H00FFFFFF,&H00FFFFFF,&H00251927,&H80000000,0,0,0,0,100,100,0,0,1,{int(7 * k)},{int(3 * k)},2,"
-           f"{int(80 * k)},{int(80 * k)},{int(560 * k)},1", "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
+           f"Style: ES,Archivo Black,{int(92 * k)},&H00FFFFFF,&H00FFFFFF,&H00251927,&H90000000,0,0,0,0,100,100,0,0,1,{int(9 * k)},{int(5 * k)},2,"
+           f"{int(60 * k)},{int(60 * k)},{int(560 * k)},1", "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
     open(ass, "w", encoding="utf-8").write("\n".join(hdr + rows) + "\n")
     # stickers
     ref = lambda i: PH[int(i[1:])][0] if isinstance(i, str) else i
