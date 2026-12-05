@@ -27,6 +27,7 @@ Desde el lun 7 dic 2026: **2 shorts diarios** — 13:00 Lima / 12:00 CDMX (18:00
 | 21 | ¿Y si te pagan $1 millón en billetes de $20? | 15 dic 8 PM | ff3fdb94 | d9ceccdd | fb41a721 | b3676a94 |
 | 22 | ¿Y si te suben el sueldo y eres más pobre? | 16 dic 1 PM | 828cca53 | d2c99c62 | 9cf5684b | 92456b87 |
 | 23 | ¿Y si nunca más tuvieras que trabajar? | 16 dic 8 PM | f0d9ac40 | 3d5b6b9e | b0441ec6 | 271d28f8 |
+| 24 | ¿Y si tienes 2 deudas y solo $3.000? | 17 dic 1 PM | a48cace9 | 9efbb4ed | b28fe6ee | 3064d83e |
 
 Días 6–10: guiones listos en `oficina/guiones/`. Falta la voz (créditos de ElevenLabs agotados: plan Starter $6/mes o esperar al reinicio ~2 ene 2027).
 
