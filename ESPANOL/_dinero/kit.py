@@ -839,7 +839,7 @@ def final(cfg):
            "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, "
            "ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
            f"Style: ES,Archivo Black,{int(92 * k)},&H00FFFFFF,&H00FFFFFF,&H00251927,&H90000000,0,0,0,0,100,100,0,0,1,{int(9 * k)},{int(5 * k)},2,"
-           f"{int(60 * k)},{int(60 * k)},{int(380 * k)},1", "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
+           f"{int(60 * k)},{int(60 * k)},{int(260 * k)},1", "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
     open(ass, "w", encoding="utf-8").write("\n".join(hdr + rows) + "\n")
     # stickers
     ref = lambda i: PH[int(i[1:])][0] if isinstance(i, str) else i
