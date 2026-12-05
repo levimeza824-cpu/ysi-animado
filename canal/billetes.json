@@ -117,15 +117,29 @@
  "props": [
   {
    "type": "plane",
-   "image": "billetes/cards/pila.png",
+   "image": "billetes/cards/fajo.png",
    "pos": [
-    -15.8,
+    -15.9,
     0,
-    -0.6
+    -0.5
    ],
    "size": [
-    1.4,
-    1.2
+    2.3692307692307693,
+    1.1
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "billetes/cards/fajo.png",
+   "pos": [
+    -15.2,
+    0,
+    -1.2
+   ],
+   "size": [
+    1.7230769230769232,
+    0.8
    ],
    "rotY": 0
   },
@@ -161,9 +175,9 @@
    "type": "plane",
    "image": "billetes/cards/pedestal_rosa.png",
    "pos": [
-    -2.0,
+    -2.4,
     0,
-    -0.6
+    -0.4
    ],
    "size": [
     1.2,
@@ -175,13 +189,13 @@
    "type": "plane",
    "image": "billetes/cards/alcancia_susto.png",
    "pos": [
-    -2.0,
+    -2.4,
     1.3199999999999998,
-    -0.58
+    -0.38
    ],
    "size": [
-    1.0333333333333334,
-    0.8
+    1.1625,
+    0.9
    ],
    "rotY": 0
   },
@@ -808,7 +822,7 @@
   {
    "start": 29.49,
    "anchor": [
-    -2.75,
+    -2.95,
     1.25,
     -0.3
    ],

@@ -24,9 +24,9 @@ WALL = [n + ".png" for n in BOARDS] + ["chart_anios.png"]
 STICKERS_IMG = [("s50", "50.000 BILLETES"), ("s137", "137 AÑOS", (255, 140, 120, 255), "x")]
 STICKERS = [("p1", "s50", 2.0), ("p11", "s137", 2.4)]
 STATIONS = {
-    "conteo": {"props": [("pila.png", 1.2, 1.7, -0.6, False)], "face": "happy"},
+    "conteo": {"props": [("fajo.png", 1.1, 1.6, -0.5, False), ("fajo.png", 0.8, 2.3, -1.2, False)], "face": "happy"},
     "piso": {"props": [("fajo.png", 0.9, 1.6, -0.3, False), ("fajo.png", 0.9, -1.8, -0.3, False)], "face": "happy"},
-    "cajon": {"props": [("alcancia_susto.png", 0.8, 1.5, -0.6, "rosa")], "face": "confused"},
+    "cajon": {"props": [("alcancia_susto.png", 0.9, 1.1, -0.4, "rosa")], "face": "confused"},
     "invierte": {"props": [("alcancia_feliz.png", 0.8, 1.5, -0.6, "azul"), ("banco_feliz.png", 1.6, -2.1, -1.0, False)], "face": "happy"},
     "oficina": {"props": [("maletin_sobrado.png", 0.9, 1.5, -0.4, False)], "face": "confused", "hx": 0.3,
                 "extra": [("jefe", "x_official", -1.6, "happy")]},
