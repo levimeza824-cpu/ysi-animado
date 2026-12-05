@@ -105,6 +105,12 @@ D = {
   cta="👇 Comenta: ¿rentas o tienes casa propia?\n🔁 Compártelo con alguien que está por firmar un contrato de renta.",
   manana="⏭️ En el próximo video: si mañana te despiden, ¿cuántos días aguantas? 😰",
   tags="#finanzaspersonales #dinero #renta #casapropia"),
+"despido": dict(
+  title="¿Qué pasaría si MAÑANA te despiden? ¿Cuántos días aguantas? 😰💸",
+  body="Nadie piensa en esto… hasta que pasa 😰\n\nHicimos la cuenta: sin ahorro, la respuesta da miedo. Pero hay un truco simple que cambia el número por completo, y empieza con tu próximo sueldo 💡",
+  cta="👇 Comenta: ¿cuántos días aguantarías tú?\n📌 Guárdalo para empezar este mes.",
+  manana="⏭️ En el próximo video: ¿qué pasaría si dejas una deuda sin pagar 5 años? 💀",
+  tags="#finanzaspersonales #dinero #ahorro #fondodeemergencia"),
 }
 
 COVER_MS = 100  # TikTok: la miniatura va en los primeros 0,2 s
