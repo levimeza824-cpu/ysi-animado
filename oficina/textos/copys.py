@@ -135,6 +135,12 @@ D = {
   cta="👇 Comenta cuánto te subieron el sueldo este año.\n🔁 Compártelo con quien está por pedir aumento.",
   manana="⏭️ En el próximo video: ¿qué pasaría si nunca más tuvieras que trabajar? ¿Cuánto dinero necesitarías? 🏖️",
   tags="#finanzaspersonales #dinero #inflacion #sueldo"),
+"libertad": dict(
+  title="¿Qué pasaría si nunca más tuvieras que trabajar? ¿Cuánto necesitas? 🏖️💸",
+  body="Dejar de trabajar para siempre tiene un número exacto 🏖️\n\nHicimos la cuenta con una regla que usan los que se retiran temprano… y te mostramos cuánto tendrías que invertir al mes para llegar. Spoiler: empezar tarde sale carísimo 😳",
+  cta="👇 Comenta cuánto necesitarías al mes para vivir tranquilo.\n📌 Guárdalo para hacer tu cuenta.",
+  manana="⏭️ En el próximo video: ¿qué pasaría si tienes dos deudas y solo $3.000 para pagar? Elegir mal te cuesta caro ⚔️",
+  tags="#finanzaspersonales #dinero #invertir #libertadfinanciera"),
 }
 
 COVER_MS = 100  # TikTok: la miniatura va en los primeros 0,2 s
