@@ -99,6 +99,12 @@ D = {
   cta="👇 Comenta cuánto cuesta la cajetilla en tu país.\n🔁 Compártelo con alguien que fuma, puede cambiarle la vida.",
   manana="⏭️ En el próximo video: ¿cuánto le pagas al dueño si rentas 30 años? 🏠",
   tags="#finanzaspersonales #dinero #ahorro #invertir"),
+"renta": dict(
+  title="Rentas 30 años y le pagas al dueño MÁS de 5 MILLONES 🏠😱",
+  body="Pagas la renta cada mes sin pensarlo 🏠\n\nPero hicimos la cuenta de 30 años con una renta que sube cada año… y el total es una locura. Y al final, las llaves siguen siendo del dueño 🔑",
+  cta="👇 Comenta: ¿rentas o tienes casa propia?\n🔁 Compártelo con alguien que está por firmar un contrato de renta.",
+  manana="⏭️ En el próximo video: si mañana te despiden, ¿cuántos días aguantas? 😰",
+  tags="#finanzaspersonales #dinero #renta #casapropia"),
 }
 
 COVER_MS = 100  # TikTok: la miniatura va en los primeros 0,2 s

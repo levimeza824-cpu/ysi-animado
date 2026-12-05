@@ -27,9 +27,10 @@ M = {
     "auto": (0.8, "AUTO A CRÉDITO", "+$128.000", "NO FIRMES SIN VER ESTO", RED),
     "banco": (0.8, "¿Y SI TODOS VAN", "AL BANCO HOY?", "TU DINERO NO ESTÁ AHÍ", RED),
     "cajetilla": (21.6, "1 CAJETILLA AL DÍA", "= $1.600.000", "HAZ LA CUENTA AQUÍ", RED),
+    "renta": (31.3, "30 AÑOS DE RENTA", "= $5.384.154", "¿Y LA CASA? NO ES TUYA", RED),
 }
 # shorts hiperrealistas: el fondo sale del montaje sin textos
-HIPER = {"cajetilla": "cajetilla"}
+HIPER = {"cajetilla": "cajetilla", "renta": "renta"}
 
 def frame(name, t):
     src = os.path.join(ROOT, "HIPERREAL", HIPER[name], "out", "pic.mp4") if name in HIPER else os.path.join(ROOT, "canal", name, "out", "v1.mp4"); tmp = os.path.join(OUT, f"_{name}.png")
