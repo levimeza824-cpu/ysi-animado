@@ -111,6 +111,12 @@ D = {
   cta="👇 Comenta: ¿cuántos días aguantarías tú?\n📌 Guárdalo para empezar este mes.",
   manana="⏭️ En el próximo video: ¿qué pasaría si dejas una deuda sin pagar 5 años? 💀",
   tags="#finanzaspersonales #dinero #ahorro #fondodeemergencia"),
+"deuda": dict(
+  title="¿Qué pasaría si NO pagas una deuda en 5 años? 💀💸",
+  body="\"Luego la pago\"… 💳\n\nHicimos la cuenta de una deuda chica que nadie paga durante 5 años. El número final asusta, y el culpable es el mismo truco que hace ricos a otros 😳",
+  cta="👇 Comenta: ¿alguna vez dejaste crecer una deuda?\n🔁 Compártelo con quien dice \"luego la pago\".",
+  manana="⏭️ En el próximo video: ¿qué pasaría si compras una casa a crédito y terminas pagando DOS casas y media? 🏡",
+  tags="#finanzaspersonales #dinero #deudas #tarjetadecredito"),
 }
 
 COVER_MS = 100  # TikTok: la miniatura va en los primeros 0,2 s
