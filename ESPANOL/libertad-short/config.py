@@ -13,7 +13,7 @@ BOARDS = {
     "b_mes": ("PARA VIVIR TRANQUILO", "$20.000\nAL MES"),
     "b_anio": ("AL AÑO", "$240.000"),
     "b_regla": ("LA REGLA DEL", "4 %", BLUE),
-    "b_cuenta": ("$240.000 ÷ 4 %", "="),
+    "b_cuenta": ("HAZ LA CUENTA", "$240.000\n÷ 4 %"),
     "b_6m": ("NECESITAS", "$6.000.000"),
     "b_4000": ("INVIERTES AL MES", "$4.000", GREEN),
     "b_30": ("AL 8 % EN 30 AÑOS", "CASI\n$6 MILLONES", GREEN),
