@@ -34,7 +34,7 @@ STATIONS = {
     "libre": {"props": [("casa.png", 1.8, 2.0, -1.0, False), ("pila.png", 1.0, -1.7, -0.5, False)], "face": "happy"},
 }
 SHOTS = [
-    ("st", "oficina", {"dist": 8.6, "dx": 0.2, "zoom": 4, "acts": [(0, "oficina", {"face": "happy", "pose": {"armL": 150, "armR": -150}, "hop": 0.12}), (0, "jefe", {"face": "happy", "pose": {"armR": -60}})]}),  # 0 hook
+    ("st", "oficina", {"dist": 9.4, "dx": -0.7, "zoom": 4, "acts": [(0, "oficina", {"face": "happy", "pose": {"armL": 150, "armR": -150}, "hop": 0.12}), (0, "jefe", {"face": "happy", "pose": {"armR": -60}})]}),  # 0 hook
     ("wall", "b_sueldo", {}),                                                                                         # 1 15.000
     ("wall", "b_sube", {}),                                                                                           # 2 +5 %
     ("wall", "b_10", {"zoom": 3}),                                                                                    # 3 24.433
