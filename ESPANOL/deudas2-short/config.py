@@ -23,7 +23,7 @@ BOARDS = {
 }
 CHARTS = {"chart_deudas": ([62507, 53689], ["A LA CHICA", "A LA CARA"], (220, 60, 70, 255), "TOTAL QUE PAGAS")}
 WALL = [n + ".png" for n in BOARDS] + ["chart_deudas.png"]
-STICKERS_IMG = [("s5", "5 % AL MES"), ("s88", "−$8.818", (120, 230, 150, 255), "x")]
+STICKERS_IMG = [("s5", "5 % AL MES"), ("s88", "AHORRAS $8.818")]
 STICKERS = [("p4", "s5", 2.0), ("p20", "s88", 2.4)]
 STATIONS = {
     "deudas": {"props": [("tarjeta_enojado.png", 0.9, 1.5, -0.4, "rosa"), ("banco_sobrado.png", 1.6, -2.1, -1.0, False)], "face": "nervous"},
