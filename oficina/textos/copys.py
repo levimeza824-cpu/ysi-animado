@@ -129,6 +129,12 @@ D = {
   cta="👇 Comenta cuántos años tienes y cuánto te faltaría.\n📌 Guárdalo para empezar hoy.",
   manana="⏭️ En el próximo video: ¿qué pasaría si tu jefe te sube el sueldo cada año… y aun así eres más pobre? 📉",
   tags="#finanzaspersonales #dinero #ahorro #invertir"),
+"sueldo": dict(
+  title="¿Qué pasaría si te suben el sueldo cada año… y eres MÁS pobre? 📉😱",
+  body="Te suben el sueldo cada año y aun así no te alcanza 🤔\n\nHicimos la cuenta de 10 años con aumentos del 5 %… y descubrimos un ladrón silencioso que nadie ve en el recibo de nómina 😳",
+  cta="👇 Comenta cuánto te subieron el sueldo este año.\n🔁 Compártelo con quien está por pedir aumento.",
+  manana="⏭️ En el próximo video: ¿qué pasaría si nunca más tuvieras que trabajar? ¿Cuánto dinero necesitarías? 🏖️",
+  tags="#finanzaspersonales #dinero #inflacion #sueldo"),
 }
 
 COVER_MS = 100  # TikTok: la miniatura va en los primeros 0,2 s
