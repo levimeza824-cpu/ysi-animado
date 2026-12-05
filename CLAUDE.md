@@ -32,7 +32,7 @@ Este archivo es la base del `CLAUDE.md` de cada canal. Habla con el usuario en p
 - **Publicar:** nunca subir ni publicar nada sin un "sí" explícito del usuario.
 
 ## 2. Fórmula del guion
-1. **Gancho:** la primera frase mete al espectador en una situación concreta, en segunda persona y con peligro o algo raro. Ejemplo: "Si cavas un hoyo en la selva para esconderte de las bombas…". En historias de personajes reales, el resultado como paradoja ("El estudiante que llegó tarde resolvió dos problemas que nadie había resuelto").
+1. **Gancho (pedido del usuario, 5 dic 2026): TODOS los videos empiezan con una pregunta hipotética fuerte**, del tipo "¿Qué pasaría si…?", "¿Cómo sería si…?", "Si tú fueras…, ¿cuánto tendrías?". El gancho en pantalla repite esa pregunta y el adelanto del cierre también se plantea así ("¿Qué pasaría si…?"). Además, la primera frase mete al espectador en una situación concreta, en segunda persona y con peligro o algo raro. Ejemplo: "Si cavas un hoyo en la selva para esconderte de las bombas…". En historias de personajes reales, el resultado como paradoja ("El estudiante que llegó tarde resolvió dos problemas que nadie había resuelto").
 2. **Directo al primer dato.** Nada de "pero empecemos desde el principio" ni "vamos paso a paso".
 3. **Cadena de causas:** cada frase empuja a la siguiente ("pero… así que…"). La imagen cambia cada 1,5–3 s.
 4. **Un comentario irónico o casual** ("Y ojo: …", "Y claro, …").

@@ -2,8 +2,8 @@
 NAME = "despido"
 TITLE = "Si mañana te DESPIDEN, ¿cuántos días aguantas? 😰💸"
 OUTFILE = "Manana_te_despiden.mp4"
-HOOK = ["SI TE DESPIDEN", "MAÑANA…"]
-TEASER = ("EN EL PRÓXIMO VIDEO:", "UNA DEUDA DE $10.000\nSIN PAGAR 5 AÑOS")
+HOOK = ["¿QUÉ PASARÍA SI", "MAÑANA TE DESPIDEN?"]
+TEASER = ("EN EL PRÓXIMO VIDEO:", "¿QUÉ PASARÍA SI NO PAGAS\nUNA DEUDA 5 AÑOS?")
 MARKS = (11, 19, 29)
 SEED = 181
 MINOR = True
@@ -68,6 +68,5 @@ SHOTS = [
     ("=",),                                                                                                                                           # 28
     ("wall", "b_coment", {}),                                                                                                                         # 29 comenta
     ("st", "deuda", {"dist": 7.0, "zoom": 2, "acts": [(0, "deuda", {"face": "confused", "pose": {"head": 12}})]}),                                    # 30 próximo video
-    ("=",),                                                                                                                                           # 31
-    ("face", "deuda", {"acts": [(0, "deuda", {"face": "shocked", "shake": 0.4})]}),                                                                   # 32 ¿cuánto debes?
+    ("face", "deuda", {"acts": [(0, "deuda", {"face": "shocked", "shake": 0.4})]}),                                                                   # 31 ¿qué pasaría si no pagas?
 ]
