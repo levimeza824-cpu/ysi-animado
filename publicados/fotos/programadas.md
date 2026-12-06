@@ -1,0 +1,15 @@
+# Fotos programadas (feed 4:5), 11:00 AM Lima = 16:00Z
+| Foto | UTC | IG | FB |
+|---|---|---|---|
+| cafe | 12-07T16:00 | f317712f | 3f97d007 |
+| celular | 12-08T16:00 | 765ace08 | addaf0cb |
+| empezar | 12-09T16:00 | b518b97d | 705b7e85 |
+| aguinaldo | 12-10T16:00 | 4afb2a23 | 8753f05d |
+| suscripciones | 12-11T16:00 | 928c3b41 | 3a27bcf8 |
+| auto | 12-12T16:00 | 4c112a9a | d808d4c2 |
+| cajetilla | 12-13T16:00 | 8331e0ce | 4b408e48 |
+| despido | 12-14T16:00 | 73170a47 | 2341e31e |
+| hipoteca | 12-15T16:00 | e33c87a9 | d6b8a1dd |
+| sueldo | 12-16T16:00 | fc9af985 | 26ca05db |
+| deudas2 | 12-17T16:00 | 04a94bac | 4d2df820 |
+| cien | 12-18T16:00 | f012cead | 296127fd |
