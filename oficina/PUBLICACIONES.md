@@ -28,6 +28,7 @@ Desde el lun 7 dic 2026: **2 shorts diarios** — 13:00 Lima / 12:00 CDMX (18:00
 | 22 | ¿Y si te suben el sueldo y eres más pobre? | 16 dic 1 PM | 828cca53 | d2c99c62 | 9cf5684b | 92456b87 |
 | 23 | ¿Y si nunca más tuvieras que trabajar? | 16 dic 8 PM | f0d9ac40 | 3d5b6b9e | b0441ec6 | 271d28f8 |
 | 24 | ¿Y si tienes 2 deudas y solo $3.000? | 17 dic 1 PM | a48cace9 | 9efbb4ed | b28fe6ee | 3064d83e |
+| 25 | ¿Y si guardas $100 cada día? | 17 dic 8 PM | 083c5b6b | 417870fa | 2d8b5ea6 | 3a0b9a47 |
 
 Días 6–10: guiones listos en `oficina/guiones/`. Falta la voz (créditos de ElevenLabs agotados: plan Starter $6/mes o esperar al reinicio ~2 ene 2027).
 

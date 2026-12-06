@@ -27,4 +27,6 @@
 | libertad | 12-17T01:20 | 86eca287 | b1c333f6 |
 | deudas2 | 12-17T18:20 | 157103e3 | 055fbd49 |
 
+| cien | 12-18T01:20 | d965ce29 | ab1c6170 |
+
 Para días nuevos: correr make_historias.py (agregar el nombre a SHORTS o MEMES) y programar IG+FB story 20 min después.
