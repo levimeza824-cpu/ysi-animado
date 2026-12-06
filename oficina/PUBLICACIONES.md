@@ -33,6 +33,7 @@ Desde el lun 7 dic 2026: **2 shorts diarios** — 13:00 Lima / 12:00 CDMX (18:00
 | 27 | ¿Y si ganas $12.000 y usas 1 regla? (50/30/20) | 18 dic 8 PM | 0dbda3bd | 94812790 | e3d82df0 | d93e74de |
 | 28 | ¿Y si guardas $50, $100… 52 semanas? | 19 dic 1 PM | 0d2fc9ee | 7daee681 | 11e2991e | 0be0d238 |
 | 29 | ¿Y si mejoras 1 % cada día? | 19 dic 8 PM | PENDIENTE (límite 200) | | | |
+| 30 | ¿Y si inviertes $1.000 al mes 30 años? | 20 dic 1 PM | PENDIENTE (límite 200) | | | |
 
 Días 6–10: guiones listos en `oficina/guiones/`. Falta la voz (créditos de ElevenLabs agotados: plan Starter $6/mes o esperar al reinicio ~2 ene 2027).
 
