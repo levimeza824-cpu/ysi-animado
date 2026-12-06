@@ -27,6 +27,7 @@ M = {
     "auto": (0.8, "AUTO A CRÉDITO", "+$128.000", "NO FIRMES SIN VER ESTO", RED),
     "banco": (0.8, "¿Y SI TODOS VAN", "AL BANCO HOY?", "TU DINERO NO ESTÁ AHÍ", RED),
     "cajetilla": (21.6, "1 CAJETILLA AL DÍA", "= $1.600.000", "HAZ LA CUENTA AQUÍ", RED),
+    "regla503020": (23.2, "GANAS $12.000", "50 · 30 · 20", "¿CUÁNTO ES PARA TI?", RED),
     "reto365": (31.5, "$1, $2, $3…", "= $66.795", "¿TE ANIMAS AL RETO?", RED),
     "cien": (31.0, "$100 AL DÍA", "= $1.000.000", "¿EN CUÁNTOS AÑOS?", RED),
     "deudas2": (40.0, "2 DEUDAS, $3.000", "ELIGE MAL = −$9.000", "¿CUÁL PAGAS PRIMERO?", RED),
@@ -127,7 +128,7 @@ def horizontal(name, vert, l1, l2, cta, col):
     etiqueta(d, 500, 657, *REDES['youtube'], 26)
     bg.convert("RGB").save(os.path.join(OUT, f"{name}_youtube.jpg"), quality=90)
 
-SHIFT = {"cien": 60, "reto365": 60}  # cuánto se baja la escena en la portada de YouTube Shorts (por defecto 420 px)
+SHIFT = {"cien": 60, "reto365": 60, "regla503020": 60}  # cuánto se baja la escena en la portada de YouTube Shorts (por defecto 420 px)
 
 def short_yt(name, t, l1, l2, cta, col):
     """Portada vertical para YouTube Shorts: texto arriba, personaje completo al centro, sin tapar la cara."""

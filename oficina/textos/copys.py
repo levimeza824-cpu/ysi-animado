@@ -159,6 +159,12 @@ D = {
   cta="👇 Comenta \"ME ANIMO\" si empiezas el reto.\n🔁 Compártelo con quien siempre dice que no puede ahorrar.",
   manana="⏭️ En el próximo video: ¿qué pasaría si ganas $12.000 y los repartes con una sola regla? ¿Cuánto queda para ti? 📊",
   tags="#finanzaspersonales #dinero #ahorro #reto365"),
+"regla503020": dict(
+  title="¿Qué pasaría si ganas $12.000 y los repartes con UNA regla? 📊",
+  body="Te pagan y en una semana ya no sabes dónde quedó el dinero… 🤔\n\nHay una regla de 3 números que reparte tu sueldo sin hojas de cálculo. Y el error que casi todos cometen está en el último 😉",
+  cta="👇 Comenta qué parte de tu sueldo se te va más rápido.\n📌 Guárdalo para tu próximo día de pago.",
+  manana="⏭️ En el próximo video: ¿qué pasaría si guardas $50 la primera semana, $100 la segunda… y no paras? 🎯",
+  tags="#finanzaspersonales #dinero #presupuesto #ahorro"),
 }
 
 COVER_MS = 100  # TikTok: la miniatura va en los primeros 0,2 s
