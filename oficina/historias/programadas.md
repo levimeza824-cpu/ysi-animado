@@ -29,4 +29,6 @@
 
 | cien | 12-18T01:20 | d965ce29 | ab1c6170 |
 
+| reto365 | 12-18T18:20 | 08016bba | d60b432e |
+
 Para días nuevos: correr make_historias.py (agregar el nombre a SHORTS o MEMES) y programar IG+FB story 20 min después.
