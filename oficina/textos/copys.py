@@ -153,6 +153,12 @@ D = {
   cta="👇 Comenta cuánto podrías guardar tú cada día.\n📌 Guárdalo y empieza hoy.",
   manana="⏭️ En el próximo video: ¿qué pasaría si guardas $1 el día 1, $2 el día 2…? ¿Cuánto juntas en un año? 🐷",
   tags="#finanzaspersonales #dinero #ahorro #invertir"),
+"reto365": dict(
+  title="¿Qué pasaría si guardas $1 el día 1, $2 el día 2… todo el AÑO? 🐷",
+  body="Empiezas con UN peso. Al día siguiente, dos. Parece un juego de niños… 🐷\n\nPero al final del año el número te va a sorprender. Y hay un truco para que diciembre no te arruine el reto 😉",
+  cta="👇 Comenta \"ME ANIMO\" si empiezas el reto.\n🔁 Compártelo con quien siempre dice que no puede ahorrar.",
+  manana="⏭️ En el próximo video: ¿qué pasaría si ganas $12.000 y los repartes con una sola regla? ¿Cuánto queda para ti? 📊",
+  tags="#finanzaspersonales #dinero #ahorro #reto365"),
 }
 
 COVER_MS = 100  # TikTok: la miniatura va en los primeros 0,2 s
