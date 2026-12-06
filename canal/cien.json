@@ -1,0 +1,1267 @@
+{
+ "fps": 30,
+ "audio": {
+  "voice": "cien/audio/voice.mp3"
+ },
+ "words": "cien/audio/words.json",
+ "captions": false,
+ "moods": {
+  "show": {
+   "sun": {
+    "azimuth": 30,
+    "elevation": 55,
+    "color": "#fff0d8",
+    "intensity": 2.4
+   },
+   "sky": {
+    "top": "#2a1a6e",
+    "horizon": "#ff8ac2"
+   },
+   "fill": {
+    "sky": "#b8a6ff",
+    "ground": "#6a3b6e",
+    "intensity": 1.5
+   },
+   "exposure": 1.1
+  }
+ },
+ "lighting": [
+  {
+   "t": 0,
+   "mood": "show",
+   "fade": 0.2
+  }
+ ],
+ "ground": {
+  "texture": "textures/piso_concurso.jpg",
+  "repeat": [
+   120,
+   120
+  ]
+ },
+ "backdrop": {
+  "image": "bg/town.jpg",
+  "blur": 3
+ },
+ "ink": {
+  "set": 4
+ },
+ "characters": [
+  {
+   "id": "guarda",
+   "puppet": "puppets/hero",
+   "pos": [
+    -17.5,
+    0,
+    0.2
+   ],
+   "height": 1.8,
+   "face": "happy"
+  },
+  {
+   "id": "colchon",
+   "puppet": "puppets/hero",
+   "pos": [
+    -11.5,
+    0,
+    0.2
+   ],
+   "height": 1.8,
+   "face": "nervous"
+  },
+  {
+   "id": "invierte",
+   "puppet": "puppets/hero",
+   "pos": [
+    -3.5,
+    0,
+    0.2
+   ],
+   "height": 1.8,
+   "face": "happy"
+  },
+  {
+   "id": "millon",
+   "puppet": "puppets/hero",
+   "pos": [
+    3.5,
+    0,
+    0.2
+   ],
+   "height": 1.8,
+   "face": "shocked"
+  },
+  {
+   "id": "gastos",
+   "puppet": "puppets/hero",
+   "pos": [
+    10.5,
+    0,
+    0.2
+   ],
+   "height": 1.8,
+   "face": "confused"
+  },
+  {
+   "id": "next",
+   "puppet": "puppets/hero",
+   "pos": [
+    17.5,
+    0,
+    0.2
+   ],
+   "height": 1.8,
+   "face": "confused"
+  }
+ ],
+ "props": [
+  {
+   "type": "plane",
+   "image": "cien/cards/pedestal_azul.png",
+   "pos": [
+    -16.3,
+    0,
+    -0.4
+   ],
+   "size": [
+    1.2,
+    1.4
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "cien/cards/alcancia_feliz.png",
+   "pos": [
+    -16.3,
+    1.3199999999999998,
+    -0.38
+   ],
+   "size": [
+    1.1625,
+    0.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "cien/cards/fajo.png",
+   "pos": [
+    -19.2,
+    0,
+    -0.4
+   ],
+   "size": [
+    1.7230769230769232,
+    0.8
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "cien/cards/cama.png",
+   "pos": [
+    -9.9,
+    0,
+    -0.8
+   ],
+   "size": [
+    1.767857142857143,
+    1.1
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "cien/cards/fajo_s.png",
+   "pos": [
+    -9.5,
+    0.62,
+    -0.5
+   ],
+   "size": [
+    0.675,
+    0.3
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "cien/cards/banco_feliz.png",
+   "pos": [
+    -1.5,
+    0,
+    -1.0
+   ],
+   "size": [
+    1.894736842105263,
+    1.6
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "cien/cards/pila.png",
+   "pos": [
+    -5.2,
+    0,
+    -0.5
+   ],
+   "size": [
+    1.05,
+    0.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "cien/cards/pila.png",
+   "pos": [
+    5.1,
+    0,
+    -0.5
+   ],
+   "size": [
+    1.4,
+    1.2
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "cien/cards/fajo.png",
+   "pos": [
+    1.7,
+    0,
+    -0.4
+   ],
+   "size": [
+    1.9384615384615385,
+    0.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "cien/cards/pedestal_rosa.png",
+   "pos": [
+    11.8,
+    0,
+    -0.4
+   ],
+   "size": [
+    1.2,
+    1.4
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "cien/cards/taza_sobrado.png",
+   "pos": [
+    11.8,
+    1.3199999999999998,
+    -0.38
+   ],
+   "size": [
+    0.6,
+    0.6
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "cien/cards/auto_sobrado.png",
+   "pos": [
+    8.3,
+    0,
+    -1.0
+   ],
+   "size": [
+    2.769230769230769,
+    1.6
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "cien/cards/pedestal_rosa.png",
+   "pos": [
+    18.7,
+    0,
+    -0.4
+   ],
+   "size": [
+    1.2,
+    1.4
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "cien/cards/alcancia_susto.png",
+   "pos": [
+    18.7,
+    1.3199999999999998,
+    -0.38
+   ],
+   "size": [
+    1.1625,
+    0.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0,
+    0,
+    -1
+   ],
+   "size": [
+    46,
+    0.04,
+    22
+   ],
+   "color": "#7a48be"
+  },
+  {
+   "type": "plane",
+   "image": "cien/cards/set_wall.png",
+   "pos": [
+    -11,
+    0,
+    -4.5
+   ],
+   "size": [
+    24,
+    9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "cien/cards/set_wall.png",
+   "pos": [
+    11,
+    0,
+    -4.5
+   ],
+   "size": [
+    24,
+    9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "box",
+   "pos": [
+    80,
+    0,
+    -1
+   ],
+   "size": [
+    46,
+    0.04,
+    22
+   ],
+   "color": "#7a48be"
+  },
+  {
+   "type": "plane",
+   "image": "cien/cards/set_wall.png",
+   "pos": [
+    69,
+    0,
+    -4.5
+   ],
+   "size": [
+    24,
+    9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "cien/cards/set_wall.png",
+   "pos": [
+    91,
+    0,
+    -4.5
+   ],
+   "size": [
+    24,
+    9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "box",
+   "pos": [
+    160,
+    0,
+    -1
+   ],
+   "size": [
+    46,
+    0.04,
+    22
+   ],
+   "color": "#7a48be"
+  },
+  {
+   "type": "plane",
+   "image": "cien/cards/set_wall.png",
+   "pos": [
+    149,
+    0,
+    -4.5
+   ],
+   "size": [
+    24,
+    9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "cien/cards/set_wall.png",
+   "pos": [
+    171,
+    0,
+    -4.5
+   ],
+   "size": [
+    24,
+    9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "cien/cards/b_dia.png",
+   "pos": [
+    -96.5,
+    0.9,
+    -3.0
+   ],
+   "size": [
+    1.7161290322580645,
+    1.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "cien/cards/b_anio.png",
+   "pos": [
+    -93.5,
+    0.9,
+    -3.0
+   ],
+   "size": [
+    1.7161290322580645,
+    1.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "cien/cards/b_colchon.png",
+   "pos": [
+    -90.5,
+    0.9,
+    -3.0
+   ],
+   "size": [
+    1.7161290322580645,
+    1.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "cien/cards/b_ocho.png",
+   "pos": [
+    -87.5,
+    0.9,
+    -3.0
+   ],
+   "size": [
+    1.7161290322580645,
+    1.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "cien/cards/b_5.png",
+   "pos": [
+    -84.5,
+    0.9,
+    -3.0
+   ],
+   "size": [
+    1.7161290322580645,
+    1.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "cien/cards/b_puse5.png",
+   "pos": [
+    -81.5,
+    0.9,
+    -3.0
+   ],
+   "size": [
+    1.7161290322580645,
+    1.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "cien/cards/b_10.png",
+   "pos": [
+    -78.5,
+    0.9,
+    -3.0
+   ],
+   "size": [
+    1.7161290322580645,
+    1.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "cien/cards/b_gano.png",
+   "pos": [
+    -75.5,
+    0.9,
+    -3.0
+   ],
+   "size": [
+    1.7161290322580645,
+    1.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "cien/cards/b_millon.png",
+   "pos": [
+    -72.5,
+    0.9,
+    -3.0
+   ],
+   "size": [
+    1.7161290322580645,
+    1.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "cien/cards/b_puse.png",
+   "pos": [
+    -69.5,
+    0.9,
+    -3.0
+   ],
+   "size": [
+    1.7161290322580645,
+    1.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "cien/cards/b_interes.png",
+   "pos": [
+    -66.5,
+    0.9,
+    -3.0
+   ],
+   "size": [
+    1.7161290322580645,
+    1.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "cien/cards/b_coment.png",
+   "pos": [
+    -63.5,
+    0.9,
+    -3.0
+   ],
+   "size": [
+    1.7161290322580645,
+    1.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "cien/cards/chart_vs.png",
+   "pos": [
+    -176.5,
+    0.9,
+    -3.0
+   ],
+   "size": [
+    1.6355555555555557,
+    2.3
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "cien/cards/chart_curva.png",
+   "pos": [
+    -173.5,
+    0.9,
+    -3.0
+   ],
+   "size": [
+    1.6355555555555557,
+    2.3
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -80,
+    0,
+    -1
+   ],
+   "size": [
+    46,
+    0.04,
+    22
+   ],
+   "color": "#3b2a80"
+  },
+  {
+   "type": "wall",
+   "pos": [
+    -80,
+    0,
+    -3.2
+   ],
+   "size": [
+    44,
+    5.0,
+    0.3
+   ],
+   "color": "#3b2a80"
+  },
+  {
+   "type": "box",
+   "pos": [
+    -160,
+    0,
+    -1
+   ],
+   "size": [
+    46,
+    0.04,
+    22
+   ],
+   "color": "#3b2a80"
+  },
+  {
+   "type": "wall",
+   "pos": [
+    -160,
+    0,
+    -3.2
+   ],
+   "size": [
+    44,
+    5.0,
+    0.3
+   ],
+   "color": "#3b2a80"
+  }
+ ],
+ "shots": [
+  {
+   "start": 0.0,
+   "anchor": [
+    -17.2,
+    1.25,
+    -0.3
+   ],
+   "distance": 8.2,
+   "yaw": -6,
+   "pitch": 4,
+   "zoom": 4,
+   "pan": [
+    -10,
+    0
+   ],
+   "frameY": 0.0,
+   "actions": [
+    {
+     "at": 0,
+     "who": "guarda",
+     "face": "happy",
+     "pose": {
+      "armL": 150,
+      "armR": -150
+     },
+     "hop": 0.12
+    }
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 3.1,
+   "target": "guarda",
+   "headWidth": 0.32,
+   "yaw": 10,
+   "zoom": 12,
+   "pan": [
+    -8,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "guarda",
+     "face": "confused",
+     "pose": {
+      "head": 12
+     }
+    }
+   ],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 5.44,
+   "anchor": [
+    -96.5,
+    1.85,
+    -3.0
+   ],
+   "distance": 4.3,
+   "yaw": -4,
+   "zoom": 4,
+   "pan": [
+    0,
+    6
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "cut"
+  },
+  {
+   "start": 8.13,
+   "anchor": [
+    -93.5,
+    1.85,
+    -3.0
+   ],
+   "distance": 4.3,
+   "yaw": 4,
+   "zoom": 4,
+   "pan": [
+    0,
+    6
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 10.4,
+   "anchor": [
+    -10.5,
+    1.25,
+    -0.3
+   ],
+   "distance": 7.4,
+   "yaw": -6,
+   "pitch": 4,
+   "zoom": 9,
+   "pan": [
+    -10,
+    0
+   ],
+   "frameY": 0.0,
+   "actions": [
+    {
+     "at": 0,
+     "who": "colchon",
+     "face": "nervous",
+     "pose": {
+      "armR": -40
+     }
+    }
+   ],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 12.21,
+   "anchor": [
+    -90.5,
+    1.85,
+    -3.0
+   ],
+   "distance": 4.3,
+   "yaw": 4,
+   "zoom": 3,
+   "pan": [
+    0,
+    6
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "cut"
+  },
+  {
+   "start": 15.36,
+   "anchor": [
+    -87.5,
+    1.85,
+    -3.0
+   ],
+   "distance": 4.3,
+   "yaw": -4,
+   "zoom": 4,
+   "pan": [
+    0,
+    6
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 17.94,
+   "anchor": [
+    -3.2,
+    1.25,
+    -0.3
+   ],
+   "distance": 8.2,
+   "yaw": 6,
+   "pitch": 4,
+   "zoom": 9,
+   "pan": [
+    10,
+    0
+   ],
+   "frameY": 0.0,
+   "actions": [
+    {
+     "at": 0,
+     "who": "invierte",
+     "face": "confused",
+     "pose": {
+      "head": 12
+     }
+    }
+   ],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 19.44,
+   "anchor": [
+    -84.5,
+    1.85,
+    -3.0
+   ],
+   "distance": 4.3,
+   "yaw": -4,
+   "zoom": 4,
+   "pan": [
+    0,
+    6
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "cut"
+  },
+  {
+   "start": 22.35,
+   "anchor": [
+    -81.5,
+    1.85,
+    -3.0
+   ],
+   "distance": 4.3,
+   "yaw": 4,
+   "zoom": 4,
+   "pan": [
+    0,
+    6
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 24.69,
+   "anchor": [
+    -3.0,
+    1.25,
+    -0.3
+   ],
+   "distance": 7.4,
+   "yaw": -6,
+   "pitch": 4,
+   "zoom": 2,
+   "pan": [
+    -10,
+    0
+   ],
+   "frameY": 0.0,
+   "actions": [
+    {
+     "at": 0,
+     "who": "invierte",
+     "face": "happy",
+     "pose": {
+      "armR": -60
+     }
+    }
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 25.68,
+   "anchor": [
+    -78.5,
+    1.85,
+    -3.0
+   ],
+   "distance": 4.3,
+   "yaw": 4,
+   "zoom": 4,
+   "pan": [
+    0,
+    6
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "cut"
+  },
+  {
+   "start": 27.52,
+   "anchor": [
+    -75.5,
+    1.85,
+    -3.0
+   ],
+   "distance": 4.3,
+   "yaw": -4,
+   "zoom": 3,
+   "pan": [
+    0,
+    6
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 30.25,
+   "anchor": [
+    3.8,
+    1.25,
+    -0.3
+   ],
+   "distance": 8.0,
+   "yaw": 6,
+   "pitch": 4,
+   "zoom": 9,
+   "pan": [
+    10,
+    0
+   ],
+   "frameY": 0.0,
+   "actions": [
+    {
+     "at": 0,
+     "who": "millon",
+     "face": "shocked",
+     "pose": {
+      "armL": 150,
+      "armR": -150
+     },
+     "shake": 0.4
+    }
+   ],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 32.43,
+   "anchor": [
+    -72.5,
+    1.85,
+    -3.0
+   ],
+   "distance": 4.3,
+   "yaw": -4,
+   "zoom": 3,
+   "pan": [
+    0,
+    6
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "cut"
+  },
+  {
+   "start": 34.07,
+   "anchor": [
+    -69.5,
+    1.85,
+    -3.0
+   ],
+   "distance": 4.3,
+   "yaw": 4,
+   "zoom": 4,
+   "pan": [
+    0,
+    6
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "cut"
+  },
+  {
+   "start": 36.22,
+   "anchor": [
+    -66.5,
+    1.85,
+    -3.0
+   ],
+   "distance": 4.3,
+   "yaw": -4,
+   "zoom": 4,
+   "pan": [
+    0,
+    6
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 38.31,
+   "anchor": [
+    -176.5,
+    2.05,
+    -3.0
+   ],
+   "distance": 5.205263157894737,
+   "yaw": 4,
+   "zoom": 4,
+   "pan": [
+    0,
+    6
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 42.43,
+   "anchor": [
+    3.9,
+    1.25,
+    -0.3
+   ],
+   "distance": 7.6,
+   "yaw": 6,
+   "pitch": 4,
+   "zoom": 9,
+   "pan": [
+    10,
+    0
+   ],
+   "frameY": 0.0,
+   "actions": [
+    {
+     "at": 0,
+     "who": "millon",
+     "face": "happy",
+     "hop": 0.12
+    }
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 43.3,
+   "anchor": [
+    -173.5,
+    2.05,
+    -3.0
+   ],
+   "distance": 5.205263157894737,
+   "yaw": -4,
+   "zoom": 4,
+   "pan": [
+    0,
+    6
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 46.56,
+   "anchor": [
+    10.5,
+    1.25,
+    -0.3
+   ],
+   "distance": 8.4,
+   "yaw": -6,
+   "pitch": 4,
+   "zoom": 9,
+   "pan": [
+    -10,
+    0
+   ],
+   "frameY": 0.0,
+   "actions": [
+    {
+     "at": 0,
+     "who": "gastos",
+     "face": "confused",
+     "pose": {
+      "head": 12
+     }
+    }
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 47.56,
+   "target": "gastos",
+   "headWidth": 0.32,
+   "yaw": 10,
+   "zoom": 12,
+   "pan": [
+    -8,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "gastos",
+     "face": "nervous",
+     "shake": 0.3
+    }
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 49.76,
+   "target": "gastos",
+   "headWidth": 0.32,
+   "yaw": -10,
+   "zoom": 12,
+   "pan": [
+    8,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "gastos",
+     "face": "shocked"
+    }
+   ],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 52.4,
+   "anchor": [
+    -63.5,
+    1.85,
+    -3.0
+   ],
+   "distance": 4.3,
+   "yaw": 4,
+   "zoom": 4,
+   "pan": [
+    0,
+    6
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 54.65,
+   "anchor": [
+    17.9,
+    1.25,
+    -0.3
+   ],
+   "distance": 8.0,
+   "yaw": -6,
+   "pitch": 4,
+   "zoom": 9,
+   "pan": [
+    -10,
+    0
+   ],
+   "frameY": 0.0,
+   "actions": [
+    {
+     "at": 0,
+     "who": "next",
+     "face": "happy",
+     "hop": 0.12
+    }
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 58.76,
+   "target": "next",
+   "headWidth": 0.32,
+   "yaw": -10,
+   "zoom": 12,
+   "pan": [
+    8,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "next",
+     "face": "confused",
+     "pose": {
+      "head": 12
+     }
+    }
+   ]
+  }
+ ],
+ "end": 65.2
+}

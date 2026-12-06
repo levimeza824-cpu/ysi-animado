@@ -147,6 +147,12 @@ D = {
   cta="👇 Comenta cuántas deudas tienes.\n📌 Guárdalo para cuando te toque decidir.",
   manana="⏭️ En el próximo video: ¿qué pasaría si guardas $100 cada día? ¿Cuántos años tardas en tener un millón? 💯",
   tags="#finanzaspersonales #dinero #deudas #salirdedeudas"),
+"cien": dict(
+  title="¿Qué pasaría si guardas $100 CADA DÍA? ¿Cuándo llegas al MILLÓN? 💯",
+  body="$100 al día parece poco… pero ¿cuántos años tardas en juntar UN MILLÓN? 🤔\n\nHicimos la cuenta de dos formas: en el colchón y bien invertido. La diferencia es de más de una década 😳",
+  cta="👇 Comenta cuánto podrías guardar tú cada día.\n📌 Guárdalo y empieza hoy.",
+  manana="⏭️ En el próximo video: ¿qué pasaría si guardas $1 el día 1, $2 el día 2…? ¿Cuánto juntas en un año? 🐷",
+  tags="#finanzaspersonales #dinero #ahorro #invertir"),
 }
 
 COVER_MS = 100  # TikTok: la miniatura va en los primeros 0,2 s
