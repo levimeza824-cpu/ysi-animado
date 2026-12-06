@@ -44,3 +44,13 @@ Días 6–10: guiones listos en `oficina/guiones/`. Falta la voz (créditos de E
 **Miniaturas en todas las redes (4 dic 2026):** TikTok y Facebook usan `publicados/<n>_tiktok.mp4` / `<n>_facebook.mp4` (miniatura como primeros 0,2 s; TikTok videoCoverTimestamp 100). Días 1–10 actualizados en Blotato. YouTube: falta thumbnailUrl hasta verificar el canal.
 
 **4 dic 2026 (tarde):** días 1–11 rehechos con subtítulos en español y con títulos/descripciones nuevos (`oficina/textos/copys.py`); las 44 publicaciones de Blotato actualizadas (video + texto). Las subidas a Blotato usan la URL de GitHub fijada a un commit (evita la caché de raw.githubusercontent).
+
+## Memes (5 PM Lima = 22:00Z)
+
+| Meme | Título | Cuándo (Lima) | YouTube | TikTok | Instagram | Facebook |
+|---|---|---|---|---|---|---|
+| pago | Yo el día de pago vs 3 días después | 7 dic 5 PM | 30611714 | 9ca88fa1 | d5dfb436 | 21b950e6 |
+| cafecito | "Solo es un cafecito"… | 8 dic 5 PM | c5110b46 | 4c62ea69 | 3e07c4e3 | 6d018e03 |
+| tarjeta | Pagar con tarjeta vs el estado de cuenta | 9 dic 5 PM | 435e384e | 9f8b4354 | 98044cad | 59d67c0f |
+
+Nota: Instagram acepta máximo 5 hashtags.
