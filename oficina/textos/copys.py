@@ -171,6 +171,12 @@ D = {
   cta="👇 Comenta si lo empiezas en enero.\n📌 Guárdalo para tu plan de ahorro del próximo año.",
   manana="⏭️ En el próximo video: ¿qué pasaría si mejoras solo 1 % cada día? 📈",
   tags="#finanzaspersonales #ahorro #reto52semanas #dinero"),
+"unoxciento": dict(
+  title="¿Qué pasaría si mejoras solo 1 % CADA DÍA durante un año? 📈",
+  body="1 % parece nada: 10 minutos de lectura, unas monedas guardadas… 🤔\n\nPero en un año no eres el doble de bueno. El número real es mucho más loco. Y al revés, también 😬",
+  cta="👇 Comenta cuál es tu 1 % de hoy.\n🔁 Compártelo con alguien que siempre lo deja para el lunes.",
+  manana="⏭️ En el próximo video: ¿qué pasaría si inviertes $1.000 al mes durante 30 años? 💰",
+  tags="#finanzaspersonales #habitos #ahorro #dinero"),
 }
 
 COVER_MS = 100  # TikTok: la miniatura va en los primeros 0,2 s
