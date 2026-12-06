@@ -177,6 +177,12 @@ D = {
   cta="👇 Comenta cuál es tu 1 % de hoy.\n🔁 Compártelo con alguien que siempre lo deja para el lunes.",
   manana="⏭️ En el próximo video: ¿qué pasaría si inviertes $1.000 al mes durante 30 años? 💰",
   tags="#finanzaspersonales #habitos #ahorro #dinero"),
+"mil30": dict(
+  title="¿Qué pasaría si inviertes $1.000 al mes durante 30 AÑOS? 💰",
+  body="De tu bolsillo salen $360.000. Ni un peso más… 🤔\n\nPero el número final es otra historia. Y lo más loco pasa en los últimos 10 años 😉",
+  cta="👇 Comenta qué video del reto te cambió la forma de ver tu dinero.\n📌 Guárdalo y compártelo con quien siempre dice \"empiezo el próximo año\".",
+  manana="⏭️ En el próximo video: ¿qué pasaría si dejas de comer fuera un año entero? 🍔",
+  tags="#finanzaspersonales #invertir #interescompuesto #dinero"),
 }
 
 COVER_MS = 100  # TikTok: la miniatura va en los primeros 0,2 s
