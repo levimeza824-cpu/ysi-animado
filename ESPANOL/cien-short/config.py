@@ -30,7 +30,7 @@ CHARTS = {
 }
 WALL = [n + ".png" for n in BOARDS] + ["chart_vs.png", "chart_curva.png"]
 STICKERS_IMG = [("s100", "$100 DIARIOS"), ("s13", "−13 AÑOS")]
-STICKERS = [("p0", "s100", 2.0), ("p18", "s13", 2.0)]
+STICKERS = [("p1", "s100", 2.0), ("p18", "s13", 2.0)]
 STATIONS = {
     "guarda": {"props": [("alcancia_feliz.png", 0.9, 1.2, -0.4, "azul"), ("fajo.png", 0.8, -1.7, -0.4, False)], "face": "happy"},
     "colchon": {"props": [("cama.png", 1.1, 0.6, -0.8, False), ("fajo_s.png", 0.3, 1.0, -0.5, False, 0.62)], "hx": -1.0, "face": "nervous"},

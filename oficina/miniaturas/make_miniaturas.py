@@ -126,7 +126,7 @@ def horizontal(name, vert, l1, l2, cta, col):
     etiqueta(d, 500, 657, *REDES['youtube'], 26)
     bg.convert("RGB").save(os.path.join(OUT, f"{name}_youtube.jpg"), quality=90)
 
-SHIFT = {}  # cuánto se baja la escena en la portada de YouTube Shorts (por defecto 420 px)
+SHIFT = {"cien": 60}  # cuánto se baja la escena en la portada de YouTube Shorts (por defecto 420 px)
 
 def short_yt(name, t, l1, l2, cta, col):
     """Portada vertical para YouTube Shorts: texto arriba, personaje completo al centro, sin tapar la cara."""
