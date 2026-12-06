@@ -33,4 +33,5 @@
 
 | regla503020 | 12-19T01:20 | 8fbdaa28 | c3d45c2f |
 
+| reto52 | PENDIENTE (límite 200 de Blotato) | — | — |
 Para días nuevos: correr make_historias.py (agregar el nombre a SHORTS o MEMES) y programar IG+FB story 20 min después.
