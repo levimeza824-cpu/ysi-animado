@@ -131,7 +131,9 @@ def horizontal(name, vert, l1, l2, cta, col):
     etiqueta(d, 500, 657, *REDES['youtube'], 26)
     bg.convert("RGB").save(os.path.join(OUT, f"{name}_youtube.jpg"), quality=90)
 
-SHIFT = {"cien": 60, "reto365": 60, "regla503020": 60, "reto52": 60, "unoxciento": 60, "mil30": 60}  # cuánto se baja la escena en la portada de YouTube Shorts (por defecto 420 px)
+SHIFT = {n: 60 for n in M}  # todas: personaje arriba del botón
+SYT = {"tarjeta": 2.0, "app": 30.0, "hipoteca": 2.0, "sueldo": 14.0, "libertad": 18.0, "deudas2": 34.0}  # cuadro propio para la portada de Shorts
+_OLD_SHIFT = {"cien": 60, "reto365": 60, "regla503020": 60, "reto52": 60, "unoxciento": 60, "mil30": 60}  # cuánto se baja la escena en la portada de YouTube Shorts (por defecto 420 px)
 
 def short_yt(name, t, l1, l2, cta, col):
     """Portada vertical para YouTube Shorts: texto arriba, personaje completo al centro, sin tapar la cara."""
@@ -154,4 +156,4 @@ def short_yt(name, t, l1, l2, cta, col):
 names = sys.argv[1:] or list(M)
 for n in names:
     t, l1, l2, cta, col = M[n]
-    v = vertical(n, t, l1, l2, cta, col); horizontal(n, v, l1, l2, cta, col); short_yt(n, t, l1, l2, cta, col); print("listo:", n)
+    v = vertical(n, t, l1, l2, cta, col); horizontal(n, v, l1, l2, cta, col); short_yt(n, SYT.get(n, t), l1, l2, cta, col); print("listo:", n)
