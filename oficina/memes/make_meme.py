@@ -17,6 +17,15 @@ MEMES = {
  "tarjeta": dict(sfx="dundun", nozoom=1, beats=[
    ("tarjeta", 28.15, 29.50, 0.6, 3.4, "YO PAGANDO TODO\nCON TARJETA", None),
    ("tarjeta", 29.85, 30.75, 0.5, 5.0, "YO CUANDO LLEGA\nEL ESTADO DE CUENTA", None)]),
+ "suscripcion": dict(sfx="dundun", beats=[
+   ("suscripciones", 0.3, 2.6, 0.8, 3.0, "YO: \"SOLO ES UNA\nSUSCRIPCIÓN MÁS\"", None),
+   ("despido", 0.3, 1.9, 0.5, 5.0, "YO VIENDO QUE YA\nPAGO 5 SUSCRIPCIONES", None)]),
+ "boleto": dict(sfx="trombon", beats=[
+   ("loteria", 0.2, 2.4, 0.8, 2.9, "YO COMPRANDO MI\nBOLETO: \"ESTA VEZ SÍ\"", None),
+   ("loteria", 33.5, 35.1, 0.5, 5.0, "YO DESPUÉS\nDEL SORTEO", None)]),
+ "enero": dict(sfx="caja", beats=[
+   ("cien", 0.4, 2.7, 0.8, 2.9, "YO EN DICIEMBRE\nGASTANDO EL\nAGUINALDO", None),
+   ("despido", 58.4, 60.2, 0.5, 5.0, "YO EN ENERO", None)]),
 }
 
 def caption(text, hi, path):
