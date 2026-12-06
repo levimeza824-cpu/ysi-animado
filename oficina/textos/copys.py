@@ -165,6 +165,12 @@ D = {
   cta="👇 Comenta qué parte de tu sueldo se te va más rápido.\n📌 Guárdalo para tu próximo día de pago.",
   manana="⏭️ En el próximo video: ¿qué pasaría si guardas $50 la primera semana, $100 la segunda… y no paras? 🎯",
   tags="#finanzaspersonales #dinero #presupuesto #ahorro"),
+"reto52": dict(
+  title="¿Qué pasaría si guardas $50, luego $100… 52 SEMANAS seguidas? 🎯",
+  body="Empiezas con $50 y cada semana subes $50 más. El primer mes juntas apenas $500… 🤔\n\nPero al final del año el número sorprende. Y ojo con diciembre: ahí está la trampa (y cómo evitarla) 😉",
+  cta="👇 Comenta si lo empiezas en enero.\n📌 Guárdalo para tu plan de ahorro del próximo año.",
+  manana="⏭️ En el próximo video: ¿qué pasaría si mejoras solo 1 % cada día? 📈",
+  tags="#finanzaspersonales #ahorro #reto52semanas #dinero"),
 }
 
 COVER_MS = 100  # TikTok: la miniatura va en los primeros 0,2 s
