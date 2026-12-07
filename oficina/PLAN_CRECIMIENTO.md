@@ -47,3 +47,27 @@ Meta 2: 1,000 suscriptores + 10 M vistas de Shorts en 90 días (ingresos por anu
 ## Rutina de Claude
 - Producir, subtitular, ponerles miniatura y programar 2 videos diarios.
 - Cada lunes: informe con vistas, retención y suscriptores por video, los temas ganadores y los ajustes del plan.
+
+## Informes semanales
+
+### Lunes 7 dic 2026 (semana 0: 3–7 dic)
+Datos de Blotato (1 foto de las cifras unas 24 h después de publicar; YouTube no da cifras por Blotato).
+
+| Video | TikTok | Instagram (vistas · seg. medios vistos) | Facebook | Total sin YT |
+|---|---|---|---|---|
+| Tarjeta: pagar solo el mínimo (6 dic) | falló ("invalid_publish_id") | 131 · 17 s | **952** | 1,083 |
+| $1 millón o 1 centavo (5 dic) | 373 | 151 · **29 s** · 1 guardado | 255 | 779 |
+| Tierra deja de girar (3 dic) | 336 | 230 · 22 s | 0 | 566 |
+| 11 días despierto (4 dic) | sin dato | 184 · 26 s | 2 | 186 |
+| Préstamo por app (7 dic) y café (7 dic) | aún sin cifras | | | |
+
+- Total: unas 2,600 vistas en 5 días fuera de YouTube (≈ 520 al día).
+- Meta 1 pide ≈ 33,000 vistas de Shorts AL DÍA en YouTube durante 90 días; meta 2, ≈ 111,000 al día. Hoy no hay forma de medir YouTube sin captura de Studio.
+- Ganadores: deudas que te hacen perder dinero (tarjeta) y el reto de elegir (centavo, el de mejor retención). Más flojo: ciencia sin dinero (despierto), del nicho anterior.
+- Problema: la retención en Instagram está en 17–29 s de ~62 s (28–47 %), lejos del 80 %. Tarjeta engancha pero se cae en el medio.
+
+**Cambios desde esta semana**
+- [ ] Segundas partes de ganadores tras el día 30: "¿Qué pasaría si pagas el DOBLE del mínimo?", "¿Qué pasaría si duplicas $1 cada semana un año?", "¿Qué pasaría si pagas la app con otra app?" (bola de nieve de deudas).
+- [ ] Medio del video más corto: dato nuevo cada 2–3 s y el número grande antes del segundo 40.
+- [ ] Revisar en TikTok si el video de la tarjeta (6 dic, 8 PM) se publicó; si no, resubirlo.
+- [ ] Pedir captura de YouTube Studio → Análisis (vistos vs. deslizados, % medio visto, suscriptores).
