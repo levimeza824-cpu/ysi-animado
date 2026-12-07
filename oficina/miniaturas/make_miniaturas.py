@@ -28,7 +28,7 @@ M = {
     "banco": (0.8, "¿Y SI TODOS VAN", "AL BANCO HOY?", "TU DINERO NO ESTÁ AHÍ", RED),
     "cajetilla": (21.6, "1 CAJETILLA AL DÍA", "= $1.600.000", "HAZ LA CUENTA AQUÍ", RED),
     "regla503020": (23.2, "GANAS $12.000", "50 · 30 · 20", "¿CUÁNTO ES PARA TI?", RED),
-    "aburridos": (9.5, "EL NEGOCIO MÁS ABURRIDO", "= $18.000 AL MES", "¿LO PONDRÍAS?", RED),
+    "aburridos": (1.6, "EL NEGOCIO MÁS ABURRIDO", "= $18.000 AL MES", "¿LO PONDRÍAS?", RED),
     "mil30": (31.1, "$1.000 AL MES", "= $1.490.000", "¿EN CUÁNTOS AÑOS?", RED),
     "unoxciento": (22.6, "MEJORAS 1 % AL DÍA", "= ×37 EN UN AÑO", "¿TE ANIMAS?", RED),
     "reto52": (29.8, "$50 CADA SEMANA", "= $68.900", "¿TE ANIMAS?", RED),
