@@ -59,5 +59,11 @@ Días 6–10: guiones listos en `oficina/guiones/`. Falta la voz (créditos de E
 | pago | Yo el día de pago vs 3 días después | 7 dic 5 PM | 30611714 | 9ca88fa1 | d5dfb436 | 21b950e6 |
 | cafecito | "Solo es un cafecito"… | 8 dic 5 PM | c5110b46 | 4c62ea69 | 3e07c4e3 | 6d018e03 |
 | tarjeta | Pagar con tarjeta vs el estado de cuenta | 9 dic 5 PM | 435e384e | 9f8b4354 | 98044cad | 59d67c0f |
+| suscripcion | "Solo es una suscripción más" | 10 dic 5 PM | 5de7c697 | f5c8275f | 2e4c26d5 | d9246c09 |
+| boleto | Yo comprando el boleto vs después del sorteo | 11 dic 5 PM | f806c5e7 | 992c9b83 | 7dc1e5c4 | 6a726dac |
+| enero | Yo en diciembre vs yo en enero | 12 dic 5 PM | 83bf12ae | 24dfce01 | d4e563a4 | 73a51e20 |
+| credito | Yo estrenando auto vs la mensualidad 1 de 60 | 13 dic 5 PM | a19a3dd5 | e3ebe746 | PENDIENTE | PENDIENTE |
+| semanal | — | 14 dic 5 PM | PENDIENTE | PENDIENTE | PENDIENTE | PENDIENTE |
+| porhora | — | 15 dic 5 PM | PENDIENTE | PENDIENTE | PENDIENTE | PENDIENTE |
 
 Nota: Instagram acepta máximo 5 hashtags.

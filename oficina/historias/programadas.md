@@ -10,6 +10,10 @@
 | inflacion | 12-09T01:20 | fa8e39a6 | 1f2f64ee |
 | empezar | 12-09T18:20 | ace6253c | 0f974d62 |
 | tarjeta (meme) | 12-09T22:20 | 891d1e8d | 2c6946f4 |
+| suscripcion (meme) | 12-10T22:20 | 2742978d | f7f0c340 |
+| boleto (meme) | 12-11T22:20 | c8ce4cb9 | d1dca24b |
+| enero (meme) | 12-12T22:20 | fa680fe5 | 49364540 |
+| credito, semanal, porhora (memes) | PENDIENTE (límite 200) | — | — |
 | loteria | 12-10T01:20 | c7ca59a9 | 4126906d |
 | aguinaldo | 12-10T18:20 | 73a1e7b9 | 64bdea4e |
 | hora | 12-11T01:20 | 1f9d47a8 | 33daecc1 |
