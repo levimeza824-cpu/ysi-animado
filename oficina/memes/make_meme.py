@@ -26,6 +26,15 @@ MEMES = {
  "enero": dict(sfx="caja", beats=[
    ("cien", 0.4, 2.7, 0.8, 2.9, "YO EN DICIEMBRE\nGASTANDO EL\nAGUINALDO", None),
    ("despido", 58.4, 60.2, 0.5, 5.0, "YO EN ENERO", None)]),
+ "credito": dict(sfx="trombon", nozoom=1, beats=[
+   ("auto", 0.2, 3.0, 0.9, 3.0, "YO ESTRENANDO MI\nAUTO A CRÉDITO", None),
+   ("auto", 29.1, 31.5, 0.6, 5.0, "MI AUTO CUANDO VE\nQUE FALTAN 59\nMENSUALIDADES", None)]),
+ "semanal": dict(sfx="dundun", beats=[
+   ("celular", 0.2, 1.7, 0.6, 2.9, "YO: \"SOLO $400 A LA\nSEMANA, QUÉ BARATO\"", None),
+   ("celular", 53.4, 57.8, 1.0, 5.0, "YO CUANDO SUMO\nLAS 52 SEMANAS", None)]),
+ "porhora": dict(sfx="caja", beats=[
+   ("hora", 3.2, 4.6, 0.55, 2.9, "YO CUANDO ME\nPAGAN $12.000", None),
+   ("hora", 55.9, 58.6, 0.6, 5.0, "YO CUANDO LO DIVIDO\nENTRE LAS HORAS\nQUE TRABAJÉ", None)]),
 }
 
 def caption(text, hi, path):
