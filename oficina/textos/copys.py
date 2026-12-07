@@ -183,6 +183,12 @@ D = {
   cta="👇 Comenta qué video del reto te cambió la forma de ver tu dinero.\n📌 Guárdalo y compártelo con quien siempre dice \"empiezo el próximo año\".",
   manana="⏭️ En el próximo video: ¿qué pasaría si dejas de comer fuera un año entero? 🍔",
   tags="#finanzaspersonales #invertir #interescompuesto #dinero"),
+"aburridos": dict(
+  title="¿Qué pasaría si abres el negocio MÁS ABURRIDO de tu colonia en 2026? 🧺",
+  body="Nadie sueña con poner uno de estos negocios… y justo por eso casi nadie lo hace 🤔\n\nHicimos la cuenta de uno con máquinas que trabajan solas. El número sorprende. Y hay 2 más igual de aburridos 😉",
+  cta="👇 Comenta cuál pondrías tú.\n📌 Guárdalo para cuando tengas tu primer ahorro.",
+  manana="⏭️ En el próximo video: ¿qué pasaría si pones una máquina de peluches? 🧸",
+  tags="#negocios #emprendimiento #finanzaspersonales #dinero"),
 }
 
 COVER_MS = 100  # TikTok: la miniatura va en los primeros 0,2 s

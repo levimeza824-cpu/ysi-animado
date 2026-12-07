@@ -272,6 +272,46 @@ class Drawer:
         self.save(im, "alcancia.png", w, h)
         self.faces("alcancia", 0.62, 0.45, 0.42, ("feliz", "susto"))
 
+    def lavadora(self):
+        w, h = 460, 560
+        im, d = new(w, h)
+        d.rounded_rectangle(B([30, 30, 430, 530]), 28 * S, fill=(245, 245, 250, 255), outline=LINE, width=LW)
+        d.rectangle(B([30, 30, 430, 130]), fill=(200, 215, 235, 255), outline=LINE, width=5 * S)
+        for x in (80, 140):
+            d.ellipse(B([x, 62, x + 36, 98]), fill=RED if x == 80 else GREEN, outline=LINE, width=4 * S)
+        d.rounded_rectangle(B([270, 66, 400, 96]), 8 * S, fill=(40, 40, 60, 255))
+        d.ellipse(B([90, 180, 370, 460]), fill=(160, 160, 175, 255), outline=LINE, width=LW)
+        d.ellipse(B([120, 210, 340, 430]), fill=(120, 190, 240, 255), outline=LINE, width=5 * S)
+        d.chord(B([120, 210, 340, 430]), 20, 160, fill=(80, 150, 220, 255))
+        for x, y in ((170, 300), (230, 330), (280, 290)):
+            d.ellipse(B([x, y, x + 26, y + 26]), fill=(235, 245, 255, 255), outline=(60, 110, 170, 255), width=2 * S)
+        self.save(im, "lavadora.png", w, h)
+        self.faces("lavadora", 0.5, 0.58, 0.36, ("feliz", "sobrado", "susto"))
+
+    def garrafon(self):
+        w, h = 380, 560
+        im, d = new(w, h)
+        d.rounded_rectangle(B([150, 20, 230, 90]), 10 * S, fill=(70, 130, 220, 255), outline=LINE, width=5 * S)
+        d.polygon(B([150, 90, 230, 90, 330, 170, 50, 170]), fill=(150, 205, 245, 255), outline=LINE)
+        d.rounded_rectangle(B([40, 160, 340, 540]), 40 * S, fill=(150, 205, 245, 255), outline=LINE, width=LW)
+        for y in (250, 450):
+            d.line(B([46, y, 334, y]), fill=(100, 165, 225, 255), width=6 * S)
+        d.rounded_rectangle(B([70, 300, 310, 400]), 10 * S, fill=WHITE, outline=LINE, width=4 * S)
+        d.text(B([190, 350])[:2], "AGUA", font=ImageFont.truetype(BLACK, 44 * S), fill=(40, 100, 200, 255), anchor="mm")
+        d.line(B([90, 190, 90, 500]), fill=(225, 245, 255, 255), width=10 * S)
+        self.save(im, "garrafon.png", w, h)
+        self.faces("garrafon", 0.5, 0.33, 0.3, ("feliz", "sobrado"))
+
+    def letrero_p(self):
+        w, h = 360, 640
+        im, d = new(w, h)
+        d.rectangle(B([160, 300, 200, 630]), fill=(150, 150, 160, 255), outline=LINE, width=5 * S)
+        d.rounded_rectangle(B([30, 20, 330, 320]), 30 * S, fill=(40, 100, 210, 255), outline=LINE, width=LW)
+        d.rounded_rectangle(B([52, 42, 308, 298]), 22 * S, outline=WHITE, width=5 * S)
+        d.text(B([180, 175])[:2], "P", font=ImageFont.truetype(BLACK, 200 * S), fill=WHITE, anchor="mm")
+        self.save(im, "letrero_p.png", w, h)
+        self.faces("letrero_p", 0.5, 0.24, 0.42, ("feliz", "sobrado"))
+
     def barras(self, name, vals, labels, col=RED, title=""):
         w, h = 640, 900
         im, d = new(w, h)
