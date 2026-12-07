@@ -1,4 +1,4 @@
-# Canal nuevo: BIBLIA CURIOSA
+# Canal nuevo: BIBLIAVENTURAS (antes "Biblia Curiosa")
 
 **Promesa:** historias bonitas de la Biblia y de la historia de la fe, contadas en 1 minuto con muñecos animados, con datos curiosos y una pregunta: **"¿Qué pasaría si…?"**.
 **Del pasado al futuro:** historias antiguas (Noé, David, Jonás…), cómo llegó la Biblia hasta hoy (rollos, Gutenberg) y lo que el texto dice del futuro (profecías, la nueva Jerusalén).
@@ -6,8 +6,8 @@
 ## 1. Nombre, @ y textos
 | | |
 |---|---|
-| Nombre | **Biblia Curiosa** |
-| @ (YouTube, TikTok, Instagram) | **@BibliaCuriosa** (si está ocupado: @LaBibliaCuriosa o @BibliaCuriosa1min) |
+| Nombre | **Bibliaventuras** |
+| @ (YouTube, TikTok, Instagram) | **@Bibliaventuras** (si está ocupado: @Bibliaventuras1 o @BibliaventurasTV) |
 | Otros nombres posibles | "¿Y Si Fuera en la Biblia?", "Historias de Fe en 1 Minuto", "La Biblia en 1 Minuto" |
 
 **Descripción de YouTube:**
@@ -19,7 +19,7 @@
 **Descripción corta (TikTok / Instagram / Facebook, máx. 80 caracteres):**
 > 📖 Historias de la Biblia en 1 minuto · ¿Qué pasaría si…? · Síguenos 🔔
 
-**Marca (lista, en `CANAL_FE/marca/salida/`):** `perfil.png`, `portada_youtube.jpg`, `portada_facebook.jpg`, `marca_agua_suscribete.png` (YouTube Studio → Personalización → Marca de agua). Se rehacen con `CANAL_FE/marca/make_marca_fe.py`.
+**Marca (paisaje de cuento: arcoíris, arca con carita, paloma; en `CANAL_FE/marca/salida_bibliaventuras/`, script `make_marca_bibliaventuras.py`; la de `salida/` era de Biblia Curiosa):** `perfil.png`, `portada_youtube.jpg`, `portada_facebook.jpg`, `marca_agua_suscribete.png` (YouTube Studio → Personalización → Marca de agua). Se rehacen con `CANAL_FE/marca/make_marca_fe.py`.
 
 ## 2. Fórmula de cada video (1:00–1:05, unas 160 palabras)
 1. **Gancho (0–3 s):** una pregunta "¿Qué pasaría si…?" que te pone DENTRO de la historia. En pantalla, la misma pregunta.
@@ -88,7 +88,7 @@
 **Kit para auspiciadores (cuando llegues a 5.000):** captura de vistas de 30 días, % de público por país y edad, y 3 videos con más comentarios.
 
 ## 6. Lo que tienes que hacer tú (15 min)
-1. Crear el canal en YouTube con el nombre **Biblia Curiosa** (YouTube → tu foto → Crear un canal) y buscar si el @ está libre.
+1. Crear el canal en YouTube con el nombre **Bibliaventuras** (YouTube → tu foto → Crear un canal) y buscar si el @ está libre.
 2. Subir `perfil.png`, `portada_youtube.jpg` y `marca_agua_suscribete.png`. Pegar la descripción.
 3. Abrir TikTok, Instagram y la página de Facebook con el mismo nombre. Subir la portada de Facebook.
 4. Conectar las 4 cuentas en Blotato para que yo pueda programar.
