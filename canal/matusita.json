@@ -1,0 +1,1140 @@
+{
+ "fps": 30,
+ "audio": {
+  "voice": "matusita/audio/voice.mp3"
+ },
+ "words": "matusita/audio/words.json",
+ "captions": false,
+ "moods": {
+  "noche": {
+   "sun": {
+    "azimuth": 210,
+    "elevation": 45,
+    "color": "#d8dcff",
+    "intensity": 2.5
+   },
+   "sky": {
+    "top": "#1a1c4a",
+    "horizon": "#6a4a9a"
+   },
+   "fill": {
+    "sky": "#a8a4f0",
+    "ground": "#5a4870",
+    "intensity": 1.7
+   },
+   "exposure": 1.2
+  }
+ },
+ "lighting": [
+  {
+   "t": 0,
+   "mood": "noche",
+   "fade": 0.2
+  }
+ ],
+ "ground": {
+  "color": "#3a3058"
+ },
+ "backdrop": {
+  "image": "bg/city_night.jpg",
+  "blur": 3
+ },
+ "ink": {
+  "set": 4
+ },
+ "characters": [
+  {
+   "id": "calle",
+   "puppet": "puppets/hero",
+   "pos": [
+    -17.9,
+    0,
+    0.2
+   ],
+   "height": 1.8,
+   "face": "nervous"
+  },
+  {
+   "id": "ventana",
+   "puppet": "puppets/hero",
+   "pos": [
+    -10.9,
+    0,
+    0.2
+   ],
+   "height": 1.8,
+   "face": "shocked"
+  },
+  {
+   "id": "cuarto",
+   "puppet": "puppets/o_fantasma",
+   "pos": [
+    -4.1,
+    0.4,
+    0.2
+   ],
+   "height": 1.5,
+   "face": "neutral"
+  },
+  {
+   "id": "tv",
+   "puppet": "puppets/hero",
+   "pos": [
+    3.5,
+    0,
+    0.2
+   ],
+   "height": 1.8,
+   "face": "neutral"
+  },
+  {
+   "id": "ciencia",
+   "puppet": "puppets/hero",
+   "pos": [
+    10.2,
+    0,
+    0.2
+   ],
+   "height": 1.8,
+   "face": "confused"
+  }
+ ],
+ "props": [
+  {
+   "type": "plane",
+   "image": "matusita/cards/casa_matusita.png",
+   "pos": [
+    -15.6,
+    0,
+    -1.4
+   ],
+   "size": [
+    3.78,
+    4.2
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "matusita/cards/farol.png",
+   "pos": [
+    -19.2,
+    0,
+    -0.6
+   ],
+   "size": [
+    0.7333333333333333,
+    3.0
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "matusita/cards/casa_luz.png",
+   "pos": [
+    -8.6,
+    0,
+    -1.4
+   ],
+   "size": [
+    3.78,
+    4.2
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "matusita/cards/farol.png",
+   "pos": [
+    -12.2,
+    0,
+    -0.6
+   ],
+   "size": [
+    0.7333333333333333,
+    3.0
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "matusita/cards/sillon_susto.png",
+   "pos": [
+    -2.1,
+    0,
+    -0.6
+   ],
+   "size": [
+    1.0769230769230769,
+    1.0
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "matusita/cards/pedestal_azul.png",
+   "pos": [
+    4.8,
+    0,
+    -0.4
+   ],
+   "size": [
+    1.2,
+    1.4
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "matusita/cards/tele_susto.png",
+   "pos": [
+    4.8,
+    1.3199999999999998,
+    -0.38
+   ],
+   "size": [
+    1.0714285714285714,
+    1.0
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "matusita/cards/farol.png",
+   "pos": [
+    1.7,
+    0,
+    -0.8
+   ],
+   "size": [
+    0.7333333333333333,
+    3.0
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "matusita/cards/casa_matusita.png",
+   "pos": [
+    12.4,
+    0,
+    -1.4
+   ],
+   "size": [
+    2.88,
+    3.2
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0,
+    0,
+    -1
+   ],
+   "size": [
+    46,
+    0.04,
+    22
+   ],
+   "color": "#4a3a72"
+  },
+  {
+   "type": "plane",
+   "image": "matusita/cards/set_wall.png",
+   "pos": [
+    -11,
+    0,
+    -4.5
+   ],
+   "size": [
+    24,
+    9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "matusita/cards/set_wall.png",
+   "pos": [
+    11,
+    0,
+    -4.5
+   ],
+   "size": [
+    24,
+    9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "box",
+   "pos": [
+    80,
+    0,
+    -1
+   ],
+   "size": [
+    46,
+    0.04,
+    22
+   ],
+   "color": "#4a3a72"
+  },
+  {
+   "type": "plane",
+   "image": "matusita/cards/set_wall.png",
+   "pos": [
+    69,
+    0,
+    -4.5
+   ],
+   "size": [
+    24,
+    9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "matusita/cards/set_wall.png",
+   "pos": [
+    91,
+    0,
+    -4.5
+   ],
+   "size": [
+    24,
+    9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "box",
+   "pos": [
+    160,
+    0,
+    -1
+   ],
+   "size": [
+    46,
+    0.04,
+    22
+   ],
+   "color": "#4a3a72"
+  },
+  {
+   "type": "plane",
+   "image": "matusita/cards/set_wall.png",
+   "pos": [
+    149,
+    0,
+    -4.5
+   ],
+   "size": [
+    24,
+    9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "matusita/cards/set_wall.png",
+   "pos": [
+    171,
+    0,
+    -4.5
+   ],
+   "size": [
+    24,
+    9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "matusita/cards/b_lima.png",
+   "pos": [
+    -96.5,
+    0.9,
+    -3.0
+   ],
+   "size": [
+    1.7161290322580645,
+    1.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "matusita/cards/b_piso.png",
+   "pos": [
+    -93.5,
+    0.9,
+    -3.0
+   ],
+   "size": [
+    1.7161290322580645,
+    1.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "matusita/cards/b_ruidos.png",
+   "pos": [
+    -90.5,
+    0.9,
+    -3.0
+   ],
+   "size": [
+    1.7161290322580645,
+    1.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "matusita/cards/b_70.png",
+   "pos": [
+    -87.5,
+    0.9,
+    -3.0
+   ],
+   "size": [
+    1.7161290322580645,
+    1.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "matusita/cards/b_noche.png",
+   "pos": [
+    -84.5,
+    0.9,
+    -3.0
+   ],
+   "size": [
+    1.7161290322580645,
+    1.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "matusita/cards/b_truco.png",
+   "pos": [
+    -81.5,
+    0.9,
+    -3.0
+   ],
+   "size": [
+    1.7161290322580645,
+    1.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "matusita/cards/b_vacio.png",
+   "pos": [
+    -78.5,
+    0.9,
+    -3.0
+   ],
+   "size": [
+    1.7161290322580645,
+    1.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "matusita/cards/b_ciencia.png",
+   "pos": [
+    -75.5,
+    0.9,
+    -3.0
+   ],
+   "size": [
+    1.7161290322580645,
+    1.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "matusita/cards/b_coment.png",
+   "pos": [
+    -72.5,
+    0.9,
+    -3.0
+   ],
+   "size": [
+    1.7161290322580645,
+    1.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -80,
+    0,
+    -1
+   ],
+   "size": [
+    46,
+    0.04,
+    22
+   ],
+   "color": "#5a4a9a"
+  },
+  {
+   "type": "wall",
+   "pos": [
+    -80,
+    0,
+    -3.2
+   ],
+   "size": [
+    44,
+    5.0,
+    0.3
+   ],
+   "color": "#5a4a9a"
+  },
+  {
+   "type": "box",
+   "pos": [
+    -160,
+    0,
+    -1
+   ],
+   "size": [
+    46,
+    0.04,
+    22
+   ],
+   "color": "#5a4a9a"
+  },
+  {
+   "type": "wall",
+   "pos": [
+    -160,
+    0,
+    -3.2
+   ],
+   "size": [
+    44,
+    5.0,
+    0.3
+   ],
+   "color": "#5a4a9a"
+  }
+ ],
+ "shots": [
+  {
+   "start": 0.0,
+   "anchor": [
+    -16.9,
+    1.25,
+    -0.3
+   ],
+   "distance": 8.6,
+   "yaw": -6,
+   "pitch": 4,
+   "zoom": 4,
+   "pan": [
+    -10,
+    0
+   ],
+   "frameY": 0.0,
+   "actions": [
+    {
+     "at": 0,
+     "who": "calle",
+     "face": "nervous",
+     "shake": 1.2
+    }
+   ],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 5.35,
+   "anchor": [
+    -96.5,
+    1.85,
+    -3.0
+   ],
+   "distance": 4.3,
+   "yaw": 4,
+   "zoom": 3,
+   "pan": [
+    0,
+    6
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 6.84,
+   "anchor": [
+    -16.7,
+    1.25,
+    -0.3
+   ],
+   "distance": 9.0,
+   "yaw": -6,
+   "pitch": 4,
+   "zoom": 9,
+   "pan": [
+    -10,
+    0
+   ],
+   "frameY": 0.0,
+   "actions": [
+    {
+     "at": 0,
+     "who": "calle",
+     "face": "neutral",
+     "walk": true,
+     "over": 1.6,
+     "to": [
+      -16.9,
+      0,
+      0.2
+     ]
+    }
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 9.65,
+   "anchor": [
+    -15.6,
+    2.1,
+    -0.6
+   ],
+   "distance": 5.6,
+   "yaw": 6,
+   "zoom": 6,
+   "pan": [
+    -8,
+    0
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "cut"
+  },
+  {
+   "start": 10.26,
+   "target": "calle",
+   "headWidth": 0.32,
+   "yaw": -10,
+   "zoom": 12,
+   "pan": [
+    8,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "calle",
+     "face": "happy",
+     "pose": {
+      "armR": -60
+     }
+    }
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 11.87,
+   "anchor": [
+    -9.9,
+    1.25,
+    -0.3
+   ],
+   "distance": 8.6,
+   "yaw": 6,
+   "pitch": 4,
+   "zoom": 9,
+   "pan": [
+    10,
+    0
+   ],
+   "frameY": 0.0,
+   "actions": [
+    {
+     "at": 0,
+     "who": "ventana",
+     "face": "neutral"
+    },
+    {
+     "at": 1.6,
+     "who": "ventana",
+     "face": "shocked",
+     "hop": 0.15
+    }
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 18.13,
+   "anchor": [
+    -3.2,
+    1.25,
+    -0.3
+   ],
+   "distance": 6.4,
+   "yaw": -6,
+   "pitch": 4,
+   "zoom": 9,
+   "pan": [
+    -10,
+    0
+   ],
+   "frameY": 0.0,
+   "actions": [
+    {
+     "at": 0,
+     "who": "cuarto",
+     "face": "neutral",
+     "over": 2.2,
+     "to": [
+      -2.9,
+      0.6,
+      0.2
+     ]
+    }
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 21.02,
+   "anchor": [
+    -7.8,
+    2.85,
+    -0.6
+   ],
+   "distance": 2.2,
+   "yaw": 6,
+   "zoom": 10,
+   "pan": [
+    -8,
+    0
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "cut"
+  },
+  {
+   "start": 23.28,
+   "anchor": [
+    -2.1,
+    0.55,
+    -0.6
+   ],
+   "distance": 2.4,
+   "yaw": -6,
+   "zoom": 14,
+   "pan": [
+    8,
+    0
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "cut"
+  },
+  {
+   "start": 25.9,
+   "target": "calle",
+   "headWidth": 0.32,
+   "yaw": 10,
+   "zoom": 12,
+   "pan": [
+    -8,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "calle",
+     "face": "shocked",
+     "shake": 0.6
+    }
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 26.94,
+   "anchor": [
+    3.8,
+    1.25,
+    -0.3
+   ],
+   "distance": 7.6,
+   "yaw": -6,
+   "pitch": 4,
+   "zoom": 9,
+   "pan": [
+    -10,
+    0
+   ],
+   "frameY": 0.0,
+   "actions": [
+    {
+     "at": 0,
+     "who": "tv",
+     "face": "neutral",
+     "pose": {
+      "armR": -60
+     }
+    }
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 28.03,
+   "anchor": [
+    -87.5,
+    1.85,
+    -3.0
+   ],
+   "distance": 4.3,
+   "yaw": 4,
+   "zoom": 3,
+   "pan": [
+    0,
+    6
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 32.81,
+   "anchor": [
+    4.8,
+    1.9,
+    -0.6
+   ],
+   "distance": 2.6,
+   "yaw": -6,
+   "zoom": 14,
+   "pan": [
+    8,
+    0
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "cut"
+  },
+  {
+   "start": 34.82,
+   "anchor": [
+    -17.5,
+    1.25,
+    -0.3
+   ],
+   "distance": 9.4,
+   "yaw": 6,
+   "pitch": 4,
+   "zoom": 2,
+   "pan": [
+    10,
+    0
+   ],
+   "frameY": 0.0,
+   "actions": [
+    {
+     "at": 0,
+     "who": "calle",
+     "face": "shouting",
+     "flip": true,
+     "walk": true,
+     "over": 1.3,
+     "to": [
+      -21.1,
+      0,
+      0.6
+     ]
+    }
+   ],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 36.68,
+   "anchor": [
+    -84.5,
+    1.85,
+    -3.0
+   ],
+   "distance": 4.3,
+   "yaw": -4,
+   "zoom": 4,
+   "pan": [
+    0,
+    6
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 38.54,
+   "target": "tv",
+   "headWidth": 0.32,
+   "yaw": 10,
+   "zoom": 12,
+   "pan": [
+    -8,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "tv",
+     "face": "confused",
+     "pose": {
+      "head": 12
+     }
+    }
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 39.5,
+   "anchor": [
+    -81.5,
+    1.85,
+    -3.0
+   ],
+   "distance": 4.3,
+   "yaw": -4,
+   "zoom": 3,
+   "pan": [
+    0,
+    6
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 42.07,
+   "anchor": [
+    -9.9,
+    1.25,
+    -0.3
+   ],
+   "distance": 8.0,
+   "yaw": 6,
+   "pitch": 4,
+   "zoom": 9,
+   "pan": [
+    10,
+    0
+   ],
+   "frameY": 0.0,
+   "actions": [
+    {
+     "at": 0,
+     "who": "ventana",
+     "face": "nervous",
+     "pose": {
+      "head": -10
+     }
+    }
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 43.04,
+   "anchor": [
+    -3.1,
+    1.25,
+    -0.3
+   ],
+   "distance": 6.0,
+   "yaw": -6,
+   "pitch": 4,
+   "zoom": 9,
+   "pan": [
+    -10,
+    0
+   ],
+   "frameY": 0.0,
+   "actions": [
+    {
+     "at": 0,
+     "who": "cuarto",
+     "face": "sobrado",
+     "over": 1.6,
+     "to": [
+      -3.6,
+      0.7,
+      0.2
+     ]
+    },
+    {
+     "at": 1.4,
+     "who": "cuarto",
+     "face": "happy"
+    }
+   ],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 45.42,
+   "anchor": [
+    -75.5,
+    1.85,
+    -3.0
+   ],
+   "distance": 4.3,
+   "yaw": 4,
+   "zoom": 4,
+   "pan": [
+    0,
+    6
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 47.99,
+   "anchor": [
+    11.0,
+    1.25,
+    -0.3
+   ],
+   "distance": 7.8,
+   "yaw": -6,
+   "pitch": 4,
+   "zoom": 9,
+   "pan": [
+    -10,
+    0
+   ],
+   "frameY": 0.0,
+   "actions": [
+    {
+     "at": 0,
+     "who": "ciencia",
+     "face": "confused",
+     "pose": {
+      "head": 12
+     }
+    }
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 50.44,
+   "target": "cuarto",
+   "headWidth": 0.32,
+   "yaw": 10,
+   "zoom": 12,
+   "pan": [
+    -8,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "cuarto",
+     "face": "sobrado"
+    },
+    {
+     "at": 1.0,
+     "who": "cuarto",
+     "face": "enojado",
+     "shake": 0.4
+    }
+   ],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 53.16,
+   "anchor": [
+    -72.5,
+    1.85,
+    -3.0
+   ],
+   "distance": 4.3,
+   "yaw": -4,
+   "zoom": 3,
+   "pan": [
+    0,
+    6
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 54.38,
+   "anchor": [
+    -16.9,
+    1.25,
+    -0.3
+   ],
+   "distance": 8.2,
+   "yaw": 6,
+   "pitch": 4,
+   "zoom": 9,
+   "pan": [
+    10,
+    0
+   ],
+   "frameY": 0.0,
+   "actions": [
+    {
+     "at": 0,
+     "who": "calle",
+     "face": "happy",
+     "hop": 0.12
+    }
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 55.99,
+   "target": "calle",
+   "headWidth": 0.32,
+   "yaw": -10,
+   "zoom": 12,
+   "pan": [
+    8,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "calle",
+     "face": "confused",
+     "pose": {
+      "head": 12
+     }
+    }
+   ]
+  }
+ ],
+ "end": 63.03
+}

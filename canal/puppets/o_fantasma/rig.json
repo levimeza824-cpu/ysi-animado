@@ -1,0 +1,146 @@
+{
+ "version": 2,
+ "name": "o_fantasma",
+ "size": [
+  600,
+  760
+ ],
+ "feetY": 760,
+ "head": {
+  "center": [
+   300.0,
+   273.59999999999997
+  ],
+  "diameter": 432.0
+ },
+ "layers": {
+  "body": {
+   "file": "body.png",
+   "box": [
+    298,
+    756,
+    4,
+    4
+   ],
+   "pivot": [
+    300.0,
+    760
+   ]
+  },
+  "head": {
+   "file": "head.png",
+   "box": [
+    0,
+    0,
+    600,
+    760
+   ],
+   "pivot": [
+    300.0,
+    760
+   ]
+  }
+ },
+ "order": [
+  "body",
+  "head"
+ ],
+ "faces": {
+  "neutral": {
+   "file": "faces/neutral.png",
+   "size": [
+    600,
+    760
+   ],
+   "pivot": [
+    300.0,
+    760
+   ],
+   "center": [
+    300.0,
+    273.59999999999997
+   ],
+   "diameter": 432.0
+  },
+  "happy": {
+   "file": "faces/happy.png",
+   "size": [
+    600,
+    760
+   ],
+   "pivot": [
+    300.0,
+    760
+   ],
+   "center": [
+    300.0,
+    273.59999999999997
+   ],
+   "diameter": 432.0
+  },
+  "shocked": {
+   "file": "faces/shocked.png",
+   "size": [
+    600,
+    760
+   ],
+   "pivot": [
+    300.0,
+    760
+   ],
+   "center": [
+    300.0,
+    273.59999999999997
+   ],
+   "diameter": 432.0
+  },
+  "sobrado": {
+   "file": "faces/sobrado.png",
+   "size": [
+    600,
+    760
+   ],
+   "pivot": [
+    300.0,
+    760
+   ],
+   "center": [
+    300.0,
+    273.59999999999997
+   ],
+   "diameter": 432.0
+  },
+  "enojado": {
+   "file": "faces/enojado.png",
+   "size": [
+    600,
+    760
+   ],
+   "pivot": [
+    300.0,
+    760
+   ],
+   "center": [
+    300.0,
+    273.59999999999997
+   ],
+   "diameter": 432.0
+  },
+  "apretados": {
+   "file": "faces/apretados.png",
+   "size": [
+    600,
+    760
+   ],
+   "pivot": [
+    300.0,
+    760
+   ],
+   "center": [
+    300.0,
+    273.59999999999997
+   ],
+   "diameter": 432.0
+  }
+ }
+}

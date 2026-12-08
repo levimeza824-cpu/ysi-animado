@@ -29,6 +29,8 @@ M = {
     "cajetilla": (21.6, "1 CAJETILLA AL DÍA", "= $1.600.000", "HAZ LA CUENTA AQUÍ", RED),
     "regla503020": (23.2, "GANAS $12.000", "50 · 30 · 20", "¿CUÁNTO ES PARA TI?", RED),
     "aburridos": (1.6, "EL NEGOCIO MÁS ABURRIDO", "= $18.000 AL MES", "¿LO PONDRÍAS?", RED),
+    "matusita": (1.6, "¿UNA NOCHE EN LA", "CASA MATUSITA?", "¿TÚ ENTRARÍAS?", (110, 60, 190, 255)),
+    "tunche": (14.2, "SI OYES ESTE SILBIDO", "NO CONTESTES", "¿QUÉ ES EL TUNCHE?", (110, 60, 190, 255)),
     "colchon": (1.6, "S/ 10.000 EN EL COLCHÓN", "= −S/ 1.400 EN 5 AÑOS", "¿POR QUÉ?", RED),
     "vender": (1.6, "LO QUE HACES GRATIS", "= +S/ 800 AL MES", "¿CÓMO?", RED),
     "mbappe": (1.6, "TU SUELDO DEL MES", "= 5 MINUTOS DE MBAPPÉ", "¿CUÁNTO GANA?", RED),
@@ -71,9 +73,14 @@ def flecha(d, cx, top, s, col=YEL):
     d.polygon([(cx - s * 0.35, top), (cx + s * 0.35, top), (cx + s * 0.35, top + s * 0.5), (cx + s * 0.7, top + s * 0.5),
                (cx, top + s * 1.1), (cx - s * 0.7, top + s * 0.5), (cx - s * 0.35, top + s * 0.5)], fill=col, outline=LINE, width=8)
 
+CANAL_DE = {"matusita": "misterio", "tunche": "misterio"}   # shorts de otros canales (cambia la etiqueta)
+BADGES = {"dinero": ("DINERO EN 1 MINUTO", (40, 170, 90, 235)), "misterio": ("LEYENDAS DE MEDIANOCHE", (110, 60, 190, 235))}
+_cur = ["dinero"]
+
 def badge(d, x, y, px):
-    d.rounded_rectangle([x, y, x + F(px).getlength("DINERO EN 1 MINUTO") + px * 1.2, y + px * 1.8], px * 0.5, fill=(40, 170, 90, 235), outline=LINE, width=4)
-    d.text((x + px * 0.6, y + px * 0.9), "DINERO EN 1 MINUTO", font=F(px), fill=WHITE, anchor="lm")
+    txt, col = BADGES[_cur[0]]
+    d.rounded_rectangle([x, y, x + F(px).getlength(txt) + px * 1.2, y + px * 1.8], px * 0.5, fill=col, outline=LINE, width=4)
+    d.text((x + px * 0.6, y + px * 0.9), txt, font=F(px), fill=WHITE, anchor="lm")
 
 # llamado a la acción propio de cada red (va en una etiqueta abajo)
 REDES = {"instagram": ("GUÁRDALO Y COMPÁRTELO", (225, 48, 108, 255)),
@@ -160,5 +167,6 @@ def short_yt(name, t, l1, l2, cta, col):
 
 names = sys.argv[1:] or list(M)
 for n in names:
+    _cur[0] = CANAL_DE.get(n, "dinero")
     t, l1, l2, cta, col = M[n]
     v = vertical(n, t, l1, l2, cta, col); horizontal(n, v, l1, l2, cta, col); short_yt(n, SYT.get(n, t), l1, l2, cta, col); print("listo:", n)

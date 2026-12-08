@@ -85,6 +85,8 @@ class Drawer:
 
     # ---- fijo del canal de dinero
     def set_wall(self):
+        if hasattr(self.c, "draw_set_wall"):      # mundo propio (p. ej. canal de misterio)
+            return self.c.draw_set_wall(self)
         w, h = 1600, 600
         im, d = new(w, h)
         d.rectangle(B([0, 0, w, h]), fill=(40, 26, 92, 255))
@@ -477,6 +479,13 @@ class Drawer:
         d.rounded_rectangle(B([6, 6, w - 6, h - 6]), 40 * S, fill=(39, 25, 37, 235), outline=WHITE, width=5 * S)
         if icon == "moneda":
             coin(d, 80, 72, 44, 1.0)
+        elif icon == "luna":
+            d.ellipse(B([36, 28, 124, 116]), fill=(245, 245, 200, 255))
+            d.ellipse(B([62, 18, 140, 100]), fill=(39, 25, 37, 255))
+        elif icon == "ojos":
+            for ex in (58, 102):
+                d.ellipse(B([ex - 18, 56, ex + 18, 88]), fill=(255, 230, 80, 255))
+                d.ellipse(B([ex - 5, 58, ex + 5, 86]), fill=(39, 25, 37, 255))
         elif icon == "x":
             d.line(B([46, 40, 114, 108]), fill=(240, 70, 70, 255), width=16 * S)
             d.line(B([114, 40, 46, 108]), fill=(240, 70, 70, 255), width=16 * S)
@@ -496,6 +505,8 @@ def world(cfg):
             getattr(dr, icon[0])(*icon[1:])
         else:
             getattr(dr, icon)()
+    if hasattr(cfg, "draw"):                 # utilería propia del short
+        cfg.draw(dr)
     for name, (top, big, *col) in cfg.BOARDS.items():
         dr.board(name + ".png", top, big, *(col or [RED]))
     for name, args in getattr(cfg, "CHARTS", {}).items():
@@ -578,7 +589,7 @@ def scene(cfg):
         who = st.get("who", "hero")
         if who:
             c = {"id": sid, "puppet": "puppets/" + who, "pos": [x + st.get("hx", 0), st.get("hy", 0), st.get("hz", 0.2)],
-                 "height": 1.75 if who != "hero" else 1.8, "face": st.get("face", "neutral")}
+                 "height": st.get("h", 1.75 if who != "hero" else 1.8), "face": st.get("face", "neutral")}
             if st.get("flip"):
                 c["flip"] = True
             chars.append(c)
@@ -588,7 +599,7 @@ def scene(cfg):
                 c2["flip"] = True
             chars.append(c2)
     for L in (0, 80, 160):
-        props += [{"type": "box", "pos": [L, 0, -1], "size": [46, 0.04, 22], "color": "#7a48be"},
+        props += [{"type": "box", "pos": [L, 0, -1], "size": [46, 0.04, 22], "color": getattr(cfg, "FLOOR", "#7a48be")},
                   card("set_wall.png", L - 11, 0, -4.5, 24, 9), card("set_wall.png", L + 11, 0, -4.5, 24, 9)]
     # pared de pizarras (C=-80 y -160): solo primeros planos
     wall_pos = {}
@@ -600,8 +611,8 @@ def scene(cfg):
         w, h = size_of(img, 2.3 if img.startswith("chart") or img in ("curva.png",) else 1.9)
         props.append(card(img, x, 0.9, -3.0, w, h))
     for L in (-80, -160):
-        props += [{"type": "box", "pos": [L, 0, -1], "size": [46, 0.04, 22], "color": "#3b2a80"},
-                  {"type": "wall", "pos": [L, 0, -3.2], "size": [44, 5.0, 0.3], "color": "#3b2a80"}]
+        props += [{"type": "box", "pos": [L, 0, -1], "size": [46, 0.04, 22], "color": getattr(cfg, "ROOM", "#3b2a80")},
+                  {"type": "wall", "pos": [L, 0, -3.2], "size": [44, 5.0, 0.3], "color": getattr(cfg, "ROOM", "#3b2a80")}]
 
     def at(i):
         return round(max(0.0, W[i]["s"] - 0.08), 2) if i else 0.0
@@ -641,6 +652,11 @@ def scene(cfg):
             raise ValueError(kind)
         s.update(o)
         s["actions"] = [dict(at=a[0], who=a[1], **a[2]) for a in acts]
+        for act in s["actions"]:                 # "dto": moverse relativo a su lugar
+            if "dto" in act:
+                c0 = next(c for c in chars if c["id"] == act["who"])["pos"]
+                dv = act.pop("dto")
+                act["to"] = [round(c0[i] + dv[i], 3) for i in range(3)]
         shots.append(s)
 
     def loc(s):
@@ -656,10 +672,11 @@ def scene(cfg):
     MOODS = {"show": {"sun": {"azimuth": 30, "elevation": 55, "color": "#fff0d8", "intensity": 2.4},
                       "sky": {"top": "#2a1a6e", "horizon": "#ff8ac2"},
                       "fill": {"sky": "#b8a6ff", "ground": "#6a3b6e", "intensity": 1.5}, "exposure": 1.1}}
+    MOODS = getattr(cfg, "MOODS", MOODS)
     sc = {"fps": 30, "audio": {"voice": cfg.NAME + "/audio/voice.mp3"}, "words": cfg.NAME + "/audio/words.json",
-          "captions": False, "moods": MOODS, "lighting": [{"t": 0, "mood": "show", "fade": 0.2}],
-          "ground": {"texture": "textures/piso_concurso.jpg", "repeat": [120, 120]},
-          "backdrop": {"image": "bg/town.jpg", "blur": 3}, "ink": {"set": 4},
+          "captions": False, "moods": MOODS, "lighting": [{"t": 0, "mood": next(iter(MOODS)), "fade": 0.2}],
+          "ground": getattr(cfg, "GROUND", {"texture": "textures/piso_concurso.jpg", "repeat": [120, 120]}),
+          "backdrop": getattr(cfg, "BACKDROP", {"image": "bg/town.jpg", "blur": 3}), "ink": {"set": 4},
           "characters": chars, "props": props, "shots": shots, "end": END}
     out = os.path.join(CANAL, cfg.NAME + ".json")
     json.dump(sc, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -674,6 +691,8 @@ def scene(cfg):
 
 # =============================================================== música
 def music(cfg):
+    if getattr(cfg, "MUSIC", "") == "misterio":
+        return music_misterio(cfg)
     sys.path.insert(0, os.path.join(ROOT, "_kit", "motor_sonido"))
     from dsp import SR, rng, place, write_wav, lp, norm_to, integrated, dbg, read_wav
     from instruments import m2f, pluck, glock, pad, snare, snare_roll, cymbal, brass, timpani, triangle
@@ -776,6 +795,106 @@ def music(cfg):
     os.remove(tmpv)
     os.remove(os.path.join(snd, "_mix.wav"))
     print("música lista:", TOTAL, "s")
+
+
+def music_misterio(cfg):
+    """música de suspenso: zumbido grave, caja de música desafinada, latidos, viento o grillos, y efectos atados a frases
+    (cfg.SFX = [(frase, "creak"|"pasos"|"silbido"|"golpe"|"puerta", seg_extra)]); cfg.AMB = "viento" | "selva"."""
+    sys.path.insert(0, os.path.join(ROOT, "_kit", "motor_sonido"))
+    from dsp import SR, rng, place, write_wav, lp, norm_to, integrated, dbg, read_wav
+    from instruments import m2f, pad, timpani, cymbal, musicbox, triangle, glock
+    import sfx_gen as fx
+    W = words(cfg)
+    PH = phrases(cfg)
+    VOZ = voice_dur(cfg)
+    TOTAL = end_time(cfg)
+    t_of = lambda i: W[i]["s"]
+    T1 = t_of(PH[1][0])
+    TB, TC, TCTA = (t_of(PH[i][0]) for i in cfg.MARKS)
+    B = 60 / 72.0
+    r = rng(getattr(cfg, "SEED", 11))
+    mus = np.zeros((2, int(TOTAL * SR) + SR))
+    sfx = np.zeros_like(mus)
+    # zumbido grave (la menor con segunda bemol de vez en cuando)
+    CH = [[33, 40, 45], [33, 40, 46], [33, 40, 45], [32, 39, 44]]
+    t, k = 0.0, 0
+    while t < TOTAL:
+        place(mus, pad([m2f(n) for n in CH[k % 4]], 8 * B + 1.0, 0.55, r, 1.2, 1.4, 700.0, 9.0), t, 0.9)
+        t += 8 * B; k += 1
+    amb = getattr(cfg, "AMB", "viento")
+    if amb == "selva":
+        place(sfx, fx.crickets(TOTAL, r, 4), 0, 0.10)
+        place(sfx, fx.breeze(TOTAL, r, 0.5, bright=600), 0, 0.18)
+    else:
+        place(sfx, fx.breeze(TOTAL, r, 1.0, bright=700), 0, 0.30)
+    mel = [69, 72, 76, 75, 72, 69, 68, 71, 69, 72, 77, 76, 72, 69, 68, 64]
+    k = 0
+    t = 0.3
+    while t < TC - 0.3:                                    # caja de música
+        if not (TB - 0.2 < t < TB + 2 * B):
+            place(mus, musicbox(m2f(mel[k % len(mel)] + 12), 0.55, r, 2.2), t, 0.45)
+        t += B if t < TB else B / 2; k += 1
+    place(mus, timpani(m2f(31), 1.0, r, 3.0), T1 - 0.05, 0.9)
+    place(mus, fx.whoosh(1.0, r, peak=0.75, f_lo=200, f_hi=1400), T1 - 0.8, 0.45)
+    t = TB
+    while t < TC - 0.4:                                    # latidos
+        u = (t - TB) / max(0.1, TC - TB)
+        place(mus, timpani(m2f(28), 0.9, r, 0.8), t, 0.7 + 0.3 * u)
+        place(mus, timpani(m2f(28), 0.7, r, 0.8), t + 0.24, 0.5 + 0.3 * u)
+        t += 1.3 - 0.5 * u
+    place(mus, fx.whoosh(1.6, r, peak=0.85, f_lo=300, f_hi=3000), TC - 1.5, 0.6)
+    place(mus, cymbal(0.7, r, 3.5, bright=0.6), TC, 0.6)
+    place(mus, timpani(m2f(26), 1.0, r, 3.5), TC, 1.0)
+    place(mus, pad([m2f(n) for n in (45, 46, 52, 58)], 3.0, 0.8, r, 0.05, 1.5, 1400.0, 14.0), TC, 0.8)
+    t = TC + 3.0
+    while t < TCTA - 0.3:                                  # después del susto: notas sueltas
+        place(mus, musicbox(m2f(mel[k % len(mel)] + 12), 0.4, r, 2.6), t, 0.35)
+        t += 2 * B; k += 1
+    place(mus, triangle(0.35, r, 1.6), TCTA, 0.5)
+    END = VOZ + 0.4
+    place(mus, timpani(m2f(28), 1.0, r, 3.0), END, 1.0)
+    place(mus, musicbox(m2f(88), 0.7, r, 3.0), END + 0.4, 0.6)
+    # efectos atados a frases
+    for fr, kind, dt in getattr(cfg, "SFX", []):
+        t0 = t_of(PH[fr][0]) + dt
+        if kind == "creak":
+            place(sfx, fx.creak(1.4, r, 70, 140), t0, 0.5)
+        elif kind == "puerta":
+            place(sfx, fx.creak(2.2, r, 45, 110, scale=0.7), t0, 0.6)
+        elif kind == "pasos":
+            for j in range(5):
+                place(sfx, fx.stroll_step(r, 0.3), t0 + j * 0.42, 0.9)
+        elif kind == "golpe":
+            place(sfx, timpani(m2f(30), 1.0, r, 1.5), t0, 1.0)
+        elif kind == "silbido":                            # silbido largo y triste que cae
+            n = int(1.9 * SR); tt_ = np.arange(n) / SR
+            f = 1650 - 520 * (tt_ / 1.9) ** 1.4 + 18 * np.sin(2 * np.pi * 5.2 * tt_)
+            ph = 2 * np.pi * np.cumsum(f) / SR
+            env = np.minimum(1, tt_ / 0.25) * np.minimum(1, (1.9 - tt_) / 0.6)
+            y = (np.sin(ph) + 0.03 * r.standard_normal(n)) * env * 0.35
+            place(sfx, lp(y, 4000), t0, 1.0)
+    mus = mus[:, :int(TOTAL * SR)]
+    sfx = sfx[:, :int(TOTAL * SR)]
+    fade = np.ones(mus.shape[1]); n = int(0.8 * SR); fade[-n:] = np.linspace(1, 0, n)
+    mus = norm_to(lp(mus * fade, 8000), -16.0, "integrated")
+    snd = os.path.join(cfg.HERE, "sound")
+    os.makedirs(snd, exist_ok=True)
+    tmpv = os.path.join(snd, "_voz.wav")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(cfg.HERE, "voice", "original.mp3"), "-ar", str(SR), "-ac", "2", tmpv], check=True)
+    v, _ = read_wav(tmpv)
+    mix = np.zeros_like(mus)
+    mix[:, :min(v.shape[1], mix.shape[1])] = v[:, :mix.shape[1]]
+    lv = integrated(mix)
+    mix = mix + mus * dbg((lv - 13) - integrated(mus))
+    if np.max(np.abs(sfx)) > 0:
+        mix = mix + sfx * fade * dbg((lv - 12) - integrated(sfx))
+    mix *= 0.95 / np.max(np.abs(mix))
+    write_wav(os.path.join(snd, "_mix.wav"), mix)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(snd, "_mix.wav"), "-af", "loudnorm=I=-14:TP=-1", "-ar", "48000",
+                    os.path.join(snd, "mix.wav")], check=True)
+    os.remove(tmpv)
+    os.remove(os.path.join(snd, "_mix.wav"))
+    print("música de misterio lista:", TOTAL, "s")
 
 
 # =============================================================== final
