@@ -1,0 +1,23 @@
+# Finanzas: pendientes por el límite de 200 de Blotato
+
+El 8 dic 2026 el usuario decidió que Fe Animada usa primero los espacios libres. Estos pendientes de finanzas se programan el **jueves 10 dic**. El punto 0 se hace el 8 dic a las 23:00Z porque es para el 9 dic.
+
+(lista copiada del recordatorio trig_01D9xce25L6uLPF3ondK62Xn, 8 dic 2026)
+
+Antes de cada uno, revisa con list_schedules (cursor base64('<ISO>_0')) que no exista ya. Si create_post devuelve 20010 (límite 200), para, registra lo que sí quedó, crea con send_later un recordatorio para el día siguiente a las 23:00Z con lo que falte y avísale al usuario.
+
+0) FOTO gotagota IG+FB a 2026-12-09T17:00Z (commit 44523a34215442b4912911517511ce950157069b; publicados/fotos/foto_gotagota.jpg; textos de publicados/fotos/textos.json gotagota / gotagota_fb). Se hace el 8 dic.
+1) MEME credito (commit c286274e6b85aa9e9a7689952124e3161a261b77) a 2026-12-13T22:00Z: faltan Instagram y Facebook; luego sus historias IG+FB a 2026-12-13T22:20Z.
+2) MEMES semanal 2026-12-14T22:00Z y porhora 2026-12-15T22:00Z (mismo commit c286274e…), en las 4 redes, + historias "Nuevo meme" a las 22:20Z de su día.
+   URL: https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/<commit>/entregas/memes/meme_N.mp4 y publicados/historias/historia_N.jpg. Textos de oficina/memes/textos.json[N] (title para YouTube; youtube/tiktok/instagram/facebook para cada red; Instagram máx. 5 hashtags). Ajustes: YouTube public, notify true, kids false, synthetic true; TikTok título, PUBLIC_TO_EVERYONE, disabled* false, branded/yourBrand false, isAiGenerated true, videoCoverTimestamp 500; Instagram reel shareToFeed true isAiGenerated true; Facebook reel pageId 1171848346011744 isAiGenerated true.
+3) FOTO reto52 IG+FB a 2026-12-19T17:00Z e HISTORIAS reto52 IG+FB a 2026-12-19T18:20Z (commit 6d56526c1a5c82825fafdf70c88fb16d33f3a5a1; foto publicados/fotos/foto_reto52.jpg con textos de publicados/fotos/textos.json reto52 / reto52_fb; historia publicados/historias/historia_reto52.jpg texto "Nuevo video").
+4) SHORT DÍA 29 (unoxciento) a 2026-12-20T01:00Z (commit a93355785d88d0c731a96dd1a78c6940fad7c131), su historia a 01:20Z y su foto a 2026-12-20T16:00Z.
+5) SHORT DÍA 30 (mil30) a 2026-12-20T18:00Z (commit 7a6137466c08d85a2bcd243bcc6f566cef2e3321), su foto a 2026-12-20T17:00Z y su historia a 18:20Z.
+6) SHORT 31 (aburridos) a 2026-12-21T01:00Z (commit 11b7e4952327bc0826a999ead5163277e56cd721), su historia a 01:20Z y su foto a 2026-12-21T16:00Z.
+7) SHORT 32 (quiebra) a 2026-12-21T18:00Z (commit 21212aeca0e32d30003339c66e6192fe662df7ab), su foto a 2026-12-21T17:00Z y su historia a 18:20Z.
+8) SHORT 33 (mbappe) a 2026-12-22T01:00Z (commit 39e003d79549aaf1cd8c7b5e5712f6c7d756ab9d), su historia a 01:20Z y su foto a 2026-12-22T16:00Z.
+9) SHORT 34 (vender) a 2026-12-22T18:00Z (commit ba40b71af82133d0b974389b188f3671a4e0fbed), su foto a 2026-12-22T17:00Z y su historia a 18:20Z.
+10) SHORT 35 (colchon) a 2026-12-23T01:00Z (commit d767230a522008fb39f10aba2b686241ad45e219), su historia a 01:20Z y su foto a 2026-12-23T16:00Z.
+   Ajustes de cada short (N = nombre, textos de oficina/textos/copys.json[N]): YouTube 60949 con publicados/N.mp4 + title + public + notify + kids false + synthetic true + thumbnailUrl raw main publicados/miniaturas/youtube/N_youtube.jpg; TikTok 73107 con publicados/N_tiktok.mp4, title, PUBLIC_TO_EVERYONE, disabled* false, branded/yourBrand false, isAiGenerated true, videoCoverTimestamp 100; Instagram 91904 reel con publicados/N.mp4, shareToFeed true, coverImageUrl raw main publicados/miniaturas/N_vertical.jpg, isAiGenerated true; Facebook 68648 pageId 1171848346011744 reel con publicados/N_facebook.mp4, isAiGenerated true. Historias IG 91904 + FB 68648 mediaType story texto "Nuevo video". Fotos IG + FB con publicados/fotos/foto_N.jpg y textos.json (N para IG, N_fb para FB).
+
+Después actualiza oficina/PUBLICACIONES.md (tabla Memes y filas 29 a 35), oficina/historias/programadas.md y publicados/fotos/programadas.md con los IDs; luego commit y push.
