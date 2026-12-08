@@ -228,7 +228,7 @@ def draw_karaoke(frame, phrases, t, y=250, size=70):
     return Image.alpha_composite(frame, ov)
 
 
-def render(shots, words, audio, out, total, xfade=0.25, sub_y=250):
+def render(shots, words, audio, out, total, xfade=0.25, sub_y=250, overlay=None, crf=20):
     """shots: lista de (inicio, fin, dict). words: [{w, s, e}]. audio: wav/mp3 ya mezclado."""
     for _, _, sh in shots:
         if sh.get("dust"):
@@ -236,7 +236,7 @@ def render(shots, words, audio, out, total, xfade=0.25, sub_y=250):
     phrases = phrases_from_words(words)
     n = int(round(total * FPS))
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
-                          "-i", "-", "-i", audio, "-map", "0:v", "-map", "1:a", "-t", f"{total:.3f}", "-c:v", "libx264", "-crf", "20",
+                          "-i", "-", "-i", audio, "-map", "0:v", "-map", "1:a", "-t", f"{total:.3f}", "-c:v", "libx264", "-crf", str(crf),
                           "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out],
                          stdin=subprocess.PIPE)
     for i in range(n):
@@ -248,6 +248,8 @@ def render(shots, words, audio, out, total, xfade=0.25, sub_y=250):
             a2, b2, sh2 = shots[j + 1]
             nx = render_shot(sh2, 0.0, b2 - a2)
             fr = Image.blend(fr, nx, (t - (b - xfade)) / xfade)
+        if overlay:
+            fr = overlay(fr, t)
         fr = draw_karaoke(fr, phrases, t, y=sub_y)
         p.stdin.write(fr.convert("RGB").tobytes())
     p.stdin.close(); p.wait()
