@@ -1,0 +1,264 @@
+<title>Plan Fe Animada</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, warm and faithful; plan the user will follow day by day
+   IDEA an Advent-style calendar of 30 little doors, like the one families hang in December
+   PICTURE the channel exactly as it will look (banner, avatar, name, subscribe) above the 30-door calendar
+   COLOUR deep indigo night, mantle red, candle gold, white page
+   TYPE Baloo 2 (round, animated) + Nunito Sans
+   LAYOUT laptop: channel mock full width, calendar + legend side by side; phone: mock, calendar, days list */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#120c26);--ink:light-dark(#1d1730,#f1ecff);--soft:light-dark(#5d5576,#b9b0d6);--line:light-dark(#e6e1f2,#2e2550);--panel:light-dark(#f7f4ff,#1b1336);--indigo:#23164f;--gold:#f2b33d;--red:#c62839;--sky:#3f7fd9;--green:#2f9e6a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",system-ui,sans-serif;line-height:1.05;letter-spacing:-.01em;margin:0}
+h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:14px}
+h3{font-size:21px}
+.band{padding-block:clamp(26px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{background:var(--indigo);color:#fff;padding-bottom:28px}
+.hero h1{font-size:clamp(32px,5vw,52px);margin:6px 0 6px}
+.hero p{color:#d9d1ff;margin:0;max-width:62ch}
+.mock{margin-top:22px;background:#0f0a22;border-radius:18px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.mock .ban{display:block;width:100%;aspect-ratio:1600/264;object-fit:cover}
+.chan{display:flex;gap:18px;align-items:center;padding:16px 20px 18px;flex-wrap:wrap}
+.chan img{width:clamp(64px,9vw,96px);height:clamp(64px,9vw,96px);border-radius:50%;border:3px solid var(--gold)}
+.chan .nm{font-family:"Baloo 2";font-size:clamp(24px,3vw,32px);font-weight:800;line-height:1}
+.chan .hd{color:#b9b0d6;font-size:15px}
+.sub{margin-left:auto;background:var(--red);color:#fff;border-radius:99px;padding:10px 22px;font-weight:700;white-space:nowrap}
+.grid2{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);align-items:start}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.wd{font-size:13px;color:var(--soft);text-align:center;font-weight:700}
+.door{position:relative;display:block;text-decoration:none;color:#fff;border-radius:10px;padding:6px 6px 8px;min-height:74px;background:var(--c);box-shadow:inset 0 -4px 0 rgba(0,0,0,.18)}
+.door:hover,.door:focus-visible{transform:translateY(-2px);outline:3px solid var(--gold);outline-offset:1px}
+.door b{font-family:"Baloo 2";font-size:clamp(20px,2.6vw,28px);line-height:1;display:block}
+.door small{font-size:13px;opacity:.9;display:block}
+.door i{position:absolute;right:6px;top:5px;font-style:normal;font-size:13px}
+.empty{min-height:74px}
+.legend{display:grid;gap:10px;margin-top:2px}
+.lg{display:flex;gap:12px;align-items:flex-start;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.sw{width:22px;height:22px;border-radius:6px;flex:none;margin-top:2px;background:var(--c)}
+.lg p{margin:0;color:var(--soft);font-size:15px}
+.lg strong{color:var(--ink)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:10px;margin-top:16px}
+.fact{border-left:4px solid var(--gold);padding:4px 0 4px 12px}
+.fact b{font-family:"Baloo 2";font-size:28px;line-height:1;display:block}
+.fact span{color:var(--soft);font-size:14px}
+.days{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:12px}
+.day{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--bg);scroll-margin-top:16px;border-top:6px solid var(--c)}
+.day:target{outline:3px solid var(--gold)}
+.day .top{display:flex;justify-content:space-between;gap:10px;color:var(--soft);font-size:14px;font-weight:700}
+.day h3{margin:6px 0 6px}
+.day p{margin:0;color:var(--soft);font-size:15px}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:#fff;background:var(--c);border-radius:99px;padding:1px 10px;margin-top:8px}
+.setup{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.net{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+.net ol{margin:8px 0 0;padding-left:20px}
+.net li{margin-bottom:6px}
+.copy{background:var(--bg);border:1px dashed var(--line);border-radius:10px;padding:10px 12px;font-size:15px;margin-top:8px;white-space:pre-wrap}
+.brand{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:16px;align-items:start}
+.brand figure{margin:0}
+.brand img{width:100%;border-radius:12px;display:block;border:1px solid var(--line)}
+.brand figcaption{font-size:14px;color:var(--soft);margin-top:6px}
+.pp{display:flex;gap:14px;flex-wrap:wrap}
+.pp img{width:120px;border-radius:50%}
+.pp .wm{width:90px;border-radius:0;border:0}
+.routine{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;counter-reset:r}
+.step{background:var(--panel);border-radius:12px;padding:14px 16px;border:1px solid var(--line)}
+.step b{font-family:"Baloo 2";font-size:20px;color:var(--red);display:block}
+.step p{margin:4px 0 0;color:var(--soft);font-size:15px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--soft);font-size:14px}
+.note{color:var(--soft);font-size:14px}
+@media(max-width:900px){.grid2,.brand{grid-template-columns:minmax(0,1fr)}.setup{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.door{min-height:58px;padding:5px 4px 6px}.door small{display:none}.empty{min-height:58px}.sub{margin-left:0}table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:2px 0}.stack td::before{content:attr(data-l);color:var(--soft);font-weight:700}}
+@media(prefers-reduced-motion:reduce){.door:hover{transform:none}}
+</style>
+
+<section class="band hero">
+ <div class="wrap">
+  <h1>Fe Animada: plan de 30 días</h1>
+  <p>Del jueves 10 de diciembre de 2026 al viernes 8 de enero de 2027. Un video diario a las 7:00 PM (hora de Perú) en YouTube, TikTok y Facebook, con Navidad y Día de Reyes incluidos.</p>
+  <div class="mock" aria-label="Así se verá tu canal">
+   <img class="ban" src="img/banner_pc.jpg" alt="Portada del canal Fe Animada">
+   <div class="chan">
+    <img src="img/perfil.jpg" alt="Foto de perfil">
+    <div><div class="nm">Fe Animada</div><div class="hd">@FeAnimada · Historias de Jesús animadas</div></div>
+    <span class="sub">Suscribirse</span>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap grid2">
+  <div>
+   <h2>Los 30 días</h2>
+   <div class="cal" id="cal"></div>
+   <p class="note">Toca un día para ver qué se publica.</p>
+  </div>
+  <div>
+   <h2>Por qué «Fe Animada»</h2>
+   <p>Dos palabras y 5 sílabas, sin tildes ni números: se dice rápido y se escribe igual en las 3 redes. Dice lo que hay en el canal: fe + dibujos animados. No encontré otro canal con ese nombre.</p>
+   <div class="legend" id="legend"></div>
+   <div class="facts">
+    <div class="fact"><b>14</b><span>historias completas (1 ya lista)</span></div>
+    <div class="fact"><b>14</b><span>momentos clave de 60 s</span></div>
+    <div class="fact"><b>2</b><span>videos largos para YouTube</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="background:var(--panel)">
+ <div class="wrap">
+  <h2>Día por día</h2>
+  <div class="days" id="days"></div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2>Día 0: crear las cuentas (mañana, 9 de diciembre)</h2>
+  <p>Usa el mismo nombre y la misma foto en las 3 redes. Si @FeAnimada ya está ocupado, usa @FeAnimadaTV en todas.</p>
+  <div class="setup">
+   <div class="net"><h3>YouTube</h3><ol>
+    <li>Crea un canal nuevo con el nombre <strong>Fe Animada</strong> y el identificador <strong>@FeAnimada</strong>.</li>
+    <li>Personalización: sube la foto de perfil, la portada y la marca de agua (aparece al final de cada video).</li>
+    <li>Verifica tu teléfono en youtube.com/verify, para poder poner miniaturas propias.</li>
+    <li>Crea 3 listas: Milagros de Jesús, Navidad, Parábolas.</li>
+    <li>Al subir cada video, marca «No, no es contenido para niños»: la narración habla de enfermedad y muerte y el público son adultos y familias. Marca también «contenido alterado o sintético».</li>
+    <li>Pega la descripción del canal:</li></ol>
+    <div class="copy">Historias reales de Jesús, contadas en 2 minutos y animadas para que las veas como nunca. Milagros, parábolas y la Navidad, con la Biblia como fuente.
+Nuevo video todos los días a las 7 PM (hora de Perú).
+Suscríbete y comenta qué historia quieres ver.</div></div>
+   <div class="net"><h3>TikTok</h3><ol>
+    <li>Crea una cuenta nueva: nombre <strong>Fe Animada</strong>, usuario <strong>@feanimada</strong>.</li>
+    <li>Sube la foto de perfil (TikTok no tiene portada).</li>
+    <li>En cada video activa la etiqueta «Contenido generado por IA».</li>
+    <li>El enlace en la biografía se activa con 1.000 seguidores: ahí irá tu canal de YouTube.</li>
+    <li>Pega la biografía:</li></ol>
+    <div class="copy">Historias de Jesús animadas ✝️
+Un video nuevo cada día, 7 PM 🇵🇪
+Comenta qué historia quieres ver 👇</div></div>
+   <div class="net"><h3>Facebook</h3><ol>
+    <li>Crea una <strong>Página</strong> (no un perfil personal) llamada <strong>Fe Animada</strong>, categoría «Creador de videos».</li>
+    <li>Nombre de usuario: <strong>@FeAnimada</strong>. Sube la foto de perfil y la portada de Facebook.</li>
+    <li>Agrega el botón «Seguir» y el enlace a tu canal de YouTube.</li>
+    <li>En Meta Business Suite revisa «Monetización»: ahí ves si tu país ya puede ganar con Reels.</li>
+    <li>Pega el «Acerca de»:</li></ol>
+    <div class="copy">Fe Animada: historias de Jesús en dibujos animados. Milagros, parábolas y la Navidad, contadas en 2 minutos. Un video nuevo cada día a las 7 PM (hora de Perú).</div></div>
+  </div>
+  <p class="note">Cuando tengas las 3 cuentas, conéctalas a Blotato y yo dejo los videos programados a las 7 PM. Mientras tanto, te los entrego aquí para que los subas tú.</p>
+ </div>
+</section>
+
+<section class="band" style="background:var(--panel)">
+ <div class="wrap">
+  <h2>Tu marca</h2>
+  <div class="brand">
+   <div>
+    <figure><img src="img/portada_yt.jpg" alt="Portada de YouTube"><figcaption>Portada de YouTube (2560×1440). El nombre y el botón están en la zona que se ve en el celular, la PC y la TV.</figcaption></figure>
+    <figure style="margin-top:14px"><img src="img/portada_fb.jpg" alt="Portada de Facebook"><figcaption>Portada de Facebook (1640×624). El texto está al centro para que no se corte en el celular.</figcaption></figure>
+   </div>
+   <div>
+    <div class="pp"><img src="img/perfil.jpg" alt="Perfil opción 1"><img src="img/perfil2.jpg" alt="Perfil opción 2"><img class="wm" src="img/marca_agua.png" alt="Marca de agua"></div>
+    <p class="note">Perfil 1 (recomendado): Jesús con los brazos abiertos y luz dorada, que llama la atención entre otros canales. Perfil 2: más sereno, fondo de noche. A la derecha, la marca de agua «Suscríbete» para YouTube. Los archivos en tamaño completo te los mando en el chat.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2>Tu rutina diaria (15 minutos)</h2>
+  <div class="routine">
+   <div class="step"><b>7:00 PM · Publica</b><p>El mismo video en las 3 redes, con el título y los hashtags de ese día: #Jesús #Biblia #HistoriasBíblicas #Fe #Dios (en YouTube suma #shorts).</p></div>
+   <div class="step"><b>7:05 PM · Fija un comentario</b><p>Una pregunta que invite a responder, por ejemplo: «¿Tú qué habrías hecho en su lugar? 👇».</p></div>
+   <div class="step"><b>7:05–8:00 PM · Responde</b><p>Contesta todos los comentarios de la primera hora. Las redes muestran más el video cuando hay conversación.</p></div>
+   <div class="step"><b>Domingos · Versículo</b><p>En Facebook y TikTok (modo foto) publica una imagen con el versículo de la semana. Yo te la preparo.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="background:var(--panel)">
+ <div class="wrap">
+  <h2>Metas y qué mirar cada semana</h2>
+  <div class="scroll"><table class="stack">
+   <thead><tr><th>Semana</th><th>Enfoque</th><th>Qué mirar</th><th>Meta posible</th></tr></thead>
+   <tbody>
+    <tr><td data-l="Semana">1 · 10–16 dic</td><td data-l="Enfoque">Publicar todos los días sin fallar</td><td data-l="Qué mirar">Cuántos se quedan en los primeros 3 s</td><td data-l="Meta">50 suscriptores</td></tr>
+    <tr><td data-l="Semana">2 · 17–23 dic</td><td data-l="Enfoque">Camino a la Navidad</td><td data-l="Qué mirar">Qué historia tuvo más vistas y comentarios</td><td data-l="Meta">150 suscriptores</td></tr>
+    <tr><td data-l="Semana">3 · 24–30 dic</td><td data-l="Enfoque">Nochebuena y Navidad (la semana más fuerte)</td><td data-l="Qué mirar">Tiempo de visualización del video largo</td><td data-l="Meta">400 suscriptores</td></tr>
+    <tr><td data-l="Semana">4 · 31 dic–8 ene</td><td data-l="Enfoque">Año nuevo y Día de Reyes; repetir lo que mejor funcionó</td><td data-l="Qué mirar">Suscriptores ganados por cada video</td><td data-l="Meta">700–1.000 suscriptores</td></tr>
+   </tbody></table></div>
+  <p class="note">Las metas son una guía, no una promesa: dependen de cómo responda el público. Para cobrar en YouTube hacen falta 1.000 suscriptores y además 10 millones de vistas en Shorts en 90 días o 4.000 horas de videos largos en un año. Por eso hay 2 videos largos en el plan.</p>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2>Quién hace qué y cuánto cuesta</h2>
+  <div class="scroll"><table class="stack">
+   <thead><tr><th>Tarea</th><th>Quién</th><th>Costo</th></tr></thead>
+   <tbody>
+    <tr><td data-l="Tarea">Guion de cada historia (tú lo apruebas)</td><td data-l="Quién">Claude</td><td data-l="Costo">0</td></tr>
+    <tr><td data-l="Tarea">Video animado completo con voz, música y «Suscríbete»</td><td data-l="Quién">Claude</td><td data-l="Costo">~180 créditos Higgsfield + ~1.800 ElevenLabs</td></tr>
+    <tr><td data-l="Tarea">Momentos de 60 s, videos largos, miniaturas, textos, versículos</td><td data-l="Quién">Claude</td><td data-l="Costo">0 (se hacen con lo ya creado)</td></tr>
+    <tr><td data-l="Tarea">Crear cuentas, publicar o conectar Blotato, responder comentarios</td><td data-l="Quién">Tú</td><td data-l="Costo">0</td></tr>
+   </tbody></table></div>
+  <p class="note">13 historias nuevas × ~180 = ~2.340 créditos de Higgsfield, casi todo tu saldo actual (~2.610). Los videos de Navidad quedan listos antes del 20 de diciembre.</p>
+ </div>
+</section>
+
+<script>
+{
+const T={N:{c:"#c62839",n:"Historia nueva",d:"Video completo de 2 a 2:30 min, animado, con «Suscríbete y comenta» al final."},
+M:{c:"#3f7fd9",n:"Momento clave",d:"60 s del mejor momento de la historia anterior, con su propio gancho. No gasta créditos."},
+C:{c:"#2f9e6a",n:"Video largo",d:"Compilación horizontal de 7 a 10 min para YouTube y Facebook: suma horas de reproducción."},
+X:{c:"#d99413",n:"Especial de fiesta",d:"Nochebuena y Día de Reyes: se publica a las 5 PM, antes de la cena."}};
+const D=[
+["jue 10 dic","N","Ella lo tocó a escondidas… y Jesús se detuvo","La mujer que tocó el manto (Marcos 5). Ya está lista.",1],
+["vie 11 dic","M","El segundo exacto en que Jesús sintió que lo tocaron","Recorte del día 1: el toque y el «¿Quién me ha tocado?»."],
+["sáb 12 dic","N","¿Por qué se rieron de Jesús en la casa de una niña muerta?","La hija de Jairo (Marcos 5). Guion esperando tu visto bueno."],
+["dom 13 dic","M","«Talita cumi»: la frase que levantó a una niña","Recorte del día 3. Versículo de la semana: «No temas, cree solamente» (Marcos 5:36)."],
+["lun 14 dic","N","5 panes, 2 peces y 5.000 personas con hambre: ¿qué hizo Jesús?","La multiplicación de los panes (Juan 6, Marcos 6)."],
+["mar 15 dic","M","Sobraron 12 canastas: el detalle que casi nadie nota","Recorte del día 5."],
+["mié 16 dic","N","Pedro caminó sobre el agua… hasta que miró hacia abajo","Jesús camina sobre el mar (Mateo 14)."],
+["jue 17 dic","M","El momento en que Pedro empezó a hundirse","Recorte del día 7."],
+["vie 18 dic","N","El hombre más odiado del pueblo se subió a un árbol","Zaqueo (Lucas 19)."],
+["sáb 19 dic","M","Lo que Zaqueo prometió delante de todos","Recorte del día 9."],
+["dom 20 dic","N","Un ángel le dio a María la noticia más difícil de su vida","La Anunciación (Lucas 1). Navidad, parte 1. Versículo: «Nada hay imposible para Dios» (Lucas 1:37)."],
+["lun 21 dic","M","La respuesta de María que cambió la historia","Recorte del día 11."],
+["mar 22 dic","N","No había lugar para ellos: el viaje a Belén","José, María y el censo (Lucas 2). Navidad, parte 2."],
+["mié 23 dic","M","Unos 150 km a pie, con María embarazada","Recorte del día 13."],
+["jue 24 dic","X","La noche en que nació Jesús: ¿quiénes llegaron primero?","El nacimiento y los pastores (Lucas 2). Navidad, parte 3. Publicar a las 5 PM."],
+["vie 25 dic","C","La historia completa de la Navidad","Une los días 11, 13 y 15 en un solo video horizontal (~7 min). En TikTok va un momento de 60 s."],
+["sáb 26 dic","N","Le gritaron que se callara… y gritó más fuerte","El ciego Bartimeo (Marcos 10)."],
+["dom 27 dic","M","«Ánimo, levántate, te llama»","Recorte del día 17. Versículo de la semana."],
+["lun 28 dic","N","Llevaba 4 días muerto cuando llegó Jesús","La resurrección de Lázaro (Juan 11)."],
+["mar 29 dic","M","«Jesús lloró»: el versículo más corto de la Biblia","Recorte del día 19 (Juan 11:35)."],
+["mié 30 dic","M","3 milagros para empezar el año con fe","Montaje de 60 s con lo mejor del manto, Jairo y Lázaro."],
+["jue 31 dic","N","Pidió su herencia, lo perdió todo… y volvió a casa","El hijo pródigo (Lucas 15). Para fin de año: una nueva oportunidad."],
+["vie 1 ene","M","El abrazo que nadie esperaba","Recorte del día 22, con un saludo de año nuevo en el texto."],
+["sáb 2 ene","M","El hermano mayor: la parte que casi nadie cuenta","Segundo recorte del día 22."],
+["dom 3 ene","N","Se acabó el vino en la boda: el primer milagro de Jesús","Las bodas de Caná (Juan 2). Versículo de la semana."],
+["lun 4 ene","M","Seis tinajas de piedra llenas hasta el borde","Recorte del día 25."],
+["mar 5 ene","M","Mañana es Día de Reyes: la estrella que los guió","Adelanto del día 28."],
+["mié 6 ene","X","Siguieron una estrella durante meses: ¿qué le llevaron a Jesús?","Los Reyes Magos (Mateo 2). Publicar a las 5 PM."],
+["jue 7 ene","C","Los milagros de Jesús que nadie esperaba","Video largo (~10 min) con manto, Jairo, panes, agua y Lázaro. En TikTok va un momento de 60 s."],
+["vie 8 ene","N","Fue al pozo al mediodía para que nadie la viera","La mujer samaritana (Juan 4). Cierra el mes y anuncia lo que viene."]];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const cal=document.getElementById("cal");
+let h=["Lun","Mar","Mié","Jue","Vie","Sáb","Dom"].map(w=>`<div class="wd">${w}</div>`).join("");
+h+='<div class="empty"></div>'.repeat(3);
+h+=D.map((d,i)=>`<a class="door" href="#d${i+1}" style="--c:${T[d[1]].c}" title="${esc(d[2])}"><b>${i+1}</b><small>${esc(d[0])}</small>${d[4]?'<i>✓</i>':''}${d[1]=="X"?'<i>★</i>':''}</a>`).join("");
+cal.innerHTML=h;
+document.getElementById("legend").innerHTML=Object.values(T).map(t=>`<div class="lg"><span class="sw" style="--c:${t.c}"></span><p><strong>${t.n}.</strong> ${t.d}</p></div>`).join("");
+document.getElementById("days").innerHTML=D.map((d,i)=>`<article class="day" id="d${i+1}" style="--c:${T[d[1]].c}"><div class="top"><span>Día ${i+1}</span><span>${esc(d[0])} · ${d[1]=="X"?"5:00 PM":"7:00 PM"}</span></div><h3>${esc(d[2])}</h3><p>${esc(d[3])}</p><span class="tag">${T[d[1]].n}${d[4]?" · lista":""}</span></article>`).join("");
+}
+</script>
