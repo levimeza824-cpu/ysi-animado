@@ -14,3 +14,12 @@ Material: `make_publi.py`. Los archivos se pasan a Blotato como URL de GitHub ra
 | Jesús camina sobre el agua | dom 14 dic 7 PM | PENDIENTE | PENDIENTE | PENDIENTE | PENDIENTE | PENDIENTE | PENDIENTE |
 
 8 dic 2026: Blotato llegó al límite de 200 publicaciones programadas (plan actual). Faltan 14 publicaciones de Fe Animada.
+
+## Momentos clave de 60 s (`make_momentos.py`, gratis)
+| Momento | Fecha (Lima) | YouTube | Facebook | TikTok |
+|---|---|---|---|---|
+| Manto: el segundo exacto en que Jesús sintió que lo tocaron | mié 9 dic 7 PM | cola | cola | MANUAL (usuario) |
+| Jairo: «Talita cumi» | vie 11 dic 7 PM | cola | cola | cola |
+| Panes: sobraron 12 canastas | dom 13 dic 7 PM | cola | cola | cola |
+| Agua: Pedro empieza a hundirse | mar 15 dic 7 PM | cola | cola | cola |
+("cola" = en `pendientes.json`; la tarea diaria de 8:37 PM Lima lo programa cuando hay espacio.)

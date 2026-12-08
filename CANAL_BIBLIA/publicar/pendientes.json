@@ -1,5 +1,39 @@
 [
  {
+  "key": "momento_manto_youtube",
+  "done": null,
+  "post": {
+   "accountId": "61878",
+   "platform": "youtube",
+   "privacyStatus": "public",
+   "shouldNotifySubscribers": true,
+   "isMadeForKids": false,
+   "containsSyntheticMedia": true,
+   "scheduledTime": "2026-12-10T00:00:00Z",
+   "title": "El segundo exacto en que Jesús sintió que lo tocaron 😱 #Shorts",
+   "mediaUrls": [
+    "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/d527935b3801a79d69e07eb679b38b2fd6675254/CANAL_BIBLIA/publicar/salida/momento_manto.mp4"
+   ],
+   "text": "El segundo exacto en que Jesús sintió que lo tocaron 😱\n\"Hija, tu fe te ha sanado; vete en paz.\" (Marcos 5:34) 🙏\n📖 Marcos 5:24-34 · Lucas 8:42-48\n🎬 La historia completa está en el canal.\n👉 Suscríbete y comenta, para que no te pierdas ningún video.\n#Jesús #Biblia #Shorts #FeAnimada #Fe #Dios"
+  }
+ },
+ {
+  "key": "momento_manto_facebook",
+  "done": null,
+  "post": {
+   "accountId": "68648",
+   "platform": "facebook",
+   "pageId": "1076409892232627",
+   "scheduledTime": "2026-12-10T00:00:00Z",
+   "mediaType": "reel",
+   "isAiGenerated": true,
+   "mediaUrls": [
+    "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/d527935b3801a79d69e07eb679b38b2fd6675254/CANAL_BIBLIA/publicar/salida/momento_manto.mp4"
+   ],
+   "text": "El segundo exacto en que Jesús sintió que lo tocaron 😱\n\"Hija, tu fe te ha sanado; vete en paz.\" (Marcos 5:34) 🙏\n📖 Marcos 5:24-34 · Lucas 8:42-48\n🎬 La historia completa está en esta página.\n#Jesús #Biblia #FeAnimada #Fe #Dios"
+  }
+ },
+ {
   "key": "jairo_carrusel_fb",
   "done": null,
   "post": {
@@ -38,6 +72,62 @@
     "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/a90aacb46451e9f98707e592e51721cf2f3f8082/CANAL_BIBLIA/publicar/salida/jairo_dato3_tt.jpg"
    ],
    "text": "¿Sabías esto de la hija de Jairo? 😮 Desliza 👉 Video completo hoy a las 7 PM en mi perfil 🎬 #Jesús #Biblia #SabíasQue #FeAnimada #HistoriasBíblicas #fyp"
+  }
+ },
+ {
+  "key": "momento_jairo_youtube",
+  "done": null,
+  "post": {
+   "accountId": "61878",
+   "platform": "youtube",
+   "privacyStatus": "public",
+   "shouldNotifySubscribers": true,
+   "isMadeForKids": false,
+   "containsSyntheticMedia": true,
+   "scheduledTime": "2026-12-12T00:00:00Z",
+   "title": "«Talita cumi»: la frase que levantó a una niña 😱 #Shorts",
+   "mediaUrls": [
+    "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/d527935b3801a79d69e07eb679b38b2fd6675254/CANAL_BIBLIA/publicar/salida/momento_jairo.mp4"
+   ],
+   "text": "«Talita cumi»: la frase que levantó a una niña 😱\n\"No temas, cree solamente.\" (Marcos 5:36) 🙏\n📖 Marcos 5:35-43 · Lucas 8:49-56\n🎬 La historia completa está en el canal.\n👉 Suscríbete y comenta, para que no te pierdas ningún video.\n#Jesús #Biblia #Shorts #FeAnimada #Fe #Dios"
+  }
+ },
+ {
+  "key": "momento_jairo_facebook",
+  "done": null,
+  "post": {
+   "accountId": "68648",
+   "platform": "facebook",
+   "pageId": "1076409892232627",
+   "scheduledTime": "2026-12-12T00:00:00Z",
+   "mediaType": "reel",
+   "isAiGenerated": true,
+   "mediaUrls": [
+    "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/d527935b3801a79d69e07eb679b38b2fd6675254/CANAL_BIBLIA/publicar/salida/momento_jairo.mp4"
+   ],
+   "text": "«Talita cumi»: la frase que levantó a una niña 😱\n\"No temas, cree solamente.\" (Marcos 5:36) 🙏\n📖 Marcos 5:35-43 · Lucas 8:49-56\n🎬 La historia completa está en esta página.\n#Jesús #Biblia #FeAnimada #Fe #Dios"
+  }
+ },
+ {
+  "key": "momento_jairo_tiktok",
+  "done": null,
+  "post": {
+   "accountId": "74276",
+   "platform": "tiktok",
+   "privacyLevel": "PUBLIC_TO_EVERYONE",
+   "disabledComments": false,
+   "disabledDuet": false,
+   "disabledStitch": false,
+   "isBrandedContent": false,
+   "isYourBrand": false,
+   "isAiGenerated": true,
+   "scheduledTime": "2026-12-12T00:00:00Z",
+   "title": "«Talita cumi»: la frase que levantó a una niña",
+   "videoCoverTimestamp": 1000,
+   "mediaUrls": [
+    "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/d527935b3801a79d69e07eb679b38b2fd6675254/CANAL_BIBLIA/publicar/salida/momento_jairo.mp4"
+   ],
+   "text": "«Talita cumi»: la frase que levantó a una niña 😱 \"No temas, cree solamente.\" (Marcos 5:36) 🙏 La historia completa está en mi perfil. #Jesús #Biblia #HistoriasBíblicas #FeAnimada #Fe #fyp"
   }
  },
  {
@@ -154,6 +244,62 @@
   }
  },
  {
+  "key": "momento_panes_youtube",
+  "done": null,
+  "post": {
+   "accountId": "61878",
+   "platform": "youtube",
+   "privacyStatus": "public",
+   "shouldNotifySubscribers": true,
+   "isMadeForKids": false,
+   "containsSyntheticMedia": true,
+   "scheduledTime": "2026-12-14T00:00:00Z",
+   "title": "Sobraron 12 canastas: el detalle que casi nadie nota 😮 #Shorts",
+   "mediaUrls": [
+    "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/d527935b3801a79d69e07eb679b38b2fd6675254/CANAL_BIBLIA/publicar/salida/momento_panes.mp4"
+   ],
+   "text": "Sobraron 12 canastas: el detalle que casi nadie nota 😮\nDios no necesita que le des mucho: solo lo que tienes. 🙏\n📖 Juan 6:1-15 · Mateo 14:13-21\n🎬 La historia completa está en el canal.\n👉 Suscríbete y comenta, para que no te pierdas ningún video.\n#Jesús #Biblia #Shorts #FeAnimada #Fe #Dios"
+  }
+ },
+ {
+  "key": "momento_panes_facebook",
+  "done": null,
+  "post": {
+   "accountId": "68648",
+   "platform": "facebook",
+   "pageId": "1076409892232627",
+   "scheduledTime": "2026-12-14T00:00:00Z",
+   "mediaType": "reel",
+   "isAiGenerated": true,
+   "mediaUrls": [
+    "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/d527935b3801a79d69e07eb679b38b2fd6675254/CANAL_BIBLIA/publicar/salida/momento_panes.mp4"
+   ],
+   "text": "Sobraron 12 canastas: el detalle que casi nadie nota 😮\nDios no necesita que le des mucho: solo lo que tienes. 🙏\n📖 Juan 6:1-15 · Mateo 14:13-21\n🎬 La historia completa está en esta página.\n#Jesús #Biblia #FeAnimada #Fe #Dios"
+  }
+ },
+ {
+  "key": "momento_panes_tiktok",
+  "done": null,
+  "post": {
+   "accountId": "74276",
+   "platform": "tiktok",
+   "privacyLevel": "PUBLIC_TO_EVERYONE",
+   "disabledComments": false,
+   "disabledDuet": false,
+   "disabledStitch": false,
+   "isBrandedContent": false,
+   "isYourBrand": false,
+   "isAiGenerated": true,
+   "scheduledTime": "2026-12-14T00:00:00Z",
+   "title": "Sobraron 12 canastas: el detalle que casi nadie nota",
+   "videoCoverTimestamp": 1000,
+   "mediaUrls": [
+    "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/d527935b3801a79d69e07eb679b38b2fd6675254/CANAL_BIBLIA/publicar/salida/momento_panes.mp4"
+   ],
+   "text": "Sobraron 12 canastas: el detalle que casi nadie nota 😮 Dios no necesita que le des mucho: solo lo que tienes. 🙏 La historia completa está en mi perfil. #Jesús #Biblia #HistoriasBíblicas #FeAnimada #Fe #fyp"
+  }
+ },
+ {
   "key": "agua_carrusel_fb",
   "done": null,
   "post": {
@@ -264,6 +410,62 @@
    "mediaUrls": [
     "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/a90aacb46451e9f98707e592e51721cf2f3f8082/CANAL_BIBLIA/publicar/salida/historia_agua.jpg"
    ]
+  }
+ },
+ {
+  "key": "momento_agua_youtube",
+  "done": null,
+  "post": {
+   "accountId": "61878",
+   "platform": "youtube",
+   "privacyStatus": "public",
+   "shouldNotifySubscribers": true,
+   "isMadeForKids": false,
+   "containsSyntheticMedia": true,
+   "scheduledTime": "2026-12-16T00:00:00Z",
+   "title": "El momento en que Pedro empezó a hundirse 🌊 #Shorts",
+   "mediaUrls": [
+    "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/d527935b3801a79d69e07eb679b38b2fd6675254/CANAL_BIBLIA/publicar/salida/momento_agua.mp4"
+   ],
+   "text": "El momento en que Pedro empezó a hundirse 🌊\nNo mires las olas: mira a Jesús. 🙏\n📖 Mateo 14:22-33\n🎬 La historia completa está en el canal.\n👉 Suscríbete y comenta, para que no te pierdas ningún video.\n#Jesús #Biblia #Shorts #FeAnimada #Fe #Dios"
+  }
+ },
+ {
+  "key": "momento_agua_facebook",
+  "done": null,
+  "post": {
+   "accountId": "68648",
+   "platform": "facebook",
+   "pageId": "1076409892232627",
+   "scheduledTime": "2026-12-16T00:00:00Z",
+   "mediaType": "reel",
+   "isAiGenerated": true,
+   "mediaUrls": [
+    "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/d527935b3801a79d69e07eb679b38b2fd6675254/CANAL_BIBLIA/publicar/salida/momento_agua.mp4"
+   ],
+   "text": "El momento en que Pedro empezó a hundirse 🌊\nNo mires las olas: mira a Jesús. 🙏\n📖 Mateo 14:22-33\n🎬 La historia completa está en esta página.\n#Jesús #Biblia #FeAnimada #Fe #Dios"
+  }
+ },
+ {
+  "key": "momento_agua_tiktok",
+  "done": null,
+  "post": {
+   "accountId": "74276",
+   "platform": "tiktok",
+   "privacyLevel": "PUBLIC_TO_EVERYONE",
+   "disabledComments": false,
+   "disabledDuet": false,
+   "disabledStitch": false,
+   "isBrandedContent": false,
+   "isYourBrand": false,
+   "isAiGenerated": true,
+   "scheduledTime": "2026-12-16T00:00:00Z",
+   "title": "El momento en que Pedro empezó a hundirse",
+   "videoCoverTimestamp": 1000,
+   "mediaUrls": [
+    "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/d527935b3801a79d69e07eb679b38b2fd6675254/CANAL_BIBLIA/publicar/salida/momento_agua.mp4"
+   ],
+   "text": "El momento en que Pedro empezó a hundirse 🌊 No mires las olas: mira a Jesús. 🙏 La historia completa está en mi perfil. #Jesús #Biblia #HistoriasBíblicas #FeAnimada #Fe #fyp"
   }
  }
 ]
