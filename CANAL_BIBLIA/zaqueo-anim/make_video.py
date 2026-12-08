@@ -1,0 +1,146 @@
+# "Zaqueo" — 2D animado (clips Seedance + karaoke + llamado a la acción).
+# Uso: PY make_video.py [inicio fin]  -> Zaqueo.mp4 (o un tramo de prueba)
+import os, sys, json, math, subprocess
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", "_motor"))
+sys.path.insert(0, HERE)
+import motion
+from motion import render, W, H, FONT_B, ease
+from plan import S
+
+TOTAL = 154.2
+CTA_AT = 148.88
+V = lambda n: os.path.join(HERE, "vid", f"{n}.mp4")
+M = lambda f: os.path.join(HERE, "..", "manto-anim", "vid", f)
+
+raw = json.load(open(os.path.join(HERE, "voice", "words_scribe.json")))["words"]
+Q = '"\u201c\u201d'
+words = [{"w": "".join(c for c in x["text"] if c not in Q), "s": x["start"], "e": x["end"]} for x in raw if x["type"] == "word"]
+
+T = json.load(open(os.path.join(HERE, "times.json")))   # [(id, inicio)...,("end", fin)]
+T[-1][1] = TOTAL
+
+
+def dur(p):
+    return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p]))
+
+
+SH = []
+for (i, a), (_, b) in zip(T, T[1:]):
+    img = [s for s in S if s[0] == i][0][2]
+    src = os.path.join(HERE, img[1]) if isinstance(img, tuple) else V(i)
+    need = b - a + 0.3
+    sp = max(0.8, min(1.6, dur(src) / need)) if dur(src) < need else 1.0
+    if i == 38:
+        sp = 0.8
+    SH.append((a, b, {"video": src, "speed": sp, "zoom": 1.06}))
+
+# ---------- llamado a la acción: botón SUSCRÍBETE (se toca y queda SUSCRITO) + globo COMENTA
+F_BTN = ImageFont.truetype(FONT_B, 66)
+F_SM = ImageFont.truetype(FONT_B, 54)
+
+
+def pop(x):  # 0→1 con rebote
+    if x <= 0: return 0.0
+    if x >= 1: return 1.0
+    return 1 + 2.2 * (x - 1) ** 3 + 1.2 * (x - 1) ** 2
+
+
+def button(subscribed):
+    w, h = 700, 150
+    im = Image.new("RGBA", (w + 40, h + 40), (0, 0, 0, 0))
+    sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle((24, 30, 24 + w, 30 + h), 75, fill=(0, 0, 0, 140))
+    im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(10)))
+    d = ImageDraw.Draw(im)
+    col = (90, 90, 96, 255) if subscribed else (225, 30, 40, 255)
+    d.rounded_rectangle((20, 20, 20 + w, 20 + h), 75, fill=col)
+    # ícono: campana (sin suscribir: triángulo de play)
+    cx, cy = 20 + 95, 20 + h // 2
+    if subscribed:
+        d.line([(cx - 26, cy + 2), (cx - 6, cy + 24), (cx + 30, cy - 22)], fill=(255, 255, 255, 255), width=12, joint="curve")
+    else:
+        d.rounded_rectangle((cx - 42, cy - 30, cx + 42, cy + 30), 16, fill=(255, 255, 255, 255))
+        d.polygon([(cx - 12, cy - 16), (cx - 12, cy + 16), (cx + 16, cy)], fill=col)
+    txt = "SUSCRITO" if subscribed else "SUSCRÍBETE"
+    tw = d.textlength(txt, font=F_BTN)
+    d.text((20 + 165 + (w - 185 - tw) / 2, cy - 40), txt, font=F_BTN, fill=(255, 255, 255, 255))
+    return im
+
+
+def bubble():
+    w, h = 560, 140
+    im = Image.new("RGBA", (w + 40, h + 80), (0, 0, 0, 0))
+    sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle((24, 30, 24 + w, 30 + h), 40, fill=(0, 0, 0, 140))
+    im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(10)))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle((20, 20, 20 + w, 20 + h), 40, fill=(255, 255, 255, 250))
+    d.polygon([(90, 20 + h - 2), (80, 20 + h + 50), (150, 20 + h - 2)], fill=(255, 255, 255, 250))
+    # tres puntitos + texto
+    for k in range(3):
+        d.ellipse((60 + k * 34, 20 + h // 2 - 11, 82 + k * 34, 20 + h // 2 + 11), fill=(225, 30, 40, 255))
+    d.text((190, 20 + h // 2 - 33), "COMENTA", font=F_SM, fill=(30, 30, 36, 255))
+    return im
+
+
+BTN0, BTN1, BUB = button(False), button(True), bubble()
+
+
+def place_scaled(frame, im, cx, cy, s):
+    if s <= 0.02:
+        return
+    w, h = max(1, int(im.size[0] * s)), max(1, int(im.size[1] * s))
+    frame.alpha_composite(im.resize((w, h), Image.LANCZOS), (int(cx - w / 2), int(cy - h / 2)))
+
+
+def hand(frame, x, y, press):
+    """mano (cursor) simple que toca el botón"""
+    d = ImageDraw.Draw(frame)
+    r = 38 - 8 * press
+    d.ellipse((x - r - 4, y - r - 4, x + r + 4, y + r + 4), fill=(0, 0, 0, 90))
+    d.ellipse((x - r, y - r, x + r, y + r), fill=(255, 255, 255, 235))
+    if press > 0.2:
+        rr = 60 + 50 * press
+        d.ellipse((x - rr, y - rr, x + rr, y + rr), outline=(255, 255, 255, int(200 * (1 - press))), width=6)
+
+
+def overlay(frame, t):
+    u = t - CTA_AT
+    if u < -0.1 or t > TOTAL:
+        return frame
+    by, cy2 = 1380, 1590
+    s = pop((u + 0.1) / 0.45)
+    if u > 4.9:
+        s *= max(0.0, 1 - (u - 4.9) / 0.4)
+    tap = 1.05
+    sub = u > tap
+    bump = 1 + (0.08 * math.sin(min(1, (u - tap) / 0.25) * math.pi) if 0 < u - tap < 0.25 else 0)
+    place_scaled(frame, BTN1 if sub else BTN0, W / 2, by, s * bump)
+    # mano que se acerca y toca
+    if 0.35 < u < tap + 0.55:
+        k = ease(min(1, (u - 0.35) / (tap - 0.35)))
+        hx, hy = W / 2 + 210 + (1 - k) * 260, by + 30 + (1 - k) * 260
+        press = max(0.0, min(1, (u - tap + 0.1) / 0.4))
+        hand(frame, hx, hy, press)
+    sb = pop((u - 0.85) / 0.45)
+    if u > 4.9:
+        sb *= max(0.0, 1 - (u - 4.9) / 0.4)
+    place_scaled(frame, BUB, W / 2, cy2, sb * (1 + 0.03 * math.sin(u * 5)))
+    return frame
+
+
+if __name__ == "__main__":
+    out = os.path.join(HERE, "out", "master.mp4")
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    audio = os.path.join(HERE, "sound", "mix.wav")
+    if len(sys.argv) == 3:   # tramo de prueba
+        a, b = float(sys.argv[1]), float(sys.argv[2])
+        sh = [(max(0, x - a), y - a, dict(d)) for x, y, d in SH if y > a and x < b]
+        ws = [{"w": w["w"], "s": w["s"] - a, "e": w["e"] - a} for w in words if a <= w["s"] < b]
+        CTA_AT -= a
+        os.system(f"ffmpeg -v error -y -ss {a} -t {b - a} -i {audio} {os.path.join(HERE, 'tramo.wav')}")
+        print(render(sh, ws, os.path.join(HERE, "tramo.wav"), os.path.join(HERE, "tramo.mp4"), b - a, overlay=overlay))
+    else:
+        print(render(SH, words, audio, out, TOTAL, overlay=overlay, crf=21))
