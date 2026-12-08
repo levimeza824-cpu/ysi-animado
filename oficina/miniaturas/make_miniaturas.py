@@ -79,6 +79,7 @@ _cur = ["dinero"]
 
 def badge(d, x, y, px):
     txt, col = BADGES[_cur[0]]
+    px = int(px * min(1, 18 / len(txt)))           # nombres largos: misma anchura que "DINERO EN 1 MINUTO"
     d.rounded_rectangle([x, y, x + F(px).getlength(txt) + px * 1.2, y + px * 1.8], px * 0.5, fill=col, outline=LINE, width=4)
     d.text((x + px * 0.6, y + px * 0.9), txt, font=F(px), fill=WHITE, anchor="lm")
 
