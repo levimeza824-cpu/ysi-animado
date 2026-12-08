@@ -36,6 +36,7 @@ Desde el lun 7 dic 2026: **2 shorts diarios** — 13:00 Lima / 12:00 CDMX (18:00
 | 30 | ¿Y si inviertes $1.000 al mes 30 años? | 20 dic 1 PM | PENDIENTE (límite 200) | | | |
 | 31 | ¿Y si abres el negocio más aburrido? (lavandería, purificadora, estacionamiento) | 20 dic 8 PM | PENDIENTE (límite 200) | | | |
 | 32 | ¿Y si firmas un contrato millonario y terminas en la quiebra? (futbolista) | 21 dic 1 PM | PENDIENTE (límite 200) | | | |
+| 33 | ¿Cuánto gana Mbappé mientras tú ganas el sueldo mínimo? (Perú) | 21 dic 8 PM | PENDIENTE (límite 200) | | | |
 
 Días 6–10: guiones listos en `oficina/guiones/`. Falta la voz (créditos de ElevenLabs agotados: plan Starter $6/mes o esperar al reinicio ~2 ene 2027).
 
