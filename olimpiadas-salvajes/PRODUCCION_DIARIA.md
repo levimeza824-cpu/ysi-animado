@@ -39,7 +39,7 @@ Esta receta la sigue la tarea programada de cada día. Formato y reglas: `CANAL.
    - YouTube `60949`: title = título, privacyStatus public, shouldNotifySubscribers true, isMadeForKids false, containsSyntheticMedia true (sin thumbnailUrl: la cuenta no está verificada).
    - TikTok `73107`: privacyLevel PUBLIC_TO_EVERYONE, comentarios/dueto/stitch habilitados, isBrandedContent false, isYourBrand false, isAiGenerated true.
    - Instagram `91904`: mediaType reel, shareToFeed true.
-   - Facebook `68648`: pageId `1171848346011744`, mediaType reel.
+   - Facebook `70152`: pageId `1171848346011744`, mediaType reel.
    - Texto: título + 1 frase + hashtags `#olimpiadassalvajes #animales #humor #animalesgraciosos #ia`.
 4. Anota el episodio en `EPISODIOS.md` (número, competencia, animales, fecha programada, créditos gastados, ids de Blotato) y haz push.
 5. Al final, deja un resumen corto: qué episodio se hizo, cuándo sale y cuánto saldo queda, para que el usuario pueda frenarlo antes de que se publique.
