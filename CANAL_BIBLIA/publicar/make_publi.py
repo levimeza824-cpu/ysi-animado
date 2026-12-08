@@ -28,6 +28,10 @@ V = {  # nombre: (carpeta, video, [(imagen, línea normal, palabra roja, línea 
     ("3.png", "Su nombre significa", "PURO", "pero todo el pueblo lo llamaba ladrón"),
     ("16.png", "Para ver a Jesús se subió a un", "SICÓMORO", "un árbol de ramas bajas y fuertes"),
     ("27.png", "Prometió devolver", "4 VECES MÁS", "y la ley solo pedía una quinta parte extra")]),
+ "anunciacion": ("anunciacion-anim", "La_Anunciacion.mp4", [
+    ("4.png", "Nazaret era tan pequeño que decían", "¿DE NAZARET?", "¿puede salir algo bueno de ahí?"),
+    ("25.png", "Zacarías dudó del ángel y se quedó", "MUDO", "hasta que nació su hijo, Juan el Bautista"),
+    ("36.png", "El nombre Jesús significa", "DIOS SALVA", "y fue el ángel quien se lo dio")]),
 }
 
 

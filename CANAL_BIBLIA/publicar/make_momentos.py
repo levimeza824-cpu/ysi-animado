@@ -15,6 +15,8 @@ M = {  # nombre: (video, words, frase inicial, frase final, gancho)
           "El momento en que Pedro empezó a hundirse"),
  "zaqueo": ("zaqueo-anim/Zaqueo.mp4", "zaqueo-anim/voice/words_scribe.json", 62.8, "perdido.",
             "Jesús se detuvo bajo el árbol… y lo llamó por su nombre"),
+ "anunciacion": ("anunciacion-anim/La_Anunciacion.mp4", "anunciacion-anim/voice/words_scribe.json", 72.0, "dicho.",
+                 "La respuesta de María que cambió la historia"),
 }
 
 
