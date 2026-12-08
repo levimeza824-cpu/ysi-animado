@@ -423,6 +423,20 @@ class Drawer:
         self.save(im, "trofeo.png", w, h)
         self.faces("trofeo", 0.5, 0.3, 0.42, ("feliz", "susto", "sobrado"))
 
+    def piramide(self):
+        w, h = 760, 520
+        im, d = new(w, h)
+        d.polygon(B([20, 500, 380, 30, 740, 500]), fill=(240, 200, 110, 255), outline=LINE)
+        d.polygon(B([380, 30, 740, 500, 470, 500]), fill=(210, 165, 80, 255))
+        for k in range(1, 7):
+            y = 30 + k * 67
+            x0 = 380 - (y - 30) * 360 / 470
+            x1 = 380 + (y - 30) * 360 / 470
+            d.line(B([x0, y, x1, y]), fill=(180, 135, 60, 255), width=3 * S)
+        d.line(B([20, 500, 380, 30, 740, 500, 20, 500]), fill=LINE, width=LW, joint="curve")
+        self.save(im, "piramide.png", w, h)
+        self.faces("piramide", 0.45, 0.62, 0.3, ("susto", "dormido"))
+
     def boveda(self):
         w, h = 700, 700
         im, d = new(w, h)

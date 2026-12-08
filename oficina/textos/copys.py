@@ -195,6 +195,12 @@ D = {
   cta="👇 Comenta si conoces un caso así.\n🔁 Compártelo con el amigo que gasta todo el día de pago.",
   manana="⏭️ En el próximo video: ¿cuánto gana Mbappé mientras tú ganas el sueldo mínimo? ⚽",
   tags="#futbol #finanzaspersonales #dinero #ahorro"),
+"mbappe": dict(
+  title="¿Cuánto gana MBAPPÉ mientras tú ganas el SUELDO MÍNIMO? ⚽💸",
+  body="Tú trabajas todo un mes por S/ 1.230… y él gana eso en menos tiempo del que tardas en tomarte un café ☕😳\n\nHicimos la cuenta por día, por minuto y por año. El último número es de otro planeta 👀",
+  cta="👇 Comenta cuánto tardas tú en ganar lo que él gana en un minuto.\n🔁 Compártelo con el amigo que es fan de Mbappé.",
+  manana="⏭️ En el próximo video: ¿qué pasaría si vendes lo que ya sabes hacer? 💡",
+  tags="#futbol #mbappe #sueldominimo #finanzaspersonales"),
 }
 
 COVER_MS = 100  # TikTok: la miniatura va en los primeros 0,2 s
