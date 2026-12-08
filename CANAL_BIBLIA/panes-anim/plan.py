@@ -1,0 +1,76 @@
+# Planos de "Los cinco panes y los dos peces": (id, palabra donde empieza, imagen | ("reuse", ruta relativa), movimiento, refs)
+# refs: J = Jesús+mujer, P = Jairo+Pedro, G = niña+madre+Santiago+Juan
+REF = {"J": "6048388b-3148-482f-b4d3-9c5fa1f4eab7", "P": "45f3ac71-fd1d-42e0-9c5e-874d621dd7bb", "G": "7568cb0d-872b-41f9-8bd8-c1bf8bc43048"}
+STYLE = ("Polished flat 2D vector motion-graphics illustration, same style and same characters as the reference sheets "
+         "(Jesus: long wavy brown hair, short beard, white tunic, deep red mantle; Peter: curly gray-black hair and beard, brown tunic, sand sash; "
+         "James: short dark beard, olive-green tunic; John: young clean-shaven, sky-blue tunic; Andrew: Peter's younger brother, short dark-brown beard, rust-orange tunic; "
+         "Philip: thin, short light-brown beard, mustard-yellow tunic; the boy: about 9 years old, short curly black hair, plain tan tunic with brown sash), "
+         "smooth gradients, soft glow, no outlines, no text, single image (not a comic, no panels), vertical 9:16 composition. ")
+NOJ = "Jesus is NOT in this scene. "
+MOV = "2D flat vector animation, keep the exact illustration style and characters, smooth character animation. "
+JV = "../jairo-anim/vid/"
+MV = "../manto-anim/vid/"
+S = [
+ (1, "Este", "four ancient scrolls lying side by side on a wooden table in a lamp-lit room, each one glowing with warm golden light, light rays rising from them. No people. " + NOJ,
+     "the four scrolls glow brighter one after another, golden light rises, dust floats, slow push-in.", "P"),
+ (2, "Y", ("reuse", JV + "33.mp4"), None, None),
+ (3, "Ese", "Jesus receives sad news from a dusty messenger on the shore of a lake, Jesus lowers his eyes in grief, Peter, James and John around him with sad faces.",
+     "the messenger speaks, Jesus closes his eyes in grief and bows his head, the disciples comfort him, slow push-in.", "JPG"),
+ (4, "Así", "Jesus sitting quietly in a small wooden fishing boat with Peter, James and John rowing away from the shore on a calm blue lake, hills behind.",
+     "the boat glides across the calm lake, the disciples row, Jesus looks at the water thoughtfully, gentle waves.", "JPG"),
+ (5, "Pero", "a big crowd of villagers in colorful simple tunics running along the lakeshore path, pointing excitedly at a small boat on the water. " + NOJ,
+     "the crowd runs along the shore pointing at the boat, people wave and hurry, camera tracks sideways.", "P"),
+ (6, "Cuando", "Jesus stepping out of the wooden boat onto the shore, and in front of him an enormous crowd waiting on the grassy hillside, the disciples behind him in the boat.",
+     "Jesus steps onto the shore and looks up at the huge crowd, the crowd moves toward him, slow camera rise.", "JPG"),
+ (7, "Y", "close-up of Jesus' face full of compassion and tenderness looking at the crowd, warm golden light, soft tears in his eyes.",
+     "Jesus looks at the crowd with deep compassion, a gentle smile forms, warm light grows, slow push-in.", "J"),
+ (8, "Pasó", "Jesus gently touching the eyes of a blind old man on a grassy hillside while sick people on mats and their families wait hopefully around them.",
+     "Jesus touches the old man's eyes, the man opens his eyes amazed and smiles, the families rejoice.", "JPG"),
+ (9, "Llegó", ("reuse", JV + "32.mp4"), None, None),
+ (10, "Los", "Peter, James, John, Andrew and Philip standing together on a hillside at sunset, whispering worriedly and looking at the huge crowd. " + NOJ,
+     "the disciples whisper worriedly, Peter rubs his beard, they glance at the crowd, slow sideways camera move.", "PG"),
+ (11, "Y", "Jesus calmly speaking with a slight knowing smile to his surprised disciples Peter, Andrew and Philip on the hillside at sunset.",
+     "Jesus speaks calmly with a slight smile, the disciples look at each other in surprise and confusion.", "JPG"),
+ (12, "Felipe", "Philip in his mustard-yellow tunic counting on his fingers with a worried face, a few coins in his other palm, the huge crowd behind him. " + NOJ,
+     "Philip counts on his fingers, shakes his head worried and shows the few coins, the crowd moves behind him.", "P"),
+ (13, "Y", "close-up of a worker's open hand holding one single shiny silver coin, behind him laborers harvesting in a wheat field under the sun. " + NOJ,
+     "the hand closes slowly around the shining coin, laborers in the field behind keep working, slow push-in.", "P"),
+ (14, "Entonces", "Andrew in his rust-orange tunic gently leading the boy by the shoulder toward Jesus, the boy holding a small wicker basket with both hands, crowd sitting behind.",
+     "Andrew walks the shy boy toward Jesus, the boy holds his basket tightly, Jesus turns and smiles at him.", "JPG"),
+ (15, "Tenía", "close-up of a small wicker basket holding five round rustic barley loaves and two small fish, on the grass, warm afternoon light. No people. " + NOJ,
+     "slow camera push-in on the basket, warm light moves over the bread and fish, grass sways gently.", "P"),
+ (16, "Y", "inside a humble poor village home, a simple clay oven with rustic brown barley loaves, and small salted fish hanging to dry on a wooden rack by the door, a poor mother kneading dough. " + NOJ,
+     "the mother kneads dough, smoke rises from the clay oven, the small fish sway on the rack, warm light.", "P"),
+ (18, "Pero", "Andrew in his rust-orange tunic shrugging with open palms and a doubtful face, looking at the boy's tiny basket and then at the enormous crowd. " + NOJ,
+     "Andrew looks at the tiny basket, then at the enormous crowd, and shrugs with a doubtful sigh.", "P"),
+ (19, "Jesús", "an enormous crowd of thousands sitting down in neat groups on a green grassy hillside, Peter and James guiding people to sit, golden afternoon light, the lake in the distance. " + NOJ,
+     "people sit down on the grass in groups, Peter and James guide them with their arms, camera slowly rises over the hillside.", "PG"),
+ (20, "Tomó", ("reuse", JV + "34.mp4"), None, None),
+ (21, "y", "extreme close-up of Jesus' hands breaking a round barley loaf in two over the basket, warm golden light glowing from the bread.",
+     "Jesus' hands break the bread, golden light shines from the bread, crumbs fall into the basket.", "J"),
+ (22, "Y", "a wicker basket overflowing with round loaves and fish that keeps filling up by itself, golden sparkles rising, disciples' amazed faces around it. " + NOJ,
+     "more and more bread appears and overflows from the basket, golden sparkles rise, the disciples gasp in wonder.", "PG"),
+ (23, "Los", "Peter, James and John walking among the seated crowd handing out bread and fish from big baskets, smiling people reaching for food. " + NOJ,
+     "the disciples hand out bread to the seated people, hands reach and take the food, everyone smiles.", "PG"),
+ (24, "Comieron", "a wide high view of thousands of people sitting in groups on the green hills by the lake, all eating bread and fish, sunset light. " + NOJ,
+     "the camera slowly flies over the huge crowd eating, people share food and laugh, the lake shines.", "P"),
+ (25, "Pero", "close-up of happy mothers and small children sitting on the grass sharing bread and fish and laughing, sunset light. " + NOJ,
+     "a mother gives bread to her child, the children laugh and eat, a toddler claps, warm sunset light.", "G"),
+ (27, "Todos", "the boy sitting on the grass with a happy family, eating bread with a big satisfied smile, patting his full belly. " + NOJ,
+     "the boy takes a bite, smiles widely and pats his belly, the family laughs with him.", "G"),
+ (28, "Y", "Jesus standing on the hillside at sunset gesturing to Peter, James and John to gather the leftover pieces of bread from the grass into baskets.",
+     "Jesus gestures toward the leftovers, the disciples bend down and gather bread pieces into baskets.", "JPG"),
+ (29, "Llenaron", "twelve wicker baskets full of bread lined up in a row on the grass at sunset, Peter, James and John looking at them in amazement. " + NOJ,
+     "camera slides along the row of twelve full baskets, the disciples stare and laugh in amazement.", "PG"),
+ (30, "La", "an excited crowd cheering with raised arms toward Jesus, some men trying to lift him on their shoulders like a king, Jesus calm and serious.",
+     "the crowd cheers and raises fists, men reach for Jesus to lift him, Jesus gently steps back and shakes his head.", "JPG"),
+ (31, "Pero", "Jesus alone on top of a mountain at dusk, kneeling in prayer, purple sky with the first stars, the lake far below.",
+     "Jesus prays quietly, his mantle moves in the wind, stars appear in the darkening sky, slow push-in.", "J"),
+ (32, "Porque", "the boy's small hands lifting his wicker basket with five loaves and two fish upward into a beam of golden light from the sky. " + NOJ,
+     "the small hands lift the basket up into the light, the golden beam grows brighter, sparkles fall.", "P"),
+ (33, "Pero", "a small wooden fishing boat with Peter, James and John fighting a violent storm at night on the lake, huge waves, lightning, rain. " + NOJ,
+     "the boat rocks wildly on the waves, the disciples row and hold on, lightning flashes, rain falls.", "PG"),
+ (34, "Y", "seen from inside the storm-tossed boat at night, a distant glowing figure in white walking calmly on the stormy water toward the boat, face not visible, the disciples point in fear.",
+     "the glowing figure walks on the waves toward the boat, the disciples point and shout in fear, lightning flashes.", "JPG"),
+ (35, "Suscríbete", ("reuse", MV + "32.mp4"), None, None),
+]
