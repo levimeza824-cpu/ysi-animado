@@ -1,0 +1,17 @@
+B=https://d8j0ntlcm91z4.cloudfront.net/user_3MhEZWjRE9CLDzIA9JcoAFEQQmE
+00 hf_20261208_041053_89e0cadf-3764-4241-b8a0-5e5bcdff5aa2.png callejón dinero (start A)
+01 hf_20261208_041052_7f9051a4-633e-4479-b495-7a82ef464352.png mesa con deudas
+02 hf_20261208_041051_449f1359-f132-49e9-baeb-6e542bf28ae9.png banco cerrado
+03 hf_20261208_041052_960f00b2-7c7f-4293-9950-a0fabb42722e.png cobrador en la puerta
+04 hf_20261208_041052_58f168f1-6825-45a7-8603-0c90dedd7d15.png cuaderno de cuotas
+05 hf_20261208_041051_fe31aa86-1bc4-4147-a288-b6871d84b378.png calendario tachado
+06 hf_20261208_041054_0b0cabf4-08a1-4cc1-876c-4a7e89f28763.png celular 3 AM (start B)
+07 hf_20261208_041051_19376c9e-3f18-4d51-8693-c273065b491d.png mamá con celular
+08 hf_20261208_041117_9c4e8ed3-1401-484f-bd6f-9649cfef4478.png moto frente a casa (start C)
+09 hf_20261208_041117_1afc6378-8fe6-495b-bd1a-55aa6fd02c06.png vista por la cortina
+10 hf_20261208_041119_d8a8efb4-6b82-4ff0-882f-5e03fbd1d32d.png cama con cuadernos
+11 hf_20261208_041119_5736c2dd-c73e-4afa-8842-957f38b08acf.png cooperativa
+12 hf_20261208_041117_b47ee45a-7a53-4ac1-a1a4-782447fde981.png comisaría
+video C (magi_2): job 59272467-7d61-471b-a07f-5d92f25d7c7d
+video B (magi_2): job a8e6ebe7-cd32-4e03-a90f-51d3a9a968aa
+video A (magi_2): job 2af2836c-0a41-4ebe-a057-f1ec1707333c

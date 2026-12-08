@@ -5,7 +5,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.pat
 FONT = os.path.join(ROOT, "ESPANOL/centavo-short/fonts/ArchivoBlack-Regular.ttf")
 OUT = os.path.join(ROOT, "publicados/historias"); os.makedirs(OUT, exist_ok=True)
 F = lambda px: ImageFont.truetype(FONT, px)
-SHORTS = "app cafe millon celular inflacion empezar loteria aguinaldo hora suscripciones regla72 auto banco cajetilla renta despido deuda hipoteca billetes sueldo libertad deudas2 cien reto365 regla503020 reto52 unoxciento mil30 aburridos quiebra mbappe vender colchon".split()
+SHORTS = "app cafe millon celular inflacion empezar loteria aguinaldo hora suscripciones regla72 auto banco cajetilla renta despido deuda hipoteca billetes sueldo libertad deudas2 cien reto365 regla503020 reto52 unoxciento mil30 aburridos quiebra mbappe vender colchon gotagota".split()
 MEMES = ["pago", "cafecito", "tarjeta", "suscripcion", "boleto", "enero", "credito", "semanal", "porhora"]
 
 def card(src, label, name):

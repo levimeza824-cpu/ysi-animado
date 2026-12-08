@@ -32,6 +32,7 @@ M = {
     "matusita": (1.6, "¿UNA NOCHE EN LA", "CASA MATUSITA?", "¿TÚ ENTRARÍAS?", (110, 60, 190, 255)),
     "tunche": (14.2, "SI OYES ESTE SILBIDO", "NO CONTESTES", "¿QUÉ ES EL TUNCHE?", (110, 60, 190, 255)),
     "colchon": (1.6, "S/ 10.000 EN EL COLCHÓN", "= −S/ 1.400 EN 5 AÑOS", "¿POR QUÉ?", RED),
+    "gotagota": (13.0, "S/ 500 DEL GOTA A GOTA", "= +200 % AL AÑO", "¿Y SI NO PAGAS?", RED),
     "vender": (1.6, "LO QUE HACES GRATIS", "= +S/ 800 AL MES", "¿CÓMO?", RED),
     "mbappe": (1.6, "TU SUELDO DEL MES", "= 5 MINUTOS DE MBAPPÉ", "¿CUÁNTO GANA?", RED),
     "quiebra": (1.6, "GANABA $50.000 AL MES", "= TERMINÓ EN QUIEBRA", "¿POR QUÉ?", RED),
@@ -50,7 +51,7 @@ M = {
     "renta": (31.3, "30 AÑOS DE RENTA", "= $5.384.154", "¿Y LA CASA? NO ES TUYA", RED),
 }
 # shorts hiperrealistas: el fondo sale del montaje sin textos
-HIPER = {"cajetilla": "cajetilla", "renta": "renta"}
+HIPER = {"cajetilla": "cajetilla", "renta": "renta", "gotagota": "gotagota"}
 YTOP = {"centavo": 120}  # dónde empieza el recorte de la miniatura de YouTube (por defecto 560)
 
 def frame(name, t):

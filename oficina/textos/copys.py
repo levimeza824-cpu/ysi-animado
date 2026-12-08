@@ -213,6 +213,12 @@ D = {
   cta="👇 Comenta dónde guardas tus ahorros tú.\n🔁 Compártelo con quien todavía ahorra en el colchón.",
   manana="⏭️ En el próximo video: ¿qué pasaría si pides un préstamo a un gota a gota? ⚠️",
   tags="#ahorro #inflacion #finanzaspersonales #peru"),
+"gotagota": dict(
+  title="¿Qué pasaría si pides un préstamo a un GOTA A GOTA? 🌧️💀",
+  body="Te prestan S/ 500 al toque, sin papeles y sin preguntas. Solo S/ 25 al día… ¿qué podría salir mal? 👀\n\nHicimos la cuenta y te contamos qué pasa el día que no pagas 😰",
+  cta="👇 Comenta si conoces a alguien que cayó en un gota a gota.\n🔁 Compártelo: le puede salvar el mes a alguien.\n📌 Guárdalo para cuando lo necesites.",
+  manana="⏭️ En el próximo video: ¿qué pasaría si usas tu CTS para pagar tus deudas? 💼",
+  tags="#gotaagota #prestamos #deudas #peru"),
 }
 
 COVER_MS = 100  # TikTok: la miniatura va en los primeros 0,2 s

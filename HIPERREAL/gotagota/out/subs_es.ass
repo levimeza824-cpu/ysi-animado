@@ -1,0 +1,62 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: ES,Archivo Black,70,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,1,7,4,2,80,80,520,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.20,ES,,0,0,0,,{\fad(60,60)}¿QUÉ PASARÍA SI PIDES
+Dialogue: 0,0:00:01.20,0:00:02.52,ES,,0,0,0,,{\fad(60,60)}UN PRÉSTAMO A UN GOTA
+Dialogue: 0,0:00:02.52,0:00:03.31,ES,,0,0,0,,{\fad(60,60)}A GOTA?
+Dialogue: 0,0:00:03.36,0:00:04.88,ES,,0,0,0,,{\fad(60,60)}NECESITAS S/ 500
+Dialogue: 0,0:00:04.88,0:00:05.84,ES,,0,0,0,,{\fad(60,60)}PARA MAÑANA
+Dialogue: 0,0:00:05.84,0:00:06.80,ES,,0,0,0,,{\fad(60,60)}EL BANCO TE DICE
+Dialogue: 0,0:00:06.80,0:00:07.44,ES,,0,0,0,,{\fad(60,60)}QUE NO
+Dialogue: 0,0:00:07.44,0:00:08.32,ES,,0,0,0,,{\fad(60,60)}Y ALGUIEN TE OFRECE
+Dialogue: 0,0:00:08.32,0:00:09.52,ES,,0,0,0,,{\fad(60,60)}PLATA AL TOQUE
+Dialogue: 0,0:00:09.52,0:00:10.48,ES,,0,0,0,,{\fad(60,60)}SIN PAPELES
+Dialogue: 0,0:00:10.48,0:00:11.52,ES,,0,0,0,,{\fad(60,60)}SIN PREGUNTAS
+Dialogue: 0,0:00:11.52,0:00:13.12,ES,,0,0,0,,{\fad(60,60)}SOLO PAGAS S/ 25
+Dialogue: 0,0:00:13.12,0:00:13.60,ES,,0,0,0,,{\fad(60,60)}AL DÍA
+Dialogue: 0,0:00:13.60,0:00:15.23,ES,,0,0,0,,{\fad(60,60)}POR 24 DÍAS
+Dialogue: 0,0:00:15.28,0:00:16.32,ES,,0,0,0,,{\fad(60,60)}SUENA POCO
+Dialogue: 0,0:00:16.32,0:00:17.44,ES,,0,0,0,,{\fad(60,60)}PERO HAZ LA CUENTA
+Dialogue: 0,0:00:17.44,0:00:19.12,ES,,0,0,0,,{\fad(60,60)}SON S/ 600
+Dialogue: 0,0:00:19.12,0:00:21.36,ES,,0,0,0,,{\fad(60,60)}S/ 100 DE INTERÉS EN MENOS DE UN MES
+Dialogue: 0,0:00:21.36,0:00:22.04,ES,,0,0,0,,{\fad(60,60)}AL AÑO
+Dialogue: 0,0:00:22.04,0:00:24.32,ES,,0,0,0,,{\fad(60,60)}ESO PASA DEL 200 %
+Dialogue: 0,0:00:24.32,0:00:25.04,ES,,0,0,0,,{\fad(60,60)}Y OJO
+Dialogue: 0,0:00:25.04,0:00:26.36,ES,,0,0,0,,{\fad(60,60)}EL DÍA QUE NO PAGAS
+Dialogue: 0,0:00:26.36,0:00:27.76,ES,,0,0,0,,{\fad(60,60)}EMPIEZAN LAS LLAMADAS
+Dialogue: 0,0:00:27.76,0:00:28.48,ES,,0,0,0,,{\fad(60,60)}DESPUÉS
+Dialogue: 0,0:00:28.48,0:00:30.00,ES,,0,0,0,,{\fad(60,60)}LOS MENSAJES A TU FAMILIA
+Dialogue: 0,0:00:30.00,0:00:31.55,ES,,0,0,0,,{\fad(60,60)}Y UNA MOTO QUE SE PARA FRENTE
+Dialogue: 0,0:00:31.55,0:00:32.48,ES,,0,0,0,,{\fad(60,60)}A TU CASA
+Dialogue: 0,0:00:32.48,0:00:33.92,ES,,0,0,0,,{\fad(60,60)}MUCHOS PIDEN OTRO PRÉSTAMO
+Dialogue: 0,0:00:33.92,0:00:35.16,ES,,0,0,0,,{\fad(60,60)}PARA PAGAR EL PRIMERO
+Dialogue: 0,0:00:35.16,0:00:37.36,ES,,0,0,0,,{\fad(60,60)}Y LA DEUDA NO PARA DE CRECER
+Dialogue: 0,0:00:37.36,0:00:38.36,ES,,0,0,0,,{\fad(60,60)}ANTES DE CAER
+Dialogue: 0,0:00:38.36,0:00:39.36,ES,,0,0,0,,{\fad(60,60)}HAZ ESTO
+Dialogue: 0,0:00:39.36,0:00:40.00,ES,,0,0,0,,{\fad(60,60)}1)
+Dialogue: 0,0:00:40.00,0:00:41.00,ES,,0,0,0,,{\fad(60,60)}PREGUNTA EN UNA CAJA
+Dialogue: 0,0:00:41.00,0:00:42.48,ES,,0,0,0,,{\fad(60,60)}O COOPERATIVA SUPERVISADA
+Dialogue: 0,0:00:42.48,0:00:44.00,ES,,0,0,0,,{\fad(60,60)}POR LA SBS
+Dialogue: 0,0:00:44.00,0:00:44.68,ES,,0,0,0,,{\fad(60,60)}2)
+Dialogue: 0,0:00:44.68,0:00:46.32,ES,,0,0,0,,{\fad(60,60)}COMPARA LA TCEA
+Dialogue: 0,0:00:46.32,0:00:48.28,ES,,0,0,0,,{\fad(60,60)}EL COSTO REAL DEL PRÉSTAMO
+Dialogue: 0,0:00:48.28,0:00:48.96,ES,,0,0,0,,{\fad(60,60)}3)
+Dialogue: 0,0:00:48.96,0:00:50.20,ES,,0,0,0,,{\fad(60,60)}SI YA TE AMENAZAN
+Dialogue: 0,0:00:50.20,0:00:52.00,ES,,0,0,0,,{\fad(60,60)}DENÚNCIALO EN LA COMISARÍA
+Dialogue: 0,0:00:52.00,0:00:53.28,ES,,0,0,0,,{\fad(60,60)}NO ESTÁS SOLO
+Dialogue: 0,0:00:53.28,0:00:54.19,ES,,0,0,0,,{\fad(60,60)}COMENTA SI CONOCES
+Dialogue: 0,0:00:54.19,0:00:55.04,ES,,0,0,0,,{\fad(60,60)}A ALGUIEN QUE CAYÓ
+Dialogue: 0,0:00:55.04,0:00:56.44,ES,,0,0,0,,{\fad(60,60)}EN UN GOTA A GOTA
+Dialogue: 0,0:00:56.44,0:00:57.81,ES,,0,0,0,,{\fad(60,60)}Y EN EL PRÓXIMO VIDEO
+Dialogue: 0,0:00:57.81,0:00:58.88,ES,,0,0,0,,{\fad(60,60)}¿QUÉ PASARÍA SI USAS
+Dialogue: 0,0:00:58.88,0:01:00.32,ES,,0,0,0,,{\fad(60,60)}TU CTS PARA PAGAR
+Dialogue: 0,0:01:00.32,0:01:01.47,ES,,0,0,0,,{\fad(60,60)}TUS DEUDAS?
