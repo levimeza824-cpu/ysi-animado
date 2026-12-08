@@ -16,3 +16,4 @@
 | reto365 | 12-18T17:00 | e6d8cd66 | 2000aa1d |
 | regla503020 | 12-19T16:00 | 3a049649 | 3003696c |
 | reto52 | PENDIENTE 12-19T17:00 (límite 200 de Blotato) | — | — |
+| gotagota | 12-09T17:00 | 8267548 (IG) | NO: la página de Facebook de finanzas (1171848346011744) ya no aparece conectada en Blotato (8 dic) |
