@@ -1,0 +1,16 @@
+# Fe Animada: publicaciones (Blotato)
+
+Regla fija: cada video de Fe Animada sale a las 7 PM Lima (00:00Z del día siguiente) en YouTube, Facebook (reel) y TikTok, con:
+- historia en Facebook 20 min después (`salida/historia_<n>.jpg`). TikTok no admite historias por Blotato: el usuario las sube a mano;
+- carrusel "¿SABÍAS QUE…?" (3 imágenes) a las 12 PM Lima, en Facebook (`_fb`, 1080x1350) y TikTok (`_tt`, 1080x1920).
+
+Material: `make_publi.py`. Los archivos se pasan a Blotato como URL de GitHub raw fijada al commit `a90aacb` (la subida directa a database.blotato.io está bloqueada por el proxy).
+
+| Video | Fecha (Lima) | YouTube | Facebook reel | TikTok | Historia FB | Carrusel FB | Carrusel TT |
+|---|---|---|---|---|---|---|---|
+| La mujer que tocó el manto | lun 8 dic 7 PM | 58220834 | 0813c0ab | MANUAL (usuario) | 3ce30c9e | 3e02bcf0 (5 PM) | — |
+| La hija de Jairo | mié 10 dic 7 PM | 1389b37a | 69114397 | ff380678 | 1bbeb17e | PENDIENTE (límite 200) | PENDIENTE (límite 200) |
+| Los panes y los peces | vie 12 dic 7 PM | PENDIENTE | PENDIENTE | PENDIENTE | PENDIENTE | PENDIENTE | PENDIENTE |
+| Jesús camina sobre el agua | dom 14 dic 7 PM | PENDIENTE | PENDIENTE | PENDIENTE | PENDIENTE | PENDIENTE | PENDIENTE |
+
+8 dic 2026: Blotato llegó al límite de 200 publicaciones programadas (plan actual). Faltan 14 publicaciones de Fe Animada.
