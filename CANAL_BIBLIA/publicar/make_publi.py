@@ -24,6 +24,10 @@ V = {  # nombre: (carpeta, video, [(imagen, línea normal, palabra roja, línea 
     ("19.png", "Solo 2 personas en la Biblia", "CAMINARON", "sobre el agua: Jesús… y Pedro"),
     ("7.png", "El mar de Galilea está", "200 M BAJO", "el nivel del mar: por eso sus tormentas son tan bruscas"),
     ("22.png", "Pedro se hundió", "POR UNA RAZÓN", "¿sabes cuál? Te lo contamos en el video")]),
+ "zaqueo": ("zaqueo-anim", "Zaqueo.mp4", [
+    ("3.png", "Su nombre significa", "PURO", "pero todo el pueblo lo llamaba ladrón"),
+    ("16.png", "Para ver a Jesús se subió a un", "SICÓMORO", "un árbol de ramas bajas y fuertes"),
+    ("27.png", "Prometió devolver", "4 VECES MÁS", "y la ley solo pedía una quinta parte extra")]),
 }
 
 

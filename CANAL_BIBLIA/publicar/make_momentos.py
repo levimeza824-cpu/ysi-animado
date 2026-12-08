@@ -3,7 +3,7 @@ Salida: salida/momento_<n>.mp4 (texto gancho arriba los primeros 4 s y cierre "v
 import os, json, subprocess
 from PIL import Image, ImageDraw
 from make_publi import F, wrap, RED, YEL, INK, BIB, OUT
-import tempfile; TMP = tempfile.gettempdir()
+import sys, tempfile; TMP = tempfile.gettempdir()
 M = {  # nombre: (video, words, frase inicial, frase final, gancho)
  "manto": ("manto-anim/La_mujer_que_toco_el_manto.mp4", "../HIPERREAL/manto/voice/words_scribe.json", 55.0, "paz.",
            "El segundo exacto en que Jesús sintió que lo tocaron"),
@@ -13,6 +13,8 @@ M = {  # nombre: (video, words, frase inicial, frase final, gancho)
            "Sobraron 12 canastas: el detalle que casi nadie nota"),
  "agua": ("agua-anim/Jesus_camina_sobre_el_agua.mp4", "agua-anim/voice/words_scribe.json", 47.9, "Jesús.",
           "El momento en que Pedro empezó a hundirse"),
+ "zaqueo": ("zaqueo-anim/Zaqueo.mp4", "zaqueo-anim/voice/words_scribe.json", 62.8, "perdido.",
+            "Jesús se detuvo bajo el árbol… y lo llamó por su nombre"),
 }
 
 
@@ -29,7 +31,8 @@ def card(path, title, sub):
     im.save(path)
 
 
-for n, (vid, wj, a, last, hook) in M.items():
+for n in (sys.argv[1:] or M):
+    vid, wj, a, last, hook = M[n]
     w = [x for x in json.load(open(os.path.join(BIB, wj)))["words"] if x["type"] == "word"]
     b = next(x["end"] for x in w if x["start"] > a + 40 and x["text"].strip('"”»').endswith(last)) + 0.9
     D = b - a
