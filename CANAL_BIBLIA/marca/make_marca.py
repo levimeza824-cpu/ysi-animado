@@ -125,6 +125,20 @@ def portada_facebook():
     im.convert("RGB").save(os.path.join(OUT, "portada_facebook.jpg"), quality=93)
 
 
+# ---------- Facebook v2: en pantallas anchas (tableta horizontal, PC) Facebook recorta arriba y abajo;
+# el bloque de texto va chico y en la franja central (y 235-390), que se ve en todas las vistas
+def portada_facebook_v2():
+    W, H = 1640, 624
+    im, oy, ph = fondo(W, H)
+    bw, bh = 620, 150
+    bloque_titulo(im, W / 2, (H - bh) / 2 + 4, bw, bh)
+    im.convert("RGB").save(os.path.join(OUT, "portada_facebook_v2.jpg"), quality=93)
+    g = im.copy(); d = ImageDraw.Draw(g)
+    d.rectangle((0, 180, W, 444), outline=(255, 255, 0, 255), width=4)      # franja de pantallas anchas
+    d.rectangle((262, 0, W - 262, H), outline=(0, 255, 120, 255), width=4)   # recorte del celular
+    g.convert("RGB").save(os.path.join(OUT, "_guia_portada_facebook.jpg"), quality=85)
+
+
 # ---------- foto de perfil (1080x1080; se ve en círculo) con aro dorado
 def perfil(src, out):
     p = Image.open(os.path.join(ART, src)).convert("RGBA").resize((1080, 1080), Image.LANCZOS)
@@ -168,6 +182,7 @@ def marca_agua():
 if __name__ == "__main__":
     portada_youtube()
     portada_facebook()
+    portada_facebook_v2()
     a = perfil("perfil_b.png", "perfil_fe_animada.png")
     b = perfil("perfil_a.png", "perfil_alternativo.png")
     vista_perfiles([a, b])
