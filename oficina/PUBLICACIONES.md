@@ -38,6 +38,7 @@ Desde el lun 7 dic 2026: **2 shorts diarios** — 13:00 Lima / 12:00 CDMX (18:00
 | 32 | ¿Y si firmas un contrato millonario y terminas en la quiebra? (futbolista) | 21 dic 1 PM | PENDIENTE (límite 200) | | | |
 | 33 | ¿Cuánto gana Mbappé mientras tú ganas el sueldo mínimo? (Perú) | 21 dic 8 PM | PENDIENTE (límite 200) | | | |
 | 34 | ¿Qué pasaría si vendes lo que ya sabes hacer? | 22 dic 1 PM | PENDIENTE (límite 200) | | | |
+| 35 | ¿Qué pasaría si guardas tu dinero debajo del colchón 5 años? | 22 dic 8 PM | PENDIENTE (límite 200) | | | |
 
 Días 6–10: guiones listos en `oficina/guiones/`. Falta la voz (créditos de ElevenLabs agotados: plan Starter $6/mes o esperar al reinicio ~2 ene 2027).
 
