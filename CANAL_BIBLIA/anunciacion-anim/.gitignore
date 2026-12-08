@@ -1,0 +1,5 @@
+tramo.*
+__pycache__/
+out/master.mp4
+render.log
+voice/*.wav
