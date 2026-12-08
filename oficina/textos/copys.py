@@ -207,6 +207,12 @@ D = {
   cta="👇 Comenta qué sabes hacer tú: alguien en los comentarios puede ser tu primer cliente.\n📌 Guárdalo para hacer los 3 pasos hoy.",
   manana="⏭️ En el próximo video: ¿qué pasaría si guardas tu dinero debajo del colchón cinco años? 🛏️",
   tags="#emprendimiento #negocio #ingresosextra #finanzaspersonales"),
+"colchon": dict(
+  title="¿Qué pasaría si guardas tu dinero DEBAJO DEL COLCHÓN 5 años? 🛏️💸",
+  body="Escondes S/ 10.000, pasan 5 años y siguen ahí, completitos… pero algo ya no es igual 👀\n\nHicimos la cuenta: colchón vs. depósito a plazo. La diferencia te va a doler 😳",
+  cta="👇 Comenta dónde guardas tus ahorros tú.\n🔁 Compártelo con quien todavía ahorra en el colchón.",
+  manana="⏭️ En el próximo video: ¿qué pasaría si pides un préstamo a un gota a gota? ⚠️",
+  tags="#ahorro #inflacion #finanzaspersonales #peru"),
 }
 
 COVER_MS = 100  # TikTok: la miniatura va en los primeros 0,2 s
