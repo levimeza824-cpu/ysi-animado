@@ -541,7 +541,7 @@ def voice_dur(cfg):
 
 
 def end_time(cfg):
-    return round(max(60.6, voice_dur(cfg) + 3.0), 2)
+    return round(max(60.6, voice_dur(cfg) + getattr(cfg, "TAIL", 3.0)), 2)
 
 
 # =============================================================== escena
@@ -597,6 +597,9 @@ def scene(cfg):
             c2 = {"id": cid, "puppet": "puppets/" + pup, "pos": [x + hx2, 0, 0.2], "height": 1.75 if pup != "hero" else 1.8, "face": face2}
             if fl and fl[0]:
                 c2["flip"] = True
+            if len(fl) > 1:                                  # {"hy":…, "hz":…, "h":…} (p. ej. un ovni en el cielo)
+                c2["pos"] = [c2["pos"][0], fl[1].get("hy", 0), fl[1].get("hz", 0.2)]
+                c2["height"] = fl[1].get("h", c2["height"])
             chars.append(c2)
     for L in (0, 80, 160):
         props += [{"type": "box", "pos": [L, 0, -1], "size": [46, 0.04, 22], "color": getattr(cfg, "FLOOR", "#7a48be")},
@@ -693,6 +696,8 @@ def scene(cfg):
 def music(cfg):
     if getattr(cfg, "MUSIC", "") == "misterio":
         return music_misterio(cfg)
+    if getattr(cfg, "MUSIC", "") == "terror":
+        return music_terror(cfg)
     sys.path.insert(0, os.path.join(ROOT, "_kit", "motor_sonido"))
     from dsp import SR, rng, place, write_wav, lp, norm_to, integrated, dbg, read_wav
     from instruments import m2f, pluck, glock, pad, snare, snare_roll, cymbal, brass, timpani, triangle
@@ -897,6 +902,137 @@ def music_misterio(cfg):
     print("música de misterio lista:", TOTAL, "s")
 
 
+def music_terror(cfg):
+    """música de TERROR (más oscura y más presente que 'misterio'): clúster grave disonante, sub que retumba,
+    chillidos de cuerdas, latidos que aceleran, silencio antes del susto y golpe fuerte; ambiente cfg.AMB = "mar" | "viento" | "selva".
+    cfg.MARKS = (frase_tensión, frase_susto, frase_cierre). cfg.SFX: además de los de misterio, "ovni" (zumbido que ondula),
+    "estatica" (radio con ruido), "apagon" (linterna que se apaga)."""
+    sys.path.insert(0, os.path.join(ROOT, "_kit", "motor_sonido"))
+    from dsp import SR, rng, place, write_wav, lp, hp, bp, norm_to, integrated, dbg, read_wav, colored, smooth_noise
+    from instruments import m2f, pad, timpani, cymbal, musicbox
+    import sfx_gen as fx
+    W = words(cfg)
+    PH = phrases(cfg)
+    VOZ = voice_dur(cfg)
+    TOTAL = end_time(cfg)
+    t_of = lambda i: W[i]["s"]
+    TB, TC, TCTA = (t_of(PH[i][0]) for i in cfg.MARKS)
+    r = rng(getattr(cfg, "SEED", 11))
+    NS = int(TOTAL * SR) + SR
+    mus = np.zeros((2, NS)); sfx = np.zeros_like(mus)
+    tt = np.arange(NS) / SR
+    st = lambda x: np.vstack([x, x]) if x.ndim == 1 else x
+    # 1) clúster grave disonante que respira (la, si bemol, mi bemol) + sub que retumba
+    CH = [[33, 34, 39, 45], [32, 33, 39, 44], [33, 34, 40, 46], [31, 32, 38, 43]]
+    t, k = 0.0, 0
+    while t < TOTAL:
+        place(mus, pad([m2f(n) for n in CH[k % 4]], 7.0, 0.7, r, 1.8, 2.0, 520.0, 16.0), t, 1.0)
+        t += 6.0; k += 1
+    sub = np.sin(2 * np.pi * 36.7 * tt) * (0.5 + 0.5 * np.sin(2 * np.pi * 0.11 * tt) ** 2) * 0.35
+    place(mus, st(sub), 0, 1.0)
+    # 2) chillidos de cuerdas (clúster agudo con vibrato nervioso)
+    def screech(dur, f0, amp=0.16):
+        n = int(dur * SR); x_ = np.arange(n) / SR
+        y = sum(np.sin(2 * np.pi * f0 * m * x_ + 2.5 * np.sin(2 * np.pi * (6.3 + m) * x_)) for m in (1.0, 1.06, 1.122, 1.19))
+        env = np.minimum(1, (x_ / dur) ** 2 * 1.3) * np.minimum(1, (dur - x_) / 0.3)
+        return st(lp(y * env * amp, 6000))
+    def riser(dur):
+        n = int(dur * SR); y = bp(r.standard_normal(n), 300, 7000, 1) * np.linspace(0, 1, n) ** 3
+        return st(y * 0.6)
+    def boom(v=1.0):
+        d = 3.2; x_ = np.arange(int(d * SR)) / SR
+        y = np.sin(2 * np.pi * (48 * x_ - 14 * (1 - np.exp(-x_ / 0.4)) * 0.4)) * np.exp(-x_ / 1.0) * v
+        return st(y) + st(timpani(m2f(28), v, r, d)) + st(cymbal(0.45 * v, r, d, bright=0.5))
+    place(mus, boom(0.8), 0.0, 1.0)
+    for a, b, f0 in ((TB - 3.0, TB, 1250.0), (TC - 4.0, TC - 0.6, 1480.0)):
+        place(mus, screech(b - a, f0), max(0, a), 0.9)
+        place(mus, riser(min(2.0, b - a)), b - min(2.0, b - a), 0.5)
+    # 3) latidos de TB a TC que se aceleran
+    t = TB
+    while t < TC - 0.8:
+        u = (t - TB) / max(0.1, TC - TB)
+        place(mus, timpani(m2f(26), 1.0, r, 0.7), t, 0.8 + 0.4 * u)
+        place(mus, timpani(m2f(26), 0.8, r, 0.7), t + 0.22, 0.6 + 0.4 * u)
+        t += 1.1 - 0.55 * u
+    # 4) silencio de 0,6 s y SUSTO en TC
+    cut0, cut1 = int((TC - 0.6) * SR), int(TC * SR)
+    mus[:, cut0:cut1] *= np.linspace(1, 0.05, cut1 - cut0)
+    place(mus, boom(1.3), TC, 1.0)
+    place(mus, screech(2.6, 1720.0, 0.22), TC, 1.0)
+    # 5) caja de música rota y desafinada (pocas notas, muy separadas)
+    mel = [76, 75, 71, 72, 68, 69, 64, 63]
+    t, k = 1.2, 0
+    while t < TB - 0.5:
+        place(mus, musicbox(m2f(mel[k % 8]) * (1 + 0.015 * ((k % 3) - 1)), 0.5, r, 2.6), t, 0.4)
+        t += 1.7; k += 1
+    t = TC + 3.5
+    while t < TCTA - 0.5:
+        place(mus, musicbox(m2f(mel[k % 8]) * 0.985, 0.4, r, 3.0), t, 0.35)
+        t += 2.2; k += 1
+    END = VOZ + 0.3
+    place(mus, boom(0.9), END, 1.0)
+    place(mus, musicbox(m2f(88) * 0.98, 0.7, r, 3.0), END + 0.5, 0.6)
+    # ambiente
+    amb = getattr(cfg, "AMB", "viento")
+    if amb == "mar":
+        n = NS; y = lp(colored(n, r, slope=-1.0), 1400, 2) * (0.45 + 0.55 * np.sin(2 * np.pi * tt / 8.0) ** 2)
+        place(sfx, st(y * 0.5), 0, 1.0)
+        place(sfx, fx.breeze(TOTAL, r, 1.0, bright=600), 0, 0.35)
+    elif amb == "selva":
+        place(sfx, fx.crickets(TOTAL, r, 4), 0, 0.10)
+        place(sfx, fx.breeze(TOTAL, r, 0.5, bright=600), 0, 0.18)
+    else:
+        place(sfx, fx.breeze(TOTAL, r, 1.0, bright=700), 0, 0.35)
+    # efectos atados a frases
+    for fr, kind, dt in getattr(cfg, "SFX", []):
+        t0 = t_of(PH[fr][0]) + dt
+        if kind == "ovni":                                   # zumbido que ondula y sube
+            n = int(4.0 * SR); x_ = np.arange(n) / SR
+            f = 95 + 25 * np.sin(2 * np.pi * 0.7 * x_) + 30 * x_ / 4.0
+            y = np.sin(2 * np.pi * np.cumsum(f) / SR) + 0.5 * np.sin(2 * np.pi * np.cumsum(f * 2.01) / SR)
+            y += 0.25 * np.sin(2 * np.pi * np.cumsum(880 + 120 * np.sin(2 * np.pi * 3.0 * x_)) / SR)
+            env = np.minimum(1, x_ / 1.0) * np.minimum(1, (4.0 - x_) / 1.0)
+            place(sfx, st(y * env * 0.35), t0, 1.0)
+        elif kind == "estatica":
+            n = int(1.6 * SR); y = bp(r.standard_normal(n), 800, 5000, 2) * (0.4 + 0.6 * (smooth_noise(n, r, 18) > 0))
+            place(sfx, st(y * 0.35), t0, 1.0)
+        elif kind == "apagon":
+            n = int(0.35 * SR); x_ = np.arange(n) / SR
+            y = np.sin(2 * np.pi * 60 * x_) * np.exp(-x_ / 0.08) + 0.4 * r.standard_normal(n) * np.exp(-x_ / 0.03)
+            place(sfx, st(y * 0.6), t0, 1.0)
+        elif kind == "golpe":
+            place(sfx, boom(1.0), t0, 1.0)
+        elif kind == "pasos":
+            for j in range(5):
+                place(sfx, fx.stroll_step(r, 0.3), t0 + j * 0.42, 0.9)
+        elif kind in ("creak", "puerta"):
+            place(sfx, fx.creak(1.6, r, 60, 130), t0, 0.5)
+    mus = mus[:, :int(TOTAL * SR)]
+    sfx = sfx[:, :int(TOTAL * SR)]
+    fade = np.ones(mus.shape[1]); n = int(0.8 * SR); fade[-n:] = np.linspace(1, 0, n)
+    mus = norm_to(lp(mus * fade, 9000), -16.0, "integrated")
+    snd = os.path.join(cfg.HERE, "sound")
+    os.makedirs(snd, exist_ok=True)
+    tmpv = os.path.join(snd, "_voz.wav")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(cfg.HERE, "voice", "original.mp3"), "-ar", str(SR), "-ac", "2", tmpv], check=True)
+    v, _ = read_wav(tmpv)
+    mix = np.zeros_like(mus)
+    mix[:, :min(v.shape[1], mix.shape[1])] = v[:, :mix.shape[1]]
+    lv = integrated(mix)
+    env_v = np.convolve(np.abs(mix).max(0), np.ones(int(0.25 * SR)) / int(0.25 * SR), "same")
+    duck = 1 - 0.35 * np.clip(env_v / (env_v.max() * 0.25), 0, 1)
+    mix = mix + mus * duck * dbg((lv - getattr(cfg, "MUSIC_DB", 9)) - integrated(mus))
+    if np.max(np.abs(sfx)) > 0:
+        mix = mix + sfx * fade * dbg((lv - 11) - integrated(sfx))
+    mix *= 0.95 / np.max(np.abs(mix))
+    write_wav(os.path.join(snd, "_mix.wav"), mix)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(snd, "_mix.wav"), "-af", "loudnorm=I=-14:TP=-1", "-ar", "48000",
+                    os.path.join(snd, "mix.wav")], check=True)
+    os.remove(tmpv)
+    os.remove(os.path.join(snd, "_mix.wav"))
+    print("música de terror lista:", TOTAL, "s")
+
+
 # =============================================================== final
 _U = {"cero": 0, "uno": 1, "un": 1, "una": 1, "dos": 2, "tres": 3, "cuatro": 4, "cinco": 5, "seis": 6, "siete": 7, "ocho": 8, "nueve": 9,
       "diez": 10, "once": 11, "doce": 12, "trece": 13, "catorce": 14, "quince": 15, "dieciséis": 16, "diecisiete": 17, "dieciocho": 18,
@@ -1075,7 +1211,8 @@ def final(cfg):
     for t, png, dur in items:
         cmd += ["-loop", "1", "-t", f"{dur:.2f}", "-i", png]
     tz = VOZ - 0.2
-    f = ["[2:v]format=rgba,fade=t=out:st=2.2:d=0.35:alpha=1[h]", f"[0:v][h]overlay=x=(W-w)/2:y={int(230 * k)}:eof_action=pass[v0]"]
+    pv = getattr(cfg, "POST_VF", "")
+    f = [f"[0:v]{pv or 'null'}[base]", "[2:v]format=rgba,fade=t=out:st=2.2:d=0.35:alpha=1[h]", f"[base][h]overlay=x=(W-w)/2:y={int(230 * k)}:eof_action=pass[v0]"]
     for j, (t, png, dur) in enumerate(items):
         f.append(f"[{j + 4}:v]format=rgba,scale=w='iw*{k:.4f}*min(1,0.7+t/0.6)':h=-1:eval=frame,"
                  f"fade=t=in:st=0:d=0.12:alpha=1,fade=t=out:st={dur - 0.2:.2f}:d=0.2:alpha=1,setpts=PTS+{t:.2f}/TB[s{j}]")

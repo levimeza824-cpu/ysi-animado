@@ -1,0 +1,82 @@
+{
+ "version": 2,
+ "name": "o_gris",
+ "size": [
+  420,
+  1000
+ ],
+ "feetY": 1000,
+ "head": {
+  "center": [
+   210.0,
+   150.0
+  ],
+  "diameter": 252.0
+ },
+ "layers": {
+  "body": {
+   "file": "body.png",
+   "box": [
+    208,
+    996,
+    4,
+    4
+   ],
+   "pivot": [
+    210.0,
+    1000
+   ]
+  },
+  "head": {
+   "file": "head.png",
+   "box": [
+    0,
+    0,
+    420,
+    1000
+   ],
+   "pivot": [
+    210.0,
+    1000
+   ]
+  }
+ },
+ "order": [
+  "body",
+  "head"
+ ],
+ "faces": {
+  "neutral": {
+   "file": "faces/neutral.png",
+   "size": [
+    420,
+    1000
+   ],
+   "pivot": [
+    210.0,
+    1000
+   ],
+   "center": [
+    210.0,
+    150.0
+   ],
+   "diameter": 252.0
+  },
+  "shocked": {
+   "file": "faces/shocked.png",
+   "size": [
+    420,
+    1000
+   ],
+   "pivot": [
+    210.0,
+    1000
+   ],
+   "center": [
+    210.0,
+    150.0
+   ],
+   "diameter": 252.0
+  }
+ }
+}

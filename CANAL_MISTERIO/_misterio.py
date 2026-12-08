@@ -329,3 +329,200 @@ def ave(dr):
     d.polygon(B([240, 290, 280, 290, 260, 330]), fill=(230, 180, 60, 255), outline=INK)
     dr.save(im, "ave.png", w, h)
     dr.faces("ave", 0.5, 0.36, 0.48, ("abiertos", "susto", "sobrado"))
+
+
+# =============================================================== Chilca (ovnis): look más realista y oscuro
+import numpy as _np
+
+
+def _noise(w, h, scale, seed, octaves=4):
+    """ruido suave (valor) para texturas realistas: arena, nubes, vía láctea"""
+    r = _np.random.default_rng(seed)
+    out = _np.zeros((h, w), _np.float32); amp, tot = 1.0, 0.0
+    for o in range(octaves):
+        s = max(1, int(scale / (2 ** o)))
+        g = r.random((h // s + 2, w // s + 2)).astype(_np.float32)
+        im = Image.fromarray((g * 255).astype(_np.uint8)).resize((w + 2 * s, h + 2 * s), Image.BICUBIC)
+        out += _np.asarray(im, _np.float32)[:h, :w] / 255 * amp; tot += amp; amp *= 0.5
+    return out / tot
+
+
+def _night_desert(w, h, seed=21, horizon=.62, moon=(.78, .2), sea=True):
+    """cielo nocturno con vía láctea, mar con reflejo de luna y pampa de arena con grano"""
+    y = _np.linspace(0, 1, h)[:, None]
+    sky = _np.dstack([6 + 26 * y, 8 + 30 * y, 22 + 46 * y]) * _np.ones((1, w, 1))
+    n = _noise(w, h, 220, seed); band = _np.exp(-((_np.linspace(0, 1, w)[None, :] * .8 + y * .9 - .75) ** 2) / .02)
+    sky += (n[..., None] * band[..., None] * _np.array([40, 42, 60])) * (y < horizon)[..., None]
+    img = _np.clip(sky, 0, 255)
+    r = _np.random.default_rng(seed)
+    hy = int(h * horizon)
+    for _ in range(int(w * h / 900)):                                   # estrellas
+        sx, sy = r.integers(0, w), r.integers(0, hy - 4)
+        img[sy, sx] = _np.minimum(255, img[sy, sx] + r.uniform(60, 230))
+    im = Image.fromarray(img.astype(_np.uint8)).convert("RGBA")
+    mx, my = int(w * moon[0]), int(h * moon[1])
+    _moon(im, mx, my, int(w * .028))
+    d = ImageDraw.Draw(im)
+    if sea:                                                             # mar oscuro con olas y camino de luna
+        sh = int(h * .08)
+        for yy in range(hy, hy + sh):
+            t = (yy - hy) / sh
+            d.line([(0, yy), (w, yy)], fill=(10 + int(8 * t), 18 + int(10 * t), 34 + int(10 * t), 255))
+        for k in range(260):
+            yy = hy + r.uniform(0, sh); xx = mx + r.normal(0, w * .03 * (1 + (yy - hy) / sh * 2))
+            ln = r.uniform(6, 30)
+            d.line([(xx - ln, yy), (xx + ln, yy)], fill=(190, 200, 210, int(r.uniform(60, 170))), width=2)
+        hy += sh
+    sand = _noise(w, h - hy, 90, seed + 1, 5)                           # pampa con dunas y grano
+    grain = _np.random.default_rng(seed + 2).random((h - hy, w)) * .25
+    yy = _np.linspace(0, 1, h - hy)[:, None]
+    base = _np.dstack([46 + 40 * yy, 40 + 32 * yy, 44 + 26 * yy])
+    val = (0.6 + 0.5 * sand + grain)[..., None]
+    land = Image.fromarray(_np.clip(base * val, 0, 255).astype(_np.uint8)).convert("RGBA")
+    m = Image.new("L", land.size, 0); md = ImageDraw.Draw(m)
+    pts = [(0, 0)] + [(x, 30 + 26 * math.sin(x / 260 + seed) + 18 * math.sin(x / 90)) for x in range(0, w + 20, 20)] + [(w, 0)]
+    md.rectangle([0, 0, w, land.height], fill=255); md.polygon(pts, fill=0)
+    im.paste(land, (0, hy), m)
+    return im
+
+
+def backdrop_chilca():
+    p = os.path.join(CANAL, "bg", "chilca_noche.jpg")
+    im = _night_desert(2400, 1000, 31, .6, (.18, .18))
+    d = ImageDraw.Draw(im)
+    for k in range(40):                                                 # luces lejanas del pueblo
+        x = 1500 + k * 14 + random.Random(k).uniform(-6, 6)
+        d.ellipse([x - 2, 598, x + 2, 602], fill=(255, 190, 110, 200))
+    im.convert("RGB").filter(ImageFilter.GaussianBlur(1)).save(p, quality=92)
+    return {"image": "bg/chilca_noche.jpg", "blur": 2}
+
+
+def wall_chilca(dr):
+    w, h = 1600, 600
+    im = _night_desert(w, h, 44, .55, (.7, .22))
+    g = Image.new("RGBA", im.size, (0, 0, 0, 0)); gd = ImageDraw.Draw(g)      # luces raras sobre el mar
+    for x, y in ((420, 150), (520, 170), (1180, 110)):
+        gd.ellipse([x - 30, y - 30, x + 30, y + 30], fill=(255, 240, 200, 110))
+    im.alpha_composite(g.filter(ImageFilter.GaussianBlur(14)))
+    d = ImageDraw.Draw(im)
+    for x, y in ((420, 150), (520, 170), (1180, 110)):
+        d.ellipse([x - 5, y - 5, x + 5, y + 5], fill=(255, 255, 235, 255))
+    fog = Image.new("RGBA", im.size, (0, 0, 0, 0)); fd = ImageDraw.Draw(fog)  # neblina baja
+    for k in range(18):
+        x = random.Random(k).uniform(-200, w); fd.ellipse([x, h * .62, x + 500, h * .9], fill=(150, 160, 190, 40))
+    im.alpha_composite(fog.filter(ImageFilter.GaussianBlur(40)))
+    dr.save(im.resize((w * S, h * S)), "set_wall.png", w, h)
+
+
+def ovni():
+    """platillo metálico realista (degradado + remaches) con luces; caras = estados de luz: neutral (apagado),
+    happy (luces blancas), shocked (luces rojas), enojado (rayo de luz hacia abajo)"""
+    w, h = 900, 900
+    def make(lights, beam=False):
+        im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+        if beam:
+            b = Image.new("RGBA", (w, h), (0, 0, 0, 0)); bd = ImageDraw.Draw(b)
+            bd.polygon([(w * .4, h * .36), (w * .6, h * .36), (w * .95, h), (w * .05, h)], fill=(220, 240, 255, 110))
+            im.alpha_composite(b.filter(ImageFilter.GaussianBlur(18)))
+        if lights:
+            gl = Image.new("RGBA", (w, h), (0, 0, 0, 0)); gd = ImageDraw.Draw(gl)
+            gd.ellipse([w * .02, h * .14, w * .98, h * .46], fill=lights[:3] + (120,))
+            im.alpha_composite(gl.filter(ImageFilter.GaussianBlur(40)))
+        body = Image.new("RGBA", (w, h), (0, 0, 0, 0)); bd = ImageDraw.Draw(body)
+        for k in range(40):                                              # disco con degradado metálico
+            t = k / 39
+            c = int(60 + 120 * (1 - abs(t - .35) * 1.6))
+            bd.ellipse([w * .06 + t * 6, h * .26 + t * h * .06, w * .94 - t * 6, h * .38 - t * h * .015], fill=(c, c + 4, c + 12, 255))
+        bd.pieslice([w * .3, h * .1, w * .7, h * .42], 180, 360, fill=(70, 90, 110, 255))   # cúpula oscura
+        bd.pieslice([w * .36, h * .14, w * .5, h * .3], 200, 260, fill=(170, 200, 220, 140))
+        for k in range(9):
+            x = w * .14 + k * w * .09
+            col = lights[:3] + (255,) if lights else (40, 44, 50, 255)
+            bd.ellipse([x - 13, h * .325 - 9, x + 13, h * .325 + 9], fill=col)
+        bd.ellipse([w * .36, h * .35, w * .64, h * .4], fill=(25, 28, 34, 255))
+        im.alpha_composite(body)
+        return im
+    faces = {"neutral": make(None), "happy": make((255, 248, 220)), "shocked": make((255, 60, 50)), "enojado": make((200, 230, 255), True)}
+    _puppet("o_ovni", faces["neutral"], faces, (w / 2, h * .3), w * .9)
+
+
+def gris():
+    """silueta alta y flaca a contraluz, ojos negros enormes; caras: neutral (ojos negros), shocked (ojos que brillan)"""
+    w, h = 420, 1000
+    def make(glow):
+        im = Image.new("RGBA", (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        col = (96, 102, 114, 255)
+        d.ellipse([w * .2, 0, w * .8, h * .3], fill=col)                         # cabeza grande
+        d.polygon([(w * .3, h * .24), (w * .7, h * .24), (w * .58, h * .34), (w * .42, h * .34)], fill=col)
+        d.rectangle([w * .46, h * .3, w * .54, h * .38], fill=col)                # cuello fino
+        d.rounded_rectangle([w * .33, h * .36, w * .67, h * .66], 40, fill=col)   # torso
+        for x0, x1 in ((.36, .45), (.55, .64)):                                   # piernas
+            d.rounded_rectangle([w * x0, h * .64, w * x1, h * .99], 16, fill=col)
+        for s_ in (-1, 1):                                                        # brazos largos
+            x = w * (.5 + s_ * .2)
+            d.line([(x, h * .39), (x + s_ * w * .1, h * .6), (x + s_ * w * .08, h * .78)], fill=col, width=22, joint="curve")
+        sh = Image.new("RGBA", (w, h), (0, 0, 0, 0)); sd = ImageDraw.Draw(sh)    # sombreado lateral
+        sd.ellipse([w * .5, 0, w * .9, h * .3], fill=(40, 44, 60, 110)); sd.rectangle([w * .52, h * .36, w * .7, h, ], fill=(40, 44, 60, 90))
+        im.alpha_composite(Image.composite(sh, Image.new("RGBA", (w, h), (0, 0, 0, 0)), im.split()[3]))
+        d = ImageDraw.Draw(im)
+        for s_ in (-1, 1):                                                        # ojos negros almendrados e inclinados
+            e = Image.new("RGBA", (200, 110), (0, 0, 0, 0)); ed = ImageDraw.Draw(e)
+            ed.ellipse([0, 0, 199, 109], fill=(255, 255, 235, 255) if glow else (6, 6, 10, 255))
+            if not glow:
+                ed.ellipse([40, 20, 70, 44], fill=(170, 180, 205, 170))
+            e = e.resize((int(w * .25), int(h * .075))).rotate(28 * s_, expand=True, resample=Image.BICUBIC)
+            im.alpha_composite(e, (int(w * (.5 + s_ * .14) - e.width / 2), int(h * .135 - e.height / 2)))
+        if glow:
+            g = Image.new("RGBA", (w, h), (0, 0, 0, 0)); gd = ImageDraw.Draw(g)
+            gd.ellipse([w * .15, h * .05, w * .85, h * .26], fill=(255, 255, 220, 130))
+            im.alpha_composite(g.filter(ImageFilter.GaussianBlur(20)))
+        return im
+    faces = {"neutral": make(False), "shocked": make(True)}
+    _puppet("o_gris", faces["neutral"], faces, (w / 2, h * .15), w * .6)
+
+
+def fogata(dr):
+    for name, on in (("fogata.png", True), ("fogata_off.png", False)):
+        w, h = 520, 520
+        im = Image.new("RGBA", (w * S, h * S), (0, 0, 0, 0)); B = lambda b: [v * S for v in b]
+        if on:
+            g = Image.new("RGBA", im.size, (0, 0, 0, 0)); gd = ImageDraw.Draw(g)
+            gd.ellipse(B([0, 40, 520, 520]), fill=(255, 150, 60, 120)); im.alpha_composite(g.filter(ImageFilter.GaussianBlur(40 * S)))
+        d = ImageDraw.Draw(im)
+        for a, b in (((90, 470), (430, 400)), ((90, 400), (430, 470))):
+            d.line(B([*a, *b]), fill=(70, 48, 34, 255), width=34 * S)
+        if on:
+            d.polygon(B([170, 430, 260, 160, 350, 430]), fill=(255, 140, 40, 255))
+            d.polygon(B([205, 430, 265, 260, 320, 430]), fill=(255, 220, 110, 255))
+        else:
+            for k in range(5):
+                d.line(B([230 + k * 14, 380, 220 + k * 20, 200 - k * 20]), fill=(140, 140, 150, 120), width=8 * S)
+        dr.save(im, name, w, h)
+
+
+def radio(dr):
+    w, h = 520, 380
+    im = Image.new("RGBA", (w * S, h * S), (0, 0, 0, 0)); d = ImageDraw.Draw(im); B = lambda b: [v * S for v in b]
+    d.line(B([380, 70, 470, 0]), fill=(40, 40, 46, 255), width=8 * S)
+    d.rounded_rectangle(B([20, 70, 500, 370]), 26 * S, fill=(52, 50, 48, 255), outline=(20, 20, 22, 255), width=6 * S)
+    for k in range(9):
+        d.line(B([60, 120 + k * 22, 250, 120 + k * 22]), fill=(28, 28, 30, 255), width=8 * S)
+    d.rounded_rectangle(B([290, 110, 470, 190]), 10 * S, fill=(120, 150, 90, 255))
+    d.line(B([330, 110, 330, 190]), fill=(220, 40, 40, 255), width=4 * S)
+    for x in (320, 430):
+        d.ellipse(B([x - 26, 250, x + 26, 302]), fill=(30, 30, 32, 255), outline=(90, 90, 96, 255), width=4 * S)
+    dr.save(im, "radio.png", w, h)
+
+
+def linterna_real(dr):
+    for name, on in (("linterna_on.png", True), ("linterna_off.png", False)):
+        w, h = 360, 300
+        im = Image.new("RGBA", (w * S, h * S), (0, 0, 0, 0)); B = lambda b: [v * S for v in b]
+        if on:
+            g = Image.new("RGBA", im.size, (0, 0, 0, 0)); gd = ImageDraw.Draw(g)
+            gd.polygon(B([250, 150, 360, 20, 360, 280]), fill=(255, 245, 200, 150)); im.alpha_composite(g.filter(ImageFilter.GaussianBlur(14 * S)))
+        d = ImageDraw.Draw(im)
+        d.rounded_rectangle(B([30, 120, 200, 180]), 16 * S, fill=(40, 40, 44, 255))
+        d.polygon(B([200, 110, 260, 90, 260, 210, 200, 190]), fill=(60, 60, 66, 255))
+        d.ellipse(B([245, 90, 275, 210]), fill=(255, 250, 210, 255) if on else (70, 72, 80, 255))
+        dr.save(im, name, w, h)

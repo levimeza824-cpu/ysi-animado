@@ -30,6 +30,7 @@ M = {
     "regla503020": (23.2, "GANAS $12.000", "50 · 30 · 20", "¿CUÁNTO ES PARA TI?", RED),
     "aburridos": (1.6, "EL NEGOCIO MÁS ABURRIDO", "= $18.000 AL MES", "¿LO PONDRÍAS?", RED),
     "matusita": (1.6, "¿UNA NOCHE EN LA", "CASA MATUSITA?", "¿TÚ ENTRARÍAS?", (110, 60, 190, 255)),
+    "chilca": (37.6, "SI VES UNA LUZ QUE", "NO PARPADEA… NO MIRES", "¿TE ATREVERÍAS?", (110, 60, 190, 255)),
     "tunche": (14.2, "SI OYES ESTE SILBIDO", "NO CONTESTES", "¿QUÉ ES EL TUNCHE?", (110, 60, 190, 255)),
     "colchon": (1.6, "S/ 10.000 EN EL COLCHÓN", "= −S/ 1.400 EN 5 AÑOS", "¿POR QUÉ?", RED),
     "gotagota": (13.0, "S/ 500 DEL GOTA A GOTA", "= +200 % AL AÑO", "¿Y SI NO PAGAS?", RED),
@@ -74,7 +75,7 @@ def flecha(d, cx, top, s, col=YEL):
     d.polygon([(cx - s * 0.35, top), (cx + s * 0.35, top), (cx + s * 0.35, top + s * 0.5), (cx + s * 0.7, top + s * 0.5),
                (cx, top + s * 1.1), (cx - s * 0.7, top + s * 0.5), (cx - s * 0.35, top + s * 0.5)], fill=col, outline=LINE, width=8)
 
-CANAL_DE = {"matusita": "misterio", "tunche": "misterio"}   # shorts de otros canales (cambia la etiqueta)
+CANAL_DE = {"matusita": "misterio", "tunche": "misterio", "chilca": "misterio"}   # shorts de otros canales (cambia la etiqueta)
 BADGES = {"dinero": ("DINERO EN 1 MINUTO", (40, 170, 90, 235)), "misterio": ("LEYENDAS DE MEDIANOCHE", (110, 60, 190, 235))}
 _cur = ["dinero"]
 
