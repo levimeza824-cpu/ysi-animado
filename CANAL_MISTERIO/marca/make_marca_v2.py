@@ -165,3 +165,59 @@ def portada_facebook():
 if __name__ == "__main__":
     perfiles(); portada_youtube(); portada_facebook()
     print("listo")
+
+
+# ---------- v3: portada exacta para la zona segura real de YouTube (1235 x 338 en el centro de 2560 x 1440)
+SAFE = (662, 551, 1898, 889)
+
+
+def _bb(font, t):
+    l, tp, r, b = font.getbbox(t)
+    return l, tp, r - l, b - tp
+
+
+def _glow_text(im, x, y, t, font, fill, glow, stroke):
+    l, tp, w, h = _bb(font, t)
+    g = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(g).text((x - l, y - tp), t, font=font, fill=glow)
+    im.alpha_composite(g.filter(ImageFilter.GaussianBlur(font.size * .12)))
+    ImageDraw.Draw(im).text((x - l, y - tp), t, font=font, fill=fill, stroke_width=stroke, stroke_fill=INK)
+
+
+def portada_youtube_exacta():
+    W, H = 2560, 1440
+    im = escena(W, H, 11)
+    gh = ghost(300, "susto"); im.alpha_composite(gh, (int(W * .16 - gh.width / 2), int(H * .5 - gh.height / 2)))
+    al = alien_head(260); im.alpha_composite(al, (int(W * .88 - al.width / 2), int(H * .64 - al.height / 2)))
+    x0, y0, x1, y1 = SAFE; pad = 22
+    bw, bh = x1 - x0 - 2 * pad, y1 - y0 - 2 * pad
+    # fila 1: título; fila 2: botón SUSCRÍBETE + "¿O TE DA MIEDO?"
+    t1 = "LEYENDAS DE MEDIANOCHE"
+    f1 = SPOOK(200)
+    while _bb(f1, t1)[2] > bw:
+        f1 = SPOOK(f1.size - 2)
+    h1 = _bb(f1, t1)[3]
+    gap = 34
+    h2 = bh - h1 - gap
+    fm = SPOOK(200); tm = "¿O TE DA MIEDO?"
+    fb = BLACKF(100); tb = "SUSCRÍBETE"
+    def row_w(fb, fm):
+        bwid = _bb(fb, tb)[2] + fb.size * 2.6
+        return bwid + 30 + _bb(fm, tm)[2]
+    while _bb(fm, tm)[3] > h2 or fb.size * 1.8 > h2 or row_w(fb, fm) > bw:
+        fm = SPOOK(fm.size - 2); fb = BLACKF(max(20, int(fm.size * .52)))
+    _glow_text(im, (W - _bb(f1, t1)[2]) / 2, y0 + pad, t1, f1, GREEN, (120, 255, 110, 200), max(4, f1.size // 14))
+    rw = row_w(fb, fm); rx = (W - rw) / 2; cy = y0 + pad + h1 + gap + h2 / 2
+    btn_w = boton(im, rx + (_bb(fb, tb)[2] + fb.size * 2.4) / 2 + fb.size * .4, cy, tb, fb.size)
+    mx = rx + btn_w + 30
+    _glow_text(im, mx, cy - _bb(fm, tm)[3] / 2, tm, fm, (255, 70, 70, 255), (255, 40, 40, 220), max(3, fm.size // 14))
+    im.convert("RGB").save(os.path.join(OUT, "portada_youtube_exacta.jpg"), quality=93)
+    gd = im.copy(); d = ImageDraw.Draw(gd)
+    d.rectangle(SAFE, outline=(255, 0, 0, 255), width=5)
+    gd.convert("RGB").resize((1280, 720)).save(os.path.join(OUT, "_guia_portada_exacta.jpg"), quality=85)
+    im.crop(SAFE).convert("RGB").save(os.path.join(OUT, "_vista_celular_exacta.jpg"), quality=90)
+    return f1.size, fm.size, fb.size
+
+
+if __name__ == "__main__":
+    print(portada_youtube_exacta())
