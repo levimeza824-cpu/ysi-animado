@@ -39,3 +39,4 @@
 
 | reto52 | PENDIENTE (límite 200 de Blotato) | — | — |
 Para días nuevos: correr make_historias.py (agregar el nombre a SHORTS o MEMES) y programar IG+FB story 20 min después.
+| gotagota | 12-08T20:20 | IG 5e340b89 | FB c89fa803 |
