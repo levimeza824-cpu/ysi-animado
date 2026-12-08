@@ -41,7 +41,7 @@ BOARDS = {
     "b_amigo": ("CUÉNTASELO A UN AMIGO", "¿SE\nATREVERÍA?", RED),
 }
 WALL = [n + ".png" for n in BOARDS]
-STICKERS_IMG = [("savist", "+ AVISTAMIENTOS DEL PERÚ", (255, 255, 255, 255), "ojos"),
+STICKERS_IMG = [("savist", "+ OVNIS EN PERÚ", (255, 255, 255, 255), "ojos"),
                 ("szig", "¡EN ZIGZAG!", (255, 120, 120, 255), "ojos"),
                 ("smira", "TE MIRA", (255, 120, 120, 255), "ojos")]
 STICKERS = [("p3", "savist", 2.2), ("p7", "szig", 1.4), ("p14", "smira", 1.2)]

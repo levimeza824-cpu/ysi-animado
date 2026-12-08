@@ -1080,7 +1080,7 @@ def sub_tokens(ws):
         tail = words_used[-1]["w"]
         punct = tail[len(tail.rstrip(",.:;!?")):]
         prev = _bare(ws[i - 1]["w"]) if i else ""
-        if 1900 <= val <= 2100 and prev == "de":
+        if 1900 <= val <= 2100 and prev in ("de", "en", "año", "del"):
             txt = str(val)
         elif val >= 10 ** 6 and val % 10 ** 6 == 0:
             m = val // 10 ** 6
