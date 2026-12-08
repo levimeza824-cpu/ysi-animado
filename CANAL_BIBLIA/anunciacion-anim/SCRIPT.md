@@ -24,3 +24,10 @@ Un ángel entró a la casa de una joven de un pueblito sin importancia… y le d
 
 **Escenas previstas (~30):** Nazaret pequeño entre colinas; María joven con José en el taller; María en casa (mismo personaje que en el plano 37 de Zaqueo); Gabriel lleno de luz (mismo ángel); María asustada; Zacarías en el templo y luego mudo (flashback); Isabel anciana embarazada; María en silencio pensando; María dice "sí" con las manos en el pecho; final con estrella sobre Belén.
 Sin sangre ni castigo en pantalla: el peligro se dice, no se muestra.
+
+## Producción (8 dic 2026)
+- Guion aprobado por el usuario el 8 dic 2026.
+- Video final: `La_Anunciacion.mp4` (2:40, −14 LUFS, sin pantallas negras ni congeladas).
+- Planos: 29 clips nuevos seedance_2_0_mini (4–6 s, 139 s en total) + 2 reutilizados (zaqueo 37 en "apareció", manto 32 en el CTA).
+- Créditos: ~189 Higgsfield (2 láminas 2,5 + 29 imágenes 36,25 + 9 imágenes rehechas 11,25 + clips 139) y 2.126 ElevenLabs (voz Mark).
+- Miniaturas: `out/mini_vertical.jpg`, `out/mini_instagram.jpg`, `out/mini_youtube.jpg`.
