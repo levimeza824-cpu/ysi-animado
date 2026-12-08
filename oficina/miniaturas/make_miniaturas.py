@@ -29,6 +29,7 @@ M = {
     "cajetilla": (21.6, "1 CAJETILLA AL DÍA", "= $1.600.000", "HAZ LA CUENTA AQUÍ", RED),
     "regla503020": (23.2, "GANAS $12.000", "50 · 30 · 20", "¿CUÁNTO ES PARA TI?", RED),
     "aburridos": (1.6, "EL NEGOCIO MÁS ABURRIDO", "= $18.000 AL MES", "¿LO PONDRÍAS?", RED),
+    "vender": (1.6, "LO QUE HACES GRATIS", "= +S/ 800 AL MES", "¿CÓMO?", RED),
     "mbappe": (1.6, "TU SUELDO DEL MES", "= 5 MINUTOS DE MBAPPÉ", "¿CUÁNTO GANA?", RED),
     "quiebra": (1.6, "GANABA $50.000 AL MES", "= TERMINÓ EN QUIEBRA", "¿POR QUÉ?", RED),
     "mil30": (31.1, "$1.000 AL MES", "= $1.490.000", "¿EN CUÁNTOS AÑOS?", RED),

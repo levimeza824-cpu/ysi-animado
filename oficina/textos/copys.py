@@ -201,6 +201,12 @@ D = {
   cta="👇 Comenta cuánto tardas tú en ganar lo que él gana en un minuto.\n🔁 Compártelo con el amigo que es fan de Mbappé.",
   manana="⏭️ En el próximo video: ¿qué pasaría si vendes lo que ya sabes hacer? 💡",
   tags="#futbol #mbappe #sueldominimo #finanzaspersonales"),
+"vender": dict(
+  title="¿Qué pasaría si lo que haces GRATIS te pagara un SEGUNDO SUELDO? 🎂💸",
+  body="Eso que siempre te piden tu familia y tus amigos ya es un negocio… solo que todavía no cobras 👀\n\nHicimos la cuenta con algo tan simple como una torta. El número al mes te va a sorprender 😳",
+  cta="👇 Comenta qué sabes hacer tú: alguien en los comentarios puede ser tu primer cliente.\n📌 Guárdalo para hacer los 3 pasos hoy.",
+  manana="⏭️ En el próximo video: ¿qué pasaría si guardas tu dinero debajo del colchón cinco años? 🛏️",
+  tags="#emprendimiento #negocio #ingresosextra #finanzaspersonales"),
 }
 
 COVER_MS = 100  # TikTok: la miniatura va en los primeros 0,2 s

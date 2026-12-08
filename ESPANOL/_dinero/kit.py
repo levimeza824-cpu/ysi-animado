@@ -437,6 +437,27 @@ class Drawer:
         self.save(im, "piramide.png", w, h)
         self.faces("piramide", 0.45, 0.62, 0.3, ("susto", "dormido"))
 
+    def torta(self):
+        w, h = 620, 560
+        im, d = new(w, h)
+        d.ellipse(B([30, 470, 590, 550]), fill=(235, 235, 245, 255), outline=LINE, width=5 * S)
+        d.rectangle(B([80, 250, 540, 490]), fill=(170, 105, 60, 255))
+        d.rectangle(B([80, 350, 540, 380]), fill=(250, 240, 230, 255))
+        d.ellipse(B([80, 450, 540, 530]), fill=(170, 105, 60, 255))
+        d.line(B([80, 250, 80, 490]), fill=LINE, width=LW)
+        d.line(B([540, 250, 540, 490]), fill=LINE, width=LW)
+        d.arc(B([80, 450, 540, 530]), 0, 180, fill=LINE, width=LW)
+        d.ellipse(B([80, 200, 540, 300]), fill=(250, 170, 200, 255), outline=LINE, width=LW)
+        for k in range(7):
+            x = 110 + k * 66
+            d.ellipse(B([x - 22, 268, x + 22, 318]), fill=(250, 170, 200, 255))
+        for x, y in ((200, 230), (310, 215), (420, 232)):
+            d.ellipse(B([x - 22, y - 22, x + 22, y + 22]), fill=(220, 40, 60, 255), outline=LINE, width=4 * S)
+        d.rectangle(B([300, 110, 322, 215]), fill=(120, 190, 250, 255), outline=LINE, width=4 * S)
+        d.ellipse(B([296, 60, 326, 112]), fill=(255, 200, 60, 255), outline=LINE, width=3 * S)
+        self.save(im, "torta.png", w, h)
+        self.faces("torta", 0.5, 0.75, 0.42, ("feliz", "sobrado", "susto"))
+
     def boveda(self):
         w, h = 700, 700
         im, d = new(w, h)
