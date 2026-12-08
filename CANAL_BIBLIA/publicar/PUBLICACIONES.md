@@ -39,3 +39,11 @@ Aprobado por el usuario el 8 dic 2026 ("Sí, agrégalos a Instagram"). Reel a la
 | Momento Agua (mar 15 dic) | cola | — |
 | Zaqueo (mié 16 dic) | cola | cola |
 | Momento Zaqueo (jue 17 dic) | cola | — |
+
+## La Anunciación (Navidad, parte 1) — aprobado por el usuario el 8 dic 2026
+| Qué | Cuándo (Lima) | Redes | Estado |
+|---|---|---|---|
+| Carrusel "¿Sabías que…?" | dom 20 dic 12 PM | Facebook, TikTok | en cola (pendientes.json) |
+| Video | dom 20 dic 7 PM | YouTube, Facebook, TikTok, Instagram | en cola |
+| Historias | dom 20 dic 7:20 PM | Facebook, Instagram | en cola |
+| Momento clave (60 s) | lun 21 dic 7 PM | YouTube, Facebook, TikTok, Instagram | en cola |
