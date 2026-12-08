@@ -91,8 +91,60 @@ def vignette(strength=0.55):
 VIG = None
 
 
+def _vig():
+    global VIG
+    if VIG is None:
+        VIG = vignette()
+    return VIG
+
+
+class VideoSrc:
+    """Lee un clip cuadro a cuadro (ya escalado a 1080x1920) con un zoom suave opcional."""
+    def __init__(self, path, start=0.0, speed=1.0):
+        self.path, self.start, self.speed = path, start, speed
+        self.p, self.i, self.last, self.first = None, -1, None, None
+
+    def _open(self):
+        vf = f"setpts=PTS/{self.speed},fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H}"
+        self.p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-ss", str(self.start), "-i", self.path, "-vf", vf,
+                                   "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+        self.i = -1
+
+    def _read(self):
+        b = self.p.stdout.read(W * H * 3)
+        if len(b) < W * H * 3:
+            return None
+        return Image.frombytes("RGB", (W, H), b)
+
+    def get(self, t):
+        idx = int(round(t * FPS))
+        if idx == 0 and self.first is not None and self.i != 0:
+            return self.first
+        if self.p is None or idx < self.i:
+            self._open()
+        while self.i < idx:
+            fr = self._read()
+            self.i += 1
+            if fr is None:
+                break
+            self.last = fr
+            if self.i == 0:
+                self.first = fr
+        return self.last
+
+
 def render_shot(sh, t, dur):
-    """sh: dict con img, cam [(z, cx, cy) inicio, fin], layers, glows, dust, ease."""
+    """sh: dict con img (o video), cam [(z, cx, cy) inicio, fin], layers, glows, dust, ease."""
+    if "video" in sh:
+        if "_src" not in sh:
+            sh["_src"] = VideoSrc(sh["video"], sh.get("start", 0.0), sh.get("speed", 1.0))
+        fr = sh["_src"].get(t)
+        z = lerp(1.0, sh.get("zoom", 1.06), t / dur)
+        if z > 1.0:
+            fr, _, _ = view(fr, z, 0.5, sh.get("cy", 0.5))
+        frame = fr.convert("RGBA")
+        frame.alpha_composite(_vig())
+        return frame
     k = ease(t / dur) if sh.get("ease", True) else t / dur
     (z0, cx0, cy0), (z1, cx1, cy1) = sh["cam"]
     z, cx, cy = lerp(z0, z1, k), lerp(cx0, cx1, k), lerp(cy0, cy1, k)
@@ -120,10 +172,7 @@ def render_shot(sh, t, dur):
         frame.alpha_composite(lim, (int(lx - lim.size[0] / 2), int(ly - lim.size[1])))
     if sh.get("dust"):
         frame = sh["_dust"].draw(frame, t, sh["dust"])
-    global VIG
-    if VIG is None:
-        VIG = vignette()
-    frame.alpha_composite(VIG)
+    frame.alpha_composite(_vig())
     return frame
 
 
