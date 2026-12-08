@@ -12,6 +12,7 @@ Material: `make_publi.py`. Los archivos se pasan a Blotato como URL de GitHub ra
 | La hija de Jairo | mié 10 dic 7 PM | 1389b37a | 69114397 | ff380678 | 1bbeb17e | PENDIENTE (límite 200) | PENDIENTE (límite 200) |
 | Los panes y los peces | vie 12 dic 7 PM | PENDIENTE | PENDIENTE | PENDIENTE | PENDIENTE | PENDIENTE | PENDIENTE |
 | Jesús camina sobre el agua | dom 14 dic 7 PM | PENDIENTE | PENDIENTE | PENDIENTE | PENDIENTE | PENDIENTE | PENDIENTE |
+| Zaqueo | mié 16 dic 7 PM | cola | cola | cola | cola | cola (12 PM) | cola (12 PM) |
 
 8 dic 2026: Blotato llegó al límite de 200 publicaciones programadas (plan actual). Faltan 14 publicaciones de Fe Animada.
 
@@ -22,4 +23,5 @@ Material: `make_publi.py`. Los archivos se pasan a Blotato como URL de GitHub ra
 | Jairo: «Talita cumi» | vie 11 dic 7 PM | cola | cola | cola |
 | Panes: sobraron 12 canastas | dom 13 dic 7 PM | cola | cola | cola |
 | Agua: Pedro empieza a hundirse | mar 15 dic 7 PM | cola | cola | cola |
+| Zaqueo: Jesús lo llama por su nombre | jue 17 dic 7 PM | cola | cola | cola |
 ("cola" = en `pendientes.json`; la tarea diaria de 8:37 PM Lima lo programa cuando hay espacio.)
