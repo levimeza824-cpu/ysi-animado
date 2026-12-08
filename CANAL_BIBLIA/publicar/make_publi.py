@@ -78,16 +78,17 @@ def historia(mini, n):
     bg.save(os.path.join(OUT, f"historia_{n}.jpg"), quality=90)
 
 
-for n in (sys.argv[1:] or V):
-    carp, vid, datos = V[n]; D = os.path.join(BIB, carp)
-    mini = os.path.join(D, "out", "mini_vertical.jpg")
-    for k, (img, a, b, c) in enumerate(datos, 1):
-        for W, H in ((1080, 1350), (1080, 1920)):
-            dato(os.path.join(D, "img", img), a, b, c, k, n, W, H, "¿SABÍAS QUE…?")
-    historia(mini, n)
-    out = os.path.join(OUT, f"{n}_portada.mp4")
-    if not os.path.exists(out):
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-framerate", "30", "-t", "0.2", "-i", mini, "-i", os.path.join(D, vid),
-            "-filter_complex", "[0:v]scale=1080:1920,setsar=1,format=yuv420p[a];[1:v]setsar=1,format=yuv420p,fps=30[b];[a][b]concat=n=2:v=1:a=0[v];[1:a]adelay=200:all=1[au]",
-            "-map", "[v]", "-map", "[au]", "-c:v", "libx264", "-preset", "medium", "-crf", "23", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out], check=True)
-    print("ok", n)
+if __name__ == "__main__":
+  for n in (sys.argv[1:] or V):
+      carp, vid, datos = V[n]; D = os.path.join(BIB, carp)
+      mini = os.path.join(D, "out", "mini_vertical.jpg")
+      for k, (img, a, b, c) in enumerate(datos, 1):
+          for W, H in ((1080, 1350), (1080, 1920)):
+              dato(os.path.join(D, "img", img), a, b, c, k, n, W, H, "¿SABÍAS QUE…?")
+      historia(mini, n)
+      out = os.path.join(OUT, f"{n}_portada.mp4")
+      if not os.path.exists(out):
+          subprocess.run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-framerate", "30", "-t", "0.2", "-i", mini, "-i", os.path.join(D, vid),
+              "-filter_complex", "[0:v]scale=1080:1920,setsar=1,format=yuv420p[a];[1:v]setsar=1,format=yuv420p,fps=30[b];[a][b]concat=n=2:v=1:a=0[v];[1:a]adelay=200:all=1[au]",
+              "-map", "[v]", "-map", "[au]", "-c:v", "libx264", "-preset", "medium", "-crf", "23", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out], check=True)
+      print("ok", n)
