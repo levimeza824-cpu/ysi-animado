@@ -13,3 +13,13 @@
 **Guion:** `guion.txt`.
 **Título:** Pedro caminó sobre el agua… y se hundió por esto 😱 | Jesús camina sobre el agua
 **Adelanto:** Zaqueo (siguiente del plan, día 9).
+
+**Descripción:**
+Pedro hizo algo que solo Jesús había hecho: caminó sobre el agua. 🌊 Pero de pronto se hundió… ¿por qué? 😱
+¿Sabías que esta escena de Pedro solo la cuenta Mateo? ¿Y que el mar de Galilea está a más de 200 metros bajo el nivel del mar?
+Cuando la tormenta sea fuerte, no mires las olas. Mira a Jesús. 🙏
+📖 Basado en: Mateo 14:22-33 · Marcos 6:45-52 · Juan 6:16-21
+👉 Próximo video: Zaqueo, el hombre que se subió a un árbol para ver a Jesús 🌳
+#Jesús #Biblia #HistoriasBíblicas #MilagrosDeJesús #FeAnimada #JesúsCaminaSobreElAgua #Fe #Dios
+
+**Créditos:** voz 1.908 ElevenLabs; Higgsfield ~35 imágenes + ~140 clips ≈ 175.
