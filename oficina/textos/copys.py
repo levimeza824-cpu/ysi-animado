@@ -189,6 +189,12 @@ D = {
   cta="👇 Comenta cuál pondrías tú.\n📌 Guárdalo para cuando tengas tu primer ahorro.",
   manana="⏭️ En el próximo video: ¿qué pasaría si pones una máquina de peluches? 🧸",
   tags="#negocios #emprendimiento #finanzaspersonales #dinero"),
+"quiebra": dict(
+  title="¿Qué pasaría si firmas un contrato MILLONARIO… y terminas en la QUIEBRA? ⚽💸",
+  body="A los 18 le pagaban $50.000 al mes. A los 40 no tenía ni para el pasaje 😳\n\nNo fue mala suerte: fueron 3 errores que también puedes cometer tú, aunque nunca hayas pateado un balón 👀",
+  cta="👇 Comenta si conoces un caso así.\n🔁 Compártelo con el amigo que gasta todo el día de pago.",
+  manana="⏭️ En el próximo video: ¿cuánto gana Mbappé mientras tú ganas el sueldo mínimo? ⚽",
+  tags="#futbol #finanzaspersonales #dinero #ahorro"),
 }
 
 COVER_MS = 100  # TikTok: la miniatura va en los primeros 0,2 s

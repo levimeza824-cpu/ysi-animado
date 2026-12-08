@@ -391,6 +391,38 @@ class Drawer:
         self.save(im, "auto.png", w, h)
         self.faces("auto", 0.5, 0.6, 0.3, ("susto", "feliz", "sobrado"))
 
+    def balon(self):
+        w, h = 520, 520
+        im, d = new(w, h)
+        cx, cy, r = 260, 260, 235
+        d.ellipse(B([cx - r, cy - r, cx + r, cy + r]), fill=WHITE, outline=LINE, width=LW)
+        def pent(x, y, rr, rot=-90):
+            return B(sum(([x + rr * math.cos(math.radians(rot + k * 72)), y + rr * math.sin(math.radians(rot + k * 72))] for k in range(5)), []))
+        d.polygon(pent(cx, cy - 150, 52), fill=(40, 40, 52, 255))
+        for a in (162, 234, 306, 18):
+            x, y = cx + 175 * math.cos(math.radians(a)), cy - 30 + 175 * math.sin(math.radians(a)) * 0.9
+            d.polygon(pent(x, y, 46, a + 90), fill=(40, 40, 52, 255))
+        d.ellipse(B([cx - r, cy - r, cx + r, cy + r]), outline=LINE, width=LW)
+        self.save(im, "balon.png", w, h)
+        self.faces("balon", 0.5, 0.55, 0.42, ("feliz", "susto", "sobrado"))
+
+    def trofeo(self):
+        w, h = 460, 600
+        im, d = new(w, h)
+        d.arc(B([20, 90, 160, 280]), 90, 270, fill=GOLD_D, width=16 * S)
+        d.arc(B([300, 90, 440, 280]), 270, 90, fill=GOLD_D, width=16 * S)
+        d.pieslice(B([70, -120, 390, 380]), 0, 180, fill=GOLD, outline=LINE, width=LW)
+        d.rectangle(B([70, 60, 390, 130]), fill=GOLD, outline=None)
+        d.line(B([70, 60, 70, 130]), fill=LINE, width=LW)
+        d.line(B([390, 60, 390, 130]), fill=LINE, width=LW)
+        d.line(B([66, 60, 394, 60]), fill=LINE, width=LW)
+        d.rectangle(B([200, 380, 260, 470]), fill=GOLD_D, outline=LINE, width=5 * S)
+        d.rounded_rectangle(B([110, 460, 350, 580]), 14 * S, fill=(120, 70, 40, 255), outline=LINE, width=LW)
+        d.rounded_rectangle(B([150, 495, 310, 545]), 8 * S, fill=GOLD_L, outline=LINE, width=3 * S)
+        d.line(B([120, 100, 140, 300]), fill=GOLD_L, width=12 * S)
+        self.save(im, "trofeo.png", w, h)
+        self.faces("trofeo", 0.5, 0.3, 0.42, ("feliz", "susto", "sobrado"))
+
     def boveda(self):
         w, h = 700, 700
         im, d = new(w, h)
