@@ -25,3 +25,17 @@ Material: `make_publi.py`. Los archivos se pasan a Blotato como URL de GitHub ra
 | Agua: Pedro empieza a hundirse | mar 15 dic 7 PM | cola | cola | cola |
 | Zaqueo: Jesús lo llama por su nombre | jue 17 dic 7 PM | cola | cola | cola |
 ("cola" = en `pendientes.json`; la tarea diaria de 8:37 PM Lima lo programa cuando hay espacio.)
+
+## Instagram @historiafeanimada (Blotato 93795, conectada 8 dic 2026)
+Aprobado por el usuario el 8 dic 2026 ("Sí, agrégalos a Instagram"). Reel a las 7 PM Lima (con coverImageUrl = `<n>-anim/out/mini_instagram.jpg`, máx. 5 hashtags) + historia 20 min después; momentos clave también como reel. Todo en cola (`pendientes.json`, claves `*_instagram`, `*_historia_ig`).
+| Video | Reel | Historia IG |
+|---|---|---|
+| Momento Manto (mié 9 dic) | cola | — |
+| La hija de Jairo (mié 10 dic) | cola | cola |
+| Momento Jairo (vie 11 dic) | cola | — |
+| Los panes y los peces (vie 12 dic) | cola | cola |
+| Momento Panes (dom 13 dic) | cola | — |
+| Jesús camina sobre el agua (dom 14 dic) | cola | cola |
+| Momento Agua (mar 15 dic) | cola | — |
+| Zaqueo (mié 16 dic) | cola | cola |
+| Momento Zaqueo (jue 17 dic) | cola | — |
