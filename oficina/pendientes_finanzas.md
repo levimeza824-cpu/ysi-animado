@@ -21,3 +21,8 @@ Antes de cada uno, revisa con list_schedules (cursor base64('<ISO>_0')) que no e
    Ajustes de cada short (N = nombre, textos de oficina/textos/copys.json[N]): YouTube 60949 con publicados/N.mp4 + title + public + notify + kids false + synthetic true + thumbnailUrl raw main publicados/miniaturas/youtube/N_youtube.jpg; TikTok 73107 con publicados/N_tiktok.mp4, title, PUBLIC_TO_EVERYONE, disabled* false, branded/yourBrand false, isAiGenerated true, videoCoverTimestamp 100; Instagram 91904 reel con publicados/N.mp4, shareToFeed true, coverImageUrl raw main publicados/miniaturas/N_vertical.jpg, isAiGenerated true; Facebook 70152 pageId 1171848346011744 reel con publicados/N_facebook.mp4, isAiGenerated true. Historias IG 91904 + FB 70152 mediaType story texto "Nuevo video". Fotos IG + FB con publicados/fotos/foto_N.jpg y textos.json (N para IG, N_fb para FB).
 
 Después actualiza oficina/PUBLICACIONES.md (tabla Memes y filas 29 a 35), oficina/historias/programadas.md y publicados/fotos/programadas.md con los IDs; luego commit y push.
+
+## Prueba de subida manual en YouTube (aprobada por el usuario el 9 dic 2026)
+- Se borró de Blotato SOLO el post de YouTube del short "Aguinaldo" (schedule 8022071, 2026-12-10T18:00Z, canal Dinero en 1 Minuto 60949). Facebook, TikTok e Instagram siguen programados.
+- El usuario lo sube A MANO desde la app de YouTube el jue 10 dic a la 1 PM Lima. NO volver a programarlo en Blotato.
+- A las 24 h comparar vistas: >50 = el problema es la subida automática; ~0 = el problema es el estilo/canal.
