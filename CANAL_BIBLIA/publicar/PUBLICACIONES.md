@@ -8,10 +8,10 @@ Material: `make_publi.py`. Los archivos se pasan a Blotato como URL de GitHub ra
 
 | Video | Fecha (Lima) | YouTube | Facebook reel | TikTok | Historia FB | Carrusel FB | Carrusel TT |
 |---|---|---|---|---|---|---|---|
-| La mujer que tocó el manto | lun 8 dic 7 PM | 58220834 | 0813c0ab | MANUAL (usuario) | 3ce30c9e | 3e02bcf0 (5 PM) | — |
-| La hija de Jairo | mié 10 dic 7 PM | 1389b37a | 69114397 | ff380678 | 1bbeb17e | PENDIENTE (límite 200) | PENDIENTE (límite 200) |
-| Los panes y los peces | vie 12 dic 7 PM | PENDIENTE | PENDIENTE | PENDIENTE | PENDIENTE | PENDIENTE | PENDIENTE |
-| Jesús camina sobre el agua | dom 14 dic 7 PM | PENDIENTE | PENDIENTE | PENDIENTE | PENDIENTE | PENDIENTE | PENDIENTE |
+| La mujer que tocó el manto | mar 8 dic 7 PM | 58220834 | 0813c0ab | MANUAL (usuario) | 3ce30c9e | 3e02bcf0 (5 PM) | — |
+| La hija de Jairo | jue 10 dic 7 PM | 1389b37a | 69114397 | ff380678 | 1bbeb17e | PENDIENTE (límite 200) | PENDIENTE (límite 200) |
+| Los panes y los peces | sáb 12 dic 7 PM | PENDIENTE | PENDIENTE | PENDIENTE | PENDIENTE | PENDIENTE | PENDIENTE |
+| Jesús camina sobre el agua | lun 14 dic 7 PM | PENDIENTE | PENDIENTE | PENDIENTE | PENDIENTE | PENDIENTE | PENDIENTE |
 | Zaqueo | mié 16 dic 7 PM | cola | cola | cola | cola | cola (12 PM) | cola (12 PM) |
 
 8 dic 2026: Blotato llegó al límite de 200 publicaciones programadas (plan actual). Faltan 14 publicaciones de Fe Animada.
@@ -31,11 +31,11 @@ Aprobado por el usuario el 8 dic 2026 ("Sí, agrégalos a Instagram"). Reel a la
 | Video | Reel | Historia IG |
 |---|---|---|
 | Momento Manto (mié 9 dic) | cola | — |
-| La hija de Jairo (mié 10 dic) | cola | cola |
+| La hija de Jairo (jue 10 dic) | cola | cola |
 | Momento Jairo (vie 11 dic) | cola | — |
-| Los panes y los peces (vie 12 dic) | cola | cola |
+| Los panes y los peces (sáb 12 dic) | cola | cola |
 | Momento Panes (dom 13 dic) | cola | — |
-| Jesús camina sobre el agua (dom 14 dic) | cola | cola |
+| Jesús camina sobre el agua (lun 14 dic) | cola | cola |
 | Momento Agua (mar 15 dic) | cola | — |
 | Zaqueo (mié 16 dic) | cola | cola |
 | Momento Zaqueo (jue 17 dic) | cola | — |
