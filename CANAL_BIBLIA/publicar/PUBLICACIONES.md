@@ -47,3 +47,27 @@ Aprobado por el usuario el 8 dic 2026 ("Sí, agrégalos a Instagram"). Reel a la
 | Video | dom 20 dic 7 PM | YouTube, Facebook, TikTok, Instagram | en cola |
 | Historias | dom 20 dic 7:20 PM | Facebook, Instagram | en cola |
 | Momento clave (60 s) | lun 21 dic 7 PM | YouTube, Facebook, TikTok, Instagram | en cola |
+
+## Programado por la tarea diaria (9 dic 2026, 01:40Z) — Blotato quedó en 200
+| Clave | Fecha (UTC) | ID |
+|---|---|---|
+| momento_manto_youtube | 2026-12-10T00:00:00Z | 9ab81f2c |
+| momento_manto_facebook | 2026-12-10T00:00:00Z | 45918c84 |
+| momento_manto_instagram | 2026-12-10T00:00:00Z | 693efbd8 |
+| jairo_carrusel_fb | 2026-12-10T17:00:00Z | 6f3a3c89 |
+| jairo_carrusel_tt | 2026-12-10T17:00:00Z | 779f8168 |
+| jairo_instagram | 2026-12-11T00:00:00Z | afcfcc76 |
+| jairo_historia_ig | 2026-12-11T00:20:00Z | 2d184250 |
+| momento_jairo_youtube | 2026-12-12T00:00:00Z | c655a60d |
+| momento_jairo_facebook | 2026-12-12T00:00:00Z | 9661d7e5 |
+| momento_jairo_tiktok | 2026-12-12T00:00:00Z | 102061ae |
+| momento_jairo_instagram | 2026-12-12T00:00:00Z | c8b198ea |
+| panes_carrusel_fb | 2026-12-12T17:00:00Z | 7a5f3a2b |
+| panes_carrusel_tt | 2026-12-12T17:00:00Z | 8497b824 |
+| panes_youtube | 2026-12-13T00:00:00Z | a396674b |
+| panes_facebook | 2026-12-13T00:00:00Z | 0771b3c2 |
+| panes_tiktok | 2026-12-13T00:00:00Z | a5bb3e84 |
+| panes_instagram | 2026-12-13T00:00:00Z | 1a531c5c |
+| panes_historia_fb | 2026-12-13T00:20:00Z | f2c76473 |
+| panes_historia_ig | 2026-12-13T00:20:00Z | b722c982 |
+| momento_panes_youtube | 2026-12-14T00:00:00Z | fdb535d6 |

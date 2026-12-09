@@ -1,7 +1,7 @@
 [
  {
   "key": "momento_manto_youtube",
-  "done": null,
+  "done": "9ab81f2c-8bb4-4243-8447-bbbeb3de3db4",
   "post": {
    "accountId": "61878",
    "platform": "youtube",
@@ -19,7 +19,7 @@
  },
  {
   "key": "momento_manto_facebook",
-  "done": null,
+  "done": "45918c84-f3f1-4873-a869-76c0b271240d",
   "post": {
    "accountId": "70152",
    "platform": "facebook",
@@ -35,7 +35,7 @@
  },
  {
   "key": "momento_manto_instagram",
-  "done": null,
+  "done": "693efbd8-821f-4663-9698-dfe0ecf8c842",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
@@ -51,7 +51,7 @@
  },
  {
   "key": "jairo_carrusel_fb",
-  "done": null,
+  "done": "6f3a3c89-4e02-489d-a177-9022b0292a29",
   "post": {
    "accountId": "70152",
    "platform": "facebook",
@@ -67,7 +67,7 @@
  },
  {
   "key": "jairo_carrusel_tt",
-  "done": null,
+  "done": "779f8168-df8b-48ba-b28d-ca3dd1983cd7",
   "post": {
    "accountId": "74276",
    "platform": "tiktok",
@@ -92,7 +92,7 @@
  },
  {
   "key": "jairo_instagram",
-  "done": null,
+  "done": "afcfcc76-e309-4e33-a9fa-1c42eb79e702",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
@@ -109,7 +109,7 @@
  },
  {
   "key": "jairo_historia_ig",
-  "done": null,
+  "done": "2d184250-1e02-4aef-a5f3-4a66796896f7",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
@@ -123,7 +123,7 @@
  },
  {
   "key": "momento_jairo_youtube",
-  "done": null,
+  "done": "c655a60d-d42e-4215-ac24-afee808f5942",
   "post": {
    "accountId": "61878",
    "platform": "youtube",
@@ -141,7 +141,7 @@
  },
  {
   "key": "momento_jairo_facebook",
-  "done": null,
+  "done": "9661d7e5-2e9b-4243-88cf-980fde314e6e",
   "post": {
    "accountId": "70152",
    "platform": "facebook",
@@ -157,7 +157,7 @@
  },
  {
   "key": "momento_jairo_tiktok",
-  "done": null,
+  "done": "102061ae-9977-4033-96c8-6dabfe68b9f4",
   "post": {
    "accountId": "74276",
    "platform": "tiktok",
@@ -179,7 +179,7 @@
  },
  {
   "key": "momento_jairo_instagram",
-  "done": null,
+  "done": "c8b198ea-97be-453d-a3a3-a2de1bc5556f",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
@@ -195,7 +195,7 @@
  },
  {
   "key": "panes_carrusel_fb",
-  "done": null,
+  "done": "7a5f3a2b-4bd8-401a-a19e-4349feae8507",
   "post": {
    "accountId": "70152",
    "platform": "facebook",
@@ -211,7 +211,7 @@
  },
  {
   "key": "panes_carrusel_tt",
-  "done": null,
+  "done": "8497b824-25eb-4287-b8f7-4dea596b01b0",
   "post": {
    "accountId": "74276",
    "platform": "tiktok",
@@ -236,7 +236,7 @@
  },
  {
   "key": "panes_youtube",
-  "done": null,
+  "done": "a396674b-44d5-4ef6-b9a0-8bd117226d59",
   "post": {
    "accountId": "61878",
    "platform": "youtube",
@@ -255,7 +255,7 @@
  },
  {
   "key": "panes_facebook",
-  "done": null,
+  "done": "0771b3c2-17d3-4cfb-979e-a66509d87a94",
   "post": {
    "accountId": "70152",
    "platform": "facebook",
@@ -271,7 +271,7 @@
  },
  {
   "key": "panes_tiktok",
-  "done": null,
+  "done": "a5bb3e84-3cdf-4498-8e0a-4147c5dfc9ea",
   "post": {
    "accountId": "74276",
    "platform": "tiktok",
@@ -293,7 +293,7 @@
  },
  {
   "key": "panes_instagram",
-  "done": null,
+  "done": "1a531c5c-7de4-4c04-a2b9-ca0e2d829e75",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
@@ -310,7 +310,7 @@
  },
  {
   "key": "panes_historia_fb",
-  "done": null,
+  "done": "f2c76473-3656-4e43-a1a0-0c9e577be093",
   "post": {
    "accountId": "70152",
    "platform": "facebook",
@@ -325,7 +325,7 @@
  },
  {
   "key": "panes_historia_ig",
-  "done": null,
+  "done": "b722c982-f4b6-4088-b8c2-88888acce8c8",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
@@ -339,7 +339,7 @@
  },
  {
   "key": "momento_panes_youtube",
-  "done": null,
+  "done": "fdb535d6-5368-407f-ac7c-773b3612ead1",
   "post": {
    "accountId": "61878",
    "platform": "youtube",
