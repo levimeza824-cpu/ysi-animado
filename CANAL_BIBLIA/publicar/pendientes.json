@@ -1,5 +1,44 @@
 [
  {
+  "key": "momento_manto_tiktok",
+  "done": null,
+  "post": {
+   "accountId": "74276",
+   "platform": "tiktok",
+   "privacyLevel": "PUBLIC_TO_EVERYONE",
+   "disabledComments": false,
+   "disabledDuet": false,
+   "disabledStitch": false,
+   "isBrandedContent": false,
+   "isYourBrand": false,
+   "isAiGenerated": true,
+   "scheduledTime": "2026-12-10T20:00:00Z",
+   "title": "El segundo exacto en que Jesús sintió que lo tocaron",
+   "videoCoverTimestamp": 1000,
+   "mediaUrls": [
+    "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/e18c3a3804098cc86ce9c06b810872a024430bf8/CANAL_BIBLIA/publicar/salida/momento_manto.mp4"
+   ],
+   "text": "El segundo exacto en que Jesús sintió que lo tocaron 😱🙏 \"Hija, tu fe te ha sanado; vete en paz\" (Marcos 5:34). La historia completa está en mi perfil. #Jesús #Biblia #FeAnimada #Fe #Dios #fyp"
+  }
+ },
+ {
+  "key": "manto_instagram",
+  "done": null,
+  "post": {
+   "accountId": "93795",
+   "platform": "instagram",
+   "mediaType": "reel",
+   "isAiGenerated": true,
+   "shareToFeed": true,
+   "scheduledTime": "2026-12-10T20:00:00Z",
+   "mediaUrls": [
+    "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/e18c3a3804098cc86ce9c06b810872a024430bf8/CANAL_BIBLIA/manto-anim/La_mujer_que_toco_el_manto.mp4"
+   ],
+   "coverImageUrl": "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/e18c3a3804098cc86ce9c06b810872a024430bf8/CANAL_BIBLIA/manto-anim/out/mini_instagram.jpg",
+   "text": "Ella solo tocó el borde de su manto… y Jesús se detuvo 😱\n\"Hija, tu fe te ha sanado; vete en paz.\" (Marcos 5:34) 🙏\n📖 Marcos 5:25-34 · Lucas 8:43-48\n👉 Síguenos y comenta \"AMÉN\" si crees que tu fe puede tocar el corazón de Dios.\n#Jesús #Biblia #HistoriasBíblicas #FeAnimada #Fe"
+  }
+ },
+ {
   "key": "momento_manto_youtube",
   "done": "9ab81f2c-8bb4-4243-8447-bbbeb3de3db4",
   "post": {
