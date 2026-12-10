@@ -31,3 +31,4 @@ Después actualiza oficina/PUBLICACIONES.md (tabla Memes y filas 29 a 35), ofici
 - TikTok eliminó el video "Compras UN boleto de lotería cada semana…" (9 dic 8 PM) y dio la PRIMERA ADVERTENCIA a @dinero_en_1_minuto (juegos de azar). El usuario apeló el 9 dic 11:20 PM (respuesta en ~24 h).
 - Con el sí del usuario se borró de Blotato solo la versión TikTok del meme "Yo comprando el boleto vs después del sorteo" (schedule 8206428, 11 dic 5 PM). YouTube/FB/IG siguen programados.
 - Regla: en TikTok NO publicar temas de lotería, apuestas o casinos (otra infracción = aviso).
+- 10 dic 11:00 AM: el usuario subió Aguinaldo a mano en YouTube Studio, programado público 10 dic 13:00 Lima. Link: https://youtube.com/shorts/BHLTXefLsy8 (1:01). Revisar vistas vie 11 dic 1 PM.
