@@ -71,6 +71,8 @@ Aprobado por el usuario el 8 dic 2026 ("Sí, agrégalos a Instagram"). Reel a la
 | panes_historia_fb | 2026-12-13T00:20:00Z | f2c76473 |
 | panes_historia_ig | 2026-12-13T00:20:00Z | b722c982 |
 | momento_panes_youtube | 2026-12-14T00:00:00Z | fdb535d6 |
+| manto_instagram | 2026-12-10T17:00:00Z | 310bb925 |
+| momento_manto_tiktok | 2026-12-10 (manual) | subido a mano por el usuario |
 | momento_panes_facebook | 2026-12-14T00:00:00Z | 530da90a |
 | momento_panes_tiktok | 2026-12-14T00:00:00Z | 77166239 |
 | momento_panes_instagram | 2026-12-14T00:00:00Z | 087ed64d |

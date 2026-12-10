@@ -26,3 +26,8 @@ Después actualiza oficina/PUBLICACIONES.md (tabla Memes y filas 29 a 35), ofici
 - Se borró de Blotato SOLO el post de YouTube del short "Aguinaldo" (schedule 8022071, 2026-12-10T18:00Z, canal Dinero en 1 Minuto 60949). Facebook, TikTok e Instagram siguen programados.
 - El usuario lo sube A MANO desde la app de YouTube el jue 10 dic a la 1 PM Lima. NO volver a programarlo en Blotato.
 - A las 24 h comparar vistas: >50 = el problema es la subida automática; ~0 = el problema es el estilo/canal.
+
+## TikTok finanzas: advertencia por lotería (10 dic 2026)
+- TikTok eliminó el video "Compras UN boleto de lotería cada semana…" (9 dic 8 PM) y dio la PRIMERA ADVERTENCIA a @dinero_en_1_minuto (juegos de azar). El usuario apeló el 9 dic 11:20 PM (respuesta en ~24 h).
+- Con el sí del usuario se borró de Blotato solo la versión TikTok del meme "Yo comprando el boleto vs después del sorteo" (schedule 8206428, 11 dic 5 PM). YouTube/FB/IG siguen programados.
+- Regla: en TikTok NO publicar temas de lotería, apuestas o casinos (otra infracción = aviso).
