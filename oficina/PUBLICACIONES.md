@@ -67,8 +67,8 @@ Días 6–10: guiones listos en `oficina/guiones/`. Falta la voz (créditos de E
 | suscripcion | "Solo es una suscripción más" | 10 dic 5 PM | 5de7c697 | f5c8275f | 2e4c26d5 | d9246c09 |
 | boleto | Yo comprando el boleto vs después del sorteo | 11 dic 5 PM | f806c5e7 | 992c9b83 | 7dc1e5c4 | 6a726dac |
 | enero | Yo en diciembre vs yo en enero | 12 dic 5 PM | 83bf12ae | 24dfce01 | d4e563a4 | 73a51e20 |
-| credito | Yo estrenando auto vs la mensualidad 1 de 60 | 13 dic 5 PM | a19a3dd5 | e3ebe746 | PENDIENTE | PENDIENTE |
-| semanal | — | 14 dic 5 PM | PENDIENTE | PENDIENTE | PENDIENTE | PENDIENTE |
-| porhora | — | 15 dic 5 PM | PENDIENTE | PENDIENTE | PENDIENTE | PENDIENTE |
+| credito | Yo estrenando auto vs la mensualidad 1 de 60 | 13 dic 5 PM | a19a3dd5 | e3ebe746 | 7c206f1a | b58c5dc2 |
+| semanal | "Solo $400 a la semana, qué barato" | 14 dic 5 PM | 08b6f154 | 68c41772 | 06ef1d4d | 81cabc13 |
+| porhora | Yo cuando me pagan vs cuando lo divido por hora | 15 dic 5 PM | 4290ce21 | 7fdf207f | c950937c | e1d37b0b |
 
 Nota: Instagram acepta máximo 5 hashtags.

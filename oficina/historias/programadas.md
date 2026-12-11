@@ -13,7 +13,9 @@
 | suscripcion (meme) | 12-10T22:20 | 2742978d | f7f0c340 |
 | boleto (meme) | 12-11T22:20 | c8ce4cb9 | d1dca24b |
 | enero (meme) | 12-12T22:20 | fa680fe5 | 49364540 |
-| credito, semanal, porhora (memes) | PENDIENTE (límite 200) | — | — |
+| credito (meme) | 12-13T22:20 | ff27b930 | 897a118d |
+| semanal (meme) | 12-14T22:20 | 7b66a97f | a104c404 |
+| porhora (meme) | 12-15T22:20 | 14f49555 | PENDIENTE (límite 200) |
 | loteria | 12-10T01:20 | c7ca59a9 | 4126906d |
 | aguinaldo | 12-10T18:20 | 73a1e7b9 | 64bdea4e |
 | hora | 12-11T01:20 | 1f9d47a8 | 33daecc1 |

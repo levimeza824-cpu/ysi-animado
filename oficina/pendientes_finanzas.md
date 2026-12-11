@@ -32,3 +32,8 @@ Después actualiza oficina/PUBLICACIONES.md (tabla Memes y filas 29 a 35), ofici
 - Con el sí del usuario se borró de Blotato solo la versión TikTok del meme "Yo comprando el boleto vs después del sorteo" (schedule 8206428, 11 dic 5 PM). YouTube/FB/IG siguen programados.
 - Regla: en TikTok NO publicar temas de lotería, apuestas o casinos (otra infracción = aviso).
 - 10 dic 11:00 AM: el usuario subió Aguinaldo a mano en YouTube Studio, programado público 10 dic 13:00 Lima. Link: https://youtube.com/shorts/BHLTXefLsy8 (1:01). Revisar vistas vie 11 dic 1 PM.
+
+## Avance 11 dic 2026 (02:00Z)
+- Hecho: punto 1 completo (credito IG 7c206f1a, FB b58c5dc2, historias IG ff27b930, FB 897a118d).
+- Hecho: punto 2 casi completo (semanal YT 08b6f154, TT 68c41772, IG 06ef1d4d, FB 81cabc13, historias 7b66a97f / a104c404; porhora YT 4290ce21, TT 7fdf207f, IG c950937c, FB e1d37b0b, historia IG 14f49555).
+- Falta: historia porhora en FACEBOOK a 2026-12-15T22:20Z (dio 20010), y los puntos 3 a 10.
