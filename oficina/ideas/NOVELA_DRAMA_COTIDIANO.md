@@ -24,3 +24,10 @@ Precios Higgsfield consultados el 11 dic 2026 (sin gastar):
 ## Siguiente paso propuesto
 1. Guion gratis de 1 historia en 3 partes → aprobación del usuario.
 2. 1 episodio de prueba en calidad buena (~100 créditos) → publicar y medir.
+
+## Cuánto pagan las redes (consulta 11 dic 2026, aproximado)
+- Instagram: no paga por vistas en Perú (bono de Reels terminado); solo regalos, suscripciones y marcas. Sirve para atraer seguidores.
+- Facebook: el mejor para empezar a cobrar por reproducciones de reels/videos (centavos a pocos dólares por 1.000 vistas, según país).
+- TikTok: paga videos de más de 1 min (programa de creadores, con requisitos).
+- YouTube: cuesta entrar (1.000 suscriptores + 10 M vistas de Shorts en 90 días o 4.000 horas de videos largos), pero es lo que más paga a largo plazo con videos largos (~$0,50–3+ por 1.000 vistas; Shorts solo centavos).
+- Estrategia: capítulos cortos como Shorts/reels + "historia completa" de 10–20 min en YouTube y Facebook.
