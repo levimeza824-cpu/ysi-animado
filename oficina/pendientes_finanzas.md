@@ -37,3 +37,9 @@ Después actualiza oficina/PUBLICACIONES.md (tabla Memes y filas 29 a 35), ofici
 - Hecho: punto 1 completo (credito IG 7c206f1a, FB b58c5dc2, historias IG ff27b930, FB 897a118d).
 - Hecho: punto 2 casi completo (semanal YT 08b6f154, TT 68c41772, IG 06ef1d4d, FB 81cabc13, historias 7b66a97f / a104c404; porhora YT 4290ce21, TT 7fdf207f, IG c950937c, FB e1d37b0b, historia IG 14f49555).
 - Falta: historia porhora en FACEBOOK a 2026-12-15T22:20Z (dio 20010), y los puntos 3 a 10.
+
+## 11) MEMES NUEVOS (pedido del usuario 11 dic 2026: "arma la tanda de memes y prográmalo")
+Commit a60398de7713368a888839fcfea3db21cc25c8b4, videos entregas/memes/meme_<n>.mp4, textos en oficina/memes/textos.json (<n>: title/youtube/facebook).
+Solo YouTube (60949) y Facebook (70152, pageId 1171848346011744, reel), SIN historias (para ahorrar espacios), a las 22:00Z (5 PM Lima):
+- prestamo 2026-12-16 · aumento 12-17 · casa 12-18 · lunes 12-19 · colchon 12-20 · pagoluego 12-21 · billete20 12-22 · diciembre 12-23
+Se mezclan con los puntos 3–10 por orden de fecha (los memes del 16, 17 y 18 van antes que el punto 3).
