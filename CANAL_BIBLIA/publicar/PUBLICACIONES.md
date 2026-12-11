@@ -43,7 +43,7 @@ Aprobado por el usuario el 8 dic 2026 ("Sí, agrégalos a Instagram"). Reel a la
 ## La Anunciación (Navidad, parte 1) — aprobado por el usuario el 8 dic 2026
 | Qué | Cuándo (Lima) | Redes | Estado |
 |---|---|---|---|
-| Carrusel "¿Sabías que…?" | dom 20 dic 12 PM | Facebook, TikTok | en cola (pendientes.json) |
+| Carrusel "¿Sabías que…?" | dom 20 dic 12 PM | Facebook, TikTok | programado |
 | Video | dom 20 dic 7 PM | YouTube, Facebook, TikTok, Instagram | en cola |
 | Historias | dom 20 dic 7:20 PM | Facebook, Instagram | en cola |
 | Momento clave (60 s) | lun 21 dic 7 PM | YouTube, Facebook, TikTok, Instagram | en cola |
@@ -99,3 +99,16 @@ Aprobado por el usuario el 8 dic 2026 ("Sí, agrégalos a Instagram"). Reel a la
 | momento_zaqueo_youtube | 2026-12-18T00:00:00Z | 493704fb |
 | momento_zaqueo_facebook | 2026-12-18T00:00:00Z | 36e83e53 |
 | momento_zaqueo_tiktok | 2026-12-18T00:00:00Z | 5b42f7c6 |
+| momento_zaqueo_instagram | 2026-12-18T00:00:00Z | 999cdbf1 |
+| anunciacion_carrusel_fb | 2026-12-20T17:00:00Z | 75640994 |
+| anunciacion_carrusel_tt | 2026-12-20T17:00:00Z | 6d42a616 |
+| anunciacion_youtube | 2026-12-21T00:00:00Z | 3e70df4d |
+| anunciacion_facebook | 2026-12-21T00:00:00Z | 43692fed |
+| anunciacion_tiktok | 2026-12-21T00:00:00Z | c3c80c3c |
+| anunciacion_instagram | 2026-12-21T00:00:00Z | 35af07cf |
+| anunciacion_historia_fb | 2026-12-21T00:20:00Z | 1f14ed8d |
+| anunciacion_historia_ig | 2026-12-21T00:20:00Z | c6df4154 |
+| momento_anunciacion_youtube | 2026-12-22T00:00:00Z | ca61e9be |
+| momento_anunciacion_facebook | 2026-12-22T00:00:00Z | 31158a76 |
+| momento_anunciacion_tiktok | 2026-12-22T00:00:00Z | 34b6ecd0 |
+| momento_anunciacion_instagram | 2026-12-22T00:00:00Z | bab95ae3 |

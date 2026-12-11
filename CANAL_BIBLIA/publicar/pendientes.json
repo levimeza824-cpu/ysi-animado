@@ -866,7 +866,7 @@
  },
  {
   "key": "momento_zaqueo_instagram",
-  "done": null,
+  "done": "999cdbf1-7f82-46cb-9633-60fb0b67f69c",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
@@ -882,7 +882,7 @@
  },
  {
   "key": "anunciacion_carrusel_fb",
-  "done": null,
+  "done": "75640994-01cc-4fd9-8310-921b44c28e9c",
   "post": {
    "accountId": "70152",
    "platform": "facebook",
@@ -898,7 +898,7 @@
  },
  {
   "key": "anunciacion_carrusel_tt",
-  "done": null,
+  "done": "6d42a616-dd09-4ce0-8e82-ca0d95bb5ba9",
   "post": {
    "accountId": "74276",
    "platform": "tiktok",
@@ -923,7 +923,7 @@
  },
  {
   "key": "anunciacion_youtube",
-  "done": null,
+  "done": "3e70df4d-eeb2-428e-a5a0-c196620a63c0",
   "post": {
    "accountId": "61878",
    "platform": "youtube",
@@ -942,7 +942,7 @@
  },
  {
   "key": "anunciacion_facebook",
-  "done": null,
+  "done": "43692fed-a433-4c38-b50c-206fc8a9ce6b",
   "post": {
    "accountId": "70152",
    "platform": "facebook",
@@ -958,7 +958,7 @@
  },
  {
   "key": "anunciacion_tiktok",
-  "done": null,
+  "done": "c3c80c3c-046f-4c6c-ade5-659b26770134",
   "post": {
    "accountId": "74276",
    "platform": "tiktok",
@@ -980,7 +980,7 @@
  },
  {
   "key": "anunciacion_instagram",
-  "done": null,
+  "done": "35af07cf-573d-4741-a82b-b722af0e2595",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
@@ -997,7 +997,7 @@
  },
  {
   "key": "anunciacion_historia_fb",
-  "done": null,
+  "done": "1f14ed8d-5ce1-4a38-8453-3dce3994dd4f",
   "post": {
    "accountId": "70152",
    "platform": "facebook",
@@ -1012,7 +1012,7 @@
  },
  {
   "key": "anunciacion_historia_ig",
-  "done": null,
+  "done": "c6df4154-2c45-4e2c-8f76-fcb75876fe26",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
@@ -1026,7 +1026,7 @@
  },
  {
   "key": "momento_anunciacion_youtube",
-  "done": null,
+  "done": "ca61e9be-8423-4071-bfc8-7bd7ef1afbf7",
   "post": {
    "accountId": "61878",
    "platform": "youtube",
@@ -1044,7 +1044,7 @@
  },
  {
   "key": "momento_anunciacion_facebook",
-  "done": null,
+  "done": "31158a76-1bb4-4fa3-8f10-75bd69121be8",
   "post": {
    "accountId": "70152",
    "platform": "facebook",
@@ -1060,7 +1060,7 @@
  },
  {
   "key": "momento_anunciacion_tiktok",
-  "done": null,
+  "done": "34b6ecd0-e23d-423e-8a33-08dc132cfc56",
   "post": {
    "accountId": "74276",
    "platform": "tiktok",
@@ -1082,7 +1082,7 @@
  },
  {
   "key": "momento_anunciacion_instagram",
-  "done": null,
+  "done": "bab95ae3-ca27-44e8-a02a-808dd9d9caae",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
