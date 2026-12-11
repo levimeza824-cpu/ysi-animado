@@ -35,6 +35,30 @@ MEMES = {
  "porhora": dict(sfx="caja", beats=[
    ("hora", 3.2, 4.6, 0.55, 2.9, "YO CUANDO ME\nPAGAN $12.000", None),
    ("hora", 55.9, 58.6, 0.6, 5.0, "YO CUANDO LO DIVIDO\nENTRE LAS HORAS\nQUE TRABAJÉ", None)]),
+ "prestamo": dict(sfx="dundun", beats=[
+   ("app", 0.0, 2.4, 0.8, 3.0, "YO PIDIENDO $3.000\nEN UNA APP:\n\"ES POQUITO\"", None),
+   ("app", 38.0, 38.9, 0.3, 5.0, "YO 6 MESES DESPUÉS:\nDEBO $34.000", "DEBO $34.000")]),
+ "aumento": dict(sfx="trombon", beats=[
+   ("sueldo", 13.5, 14.9, 0.6, 2.9, "YO CUANDO ME SUBEN\nEL SUELDO 5 %", None),
+   ("sueldo", 15.0, 16.4, 0.5, 5.0, "YO CUANDO VEO QUE\nTODO SUBIÓ 6 %", None)]),
+ "casa": dict(sfx="dundun", beats=[
+   ("hipoteca", 15.5, 16.6, 0.5, 2.9, "YO FIRMANDO MI\nCRÉDITO DE CASA", None),
+   ("hipoteca", 17.0, 17.9, 0.4, 5.0, "YO CUANDO VEO QUE\nDE $20.644 CASI TODO\nES INTERÉS", None)]),
+ "lunes": dict(sfx="trombon", beats=[
+   ("empezar", 9.5, 12.0, 0.9, 3.0, "YO: \"EMPIEZO A\nAHORRAR EL LUNES\"", None),
+   ("empezar", 37.4, 38.7, 0.45, 5.0, "YO 10 AÑOS DESPUÉS\nVIENDO LO QUE\nPERDÍ POR ESPERAR", None)]),
+ "colchon": dict(sfx="caja", beats=[
+   ("inflacion", 18.0, 20.0, 0.7, 2.9, "YO GUARDANDO MIS\n$100 EN EL COLCHÓN", None),
+   ("inflacion", 22.0, 24.0, 0.6, 5.0, "YO UN AÑO DESPUÉS:\nYA NO ALCANZAN", None)]),
+ "pagoluego": dict(sfx="dundun", beats=[
+   ("deuda", 8.0, 8.9, 0.4, 2.9, "YO: \"ESA DEUDA\nLA PAGO LUEGO\"", None),
+   ("deuda", 29.0, 30.5, 0.5, 5.0, "MI DEUDA 5 AÑOS\nDESPUÉS:\n$105.196", "$105.196")]),
+ "billete20": dict(sfx="caja", beats=[
+   ("billetes", 16.5, 17.8, 0.5, 2.9, "YO GUARDANDO $20\nCADA DÍA PARA\nJUNTAR UN MILLÓN", None),
+   ("billetes", 27.0, 28.9, 0.6, 5.0, "YO CUANDO CALCULO\nQUE LLEGO EN\n137 AÑOS", "137 AÑOS")]),
+ "diciembre": dict(sfx="trombon", beats=[
+   ("reto52", 17.0, 17.9, 0.4, 2.9, "YO EN ENERO:\n\"ESTE AÑO\nSÍ AHORRO\"", None),
+   ("reto52", 39.0, 39.9, 0.4, 5.0, "YO EN DICIEMBRE\nCUANDO TOCA\nGUARDAR $10.100", "GUARDAR $10.100")]),
 }
 
 def caption(text, hi, path):
