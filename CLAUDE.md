@@ -155,4 +155,4 @@ Las escenas viven en `canal/<nombre>.json`, con sus archivos en `canal/<nombre>/
 - guion aprobado por el usuario;
 - revisión cuadro por cuadro;
 - 2 portadas para elegir.
-Frecuencia nueva: por confirmar con el usuario (propuesta: 3 por semana).
+**Frecuencia nueva (decidida por el usuario el 12 dic 2026), desde el 23 dic 2026:** 1 short al día a las 8 PM Lima (01:00Z del día siguiente) y 1 meme al día en la noche, a las 10 PM Lima (03:00Z del día siguiente). Se acabaron los 2 shorts diarios. Cada short sigue llevando historia y foto. Lo ya programado hasta el 22–23 dic se publica como está.
