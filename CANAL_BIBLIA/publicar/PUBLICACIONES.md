@@ -118,3 +118,6 @@ YouTube trata los videos verticales de menos de 3 min como Shorts e ignora la th
 - Videos completos: `salida/<n>_portada.mp4` (mini_vertical). Cambiados: panes 8275469, agua 8328705, zaqueo 8328746, anunciacion 8382331.
 - Momentos clave: `salida/momento_<n>_portada.mp4` (cuadro del segundo 1,5 con "MOMENTO CLAVE"). Cambiados: momento panes 8275491, agua 8328728, zaqueo 8328757, anunciacion 8382358.
 Regla para los nuevos: en YouTube subir siempre la versión _portada. Aun así YouTube puede elegir otro cuadro; la forma segura es cambiarla a mano en la app de YouTube (Editar → miniatura).
+
+## Pregunta para comentar (12 dic 2026)
+Se cambió el texto de 28 publicaciones programadas (completos de YouTube, momentos en las 4 redes, carruseles de FB y TT) para agregar "Comenta AMÉN si…" o "¿Cuál no sabías: 1, 2 o 3?". Las de FB, TT e IG de los videos completos ya lo tenían.
