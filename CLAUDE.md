@@ -156,3 +156,9 @@ Las escenas viven en `canal/<nombre>.json`, con sus archivos en `canal/<nombre>/
 - revisión cuadro por cuadro;
 - 2 portadas para elegir.
 **Frecuencia nueva (decidida por el usuario el 12 dic 2026), desde el 23 dic 2026:** 1 short y 1 meme al día, intercalando la hora: un día meme a la 1 PM Lima (18:00Z) y short a las 8 PM (01:00Z del día siguiente); al día siguiente al revés, short a la 1 PM y meme a las 8 PM. El 23 dic empieza con meme 1 PM + short 8 PM. Cada short lleva historia (20 min después) y foto (11 AM). Se acabaron los 2 shorts diarios. Lo ya programado hasta el 22–23 dic se publica como está. Después de 3–4 semanas, comparar las vistas por horario y quedarse con lo que funcione.
+
+**"Quédate hasta el final" (pedido del usuario, 12 dic 2026), shorts nuevos de finanzas:**
+- Entre los segundos 10 y 15, la voz dice "Quédate hasta el final, porque te tengo una sorpresa" (se puede variar un poco la frase).
+- En pantalla aparece la franja "QUÉDATE HASTA EL FINAL".
+- La sorpresa del final tiene que ser REAL: un dato extra, un giro o un truco que nadie espera, distinto del número principal. Si no, la gente se siente engañada y el video pierde alcance.
+- Esto prima sobre la regla de "sin relleno". En los videos ya hechos no se aplica, porque habría que rehacer la voz.
