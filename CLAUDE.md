@@ -162,3 +162,9 @@ Las escenas viven en `canal/<nombre>.json`, con sus archivos en `canal/<nombre>/
 - En pantalla aparece la franja "QUÉDATE HASTA EL FINAL".
 - La sorpresa del final tiene que ser REAL: un dato extra, un giro o un truco que nadie espera, distinto del número principal. Si no, la gente se siente engañada y el video pierde alcance.
 - Esto prima sobre la regla de "sin relleno". En los videos ya hechos no se aplica, porque habría que rehacer la voz.
+
+**"Quédate hasta el final" también en Fe Animada (pedido del usuario, 12 dic 2026), videos nuevos:**
+- Entre los segundos 10 y 15, la voz dice "Quédate hasta el final, porque te tengo una sorpresa" (o una variante).
+- En pantalla aparece la franja "QUÉDATE HASTA EL FINAL".
+- La sorpresa del final es REAL: un dato bíblico poco conocido o un detalle de la historia que casi nadie nota. Va antes del adelanto del siguiente video y del llamado "Suscríbete y comenta".
+- Empieza con el próximo video nuevo (José, Navidad parte 2). Los videos ya hechos no cambian.
