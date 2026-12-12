@@ -179,7 +179,7 @@ function makeCharacter(c, rig, actions) {
       head: pose.head(t) + idle * 1.2 * Math.sin(6.283 * t / 5.1 + ph0 * 1.7) + st.shake * 1.5 * Math.sin(t * 61),
       body: pose.body(t),
     };
-    const pop = 1 + 0.07 * (1 - smoothstep(0, 0.14, t - st.faceT));           // a face change lands with a small pop
+    const pop = /^t[0-9][clrb]$/.test(st.face) ? 1 : 1 + 0.07 * (1 - smoothstep(0, 0.14, t - st.faceT));  // a face change lands with a small pop (not talk faces)
     const blink = idle && rig.eyes && st.face === 'default' && ((t + seed * 7) % blinkP) < 0.12;
     const bp = rig.layers.body.pivot;
     g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, cv.width, cv.height);

@@ -246,6 +246,198 @@
     219.0
    ],
    "diameter": 359.0
+  },
+  "t0c": {
+   "file": "faces/t0c.png",
+   "size": [
+    445,
+    480
+   ],
+   "pivot": [
+    228.5,
+    480.0
+   ],
+   "center": [
+    220.0,
+    275.0
+   ],
+   "diameter": 437.0
+  },
+  "t0l": {
+   "file": "faces/t0l.png",
+   "size": [
+    445,
+    480
+   ],
+   "pivot": [
+    228.5,
+    480.0
+   ],
+   "center": [
+    220.0,
+    275.0
+   ],
+   "diameter": 437.0
+  },
+  "t0r": {
+   "file": "faces/t0r.png",
+   "size": [
+    445,
+    480
+   ],
+   "pivot": [
+    228.5,
+    480.0
+   ],
+   "center": [
+    220.0,
+    275.0
+   ],
+   "diameter": 437.0
+  },
+  "t0b": {
+   "file": "faces/t0b.png",
+   "size": [
+    445,
+    480
+   ],
+   "pivot": [
+    228.5,
+    480.0
+   ],
+   "center": [
+    220.0,
+    275.0
+   ],
+   "diameter": 437.0
+  },
+  "t1c": {
+   "file": "faces/t1c.png",
+   "size": [
+    445,
+    480
+   ],
+   "pivot": [
+    228.5,
+    480.0
+   ],
+   "center": [
+    220.0,
+    275.0
+   ],
+   "diameter": 437.0
+  },
+  "t1l": {
+   "file": "faces/t1l.png",
+   "size": [
+    445,
+    480
+   ],
+   "pivot": [
+    228.5,
+    480.0
+   ],
+   "center": [
+    220.0,
+    275.0
+   ],
+   "diameter": 437.0
+  },
+  "t1r": {
+   "file": "faces/t1r.png",
+   "size": [
+    445,
+    480
+   ],
+   "pivot": [
+    228.5,
+    480.0
+   ],
+   "center": [
+    220.0,
+    275.0
+   ],
+   "diameter": 437.0
+  },
+  "t1b": {
+   "file": "faces/t1b.png",
+   "size": [
+    445,
+    480
+   ],
+   "pivot": [
+    228.5,
+    480.0
+   ],
+   "center": [
+    220.0,
+    275.0
+   ],
+   "diameter": 437.0
+  },
+  "t2c": {
+   "file": "faces/t2c.png",
+   "size": [
+    445,
+    480
+   ],
+   "pivot": [
+    228.5,
+    480.0
+   ],
+   "center": [
+    220.0,
+    275.0
+   ],
+   "diameter": 437.0
+  },
+  "t2l": {
+   "file": "faces/t2l.png",
+   "size": [
+    445,
+    480
+   ],
+   "pivot": [
+    228.5,
+    480.0
+   ],
+   "center": [
+    220.0,
+    275.0
+   ],
+   "diameter": 437.0
+  },
+  "t2r": {
+   "file": "faces/t2r.png",
+   "size": [
+    445,
+    480
+   ],
+   "pivot": [
+    228.5,
+    480.0
+   ],
+   "center": [
+    220.0,
+    275.0
+   ],
+   "diameter": 437.0
+  },
+  "t2b": {
+   "file": "faces/t2b.png",
+   "size": [
+    445,
+    480
+   ],
+   "pivot": [
+    228.5,
+    480.0
+   ],
+   "center": [
+    220.0,
+    275.0
+   ],
+   "diameter": 437.0
   }
  }
 }
