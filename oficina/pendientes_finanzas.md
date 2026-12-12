@@ -51,3 +51,8 @@ Se mezclan con los puntos 3–10 por orden de fecha (los memes del 16, 17 y 18 v
 - Punto 4 completo: unoxciento YT b7ada04c TT f25c52e7 IG 2aa6e034 FB ac91aa97; historias IG 98ab03b9 FB b8f7be25; fotos IG cda1ad39 FB fa30ca6f.
 - Punto 5: foto mil30 IG 6186c8bd FB b7891699 HECHAS. FALTA el short mil30 (4 redes, 2026-12-20T18:00Z) + historias 18:20Z (dio 20010).
 - FALTA además: memes colchon (12-20), pagoluego (12-21), billete20 (12-22), diciembre (12-23) y puntos 6 a 10.
+
+## Avance 12 dic 2026 (02:20Z): YouTube solo memes
+- Decisión del usuario: en YouTube Dinero (60949) solo memes; los shorts largos solo en TikTok, Instagram y Facebook.
+- Borradas 16 programaciones de YouTube (shorts 14–29): 8030958 8031900 8043074 8044681 8061070 8061927 8071304 8073490 8075271 8076718 8077976 8125083 8130311 8131838 8133770 8434465.
+- Lo pendiente (short mil30 y shorts 31–35) se programa SIN YouTube. Memes pendientes (colchon, pagoluego, billete20, diciembre) sí van a YouTube + Facebook.
