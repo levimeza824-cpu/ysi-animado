@@ -45,3 +45,14 @@ Precios Higgsfield consultados el 11 dic 2026 (sin gastar):
   - Ver en YouTube Studio → Ganar dinero.
 - Facebook: por invitación/elegibilidad (Meta Business Suite → Monetización). Sin regla fija de 10.000; antes los anuncios en videos pedían ~5.000 seguidores + 60.000 minutos en 60 días; el programa nuevo mira actividad, calidad y originalidad.
 - Estado al 11 dic 2026: Fe Animada YouTube 74 suscriptores, 1.422 vistas (faltan 426 para el nivel inicial y 926 para el completo).
+
+## Consulta 12 dic 2026: videos cinematográficos reales con voz y música
+- Se puede de 2 formas:
+  - modelo de video con sonido incluido (clips de 5–10 s);
+  - por partes: video realista en Higgsfield + voces en ElevenLabs + música propia generada con IA + montaje y subtítulos. Esta es la recomendada.
+- Costo aproximado:
+  - calidad básica: unos 5 créditos por clip de 5 s (unos 100 por video);
+  - calidad cine: unos 35 créditos por clip (unos 580 por video);
+  - saldo de Higgsfield al 12 dic: unos 1.697 créditos.
+- Antes de producir: una prueba de 10–15 s con el costo exacto, y pedir el sí del usuario.
+- El usuario dijo "más adelante".
