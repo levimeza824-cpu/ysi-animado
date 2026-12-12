@@ -58,3 +58,10 @@ Se mezclan con los puntos 3–10 por orden de fecha (los memes del 16, 17 y 18 v
 - Lo pendiente (short mil30 y shorts 31–35) se programa SIN YouTube. Memes pendientes (colchon, pagoluego, billete20, diciembre) sí van a YouTube + Facebook.
 - HECHO 12 dic 02:30Z: short mil30 (TT 87cd873f, IG eb1f81f0, FB f19607b4, 2026-12-20T18:00Z) + historias IG e0a8a1ed / FB 4e88af4e (18:20Z). Memes YT+FB 22:00Z: colchon 12-20 (d4cca7df/05c314dc), pagoluego 12-21 (4a3e958b/491dc5b5), billete20 12-22 (b88e0b54/afed8e16), diciembre 12-23 (38f5a7b4/e3d18bbe).
 - FALTA: puntos 6 a 10 (shorts 31–35) en TT, IG, FB + historias + fotos, SIN YouTube. Blotato queda en 197/200: se programan cuando se publiquen cosas y se liberen espacios.
+
+## Avance 12 dic 2026 (03:15Z): SE REVIERTE "YouTube solo memes"
+- El usuario mostró que los shorts largos nuevos tienen 561–1.000 vistas en YouTube, y pidió volver a programarlos.
+- Re-programados en YouTube: auto 12-12T18:00Z (31f8276c), banco 12-13T01:00Z (4df83783), cajetilla 12-13T18:00Z (da4701e4).
+- FALTAN 13 en YouTube, en su hora original (ver `oficina/yt_restaurar.json`, items 4 a 16: renta, despido, deuda, hipoteca, billetes, sueldo, libertad, deudas2, cien, reto365, regla503020, reto52, unoxciento). Video: raw GitHub `publicados/<n>.mp4` fijado a un commit. Miniatura: thumbnailUrl de ese json. Texto y título: los del json.
+- mil30 y shorts 31–35 también llevan YouTube (además de TT/IG/FB).
+- Blotato está en 200/200: programar a medida que se liberen espacios, primero el YouTube que esté más cerca de su fecha.

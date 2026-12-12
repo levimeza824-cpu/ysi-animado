@@ -143,4 +143,4 @@ Las escenas viven en `canal/<nombre>.json`, con sus archivos en `canal/<nombre>/
 
 **Decisión del usuario (9 dic 2026), Dinero en 1 Minuto:** NO cancelar el nicho de finanzas. Facebook funciona (reels de 200–300 vistas; "Pedí $3.000… debo $34.000" llegó a 1.000), YouTube tiene 0 vistas (problema del canal, no del nicho). Primero se publica todo lo que ya está programado; cuando termine, se revisa qué funcionó (con estadísticas) y se hacen nuevos shorts copiando eso (historias de deudas que crecen). Pendiente sugerido: prueba de subir 1 short a mano en YouTube.
 
-**Regla (12 dic 2026), Dinero en 1 Minuto:** en YouTube (60949) se publican SOLO memes. Los shorts largos van solo a TikTok, Instagram y Facebook (los memes ganan 500–1.100 vistas en YouTube; los shorts largos 0–12).
+**Dinero en 1 Minuto, YouTube (12 dic 2026):** shorts largos Y memes van a YouTube. Se probó dejar solo memes, pero los shorts largos nuevos (hora 1K, suscripciones 786, regla 72 561) rinden igual o mejor, así que se revirtió el mismo día.
