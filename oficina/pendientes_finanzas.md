@@ -70,3 +70,10 @@ Se mezclan con los puntos 3–10 por orden de fecha (los memes del 16, 17 y 18 v
 - El usuario sigue en el plan Starter/Solo: 200 publicaciones programadas, 8 cuentas.
 - Según el chat de Blotato: Team cuesta $97/mes y permite 1.000 programadas y 50 cuentas; Agency permite 10.000.
 - Decisión: no subir de plan hasta que algún canal genere ingresos o falten cuentas.
+
+## Prueba "escenarios detallados" (12 dic 2026, 19:40Z): short #3 regalos
+- Pedido del usuario: 1 solo video de prueba, escenarios detallados a colores como Weird Little Facts.
+- Voz: FALLÓ, ElevenLabs dice "subscription has a failed or incomplete payment" (no cobró). Reintentar cuando el usuario pague. Texto en `oficina/ideas/GUIONES_HISTORIA_1.md` (#3), voz Fernando, eleven_v4, 1 toma (~476 créditos con el descuento del conector).
+- Escenarios Higgsfield (gpt_image_2_6 3:2 2k high, 2 créditos c/u), en cola: calle 28756c23-eaf1-4f9e-a5c6-e1c6eff73f6e, tienda 4d893186-64c6-478c-92a3-d66102c3fb9f, sala 3981dde5-c3e9-449f-8f60-675e39fd9d61, parque 6239f107-2b2d-4055-ace2-7aafcdce24d5 → guardar como canal/regalos/set_<lugar>.jpg.
+- Hecho: globos, etiquetas con flecha, tarjeta y calendarios (`ESPANOL/regalos-short/cards.py`), escena `ESPANOL/regalos-short/build.py` (21 planos, uno por frase), Papá Noel narrador con boca y ojos (`_kit/herramientas/hablar.py santa:0-FIN`).
+- Falta: voz → transcribir → build.py → hablar.py → stills → render → música suave (`_kit/motor_sonido/fondo_suave.py`) → kit.py final (config.py con HOOK, TEASER, STICKERS con la franja "QUÉDATE HASTA EL FINAL") → 2 portadas.
