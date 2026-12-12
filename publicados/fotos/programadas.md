@@ -15,5 +15,7 @@
 | cien | 12-18T16:00 | f012cead | 296127fd |
 | reto365 | 12-18T17:00 | e6d8cd66 | 2000aa1d |
 | regla503020 | 12-19T16:00 | 3a049649 | 3003696c |
-| reto52 | PENDIENTE 12-19T17:00 (límite 200 de Blotato) | — | — |
+| reto52 | 12-19T17:00 | 9710ccd5 | aa2a9004 |
+| unoxciento | 12-20T16:00 | cda1ad39 | fa30ca6f |
+| mil30 | 12-20T17:00 | 6186c8bd | b7891699 |
 | gotagota | 12-09T17:00 | 8267548 (IG) | NO: la página de Facebook de finanzas (1171848346011744) ya no aparece conectada en Blotato (8 dic) |

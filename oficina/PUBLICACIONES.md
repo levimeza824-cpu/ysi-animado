@@ -32,7 +32,7 @@ Desde el lun 7 dic 2026: **2 shorts diarios** — 13:00 Lima / 12:00 CDMX (18:00
 | 26 | ¿Y si guardas $1, $2, $3… todo el año? | 18 dic 1 PM | 9a767d96 | 4ca7cc75 | 8ecec194 | 09fa375f |
 | 27 | ¿Y si ganas $12.000 y usas 1 regla? (50/30/20) | 18 dic 8 PM | 0dbda3bd | 94812790 | e3d82df0 | d93e74de |
 | 28 | ¿Y si guardas $50, $100… 52 semanas? | 19 dic 1 PM | 0d2fc9ee | 7daee681 | 11e2991e | 0be0d238 |
-| 29 | ¿Y si mejoras 1 % cada día? | 19 dic 8 PM | PENDIENTE (límite 200) | | | |
+| 29 | ¿Y si mejoras 1 % cada día? | 19 dic 8 PM | b7ada04c | f25c52e7 | 2aa6e034 | ac91aa97 |
 | 30 | ¿Y si inviertes $1.000 al mes 30 años? | 20 dic 1 PM | PENDIENTE (límite 200) | | | |
 | 31 | ¿Y si abres el negocio más aburrido? (lavandería, purificadora, estacionamiento) | 20 dic 8 PM | PENDIENTE (límite 200) | | | |
 | 32 | ¿Y si firmas un contrato millonario y terminas en la quiebra? (futbolista) | 21 dic 1 PM | PENDIENTE (límite 200) | | | |
@@ -70,5 +70,13 @@ Días 6–10: guiones listos en `oficina/guiones/`. Falta la voz (créditos de E
 | credito | Yo estrenando auto vs la mensualidad 1 de 60 | 13 dic 5 PM | a19a3dd5 | e3ebe746 | 7c206f1a | b58c5dc2 |
 | semanal | "Solo $400 a la semana, qué barato" | 14 dic 5 PM | 08b6f154 | 68c41772 | 06ef1d4d | 81cabc13 |
 | porhora | Yo cuando me pagan vs cuando lo divido por hora | 15 dic 5 PM | 4290ce21 | 7fdf207f | c950937c | e1d37b0b |
+| prestamo | Yo pidiendo $3.000 en una app vs 6 meses después | 16 dic 5 PM | f9e83c6e | — | — | 454585be |
+| aumento | Me suben el sueldo vs veo los precios | 17 dic 5 PM | b4f9b882 | — | — | bf0cbb74 |
+| casa | Firmando el crédito de casa vs los intereses | 18 dic 5 PM | f8564ca9 | — | — | 838f47d7 |
+| lunes | "Empiezo a ahorrar el lunes" | 19 dic 5 PM | bfec8dcd | — | — | b09c305d |
+| colchon | $100 en el colchón vs un año después | 20 dic 5 PM | PENDIENTE | — | — | PENDIENTE |
+| pagoluego | "Esa deuda la pago luego" | 21 dic 5 PM | PENDIENTE | — | — | PENDIENTE |
+| billete20 | $20 diarios para un millón | 22 dic 5 PM | PENDIENTE | — | — | PENDIENTE |
+| diciembre | Enero "este año sí ahorro" vs diciembre | 23 dic 5 PM | PENDIENTE | — | — | PENDIENTE |
 
 Nota: Instagram acepta máximo 5 hashtags.

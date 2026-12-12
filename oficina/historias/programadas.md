@@ -15,7 +15,7 @@
 | enero (meme) | 12-12T22:20 | fa680fe5 | 49364540 |
 | credito (meme) | 12-13T22:20 | ff27b930 | 897a118d |
 | semanal (meme) | 12-14T22:20 | 7b66a97f | a104c404 |
-| porhora (meme) | 12-15T22:20 | 14f49555 | PENDIENTE (límite 200) |
+| porhora (meme) | 12-15T22:20 | 14f49555 | 7e15a334 |
 | loteria | 12-10T01:20 | c7ca59a9 | 4126906d |
 | aguinaldo | 12-10T18:20 | 73a1e7b9 | 64bdea4e |
 | hora | 12-11T01:20 | 1f9d47a8 | 33daecc1 |
@@ -39,6 +39,7 @@
 
 | regla503020 | 12-19T01:20 | 8fbdaa28 | c3d45c2f |
 
-| reto52 | PENDIENTE (límite 200 de Blotato) | — | — |
+| reto52 | 12-19T18:20 | 51e7bc9b | 3237131f |
+| unoxciento | 12-20T01:20 | 98ab03b9 | b8f7be25 |
 Para días nuevos: correr make_historias.py (agregar el nombre a SHORTS o MEMES) y programar IG+FB story 20 min después.
 | gotagota | 12-08T20:20 | IG 5e340b89 | FB c89fa803 |

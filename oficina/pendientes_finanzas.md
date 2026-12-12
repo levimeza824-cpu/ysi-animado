@@ -43,3 +43,11 @@ Commit a60398de7713368a888839fcfea3db21cc25c8b4, videos entregas/memes/meme_<n>.
 Solo YouTube (60949) y Facebook (70152, pageId 1171848346011744, reel), SIN historias (para ahorrar espacios), a las 22:00Z (5 PM Lima):
 - prestamo 2026-12-16 · aumento 12-17 · casa 12-18 · lunes 12-19 · colchon 12-20 · pagoluego 12-21 · billete20 12-22 · diciembre 12-23
 Se mezclan con los puntos 3–10 por orden de fecha (los memes del 16, 17 y 18 van antes que el punto 3).
+
+## Avance 12 dic 2026 (01:30Z)
+- Hecho: historia porhora FB 7e15a334.
+- Memes punto 11: prestamo YT f9e83c6e FB 454585be · aumento YT b4f9b882 FB bf0cbb74 · casa YT f8564ca9 FB 838f47d7 · lunes YT bfec8dcd FB b09c305d.
+- Punto 3 completo: foto reto52 IG 9710ccd5 FB aa2a9004; historias reto52 IG 51e7bc9b FB 3237131f.
+- Punto 4 completo: unoxciento YT b7ada04c TT f25c52e7 IG 2aa6e034 FB ac91aa97; historias IG 98ab03b9 FB b8f7be25; fotos IG cda1ad39 FB fa30ca6f.
+- Punto 5: foto mil30 IG 6186c8bd FB b7891699 HECHAS. FALTA el short mil30 (4 redes, 2026-12-20T18:00Z) + historias 18:20Z (dio 20010).
+- FALTA además: memes colchon (12-20), pagoluego (12-21), billete20 (12-22), diciembre (12-23) y puntos 6 a 10.
