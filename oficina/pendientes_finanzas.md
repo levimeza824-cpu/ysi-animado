@@ -56,3 +56,5 @@ Se mezclan con los puntos 3–10 por orden de fecha (los memes del 16, 17 y 18 v
 - Decisión del usuario: en YouTube Dinero (60949) solo memes; los shorts largos solo en TikTok, Instagram y Facebook.
 - Borradas 16 programaciones de YouTube (shorts 14–29): 8030958 8031900 8043074 8044681 8061070 8061927 8071304 8073490 8075271 8076718 8077976 8125083 8130311 8131838 8133770 8434465.
 - Lo pendiente (short mil30 y shorts 31–35) se programa SIN YouTube. Memes pendientes (colchon, pagoluego, billete20, diciembre) sí van a YouTube + Facebook.
+- HECHO 12 dic 02:30Z: short mil30 (TT 87cd873f, IG eb1f81f0, FB f19607b4, 2026-12-20T18:00Z) + historias IG e0a8a1ed / FB 4e88af4e (18:20Z). Memes YT+FB 22:00Z: colchon 12-20 (d4cca7df/05c314dc), pagoluego 12-21 (4a3e958b/491dc5b5), billete20 12-22 (b88e0b54/afed8e16), diciembre 12-23 (38f5a7b4/e3d18bbe).
+- FALTA: puntos 6 a 10 (shorts 31–35) en TT, IG, FB + historias + fotos, SIN YouTube. Blotato queda en 197/200: se programan cuando se publiquen cosas y se liberen espacios.

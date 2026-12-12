@@ -35,7 +35,7 @@ Desde el lun 7 dic 2026: **2 shorts diarios** — 13:00 Lima / 12:00 CDMX (18:00
 | 27 | ¿Y si ganas $12.000 y usas 1 regla? (50/30/20) | 18 dic 8 PM | BORRADO (YT solo memes, 12 dic) | 94812790 | e3d82df0 | d93e74de |
 | 28 | ¿Y si guardas $50, $100… 52 semanas? | 19 dic 1 PM | BORRADO (YT solo memes, 12 dic) | 7daee681 | 11e2991e | 0be0d238 |
 | 29 | ¿Y si mejoras 1 % cada día? | 19 dic 8 PM | BORRADO (YT solo memes, 12 dic) | f25c52e7 | 2aa6e034 | ac91aa97 |
-| 30 | ¿Y si inviertes $1.000 al mes 30 años? | 20 dic 1 PM | — (YT solo memes) | | | |
+| 30 | ¿Y si inviertes $1.000 al mes 30 años? | 20 dic 1 PM | — (YT solo memes) | 87cd873f | eb1f81f0 | f19607b4 |
 | 31 | ¿Y si abres el negocio más aburrido? (lavandería, purificadora, estacionamiento) | 20 dic 8 PM | — (YT solo memes) | | | |
 | 32 | ¿Y si firmas un contrato millonario y terminas en la quiebra? (futbolista) | 21 dic 1 PM | — (YT solo memes) | | | |
 | 33 | ¿Cuánto gana Mbappé mientras tú ganas el sueldo mínimo? (Perú) | 21 dic 8 PM | — (YT solo memes) | | | |
@@ -76,9 +76,9 @@ Días 6–10: guiones listos en `oficina/guiones/`. Falta la voz (créditos de E
 | aumento | Me suben el sueldo vs veo los precios | 17 dic 5 PM | b4f9b882 | — | — | bf0cbb74 |
 | casa | Firmando el crédito de casa vs los intereses | 18 dic 5 PM | f8564ca9 | — | — | 838f47d7 |
 | lunes | "Empiezo a ahorrar el lunes" | 19 dic 5 PM | bfec8dcd | — | — | b09c305d |
-| colchon | $100 en el colchón vs un año después | 20 dic 5 PM | PENDIENTE | — | — | PENDIENTE |
-| pagoluego | "Esa deuda la pago luego" | 21 dic 5 PM | PENDIENTE | — | — | PENDIENTE |
-| billete20 | $20 diarios para un millón | 22 dic 5 PM | PENDIENTE | — | — | PENDIENTE |
-| diciembre | Enero "este año sí ahorro" vs diciembre | 23 dic 5 PM | PENDIENTE | — | — | PENDIENTE |
+| colchon | $100 en el colchón vs un año después | 20 dic 5 PM | d4cca7df | — | — | 05c314dc |
+| pagoluego | "Esa deuda la pago luego" | 21 dic 5 PM | 4a3e958b | — | — | 491dc5b5 |
+| billete20 | $20 diarios para un millón | 22 dic 5 PM | b88e0b54 | — | — | afed8e16 |
+| diciembre | Enero "este año sí ahorro" vs diciembre | 23 dic 5 PM | 38f5a7b4 | — | — | e3d18bbe |
 
 Nota: Instagram acepta máximo 5 hashtags.
