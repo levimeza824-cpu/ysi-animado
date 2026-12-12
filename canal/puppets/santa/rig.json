@@ -1,0 +1,299 @@
+{
+ "version": 2,
+ "name": ".",
+ "size": [
+  489,
+  1000
+ ],
+ "feetY": 996,
+ "head": {
+  "center": [
+   238.5,
+   258.0
+  ],
+  "diameter": 470.0
+ },
+ "skin": "#f5f2e5",
+ "layers": {
+  "legL": {
+   "file": "legL.png",
+   "box": [
+    162,
+    801,
+    49,
+    196
+   ],
+   "pivot": [
+    202.0,
+    807.5
+   ]
+  },
+  "legR": {
+   "file": "legR.png",
+   "box": [
+    339,
+    797,
+    58,
+    193
+   ],
+   "pivot": [
+    346.5,
+    804.5
+   ]
+  },
+  "armL": {
+   "file": "armL.png",
+   "box": [
+    55,
+    506,
+    100,
+    285
+   ],
+   "pivot": [
+    135.1,
+    524.4
+   ]
+  },
+  "armR": {
+   "file": "armR.png",
+   "box": [
+    383,
+    503,
+    102,
+    272
+   ],
+   "pivot": [
+    400.2,
+    520.2
+   ]
+  },
+  "body": {
+   "file": "body.png",
+   "box": [
+    113,
+    450,
+    322,
+    362
+   ],
+   "pivot": [
+    274.2,
+    806.0
+   ]
+  },
+  "head": {
+   "file": "head.png",
+   "box": [
+    3,
+    3,
+    483,
+    476
+   ],
+   "pivot": [
+    275.5,
+    479.0
+   ]
+  }
+ },
+ "order": [
+  "legL",
+  "legR",
+  "armL",
+  "armR",
+  "body",
+  "head"
+ ],
+ "faces": {
+  "t0c": {
+   "file": "faces/t0c.png",
+   "size": [
+    483,
+    476
+   ],
+   "pivot": [
+    272.5,
+    476.0
+   ],
+   "center": [
+    235.5,
+    255.0
+   ],
+   "diameter": 470.0
+  },
+  "t0l": {
+   "file": "faces/t0l.png",
+   "size": [
+    483,
+    476
+   ],
+   "pivot": [
+    272.5,
+    476.0
+   ],
+   "center": [
+    235.5,
+    255.0
+   ],
+   "diameter": 470.0
+  },
+  "t0r": {
+   "file": "faces/t0r.png",
+   "size": [
+    483,
+    476
+   ],
+   "pivot": [
+    272.5,
+    476.0
+   ],
+   "center": [
+    235.5,
+    255.0
+   ],
+   "diameter": 470.0
+  },
+  "t0b": {
+   "file": "faces/t0b.png",
+   "size": [
+    483,
+    476
+   ],
+   "pivot": [
+    272.5,
+    476.0
+   ],
+   "center": [
+    235.5,
+    255.0
+   ],
+   "diameter": 470.0
+  },
+  "t1c": {
+   "file": "faces/t1c.png",
+   "size": [
+    483,
+    476
+   ],
+   "pivot": [
+    272.5,
+    476.0
+   ],
+   "center": [
+    235.5,
+    255.0
+   ],
+   "diameter": 470.0
+  },
+  "t1l": {
+   "file": "faces/t1l.png",
+   "size": [
+    483,
+    476
+   ],
+   "pivot": [
+    272.5,
+    476.0
+   ],
+   "center": [
+    235.5,
+    255.0
+   ],
+   "diameter": 470.0
+  },
+  "t1r": {
+   "file": "faces/t1r.png",
+   "size": [
+    483,
+    476
+   ],
+   "pivot": [
+    272.5,
+    476.0
+   ],
+   "center": [
+    235.5,
+    255.0
+   ],
+   "diameter": 470.0
+  },
+  "t1b": {
+   "file": "faces/t1b.png",
+   "size": [
+    483,
+    476
+   ],
+   "pivot": [
+    272.5,
+    476.0
+   ],
+   "center": [
+    235.5,
+    255.0
+   ],
+   "diameter": 470.0
+  },
+  "t2c": {
+   "file": "faces/t2c.png",
+   "size": [
+    483,
+    476
+   ],
+   "pivot": [
+    272.5,
+    476.0
+   ],
+   "center": [
+    235.5,
+    255.0
+   ],
+   "diameter": 470.0
+  },
+  "t2l": {
+   "file": "faces/t2l.png",
+   "size": [
+    483,
+    476
+   ],
+   "pivot": [
+    272.5,
+    476.0
+   ],
+   "center": [
+    235.5,
+    255.0
+   ],
+   "diameter": 470.0
+  },
+  "t2r": {
+   "file": "faces/t2r.png",
+   "size": [
+    483,
+    476
+   ],
+   "pivot": [
+    272.5,
+    476.0
+   ],
+   "center": [
+    235.5,
+    255.0
+   ],
+   "diameter": 470.0
+  },
+  "t2b": {
+   "file": "faces/t2b.png",
+   "size": [
+    483,
+    476
+   ],
+   "pivot": [
+    272.5,
+    476.0
+   ],
+   "center": [
+    235.5,
+    255.0
+   ],
+   "diameter": 470.0
+  }
+ }
+}

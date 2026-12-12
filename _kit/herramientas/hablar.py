@@ -12,12 +12,12 @@ de emoción (pon "face" en el plano como siempre: la última se respeta al calla
 """
 import json, random, sys
 import numpy as np
-import soundfile as sf
+from scipy.io import wavfile
 
 STEP = 0.08  # 12,5 cambios de boca por segundo
 
 def envelope(wav):
-    x, sr = sf.read(wav, always_2d=True); x = x.mean(1)
+    sr, x = wavfile.read(wav); x = x.astype(float); x = x.mean(1) if x.ndim > 1 else x
     n = int(sr * STEP); k = len(x) // n
     rms = np.sqrt((x[:k * n].reshape(k, n) ** 2).mean(1))
     ref = np.percentile(rms[rms > 0], 95) if (rms > 0).any() else 1
