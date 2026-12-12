@@ -112,3 +112,9 @@ Aprobado por el usuario el 8 dic 2026 ("Sí, agrégalos a Instagram"). Reel a la
 | momento_anunciacion_facebook | 2026-12-22T00:00:00Z | 31158a76 |
 | momento_anunciacion_tiktok | 2026-12-22T00:00:00Z | 34b6ecd0 |
 | momento_anunciacion_instagram | 2026-12-22T00:00:00Z | bab95ae3 |
+
+## Miniatura como primer cuadro en YouTube (pedido del usuario, 12 dic 2026)
+YouTube trata los videos verticales de menos de 3 min como Shorts e ignora la thumbnailUrl de Blotato. Por eso, en YouTube se usa el video con la miniatura en los primeros 0,2 s:
+- Videos completos: `salida/<n>_portada.mp4` (mini_vertical). Cambiados: panes 8275469, agua 8328705, zaqueo 8328746, anunciacion 8382331.
+- Momentos clave: `salida/momento_<n>_portada.mp4` (cuadro del segundo 1,5 con "MOMENTO CLAVE"). Cambiados: momento panes 8275491, agua 8328728, zaqueo 8328757, anunciacion 8382358.
+Regla para los nuevos: en YouTube subir siempre la versión _portada. Aun así YouTube puede elegir otro cuadro; la forma segura es cambiarla a mano en la app de YouTube (Editar → miniatura).
