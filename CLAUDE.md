@@ -149,3 +149,10 @@ Las escenas viven en `canal/<nombre>.json`, con sus archivos en `canal/<nombre>/
 - Fe Animada: `Comenta "AMÉN" si <frase de la historia>`. En YouTube: `👉 Suscríbete y comenta "AMÉN" si …`.
 - Carruseles "¿Sabías esto?": `👇 ¿Cuál no sabías: 1, 2 o 3? Comenta el número.`
 - Finanzas: pregunta de A o B o de un número (`¿Tú qué harías: A o B?`, `Comenta cuánto…`). Nunca un "comenta" genérico.
+
+**Calidad antes que cantidad (pedido del usuario, 12 dic 2026), Dinero en 1 Minuto:** el usuario prefiere menos videos y mejor hechos. Lo ya programado (hasta el 22–23 dic) se publica igual. Los nuevos se hacen con más tiempo cada uno:
+- tema elegido de `oficina/ideas/TEMAS_VIDA_DIARIA.md`;
+- guion aprobado por el usuario;
+- revisión cuadro por cuadro;
+- 2 portadas para elegir.
+Frecuencia nueva: por confirmar con el usuario (propuesta: 3 por semana).
