@@ -77,3 +77,7 @@ Se mezclan con los puntos 3–10 por orden de fecha (los memes del 16, 17 y 18 v
 - Escenarios Higgsfield (gpt_image_2_6 3:2 2k high, 2 créditos c/u), en cola: calle 28756c23-eaf1-4f9e-a5c6-e1c6eff73f6e, tienda 4d893186-64c6-478c-92a3-d66102c3fb9f, sala 3981dde5-c3e9-449f-8f60-675e39fd9d61, parque 6239f107-2b2d-4055-ace2-7aafcdce24d5 → guardar como canal/regalos/set_<lugar>.jpg.
 - Hecho: globos, etiquetas con flecha, tarjeta y calendarios (`ESPANOL/regalos-short/cards.py`), escena `ESPANOL/regalos-short/build.py` (21 planos, uno por frase), Papá Noel narrador con boca y ojos (`_kit/herramientas/hablar.py santa:0-FIN`).
 - Falta: voz → transcribir → build.py → hablar.py → stills → render → música suave (`_kit/motor_sonido/fondo_suave.py`) → kit.py final (config.py con HOOK, TEASER, STICKERS con la franja "QUÉDATE HASTA EL FINAL") → 2 portadas.
+
+## HECHO 12 dic 2026 (23:05Z), tarea programada
+- Los 13 YouTube restaurados (filas 17–29) y el YouTube de mil30 (fila 30, 60ed8f8d, 2026-12-20T18:00Z). IDs en PUBLICACIONES.md.
+- Blotato queda en 198/200. FALTA: shorts 31–35 en las 4 redes + historias + fotos (8 espacios cada uno = 40). Se programan cuando se liberen espacios (cada día se publican ~8–10).

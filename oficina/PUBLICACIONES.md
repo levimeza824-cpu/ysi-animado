@@ -22,20 +22,20 @@ Desde el lun 7 dic 2026: **2 shorts diarios** — 13:00 Lima / 12:00 CDMX (18:00
 | 14 | Auto a crédito | sáb 12 dic 1 PM (Lima) | 31f8276c (re-programado) | 357be136 | 8da2465a | e837fce6 |
 | 15 | Corrida bancaria | sáb 12 dic 8 PM (Lima) | 4df83783 (re-programado) | 3a1603b8 | de3383aa | 041ba170 |
 | 16 | Cajetilla al día (HIPERREALISTA, prueba A/B) | dom 13 dic 1 PM (Lima) | da4701e4 (re-programado) | deac9c45 | 3b00a35b | 40467229 |
-| 17 | Rentar 30 años (TOTALMENTE ANIMADO IA, prueba A/B) | dom 13 dic 8 PM (Lima) | POR RE-PROGRAMAR | 54d92bad | 1ec4ae3e | c3275b13 |
-| 18 | ¿Y si mañana te despiden? (subtítulos de 1 palabra) | lun 14 dic 1 PM (Lima) | POR RE-PROGRAMAR | c4436261 | 274de5ff | e0059573 |
-| 19 | ¿Y si no pagas tu deuda? (100 % figuritas animadas, 0 fotos) | lun 14 dic 8 PM (Lima) | POR RE-PROGRAMAR | adf35891 | c2df0dbf | 6262195e |
-| 20 | ¿Y si compras casa a crédito? | 15 dic 1 PM | POR RE-PROGRAMAR | 992a1f7f | 00a8c4f0 | f817b3b4 |
-| 21 | ¿Y si te pagan $1 millón en billetes de $20? | 15 dic 8 PM | POR RE-PROGRAMAR | d9ceccdd | fb41a721 | b3676a94 |
-| 22 | ¿Y si te suben el sueldo y eres más pobre? | 16 dic 1 PM | POR RE-PROGRAMAR | d2c99c62 | 9cf5684b | 92456b87 |
-| 23 | ¿Y si nunca más tuvieras que trabajar? | 16 dic 8 PM | POR RE-PROGRAMAR | 3d5b6b9e | b0441ec6 | 271d28f8 |
-| 24 | ¿Y si tienes 2 deudas y solo $3.000? | 17 dic 1 PM | POR RE-PROGRAMAR | 9efbb4ed | b28fe6ee | 3064d83e |
-| 25 | ¿Y si guardas $100 cada día? | 17 dic 8 PM | POR RE-PROGRAMAR | 417870fa | 2d8b5ea6 | 3a0b9a47 |
-| 26 | ¿Y si guardas $1, $2, $3… todo el año? | 18 dic 1 PM | POR RE-PROGRAMAR | 4ca7cc75 | 8ecec194 | 09fa375f |
-| 27 | ¿Y si ganas $12.000 y usas 1 regla? (50/30/20) | 18 dic 8 PM | POR RE-PROGRAMAR | 94812790 | e3d82df0 | d93e74de |
-| 28 | ¿Y si guardas $50, $100… 52 semanas? | 19 dic 1 PM | POR RE-PROGRAMAR | 7daee681 | 11e2991e | 0be0d238 |
-| 29 | ¿Y si mejoras 1 % cada día? | 19 dic 8 PM | POR RE-PROGRAMAR | f25c52e7 | 2aa6e034 | ac91aa97 |
-| 30 | ¿Y si inviertes $1.000 al mes 30 años? | 20 dic 1 PM | PENDIENTE | 87cd873f | eb1f81f0 | f19607b4 |
+| 17 | Rentar 30 años (TOTALMENTE ANIMADO IA, prueba A/B) | dom 13 dic 8 PM (Lima) | 0dff7179 (re-programado) | 54d92bad | 1ec4ae3e | c3275b13 |
+| 18 | ¿Y si mañana te despiden? (subtítulos de 1 palabra) | lun 14 dic 1 PM (Lima) | 67b8aa59 (re-programado) | c4436261 | 274de5ff | e0059573 |
+| 19 | ¿Y si no pagas tu deuda? (100 % figuritas animadas, 0 fotos) | lun 14 dic 8 PM (Lima) | 71220889 (re-programado) | adf35891 | c2df0dbf | 6262195e |
+| 20 | ¿Y si compras casa a crédito? | 15 dic 1 PM | fa0e4635 (re-programado) | 992a1f7f | 00a8c4f0 | f817b3b4 |
+| 21 | ¿Y si te pagan $1 millón en billetes de $20? | 15 dic 8 PM | 2ee44450 (re-programado) | d9ceccdd | fb41a721 | b3676a94 |
+| 22 | ¿Y si te suben el sueldo y eres más pobre? | 16 dic 1 PM | ef5b918a (re-programado) | d2c99c62 | 9cf5684b | 92456b87 |
+| 23 | ¿Y si nunca más tuvieras que trabajar? | 16 dic 8 PM | 3a83f74e (re-programado) | 3d5b6b9e | b0441ec6 | 271d28f8 |
+| 24 | ¿Y si tienes 2 deudas y solo $3.000? | 17 dic 1 PM | 8c6024b6 (re-programado) | 9efbb4ed | b28fe6ee | 3064d83e |
+| 25 | ¿Y si guardas $100 cada día? | 17 dic 8 PM | a88c9614 (re-programado) | 417870fa | 2d8b5ea6 | 3a0b9a47 |
+| 26 | ¿Y si guardas $1, $2, $3… todo el año? | 18 dic 1 PM | 50729350 (re-programado) | 4ca7cc75 | 8ecec194 | 09fa375f |
+| 27 | ¿Y si ganas $12.000 y usas 1 regla? (50/30/20) | 18 dic 8 PM | 6bcd9bcb (re-programado) | 94812790 | e3d82df0 | d93e74de |
+| 28 | ¿Y si guardas $50, $100… 52 semanas? | 19 dic 1 PM | b74993aa (re-programado) | 7daee681 | 11e2991e | 0be0d238 |
+| 29 | ¿Y si mejoras 1 % cada día? | 19 dic 8 PM | f20e49b7 (re-programado) | f25c52e7 | 2aa6e034 | ac91aa97 |
+| 30 | ¿Y si inviertes $1.000 al mes 30 años? | 20 dic 1 PM | 60ed8f8d | 87cd873f | eb1f81f0 | f19607b4 |
 | 31 | ¿Y si abres el negocio más aburrido? (lavandería, purificadora, estacionamiento) | 20 dic 8 PM | PENDIENTE | | | |
 | 32 | ¿Y si firmas un contrato millonario y terminas en la quiebra? (futbolista) | 21 dic 1 PM | PENDIENTE | | | |
 | 33 | ¿Cuánto gana Mbappé mientras tú ganas el sueldo mínimo? (Perú) | 21 dic 8 PM | PENDIENTE | | | |
