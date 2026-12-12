@@ -65,3 +65,8 @@ Se mezclan con los puntos 3–10 por orden de fecha (los memes del 16, 17 y 18 v
 - FALTAN 13 en YouTube, en su hora original (ver `oficina/yt_restaurar.json`, items 4 a 16: renta, despido, deuda, hipoteca, billetes, sueldo, libertad, deudas2, cien, reto365, regla503020, reto52, unoxciento). Video: raw GitHub `publicados/<n>.mp4` fijado a un commit. Miniatura: thumbnailUrl de ese json. Texto y título: los del json.
 - mil30 y shorts 31–35 también llevan YouTube (además de TT/IG/FB).
 - Blotato está en 200/200: programar a medida que se liberen espacios, primero el YouTube que esté más cerca de su fecha.
+
+## Blotato, plan (12 dic 2026)
+- El usuario sigue en el plan Starter/Solo: 200 publicaciones programadas, 8 cuentas.
+- Según el chat de Blotato: Team cuesta $97/mes y permite 1.000 programadas y 50 cuentas; Agency permite 10.000.
+- Decisión: no subir de plan hasta que algún canal genere ingresos o falten cuentas.
