@@ -168,3 +168,12 @@ Las escenas viven en `canal/<nombre>.json`, con sus archivos en `canal/<nombre>/
 - En pantalla aparece la franja "QUÉDATE HASTA EL FINAL".
 - La sorpresa del final es REAL: un dato bíblico poco conocido o un detalle de la historia que casi nadie nota. Va antes del adelanto del siguiente video y del llamado "Suscríbete y comenta".
 - Empieza con el próximo video nuevo (José, Navidad parte 2). Los videos ya hechos no cambian.
+
+**Canal de novelas "Segunda Oportunidad" (elegido por el usuario el 13 dic 2026):**
+- **Estilo:** dramas por capítulos, inspirados en el formato de La Rosa de Guadalupe pero con estilo propio (sin rosa, sin virgen, sin nombres ni personajes de Televisa).
+- **Símbolo:** una mariposa dorada que aparece cuando alguien elige cambiar.
+- **Imagen:** cine realista, con personas creadas por IA (nunca actores ni personas reales).
+- **Formato:** capítulos horizontales de 10–12 min para YouTube, más 3 partes verticales para Facebook y TikTok.
+- **Marca:** `CANAL_NOVELAS/marca/make_marca.py`; las salidas son `salida/portada_segunda.jpg` y `perfil_segunda.png`.
+- **Capítulo 1:** `CANAL_NOVELAS/capitulos/01_el_dinero_de_mama/GUION.md`.
+- **Costo estimado:** unos 290 créditos de Higgsfield por capítulo (70 imágenes y 30 clips de Seedance mini), más la voz. Preguntar antes de gastar.
