@@ -2,21 +2,21 @@
 
 Créditos: Higgsfield 1.234 (≈170 por video → alcanza para 7). ElevenLabs: de sobra.
 
-| # | Fecha y hora (Lima) | Historia |
-|---|---|---|
-| 1 | Mié 16 dic, 7 AM | Bartimeo, el ciego que no se calló |
-| 2 | Mié 16 dic, 7 PM | Lázaro: Jesús llegó "tarde" |
-| 3 | Jue 17 dic, 7 AM | Los magos y la estrella (Navidad parte 4) |
-| 4 | Jue 17 dic, 7 PM | Jesús calma la tormenta |
-| 5 | Vie 18 dic, 7 AM | El hijo pródigo |
-| 6 | Vie 18 dic, 7 PM | La mujer samaritana en el pozo |
-| 7 | Sáb 19 dic, 7 AM | Los diez leprosos: solo uno volvió |
+| # | Fecha y hora (Lima) | Historia | Franja en pantalla (seg. 10–15) |
+|---|---|---|---|
+| 1 | Mié 16, 7 AM | bartimeo | LO MÁS INCREÍBLE VIENE AL FINAL |
+| 2 | Mié 16, 7 PM | lazaro | LO QUE PASÓ DESPUÉS… AL FINAL |
+| 3 | Jue 17, 7 AM | magos | CASI TODO TE LO CONTARON MAL |
+| 4 | Jue 17, 7 PM | tormenta | LO QUE NADIE LEYÓ: AL FINAL |
+| 5 | Vie 18, 7 AM | prodigo | EL FINAL QUE JESÚS NO CONTÓ |
+| 6 | Vie 18, 7 PM | samaritana | LO QUE NI LOS REYES TIENEN |
+| 7 | Sáb 19, 7 AM | leprosos | EL SECRETO DEL QUE VOLVIÓ |
 
 ---
 
 ## 1. bartimeo
 
-Todos le gritaron que se callara. Y él gritó todavía más fuerte. Ese grito le cambió la vida. Quédate hasta el final, porque te tengo una sorpresa sobre este hombre que casi nadie nota.
+Todos le gritaron que se callara. Y él gritó todavía más fuerte. Ese grito le cambió la vida. Pero lo más increíble no es el milagro. Es lo que pasó en esa misma ciudad, casi el mismo día… y te lo cuento al final.
 
 Se llamaba Bartimeo, y era ciego. Cada día se sentaba a la orilla del camino, a la salida de Jericó, a pedir limosna. Su único tesoro era su manto: con él se tapaba del frío en la noche, y sobre él la gente le tiraba monedas.
 
@@ -42,7 +42,7 @@ En el próximo video: Jesús llegó tarde… y su amigo Lázaro llevaba cuatro d
 
 ## 2. lazaro
 
-Jesús recibió la noticia de que su mejor amigo se estaba muriendo… y decidió esperar dos días más. Cuando por fin llegó, ya era demasiado tarde. O eso creían todos. Quédate hasta el final, porque te tengo una sorpresa sobre esta historia que casi nadie conoce.
+Jesús recibió la noticia de que su mejor amigo se estaba muriendo… y decidió esperar dos días más. Cuando por fin llegó, ya era demasiado tarde. O eso creían todos. Y lo que pasó después del milagro es tan fuerte, que casi nadie lo cree. Te lo cuento al final.
 
 En un pueblito llamado Betania vivían tres hermanos: Marta, María y Lázaro. Eran amigos muy queridos de Jesús. Cuando él pasaba por ahí, esa casa era su casa.
 
@@ -70,7 +70,7 @@ En el próximo video: unos sabios que viajaron meses siguiendo una estrella. Per
 
 ## 3. magos
 
-Viajaron cientos de kilómetros siguiendo una estrella para conocer a un bebé. Y un rey celoso quería usarlos para encontrarlo… y matarlo. Quédate hasta el final, porque te tengo una sorpresa sobre los magos que casi todos contamos mal.
+Viajaron cientos de kilómetros siguiendo una estrella para conocer a un bebé. Y un rey celoso quería usarlos para encontrarlo… y matarlo. Y te adelanto algo: casi todo lo que te enseñaron de los magos… no está en la Biblia. Al final te digo qué.
 
 Después de que Jesús nació en Belén, llegaron a Jerusalén unos magos del oriente. Eran sabios que estudiaban las estrellas. Y preguntaban por las calles: "¿Dónde está el rey de los judíos que ha nacido? Vimos su estrella y venimos a adorarlo."
 
@@ -98,7 +98,7 @@ En el próximo video: una tormenta casi hunde el barco de los discípulos… y J
 
 ## 4. tormenta
 
-El barco se estaba llenando de agua. Los discípulos gritaban de miedo. Y Jesús… estaba durmiendo. Quédate hasta el final, porque te tengo una sorpresa sobre esta tormenta que casi nadie nota.
+El barco se estaba llenando de agua. Los discípulos gritaban de miedo. Y Jesús… estaba durmiendo. Pero esa noche pasó algo en el mar que está en la Biblia… y casi nadie lo ha leído. Te lo cuento al final.
 
 Había sido un día larguísimo. Jesús había enseñado a una multitud enorme a la orilla del mar de Galilea. Cuando cayó la tarde, les dijo a sus discípulos: "Pasemos al otro lado."
 
@@ -128,7 +128,7 @@ En el próximo video: un hijo que le pidió la herencia a su padre en vida… y 
 
 ## 5. prodigo
 
-Un hijo le dijo a su padre: "Dame mi herencia ya." Era casi como decirle: "Para mí, ya estás muerto." Y el padre… se la dio. Quédate hasta el final, porque te tengo una sorpresa sobre esta historia que casi nadie nota.
+Un hijo le dijo a su padre: "Dame mi herencia ya." Era casi como decirle: "Para mí, ya estás muerto." Y el padre… se la dio. Y esta historia tiene un final que Jesús nunca contó. Al final te digo por qué.
 
 Jesús contó esta historia. Un hombre tenía dos hijos. El menor no quería esperar. Pidió su parte de la herencia, juntó todo, y se fue a un país lejano.
 
@@ -154,7 +154,7 @@ En el próximo video: una mujer que iba al pozo a la hora en que nadie iba, para
 
 ## 6. samaritana
 
-Iba a buscar agua al pozo a la hora más caliente del día. A la hora en que nadie iba. Para que nadie la viera. Pero ese día, alguien la estaba esperando. Quédate hasta el final, porque te tengo una sorpresa sobre esta mujer que casi nadie nota.
+Iba a buscar agua al pozo a la hora más caliente del día. A la hora en que nadie iba. Para que nadie la viera. Pero ese día, alguien la estaba esperando. Y esta mujer, a la que todos evitaban, tiene en la Biblia algo que ni los reyes ni los sacerdotes tienen. Al final te digo qué.
 
 Jesús viajaba con sus discípulos y pasaron por Samaria. Y eso ya era raro: los judíos y los samaritanos no se hablaban. Muchos judíos daban una vuelta enorme solo para no pisar esa tierra.
 
@@ -186,7 +186,7 @@ En el próximo video: diez hombres fueron sanados, pero solo uno volvió a dar l
 
 ## 7. leprosos
 
-Diez hombres enfermos fueron sanados en un mismo instante. Diez. Pero solo uno volvió a dar las gracias. Y era el que menos se esperaba. Quédate hasta el final, porque te tengo una sorpresa sobre este milagro que casi nadie nota.
+Diez hombres enfermos fueron sanados en un mismo instante. Diez. Pero solo uno volvió a dar las gracias. Y era el que menos se esperaba. Pero el que volvió escondía algo que hace esta historia todavía más fuerte. Te lo cuento al final.
 
 Jesús iba camino a Jerusalén, pasando entre Samaria y Galilea. Al entrar a una aldea, diez hombres lo vieron desde lejos. Tenían lepra.
 
