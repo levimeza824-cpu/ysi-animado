@@ -135,3 +135,15 @@ Momentos clave borrados de Blotato: 13, 15, 17 y 21 dic.
 - 13 dic 6 PM (23:00Z): carrusel de datos de José (pie "VIDEO COMPLETO EL 22 DIC", `salida/jose22_dato*`) en Facebook, TikTok e Instagram, a pedido del usuario. Se quitó el carrusel de José del 22 dic de pendientes.json. El carrusel de agua pasó a las 6:30 PM.
 - 13 dic: el usuario pidió borrar el carrusel de José de las 6 PM (FB, TT, IG) y las historias de las 7:20 PM (FB, IG). Borrados. Queda el video de agua a las 7 PM y el carrusel de agua a las 6:30 PM.
 - 13 dic 6:30 PM: carrusel de datos de agua también en Instagram.
+
+## Semana del 13 dic 2026 (pedido del usuario): 5 PM meme + 3 datos curiosos (FB, TT, IG), 7 PM video
+| Día | 5 PM | 7 PM |
+|---|---|---|
+| Dom 13 | meme agua (5:02) + datos agua (6:30) | Pedro sobre el agua |
+| Lun 14 | meme zaqueo + datos zaqueo | Zaqueo |
+| Mar 15 | meme anunciación + datos anunciación | La Anunciación |
+| Mié 16 | meme José + datos José | José y el viaje a Belén |
+| Jue 17 | meme panes | — |
+| Vie 18 | meme jairo | — |
+| Sáb 19 | — | — |
+Historias "Nuevo video" quitadas (el usuario las borró el 13 dic). José ya no está en pendientes.json.
