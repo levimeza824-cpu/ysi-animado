@@ -19,3 +19,4 @@
 | unoxciento | 12-20T16:00 | cda1ad39 | fa30ca6f |
 | mil30 | 12-20T17:00 | 6186c8bd | b7891699 |
 | gotagota | 12-09T17:00 | 8267548 (IG) | NO: la página de Facebook de finanzas (1171848346011744) ya no aparece conectada en Blotato (8 dic) |
+| aburridos | 12-21T16:00 | 8123915a | 7cb51393 |

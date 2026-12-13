@@ -36,8 +36,8 @@ Desde el lun 7 dic 2026: **2 shorts diarios** — 13:00 Lima / 12:00 CDMX (18:00
 | 28 | ¿Y si guardas $50, $100… 52 semanas? | 19 dic 1 PM | b74993aa (re-programado) | 7daee681 | 11e2991e | 0be0d238 |
 | 29 | ¿Y si mejoras 1 % cada día? | 19 dic 8 PM | f20e49b7 (re-programado) | f25c52e7 | 2aa6e034 | ac91aa97 |
 | 30 | ¿Y si inviertes $1.000 al mes 30 años? | 20 dic 1 PM | 60ed8f8d | 87cd873f | eb1f81f0 | f19607b4 |
-| 31 | ¿Y si abres el negocio más aburrido? (lavandería, purificadora, estacionamiento) | 20 dic 8 PM | PENDIENTE | | | |
-| 32 | ¿Y si firmas un contrato millonario y terminas en la quiebra? (futbolista) | 21 dic 1 PM | PENDIENTE | | | |
+| 31 | ¿Y si abres el negocio más aburrido? (lavandería, purificadora, estacionamiento) | 20 dic 8 PM | 31fe693a | 1b02412a | 73547045 | 05642bb3 |
+| 32 | ¿Y si firmas un contrato millonario y terminas en la quiebra? (futbolista) | 21 dic 1 PM | 2aca70d7 | 25b95cd3 | d48c8276 | 73c788e8 |
 | 33 | ¿Cuánto gana Mbappé mientras tú ganas el sueldo mínimo? (Perú) | 21 dic 8 PM | PENDIENTE | | | |
 | 34 | ¿Qué pasaría si vendes lo que ya sabes hacer? | 22 dic 1 PM | PENDIENTE | | | |
 | 35 | ¿Qué pasaría si guardas tu dinero debajo del colchón 5 años? | 22 dic 8 PM | PENDIENTE | | | |

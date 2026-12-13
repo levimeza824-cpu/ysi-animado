@@ -44,3 +44,5 @@
 Para días nuevos: correr make_historias.py (agregar el nombre a SHORTS o MEMES) y programar IG+FB story 20 min después.
 | gotagota | 12-08T20:20 | IG 5e340b89 | FB c89fa803 |
 | mil30 (2026-12-20T18:20Z) | e0a8a1ed | 4e88af4e |
+| aburridos (2026-12-21T01:20Z) | 90e153ef | ebbc2bee |
+| quiebra (2026-12-21T18:20Z) | 90224e9c | d7b5f6fe |
