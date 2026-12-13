@@ -134,3 +134,4 @@ Se cambió el texto de 28 publicaciones programadas (completos de YouTube, momen
 Momentos clave borrados de Blotato: 13, 15, 17 y 21 dic.
 - 13 dic 6 PM (23:00Z): carrusel de datos de José (pie "VIDEO COMPLETO EL 22 DIC", `salida/jose22_dato*`) en Facebook, TikTok e Instagram, a pedido del usuario. Se quitó el carrusel de José del 22 dic de pendientes.json. El carrusel de agua pasó a las 6:30 PM.
 - 13 dic: el usuario pidió borrar el carrusel de José de las 6 PM (FB, TT, IG) y las historias de las 7:20 PM (FB, IG). Borrados. Queda el video de agua a las 7 PM y el carrusel de agua a las 6:30 PM.
+- 13 dic 6:30 PM: carrusel de datos de agua también en Instagram.
