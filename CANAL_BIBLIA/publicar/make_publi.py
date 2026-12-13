@@ -32,6 +32,10 @@ V = {  # nombre: (carpeta, video, [(imagen, línea normal, palabra roja, línea 
     ("4.png", "Nazaret era tan pequeño que decían", "¿DE NAZARET?", "¿puede salir algo bueno de ahí?"),
     ("25.png", "Zacarías dudó del ángel y se quedó", "MUDO", "hasta que nació su hijo, Juan el Bautista"),
     ("36.png", "El nombre Jesús significa", "DIOS SALVA", "y fue el ángel quien se lo dio")]),
+ "jose": ("jose-anim", "Jose_y_el_viaje_a_Belen.mp4", [
+    ("11.png", "José decidió dejarla", "EN SECRETO", "para no exponerla a la vergüenza"),
+    ("26.png", "700 años antes, Miqueas anunció", "BELÉN", "como el lugar donde nacería el Salvador"),
+    ("24.png", "De Nazaret a Belén había unos", "150 KM", "de caminos de tierra y colinas")]),
 }
 
 
