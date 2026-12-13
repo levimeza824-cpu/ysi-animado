@@ -1,0 +1,87 @@
+# Planos de "José y el viaje a Belén": (id, palabra donde empieza, imagen | ("reuse", ruta), movimiento, refs)
+# refs: M = lámina María + José + Gabriel (fd6bc153)
+REF = {"M": "fd6bc153-86a1-4e47-8e2e-5ba607c19897"}
+STYLE = ("Polished flat 2D vector motion-graphics illustration, same style and same characters as the reference sheet "
+         "(Mary: very young woman, long dark wavy hair, white veil, blue mantle over a cream tunic; Joseph: young carpenter, short dark beard, "
+         "curly dark hair, brown-and-beige tunic, leather tool belt; Gabriel: youthful angel with curly brown hair, big white wings, glowing white robe "
+         "with gold trim and gold sash), ancient Israel: humble villages of small stone houses on green and golden hills with olive trees, "
+         "smooth gradients, soft glow, no outlines, no text, no letters, single image (not a comic, no panels), vertical 9:16 composition. ")
+NOG = "The angel is NOT in this scene. "
+NOM = "Mary is NOT in this scene. "
+PREG = "Mary is visibly pregnant (round belly under her blue mantle). "
+MOV = "2D flat vector animation, keep the exact illustration style and characters, smooth character animation. "
+AV = "../anunciacion-anim/vid/"
+MV = "../manto-anim/vid/"
+S = [
+ (1, "El", "Joseph in his carpentry workshop frozen in shock, his wooden mallet falling from his hand, his face heartbroken, warm afternoon light. " + NOG + NOM,
+     "the mallet slips from Joseph's hand and falls, his face turns from calm to heartbroken, slow push-in.", "M"),
+ (2, "su", "Mary standing at the workshop doorway with both hands on her belly, looking down sadly, Joseph in the foreground with his back half turned. " + PREG + NOG,
+     "Mary lowers her eyes and holds her belly, Joseph slowly turns his head away in pain, dust floats in the light.", "M"),
+ (3, "Quédate", "Joseph alone at night sitting on a stone wall outside his house, seen from behind, looking up at a sky full of stars, blue night. " + NOG + NOM,
+     "Joseph sighs and looks up at the stars, a light breeze moves his tunic, stars twinkle, slow push-in.", "M"),
+ (4, "era", "Joseph working happily in his small carpentry workshop, planing a wooden beam, wood shavings flying, tools on the wall, sunny day. " + NOG + NOM,
+     "Joseph planes the beam, shavings curl and fly, he blows the dust and smiles.", "M"),
+ (5, "Un", "Joseph kindly giving a small wooden stool he made to an old village woman, children watching and smiling, village street. " + NOG + NOM,
+     "Joseph hands the stool to the old woman with a gentle smile, she thanks him, children clap.", "M"),
+ (6, "Ya", ("reuse", AV + "8.mp4"), None, None),
+ (7, "Pero", "Mary walking back into Nazareth on a dusty hill path carrying a small travel bundle, village women turning their heads to look at her. " + PREG + NOG,
+     "Mary walks slowly into the village holding her bundle, the women turn and stare and whisper.", "M"),
+ (8, "Imagina", "close-up of Joseph's face full of pain and confusion, eyes wet, hand on his forehead, dim workshop light. " + NOG + NOM,
+     "Joseph presses his hand to his forehead, a tear runs down his cheek, he closes his eyes, slow push-in.", "M"),
+ (9, "Según", ("reuse", AV + "23.mp4"), None, None),
+ (10, "Pero", "Joseph watching Mary from a distance across the village square with tender sad eyes, Mary sitting alone by a wall. " + PREG + NOG,
+     "Joseph looks at Mary with tenderness, his face softens, he lowers his head, breeze moves the trees.", "M"),
+ (11, "Así", "Joseph at night sitting at a wooden table by a small oil lamp, holding a small rolled document in his hands, thinking silently, quiet decision. " + NOG + NOM,
+     "the lamp flame flickers, Joseph rolls the document closed slowly and sets it on the table, he sighs.", "M"),
+ (12, "Esa", "Joseph asleep on a simple straw mat in his dark humble house, the oil lamp almost out, moonlight through a small window. " + NOG + NOM,
+     "Joseph breathes slowly in his sleep, the lamp goes out, moonlight shifts on the wall.", "M"),
+ (13, "Y", "a dream: the angel Gabriel appearing in soft golden light above sleeping Joseph, stars and glowing mist filling the room. " + NOM,
+     "golden light blooms, Gabriel appears and opens his wings above Joseph, glowing mist swirls.", "M"),
+ (14, "José", "in the dream, Joseph sitting up on his mat amazed, looking up at Gabriel who speaks to him kindly with one hand raised, golden light. " + NOM,
+     "Joseph sits up in amazement, Gabriel speaks gently and raises his hand, light rays move.", "M"),
+ (15, "El", "Gabriel pointing upward as a soft column of white light with a glowing dove shape shines in the sky, Joseph looking up in awe. " + NOM,
+     "the soft white light descends from the sky with a glowing dove shape, Joseph's face lights up.", "M"),
+ (16, "Le", "Gabriel with arms open in golden light, Joseph kneeling with tears of joy and his hands on his chest. " + NOM,
+     "Gabriel opens his arms, golden light grows, Joseph smiles through his tears and bows his head.", "M"),
+ (17, "José", "Joseph waking up at dawn on his mat, sitting up with a determined hopeful face, sunrise light entering through the door. " + NOG + NOM,
+     "Joseph opens his eyes, sits up quickly and smiles with determination, sunlight fills the room.", "M"),
+ (18, "Hizo", "Joseph arriving at Mary's house in the morning and offering his hand to her, Mary looking up with tears of relief and a smile. " + PREG + NOG,
+     "Joseph extends his hand, Mary looks up, smiles through tears and takes his hand.", "M"),
+ (19, "llevó", "Joseph and Mary entering their humble stone home together, Joseph carrying her bundle and holding the door, flowers by the door, warm light. " + PREG + NOG,
+     "Joseph opens the door and helps Mary inside, they smile at each other, petals fall softly.", "M"),
+ (20, "Pero", "Roman soldiers with red capes and shining helmets marching into the small village, villagers stepping back worried, dust rising. " + NOG + NOM,
+     "the soldiers march forward in step, dust rises, villagers step back and watch.", "M"),
+ (21, "el", "the Roman emperor Caesar Augustus on a marble throne in a grand palace, laurel wreath, purple and white toga, pointing forward giving an order, columns behind. " + NOG + NOM,
+     "the emperor raises his hand and points forward commanding, his toga moves, slow push-in.", "M"),
+ (22, "cada", "a Roman herald standing on steps in the village square reading a long decree scroll aloud, a crowd of villagers listening, Joseph among them. " + NOG + NOM,
+     "the herald unrolls the scroll and reads loudly, villagers look at each other, Joseph listens seriously.", "M"),
+ (23, "Y", "Joseph and Mary preparing for a journey outside their house at dawn, Joseph tying bags and a water skin, Mary holding a blanket. " + PREG + NOG,
+     "Joseph ties the bags tightly and looks at the road, Mary folds the blanket and smiles bravely.", "M"),
+ (24, "Unos", "very wide landscape of golden hills and a long winding dirt road, two tiny figures, Joseph and Mary, walking far away under a big sky. " + NOG,
+     "the tiny figures walk slowly along the winding road, clouds drift, slow aerial push-in.", "M"),
+ (25, "con", "Mary tired walking on a rocky path holding her belly, Joseph supporting her by the arm and carrying the bags, sunset light. " + PREG + NOG,
+     "Joseph helps Mary step over the rocks, she breathes tiredly and leans on him, the sun sets.", "M"),
+ (26, "setecientos", "an old prophet with a long gray beard writing on a scroll by candlelight in a small stone room, a faint vision of a tiny town with a star glowing in the air. " + NOG + NOM,
+     "the prophet writes slowly, the candle flickers, the vision of the little town with the star glows brighter.", "M"),
+ (27, "Un", "the Roman emperor pressing his golden ring seal into red wax on the decree scroll, unaware, while a soft golden light shines from a window behind him. " + NOG + NOM,
+     "the emperor presses the seal into the wax, a soft golden light grows in the window behind him.", "M"),
+ (28, "Después", "Joseph and Mary arriving at the stone gate of the little town of Bethlehem at dusk, tired and dusty, crowds of travelers around. " + PREG + NOG,
+     "Joseph and Mary walk through the busy gate, travelers pass by, the dusk sky turns purple.", "M"),
+ (29, "Buscaron", "Joseph knocking at the door of a crowded inn at night, the innkeeper shaking his head sadly, people sleeping inside, Mary waiting behind Joseph. " + PREG + NOG,
+     "the innkeeper shakes his head and closes the door, Joseph lowers his hand, worried.", "M"),
+ (30, "Y", "Mary holding her belly in labor pain at night on a narrow street, Joseph holding her and looking around desperately, lamplight. " + PREG + NOG,
+     "Mary grimaces and holds her belly, Joseph holds her shoulders and looks around for help, the lamp sways.", "M"),
+ (31, "José", "Joseph looking up to the starry night sky with his hand on his heart, praying silently, calm trusting face, Bethlehem rooftops behind. " + NOG + NOM,
+     "Joseph looks up and closes his eyes in prayer, his face becomes calm, stars twinkle.", "M"),
+ (32, "Así", "Joseph leading Mary gently by the hand toward a small warm-lit stable at the edge of town, a lantern in his other hand. " + PREG + NOG,
+     "Joseph walks forward slowly guiding Mary, the lantern swings, warm light grows from the stable.", "M"),
+ (33, "veces", "close-up of Joseph holding Mary's hand with a quiet gentle smile, warm lantern light on their faces. " + PREG + NOG,
+     "Joseph squeezes Mary's hand and smiles quietly, she smiles back, the lantern light flickers.", "M"),
+ (34, "Y", "Joseph standing silently with a calm smile and one hand on his heart, saying nothing, soft golden glow around him, simple background. " + NOG + NOM,
+     "Joseph smiles calmly in silence and places his hand on his heart, a soft golden glow grows around him.", "M"),
+ (35, "Y", "Joseph's hands carefully carving a small wooden cradle by lamplight, wood shavings, loving and careful. " + NOG + NOM,
+     "Joseph's hands carve and smooth the little cradle, shavings curl, the lamp glows warmly.", "M"),
+ (36, "En", "night over Bethlehem: a very bright star shining above a small stable on a hill, shepherds with sheep in a field below looking up, soft blue night. " + NOG + NOM,
+     "the star shines brighter and sends rays over the stable, the shepherds look up, sheep move.", "M"),
+ (37, "Suscríbete", ("reuse", MV + "32.mp4"), None, None),
+]
