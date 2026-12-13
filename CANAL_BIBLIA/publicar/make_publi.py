@@ -6,6 +6,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); BIB = os.path.dirname(HERE)
 OUT = os.path.join(HERE, "salida"); os.makedirs(OUT, exist_ok=True)
 FONT = os.path.join(BIB, "..", "ESPANOL", "centavo-short", "fonts", "ArchivoBlack-Regular.ttf")
 F = lambda px: ImageFont.truetype(FONT, int(px))
+FOOT = "VIDEO COMPLETO HOY 7 PM · FE ANIMADA"
 RED, YEL, INK = (230, 35, 40), (255, 210, 40), (25, 15, 45)
 V = {  # nombre: (carpeta, video, [(imagen, línea normal, palabra roja, línea final)...])
  "manto": ("manto-anim", "La_mujer_que_toco_el_manto.mp4", [
@@ -69,7 +70,7 @@ def dato(src, l1, red, l3, k, n, W, H, tag):
         for ln in wrap(d, t, f, W * 0.86):
             d.text((W / 2, y), ln, font=f, fill=c, anchor="ma", stroke_width=max(3, f.size // 14), stroke_fill=INK); y += f.size * 1.18
         y += f.size * 0.25
-    fb = F(W * 0.036); txt = "VIDEO COMPLETO HOY 7 PM · FE ANIMADA"
+    fb = F(W * 0.036); txt = FOOT
     d.text((W / 2, H - fb.size * 2.2), txt, font=fb, fill=YEL, anchor="mm", stroke_width=4, stroke_fill=INK)
     d.text((W / 2, H - fb.size * 0.95), f"{k}/3", font=F(W * 0.03), fill="white", anchor="mm")
     base.convert("RGB").save(os.path.join(OUT, f"{n}_dato{k}_{'fb' if H < 1600 else 'tt'}.jpg"), quality=90)
