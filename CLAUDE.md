@@ -183,4 +183,4 @@ Las escenas viven en `canal/<nombre>.json`, con sus archivos en `canal/<nombre>/
 - Cada video lleva su meme: `CANAL_BIBLIA/memes/make_meme.py` (8 s, 2 escenas de la historia, caja blanca con texto arriba).
 - Los memes NO llevan música: solo efectos bonitos que llaman la atención (whoosh, brillitos, campana).
 - El meme sale 2 horas antes del video: 5 PM Lima (22:00Z), en YouTube, Facebook reel, TikTok e Instagram reel. El video sigue a las 7 PM.
-- Programados (13 dic): agua 14, panes 15, zaqueo 16, jairo 17, anunciación 20, José 22 dic. El video de José (22 dic 7 PM) quedó en `publicar/pendientes.json` porque Blotato estaba en 200.
+- Programados (13 dic): agua 13 (adelantado), panes 15, zaqueo 16, jairo 17, anunciación 20, José 22 dic. El video de José (22 dic 7 PM) quedó en `publicar/pendientes.json` porque Blotato estaba en 200.

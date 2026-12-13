@@ -125,7 +125,7 @@ Se cambió el texto de 28 publicaciones programadas (completos de YouTube, momen
 ## Memes (programados el 13 dic 2026, 5 PM Lima = 22:00Z, YT + FB + TT + IG)
 | Día | Meme |
 |---|---|
-| 14 dic | meme_agua (video agua 7 PM) |
+| 13 dic | meme_agua 5:02 PM + video agua 7 PM (adelantados del 14 a pedido del usuario; carrusel a las 6 PM, historias 7:20 PM) |
 | 15 dic | meme_panes |
 | 16 dic | meme_zaqueo (video zaqueo 7 PM) |
 | 17 dic | meme_jairo |
