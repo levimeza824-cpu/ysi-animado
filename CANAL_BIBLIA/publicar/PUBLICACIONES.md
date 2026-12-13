@@ -147,3 +147,4 @@ Momentos clave borrados de Blotato: 13, 15, 17 y 21 dic.
 | Vie 18 | meme jairo | — |
 | Sáb 19 | — | — |
 Historias "Nuevo video" quitadas (el usuario las borró el 13 dic). José ya no está en pendientes.json.
+- 13 dic: el usuario ya NO quiere memes en Fe Animada. Borrados los memes de Zaqueo (14), Anunciación (15), José (16), panes (17) y Jairo (18). Solo queda: 5 PM datos curiosos + 7 PM video.
