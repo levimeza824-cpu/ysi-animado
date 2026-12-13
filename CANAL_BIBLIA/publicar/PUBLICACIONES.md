@@ -121,3 +121,14 @@ Regla para los nuevos: en YouTube subir siempre la versión _portada. Aun así Y
 
 ## Pregunta para comentar (12 dic 2026)
 Se cambió el texto de 28 publicaciones programadas (completos de YouTube, momentos en las 4 redes, carruseles de FB y TT) para agregar "Comenta AMÉN si…" o "¿Cuál no sabías: 1, 2 o 3?". Las de FB, TT e IG de los videos completos ya lo tenían.
+
+## Memes (programados el 13 dic 2026, 5 PM Lima = 22:00Z, YT + FB + TT + IG)
+| Día | Meme |
+|---|---|
+| 14 dic | meme_agua (video agua 7 PM) |
+| 15 dic | meme_panes |
+| 16 dic | meme_zaqueo (video zaqueo 7 PM) |
+| 17 dic | meme_jairo |
+| 20 dic | meme_anunciacion (video anunciación 7 PM) |
+| 22 dic | meme_jose (video José 7 PM, en pendientes.json) |
+Momentos clave borrados de Blotato: 13, 15, 17 y 21 dic.

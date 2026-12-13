@@ -177,3 +177,10 @@ Las escenas viven en `canal/<nombre>.json`, con sus archivos en `canal/<nombre>/
 - **Marca:** `CANAL_NOVELAS/marca/make_marca.py`; las salidas son `salida/portada_segunda.jpg` y `perfil_segunda.png`.
 - **Capítulo 1:** `CANAL_NOVELAS/capitulos/01_el_dinero_de_mama/GUION.md`.
 - **Costo estimado:** unos 290 créditos de Higgsfield por capítulo (70 imágenes y 30 clips de Seedance mini), más la voz. Preguntar antes de gastar.
+
+**Fe Animada: memes en vez de momentos clave (pedido del usuario, 13 dic 2026):**
+- Ya NO se hacen ni se publican "momentos clave" de 60 s (se borraron los programados del 13, 15, 17 y 21 dic).
+- Cada video lleva su meme: `CANAL_BIBLIA/memes/make_meme.py` (8 s, 2 escenas de la historia, caja blanca con texto arriba).
+- Los memes NO llevan música: solo efectos bonitos que llaman la atención (whoosh, brillitos, campana).
+- El meme sale 2 horas antes del video: 5 PM Lima (22:00Z), en YouTube, Facebook reel, TikTok e Instagram reel. El video sigue a las 7 PM.
+- Programados (13 dic): agua 14, panes 15, zaqueo 16, jairo 17, anunciación 20, José 22 dic. El video de José (22 dic 7 PM) quedó en `publicar/pendientes.json` porque Blotato estaba en 200.
