@@ -6,7 +6,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); BIB = os.path.dirname(HERE)
 OUT = os.path.join(HERE, "salida"); os.makedirs(OUT, exist_ok=True)
 FONT = os.path.join(BIB, "..", "ESPANOL", "centavo-short", "fonts", "ArchivoBlack-Regular.ttf")
 F = lambda px: ImageFont.truetype(FONT, int(px))
-FOOT = "VIDEO COMPLETO HOY 7 PM · FE ANIMADA"
+FOOT = "MIRA EL VIDEO COMPLETO · FE ANIMADA"   # regla del 13 dic 2026: datos y video salen a la misma hora
 RED, YEL, INK = (230, 35, 40), (255, 210, 40), (25, 15, 45)
 V = {  # nombre: (carpeta, video, [(imagen, línea normal, palabra roja, línea final)...])
  "manto": ("manto-anim", "La_mujer_que_toco_el_manto.mp4", [
@@ -37,6 +37,10 @@ V = {  # nombre: (carpeta, video, [(imagen, línea normal, palabra roja, línea 
     ("11.png", "José decidió dejarla", "EN SECRETO", "para no exponerla a la vergüenza"),
     ("26.png", "700 años antes, Miqueas anunció", "BELÉN", "como el lugar donde nacería el Salvador"),
     ("24.png", "De Nazaret a Belén había unos", "150 KM", "de caminos de tierra y colinas")]),
+ "nacimiento": ("nacimiento-anim", "La_noche_que_nacio_Jesus.mp4", [
+    ("10.png", "Belén significa", "CASA DEL PAN", "y ahí nació el que dijo «yo soy el pan de vida»"),
+    ("9.png", "Un pesebre no era una cuna: era el", "COMEDERO", "donde comían los animales"),
+    ("30.png", "La Biblia nunca menciona al", "BUEY NI LA MULA", "en el relato del nacimiento de Jesús")]),
 }
 
 
