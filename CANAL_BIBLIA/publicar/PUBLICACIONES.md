@@ -149,3 +149,8 @@ Momentos clave borrados de Blotato: 13, 15, 17 y 21 dic.
 Historias "Nuevo video" quitadas (el usuario las borró el 13 dic). José ya no está en pendientes.json.
 - 13 dic: el usuario ya NO quiere memes en Fe Animada. Borrados los memes de Zaqueo (14), Anunciación (15), José (16), panes (17) y Jairo (18). Solo queda: 5 PM datos curiosos + 7 PM video.
 - 13 dic (cambio del usuario): 2 videos por día, 7 AM y 7 PM, cada uno con sus 3 datos curiosos a la MISMA hora (FB, TT, IG), sin memes ni historias. Lun 14 7 AM Zaqueo · Lun 14 7 PM Anunciación · Mar 15 7 AM José. Datos con pie "MIRA EL VIDEO COMPLETO" (`salida/<n>v_dato*`).
+
+## La noche que nació Jesús (Navidad parte 3), mar 15 dic 7 PM Lima (16T00:00Z)
+Video (YT/FB/TT con `salida/nacimiento_portada.mp4`, IG con el video normal + mini_instagram): YT 60541279, FB 2e9f1d56, TT fb4476ba, IG 583536a6.
+3 datos curiosos a la misma hora (`salida/nacimiento_dato*`, pie "MIRA EL VIDEO COMPLETO"): FB a0b130c3, TT c154aadc, IG 5ed83435.
+Siguiente hueco: mié 16 dic 7 AM (16T12:00Z), para Bartimeo si el usuario aprueba el guion.
