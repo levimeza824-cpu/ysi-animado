@@ -41,7 +41,7 @@ def text_sprite(txt, font, fill=INK, hl=None, pad=18):
     if key in _cache: return _cache[key]
     l, _, r, _ = font.getbbox(txt)
     asc, desc = font.getmetrics()
-    t = int(asc * 0.22)  # recorte arriba igual para todas las palabras (misma línea base)
+    t = int(asc * 0.04)  # recorte arriba igual para todas las palabras (misma línea base)
     w, h = r - l + pad * 2, asc + desc - t + pad * 2 - int(desc * 0.5)
     im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)

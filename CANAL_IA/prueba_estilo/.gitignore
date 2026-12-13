@@ -1,2 +1,3 @@
 salida/still_*.jpg
-salida/audio.wav
+salida/audio*.wav
+salida/_clip/
