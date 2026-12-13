@@ -132,3 +132,4 @@ Se cambió el texto de 28 publicaciones programadas (completos de YouTube, momen
 | 20 dic | meme_anunciacion (video anunciación 7 PM) |
 | 22 dic | meme_jose (video José 7 PM, en pendientes.json) |
 Momentos clave borrados de Blotato: 13, 15, 17 y 21 dic.
+- 13 dic 6 PM (23:00Z): carrusel de datos de José (pie "VIDEO COMPLETO EL 22 DIC", `salida/jose22_dato*`) en Facebook, TikTok e Instagram, a pedido del usuario. Se quitó el carrusel de José del 22 dic de pendientes.json. El carrusel de agua pasó a las 6:30 PM.
