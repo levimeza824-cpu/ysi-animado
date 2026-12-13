@@ -59,9 +59,18 @@ Cada video termina anunciando el siguiente ("En la próxima clase…"), y cada m
 
 ---
 
+## Reglas del canal (pedido del usuario, 13 dic 2026)
+- **Clases de YouTube:** HORIZONTALES 16:9, de **10 a 12 minutos como mínimo** (unas 1.500–1.650 palabras habladas).
+- **Shorts:** de cada clase salen **6 o 7 shorts verticales** (9:16, 30–60 s). Cada uno enseña un punto distinto, tiene su propio gancho y termina con "Clase completa en mi canal". Se arman en vertical con el mismo código; no se recorta el video horizontal.
+- **Ritmo:**
+  - 2 clases por semana (martes y viernes, 7 PM Lima);
+  - **2 o 3 shorts por día**, en YouTube Shorts, TikTok, Instagram y Facebook;
+  - 2 clases × 7 shorts = 14 shorts por semana, unos 2 por día; con un tercer short diario de "dato rápido" o "error del día" se llega a 3.
+- **Orden de los shorts:** primero los de la clase más reciente, para empujar gente hacia ella.
+- **Para no caer en "contenido repetitivo":** cada short cambia de gancho, de imagen y de punto. Nunca 2 shorts con el mismo texto.
+
 ## Cómo publicarlos
-- **Frecuencia:** 2 videos por semana (por ejemplo, martes y viernes). Los 35 videos alcanzan para unos 4 meses.
-- **Shorts:** de cada video largo se recortan 2 o 3 shorts y se publican entre semana. Llevan a la gente a ver la clase completa.
-- **Final de cada video:** "En la próxima clase te enseño…" con la miniatura del siguiente.
-- **Descripción:** el enlace a la lista de reproducción del módulo y el número de clase.
-- **Los videos 34 y 35** son para atraer gente nueva. Se pueden adelantar si el canal necesita un empujón de vistas.
+- Cada clase termina con "En la próxima clase te enseño…" y la miniatura de la siguiente.
+- En la descripción va el enlace a la lista de reproducción del módulo y el número de clase.
+- Los videos 34 y 35 son para atraer gente nueva. Se pueden adelantar si el canal necesita un empujón de vistas.
+- Con 2 clases por semana, las 35 clases alcanzan para unos 4 meses, y salen unos 240 shorts.
