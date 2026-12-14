@@ -1475,7 +1475,7 @@
  },
  {
   "key": "m7_zaqueo_facebook",
-  "done": null,
+  "done": "0706f666",
   "post": {
    "accountId": "70152",
    "platform": "facebook",
@@ -1491,7 +1491,7 @@
  },
  {
   "key": "m7_zaqueo_tiktok",
-  "done": null,
+  "done": "e37a1995",
   "post": {
    "accountId": "74276",
    "platform": "tiktok",
@@ -1513,7 +1513,7 @@
  },
  {
   "key": "m7_zaqueo_instagram",
-  "done": null,
+  "done": "ca924f8a",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
