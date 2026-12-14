@@ -86,3 +86,9 @@ Se mezclan con los puntos 3–10 por orden de fecha (los memes del 16, 17 y 18 v
 - Short 31 aburridos COMPLETO: YT 31fe693a, TT 1b02412a, IG 73547045, FB 05642bb3 (2026-12-21T01:00Z); historias IG 90e153ef / FB ebbc2bee (01:20Z); fotos IG 8123915a / FB 7cb51393 (12-21T16:00Z). En los textos se corrigió el adelanto: "próximo video: contrato millonario… quiebra" (decía "máquina de peluches").
 - Short 32 quiebra: YT 2aca70d7, TT 25b95cd3, IG d48c8276, FB 73c788e8 (2026-12-21T18:00Z); historias IG 90224e9c / FB d7b5f6fe (18:20Z).
 - Blotato 200/200. FALTA: foto de quiebra (12-21T17:00Z, texto "🎬 El video completo sale hoy a la 1 PM en mi perfil/página", no "ya está"), y shorts 33 mbappe (12-22T01:00Z), 34 vender (12-22T18:00Z), 35 colchon (12-23T01:00Z) en 4 redes + historias + fotos.
+
+## Mbappé, Vender y Colchón (pedido del usuario, 14 dic 2026)
+- Mbappé: mar 22 dic 1 PM Lima (22T18:00Z), foto 11 AM, historias 1:20 PM.
+- Vender: mar 22 dic 8 PM Lima (23T01:00Z), historias 8:20 PM, foto mié 23 11 AM.
+- Colchón: mié 23 dic 8 PM Lima (24T01:00Z), historias 8:20 PM, foto jue 24 11 AM. Sin adelanto de "próximo video" (no hay otro hecho).
+- Las 24 publicaciones están en `CANAL_BIBLIA/publicar/pendientes.json` (claves din_*). Blotato estaba en 200: las programa la tarea trig_01195PfMCviaH9bm7FjtvzVp (8:37 AM y 8:37 PM Lima) a medida que se liberan espacios, en orden de fecha.
