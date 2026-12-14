@@ -154,3 +154,13 @@ Historias "Nuevo video" quitadas (el usuario las borró el 13 dic). José ya no 
 Video (YT/FB/TT con `salida/nacimiento_portada.mp4`, IG con el video normal + mini_instagram): YT 60541279, FB 2e9f1d56, TT fb4476ba, IG 583536a6.
 3 datos curiosos a la misma hora (`salida/nacimiento_dato*`, pie "MIRA EL VIDEO COMPLETO"): FB a0b130c3, TT c154aadc, IG 5ed83435.
 Siguiente hueco: mié 16 dic 7 AM (16T12:00Z), para Bartimeo si el usuario aprueba el guion.
+
+## 7 videos nuevos (programados el 14 dic 2026, textos en `plan7.json`, IDs en `plan7_hecho.json`)
+| Video | Hora Lima | Programado |
+|---|---|---|
+| Bartimeo | mié 16, 7 AM (16T12:00Z) | YT, FB, TT, IG + datos FB/TT/IG |
+| Lázaro | mié 16, 7 PM (17T00:00Z) | YT, FB, TT, IG + datos FB/TT/IG |
+| Magos | jue 17, 7 AM (17T12:00Z) | YT, FB, TT, IG + datos FB/TT/IG |
+| Tormenta | jue 17, 7 PM (18T00:00Z) | YT, FB, TT, IG + datos FB/TT/IG |
+| Hijo pródigo | vie 18, 7 AM (18T12:00Z) | YT, FB, IG (TikTok detenido por el usuario) |
+Falta: TikTok y datos del pródigo; Samaritana (vie 18 7 PM) y Leprosos (sáb 19 7 AM) completos. Esperando instrucción del usuario.
