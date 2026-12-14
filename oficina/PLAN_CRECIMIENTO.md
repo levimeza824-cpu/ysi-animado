@@ -149,3 +149,7 @@ Canal: **10 suscriptores**, 26 shorts, unas **11,800 vistas** en total.
 - [ ] Primer cuadro: el número sorpresa grande + el objeto, nunca el muñeco solo.
 - [ ] Primera frase = el resultado que sorprende ("Tu hora no vale 57: vale 31, y te digo quién se queda el resto"); la cuenta va después del segundo 10.
 - [ ] Cifras en soles (S/) para el público de Perú, no "pesos".
+
+## Decisión del usuario (14 dic 2026)
+- Esta semana no se escriben guiones nuevos: solo se mira cómo van los videos publicados.
+- La semana que viene (desde el lun 21 dic) se empiezan los guiones nuevos, usando lo que funcionó (número grande en el primer cuadro, gancho de 2 personas o paradoja, soles).
