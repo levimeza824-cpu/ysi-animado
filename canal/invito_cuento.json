@@ -905,21 +905,22 @@
    "outDur": 0.3
   },
   {
-   "start": 14.92,
-   "anchor": [
-    -93.5,
-    1.85,
-    -3.0
+   "target": "cuenta",
+   "headWidth": 0.32,
+   "yaw": 8,
+   "actions": [
+    {
+     "at": 0,
+     "who": "cuenta",
+     "face": "nervous"
+    }
    ],
-   "distance": 4.3,
-   "yaw": 4,
-   "zoom": 5,
+   "start": 14.92,
+   "zoom": 10,
    "pan": [
-    12,
+    30,
     0
    ],
-   "frameY": 0.0,
-   "actions": [],
    "out": "dissolve",
    "outDur": 0.3
   },
@@ -951,7 +952,7 @@
    ],
    "distance": 4.3,
    "yaw": 4,
-   "zoom": 3,
+   "zoom": 5,
    "pan": [
     12,
     0
@@ -962,13 +963,39 @@
    "outDur": 0.3
   },
   {
+   "anchor": [
+    -3.5,
+    1.25,
+    -0.3
+   ],
+   "distance": 7.4,
+   "yaw": -6,
+   "pitch": 4,
+   "frameY": 0.0,
+   "actions": [
+    {
+     "at": 0,
+     "who": "gastos",
+     "face": "confused"
+    }
+   ],
+   "start": 22.44,
+   "zoom": 7,
+   "pan": [
+    -30,
+    0
+   ],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
    "start": 25.06,
    "target": "cuenta",
    "headWidth": 0.32,
    "yaw": -10,
    "zoom": 10,
    "pan": [
-    -30,
+    30,
     0
    ],
    "actions": [
@@ -992,7 +1019,7 @@
    "yaw": 4,
    "zoom": 5,
    "pan": [
-    12,
+    -12,
     0
    ],
    "frameY": 0.0,
@@ -1012,7 +1039,7 @@
    "pitch": 4,
    "zoom": 7,
    "pan": [
-    -30,
+    30,
     0
    ],
    "frameY": 0.0,
@@ -1031,9 +1058,9 @@
    "target": "grupo",
    "headWidth": 0.32,
    "yaw": 10,
-   "zoom": 10,
+   "zoom": -3,
    "pan": [
-    30,
+    -25,
     0
    ],
    "actions": [
@@ -1054,9 +1081,9 @@
    "target": "grupo",
    "headWidth": 0.32,
    "yaw": 10,
-   "zoom": -3,
+   "zoom": 10,
    "pan": [
-    -25,
+    30,
     0
    ],
    "actions": [
@@ -1081,7 +1108,7 @@
    "pitch": 4,
    "zoom": 7,
    "pan": [
-    30,
+    -30,
     0
    ],
    "frameY": 0.0,
@@ -1104,13 +1131,49 @@
    ],
    "distance": 4.3,
    "yaw": -4,
-   "zoom": 3,
+   "zoom": 5,
    "pan": [
-    -12,
+    12,
     0
    ],
    "frameY": 0.0,
    "actions": [],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "anchor": [
+    3.5,
+    1.25,
+    -0.3
+   ],
+   "distance": 8.2,
+   "yaw": 6,
+   "pitch": 4,
+   "frameY": 0.0,
+   "actions": [
+    {
+     "at": 0,
+     "who": "grupo",
+     "face": "happy"
+    },
+    {
+     "at": 0,
+     "who": "g1",
+     "face": "happy"
+    },
+    {
+     "at": 0,
+     "who": "g2",
+     "face": "happy"
+    }
+   ],
+   "start": 41.52,
+   "zoom": 7,
+   "pan": [
+    -30,
+    0
+   ],
    "out": "dissolve",
    "outDur": 0.3
   },
@@ -1123,13 +1186,33 @@
    ],
    "distance": 2.6,
    "yaw": 6,
-   "zoom": 3,
+   "zoom": 5,
    "pan": [
     12,
     0
    ],
    "frameY": 0.0,
    "actions": [],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "target": "g1",
+   "headWidth": 0.32,
+   "yaw": -10,
+   "actions": [
+    {
+     "at": 0,
+     "who": "g1",
+     "face": "happy"
+    }
+   ],
+   "start": 45.52,
+   "zoom": 10,
+   "pan": [
+    -30,
+    0
+   ],
    "out": "dissolve",
    "outDur": 0.3
   },
@@ -1144,7 +1227,7 @@
    "yaw": -4,
    "zoom": 5,
    "pan": [
-    -12,
+    12,
     0
    ],
    "frameY": 0.0,
@@ -1162,9 +1245,9 @@
    "distance": 8.2,
    "yaw": -6,
    "pitch": 4,
-   "zoom": -3,
+   "zoom": 7,
    "pan": [
-    25,
+    -30,
     0
    ],
    "frameY": 0.0,
@@ -1197,7 +1280,7 @@
    "yaw": 10,
    "zoom": 10,
    "pan": [
-    -30,
+    30,
     0
    ],
    "actions": [
@@ -1220,9 +1303,9 @@
    "distance": 7.2,
    "yaw": 6,
    "pitch": 4,
-   "zoom": 7,
+   "zoom": -3,
    "pan": [
-    30,
+    -25,
     0
    ],
    "frameY": 0.0,
@@ -1243,7 +1326,7 @@
    "yaw": -10,
    "zoom": 10,
    "pan": [
-    -30,
+    30,
     0
    ],
    "actions": [
