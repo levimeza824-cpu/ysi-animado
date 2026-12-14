@@ -164,3 +164,20 @@ Siguiente hueco: mié 16 dic 7 AM (16T12:00Z), para Bartimeo si el usuario aprue
 | Tormenta | jue 17, 7 PM (18T00:00Z) | YT, FB, TT, IG + datos FB/TT/IG |
 | Hijo pródigo | vie 18, 7 AM (18T12:00Z) | YT, FB, IG (TikTok detenido por el usuario) |
 Falta: TikTok y datos del pródigo; Samaritana (vie 18 7 PM) y Leprosos (sáb 19 7 AM) completos. Esperando instrucción del usuario.
+
+## 1 video diario a las 7 PM Lima (pedido del usuario, 14 dic 2026; reemplaza los 2 por día)
+Se movieron 59 publicaciones (video + 3 datos a la misma hora, 00:00Z del día siguiente):
+| Día (7 PM Lima) | Video |
+|---|---|
+| lun 14 | Zaqueo |
+| mar 15 | Anunciación |
+| mié 16 | José |
+| jue 17 | Nacimiento |
+| vie 18 | Bartimeo |
+| sáb 19 | Lázaro |
+| dom 20 | Magos |
+| lun 21 | Tormenta |
+| mar 22 | Hijo pródigo (YT, FB, IG programados; TikTok + datos en pendientes.json) |
+| mié 23 | Samaritana (en pendientes.json) |
+| jue 24 | Diez leprosos (en pendientes.json) |
+Blotato quedó en 199/200; los 18 pendientes los programa la tarea diaria de 8:37 PM Lima.
