@@ -1210,6 +1210,24 @@ def final(cfg):
            "-loop", "1", "-t", f"{TOTAL - VOZ + 0.2:.2f}", "-i", tease]
     for t, png, dur in items:
         cmd += ["-loop", "1", "-t", f"{dur:.2f}", "-i", png]
+    # franja "QUÉDATE HASTA EL FINAL" (pedido del usuario, 12 dic 2026): cfg.QUEDATE = "p<frase>"
+    franja = None
+    if hasattr(cfg, "QUEDATE"):
+        fpng = os.path.join(cfg.HERE, "franja.png")
+        txt = getattr(cfg, "FRANJA", "QUÉDATE HASTA EL FINAL")
+        fs = int(66 * k)
+        ff = ImageFont.truetype(BLACK, fs)
+        while ff.getlength(txt) > vw * 0.84:
+            fs -= 2
+            ff = ImageFont.truetype(BLACK, fs)
+        bw, bh = int(ff.getlength(txt) + 90 * k), int(fs * 1.75)
+        im = Image.new("RGBA", (bw, bh), (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+        d.rounded_rectangle([0, 0, bw - 1, bh - 1], int(24 * k), fill=(230, 40, 50, 245), outline=(255, 255, 255, 255), width=int(6 * k))
+        d.text(((bw - ff.getlength(txt)) / 2, (bh - fs) / 2 - fs * 0.12), txt, font=ff, fill=WHITE, stroke_width=int(4 * k), stroke_fill=LINE)
+        im.save(fpng)
+        franja = (max(0.0, W[ref(cfg.QUEDATE)]["s"] - 0.05), fpng, getattr(cfg, "FRANJA_DUR", 3.4))
+        cmd += ["-loop", "1", "-t", f"{franja[2]:.2f}", "-i", fpng]
     tz = VOZ - 0.2
     pv = getattr(cfg, "POST_VF", "")
     f = [f"[0:v]{pv or 'null'}[base]", "[2:v]format=rgba,fade=t=out:st=2.2:d=0.35:alpha=1[h]", f"[base][h]overlay=x=(W-w)/2:y={int(230 * k)}:eof_action=pass[v0]"]
@@ -1218,8 +1236,17 @@ def final(cfg):
                  f"fade=t=in:st=0:d=0.12:alpha=1,fade=t=out:st={dur - 0.2:.2f}:d=0.2:alpha=1,setpts=PTS+{t:.2f}/TB[s{j}]")
         f.append(f"[v{j}][s{j}]overlay=x='(W-w)/2':y={int(170 * k)}:eof_action=pass[v{j + 1}]")
     n = len(items)
+    if franja:
+        t0, _, dur = franja
+        f.append(f"[{n + 4}:v]format=rgba,fade=t=in:st=0:d=0.15:alpha=1,fade=t=out:st={dur - 0.25:.2f}:d=0.25:alpha=1,setpts=PTS+{t0:.2f}/TB[fr]")
+        f.append(f"[v{n}][fr]overlay=x=(W-w)/2:y={int(430 * k)}:eof_action=pass[vf{n}]")
+        f[-1] = f[-1]  # noqa
+        f.append(f"[vf{n}]null[v{n}b]")
+        base_n = f"v{n}b"
+    else:
+        base_n = f"v{n}"
     f.append(f"[3:v]format=rgba,fade=t=in:st=0:d=0.25:alpha=1,setpts=PTS+{tz:.2f}/TB[tz]")
-    f.append(f"[v{n}][tz]overlay=x=(W-w)/2:y=(H-h)/2-{int(120 * k)}:eof_action=pass[v{n + 1}]")
+    f.append(f"[{base_n}][tz]overlay=x=(W-w)/2:y=(H-h)/2-{int(120 * k)}:eof_action=pass[v{n + 1}]")
     f.append(f"[v{n + 1}]subtitles={ass}:fontsdir={os.path.dirname(BLACK)}[vout]")
     cmd += ["-filter_complex", ";".join(f), "-map", "[vout]", "-map", "1:a:0", "-t", f"{TOTAL:.2f}",
             "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", out]

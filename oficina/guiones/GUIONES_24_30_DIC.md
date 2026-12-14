@@ -1,6 +1,8 @@
 # Dinero en 1 Minuto: 7 shorts nuevos (24 al 30 dic 2026)
 
-Para aprobar. Cada guion dura entre 60 y 65 segundos (~155 palabras). Entre los segundos 10 y 15 dice "quédate hasta el final", con una sorpresa REAL al final. Termina con una pregunta fácil de responder.
+**Aprobados por el usuario (14 dic 2026).** Nota: con la voz grabada, los guiones cortos de abajo duraban ~45 s, así que se alargaron a ~190 palabras con frases del mismo tema (mismos datos y misma sorpresa) para llegar a 60–65 s. La versión final de cada uno está en `ESPANOL/<nombre>-short/guion.txt`.
+
+Cada guion dura entre 60 y 65 segundos (~155 palabras). Entre los segundos 10 y 15 dice "quédate hasta el final", con una sorpresa REAL al final. Termina con una pregunta fácil de responder.
 Montos en soles, siempre como ejemplo ilustrativo. Voz: Fernando Martínez (~900 créditos de ElevenLabs por short, ya autorizados).
 
 | Día | Hora Lima | Tema | Portada (palabra roja) |
