@@ -17,6 +17,24 @@ M = {  # nombre: (video, words, frase inicial, frase final, gancho)
             "Jesús se detuvo bajo el árbol… y lo llamó por su nombre"),
  "anunciacion": ("anunciacion-anim/La_Anunciacion.mp4", "anunciacion-anim/voice/words_scribe.json", 72.0, "dicho.",
                  "La respuesta de María que cambió la historia"),
+ "jose": ("jose-anim/Jose_y_el_viaje_a_Belen.mp4", "jose-anim/voice/words_scribe.json", 28.0, "esposa.",
+          "La noche que José casi deja a María"),
+ "nacimiento": ("nacimiento-anim/La_noche_que_nacio_Jesus.mp4", "nacimiento-anim/voice/words_scribe.json", 58.3, "dicho.",
+                "Lo que el ángel les dijo a los pastores"),
+ "bartimeo": ("bartimeo-anim/Bartimeo.mp4", "bartimeo-anim/voice/words_scribe.json", 57.6, "camino.",
+              "Le gritaron que se callara… y gritó más fuerte"),
+ "lazaro": ("lazaro-anim/Lazaro.mp4", "lazaro-anim/voice/words_scribe.json", 66.8, "ir.",
+            "«¡Lázaro, sal fuera!»: el momento exacto"),
+ "magos": ("magos-anim/Magos.mp4", "magos-anim/voice/words_scribe.json", 54.5, "camino.",
+           "El plan secreto de Herodes contra el niño"),
+ "tormenta": ("tormenta-anim/Tormenta.mp4", "tormenta-anim/voice/words_scribe.json", 52.4, "obedecen?",
+              "«Calla, enmudece»: Jesús frente a la tormenta"),
+ "prodigo": ("prodigo-anim/Prodigo.mp4", "prodigo-anim/voice/words_scribe.json", 58.3, "encontrado.",
+             "El padre corrió… y no lo dejó terminar"),
+ "samaritana": ("samaritana-anim/Samaritana.mp4", "samaritana-anim/voice/words_scribe.json", 44.2, "ella.",
+                "Un desconocido sabía toda su historia"),
+ "leprosos": ("leprosos-anim/Leprosos.mp4", "leprosos-anim/voice/words_scribe.json", 46.2, "salvado.",
+              "Diez fueron sanados… solo uno volvió"),
 }
 
 
@@ -51,3 +69,8 @@ for n in (sys.argv[1:] or M):
                     "-filter_complex", fc, "-map", "[v]", "-map", "[au]", "-c:v", "libx264", "-preset", "medium", "-crf", "21",
                     "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out], check=True)
     print(n, f"{a:.1f}-{b:.1f} = {D:.1f}s")
+    por = os.path.join(OUT, f"momento_{n}_portada.mp4")  # miniatura (cuadro 1,5 s) como primer cuadro, para YouTube/TikTok/Facebook
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "1.5", "-i", out, "-frames:v", "1", os.path.join(TMP, f"_f_{n}.png")], check=True)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-framerate", "30", "-t", "0.2", "-i", os.path.join(TMP, f"_f_{n}.png"), "-i", out,
+        "-filter_complex", "[0:v]scale=1080:1920,setsar=1,format=yuv420p[a];[1:v]setsar=1,format=yuv420p,fps=30[b];[a][b]concat=n=2:v=1:a=0[v];[1:a]adelay=200:all=1[au]",
+        "-map", "[v]", "-map", "[au]", "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", por], check=True)
