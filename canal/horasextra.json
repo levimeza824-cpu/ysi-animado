@@ -1,0 +1,1363 @@
+{
+ "fps": 30,
+ "audio": {
+  "voice": "horasextra/audio/voice.mp3"
+ },
+ "words": "horasextra/audio/words.json",
+ "captions": false,
+ "moods": {
+  "show": {
+   "sun": {
+    "azimuth": 30,
+    "elevation": 55,
+    "color": "#fff0d8",
+    "intensity": 2.4
+   },
+   "sky": {
+    "top": "#2a1a6e",
+    "horizon": "#ff8ac2"
+   },
+   "fill": {
+    "sky": "#b8a6ff",
+    "ground": "#6a3b6e",
+    "intensity": 1.5
+   },
+   "exposure": 1.1
+  }
+ },
+ "lighting": [
+  {
+   "t": 0,
+   "mood": "show",
+   "fade": 0.2
+  }
+ ],
+ "ground": {
+  "texture": "textures/piso_concurso.jpg",
+  "repeat": [
+   120,
+   120
+  ]
+ },
+ "backdrop": {
+  "image": "bg/town.jpg",
+  "blur": 3
+ },
+ "ink": {
+  "set": 4
+ },
+ "characters": [
+  {
+   "id": "oficina",
+   "puppet": "puppets/hero",
+   "pos": [
+    -17.9,
+    0,
+    0.2
+   ],
+   "height": 1.8,
+   "face": "nervous"
+  },
+  {
+   "id": "casa",
+   "puppet": "puppets/hero",
+   "pos": [
+    -11.0,
+    0,
+    0.2
+   ],
+   "height": 1.8,
+   "face": "nervous"
+  },
+  {
+   "id": "estudio",
+   "puppet": "puppets/x_town3",
+   "pos": [
+    -3.5,
+    0,
+    0.2
+   ],
+   "height": 1.75,
+   "face": "happy"
+  },
+  {
+   "id": "cliente",
+   "puppet": "puppets/x_town3",
+   "pos": [
+    3.5,
+    0,
+    0.2
+   ],
+   "height": 1.75,
+   "face": "happy"
+  },
+  {
+   "id": "lab",
+   "puppet": "puppets/prof",
+   "pos": [
+    10.5,
+    0,
+    0.2
+   ],
+   "height": 1.75,
+   "face": "happy"
+  },
+  {
+   "id": "final",
+   "puppet": "puppets/hero",
+   "pos": [
+    17.5,
+    0,
+    0.2
+   ],
+   "height": 1.8,
+   "face": "happy"
+  }
+ ],
+ "props": [
+  {
+   "type": "plane",
+   "image": "horasextra/cards/pedestal_azul.png",
+   "pos": [
+    -16.8,
+    0,
+    -0.4
+   ],
+   "size": [
+    1.2,
+    1.4
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "horasextra/cards/reloj_susto.png",
+   "pos": [
+    -16.8,
+    1.3199999999999998,
+    -0.38
+   ],
+   "size": [
+    0.84375,
+    0.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "horasextra/cards/pila.png",
+   "pos": [
+    -19.4,
+    0,
+    -0.5
+   ],
+   "size": [
+    1.1666666666666667,
+    1.0
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "horasextra/cards/cama.png",
+   "pos": [
+    -9.6,
+    0,
+    -0.6
+   ],
+   "size": [
+    1.4464285714285714,
+    0.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "horasextra/cards/auto.png",
+   "pos": [
+    -13.0,
+    0,
+    -0.8
+   ],
+   "size": [
+    2.25,
+    1.3
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "horasextra/cards/pedestal_rosa.png",
+   "pos": [
+    -2.2,
+    0,
+    -0.4
+   ],
+   "size": [
+    1.2,
+    1.4
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "horasextra/cards/libro_feliz.png",
+   "pos": [
+    -2.2,
+    1.3199999999999998,
+    -0.38
+   ],
+   "size": [
+    0.9739130434782609,
+    0.8
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "horasextra/cards/pedestal_azul.png",
+   "pos": [
+    4.8,
+    0,
+    -0.4
+   ],
+   "size": [
+    1.2,
+    1.4
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "horasextra/cards/maletin_feliz.png",
+   "pos": [
+    4.8,
+    1.3199999999999998,
+    -0.38
+   ],
+   "size": [
+    1.0553191489361702,
+    0.8
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "horasextra/cards/fajo_s.png",
+   "pos": [
+    1.9,
+    0.4,
+    -0.5
+   ],
+   "size": [
+    0.675,
+    0.3
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "horasextra/cards/pedestal_azul.png",
+   "pos": [
+    11.9,
+    0,
+    -0.4
+   ],
+   "size": [
+    1.2,
+    1.4
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "horasextra/cards/reloj_feliz.png",
+   "pos": [
+    11.9,
+    1.3199999999999998,
+    -0.38
+   ],
+   "size": [
+    0.84375,
+    0.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "horasextra/cards/pedestal_rosa.png",
+   "pos": [
+    8.8,
+    0,
+    -0.4
+   ],
+   "size": [
+    1.2,
+    1.4
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "horasextra/cards/libro_sobrado.png",
+   "pos": [
+    8.8,
+    1.3199999999999998,
+    -0.38
+   ],
+   "size": [
+    0.8521739130434782,
+    0.7
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "horasextra/cards/pedestal_azul.png",
+   "pos": [
+    18.8,
+    0,
+    -0.4
+   ],
+   "size": [
+    1.2,
+    1.4
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "horasextra/cards/libro_feliz.png",
+   "pos": [
+    18.8,
+    1.3199999999999998,
+    -0.38
+   ],
+   "size": [
+    0.9739130434782609,
+    0.8
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0,
+    0,
+    -1
+   ],
+   "size": [
+    46,
+    0.04,
+    22
+   ],
+   "color": "#7a48be"
+  },
+  {
+   "type": "plane",
+   "image": "horasextra/cards/set_wall.png",
+   "pos": [
+    -11,
+    0,
+    -4.5
+   ],
+   "size": [
+    24,
+    9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "horasextra/cards/set_wall.png",
+   "pos": [
+    11,
+    0,
+    -4.5
+   ],
+   "size": [
+    24,
+    9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "box",
+   "pos": [
+    80,
+    0,
+    -1
+   ],
+   "size": [
+    46,
+    0.04,
+    22
+   ],
+   "color": "#7a48be"
+  },
+  {
+   "type": "plane",
+   "image": "horasextra/cards/set_wall.png",
+   "pos": [
+    69,
+    0,
+    -4.5
+   ],
+   "size": [
+    24,
+    9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "horasextra/cards/set_wall.png",
+   "pos": [
+    91,
+    0,
+    -4.5
+   ],
+   "size": [
+    24,
+    9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "box",
+   "pos": [
+    160,
+    0,
+    -1
+   ],
+   "size": [
+    46,
+    0.04,
+    22
+   ],
+   "color": "#7a48be"
+  },
+  {
+   "type": "plane",
+   "image": "horasextra/cards/set_wall.png",
+   "pos": [
+    149,
+    0,
+    -4.5
+   ],
+   "size": [
+    24,
+    9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "horasextra/cards/set_wall.png",
+   "pos": [
+    171,
+    0,
+    -4.5
+   ],
+   "size": [
+    24,
+    9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "horasextra/cards/b_a.png",
+   "pos": [
+    -96.5,
+    0.9,
+    -3.0
+   ],
+   "size": [
+    1.7161290322580645,
+    1.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "horasextra/cards/b_6m.png",
+   "pos": [
+    -93.5,
+    0.9,
+    -3.0
+   ],
+   "size": [
+    1.7161290322580645,
+    1.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "horasextra/cards/b_mil.png",
+   "pos": [
+    -90.5,
+    0.9,
+    -3.0
+   ],
+   "size": [
+    1.7161290322580645,
+    1.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "horasextra/cards/b_2a.png",
+   "pos": [
+    -87.5,
+    0.9,
+    -3.0
+   ],
+   "size": [
+    1.7161290322580645,
+    1.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "horasextra/cards/b_cansa.png",
+   "pos": [
+    -84.5,
+    0.9,
+    -3.0
+   ],
+   "size": [
+    1.7161290322580645,
+    1.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "horasextra/cards/b_ley.png",
+   "pos": [
+    -81.5,
+    0.9,
+    -3.0
+   ],
+   "size": [
+    1.7161290322580645,
+    1.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "horasextra/cards/b_25.png",
+   "pos": [
+    -78.5,
+    0.9,
+    -3.0
+   ],
+   "size": [
+    1.7161290322580645,
+    1.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "horasextra/cards/b_35.png",
+   "pos": [
+    -75.5,
+    0.9,
+    -3.0
+   ],
+   "size": [
+    1.7161290322580645,
+    1.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "horasextra/cards/b_debe.png",
+   "pos": [
+    -72.5,
+    0.9,
+    -3.0
+   ],
+   "size": [
+    1.7161290322580645,
+    1.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "horasextra/cards/b_coment.png",
+   "pos": [
+    -69.5,
+    0.9,
+    -3.0
+   ],
+   "size": [
+    1.7161290322580645,
+    1.9
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -80,
+    0,
+    -1
+   ],
+   "size": [
+    46,
+    0.04,
+    22
+   ],
+   "color": "#3b2a80"
+  },
+  {
+   "type": "wall",
+   "pos": [
+    -80,
+    0,
+    -3.2
+   ],
+   "size": [
+    44,
+    5.0,
+    0.3
+   ],
+   "color": "#3b2a80"
+  },
+  {
+   "type": "box",
+   "pos": [
+    -160,
+    0,
+    -1
+   ],
+   "size": [
+    46,
+    0.04,
+    22
+   ],
+   "color": "#3b2a80"
+  },
+  {
+   "type": "wall",
+   "pos": [
+    -160,
+    0,
+    -3.2
+   ],
+   "size": [
+    44,
+    5.0,
+    0.3
+   ],
+   "color": "#3b2a80"
+  }
+ ],
+ "shots": [
+  {
+   "start": 0.0,
+   "anchor": [
+    -17.35,
+    1.25,
+    -0.3
+   ],
+   "distance": 6.4,
+   "yaw": -6,
+   "pitch": 4,
+   "zoom": 4,
+   "pan": [
+    -10,
+    0
+   ],
+   "frameY": 0.0,
+   "actions": [
+    {
+     "at": 0,
+     "who": "oficina",
+     "face": "nervous",
+     "pose": {
+      "armR": -60
+     }
+    }
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 4.1,
+   "target": "oficina",
+   "headWidth": 0.32,
+   "yaw": 10,
+   "zoom": 12,
+   "pan": [
+    -8,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "oficina",
+     "face": "nervous"
+    }
+   ],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 6.16,
+   "anchor": [
+    -96.5,
+    1.85,
+    -3.0
+   ],
+   "distance": 4.3,
+   "yaw": -4,
+   "zoom": 3,
+   "pan": [
+    0,
+    6
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 8.08,
+   "anchor": [
+    -10.2,
+    1.25,
+    -0.3
+   ],
+   "distance": 7.6,
+   "yaw": 6,
+   "pitch": 4,
+   "zoom": 9,
+   "pan": [
+    10,
+    0
+   ],
+   "frameY": 0.0,
+   "actions": [
+    {
+     "at": 0,
+     "who": "casa",
+     "face": "nervous",
+     "pose": {
+      "head": 12
+     }
+    }
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 9.72,
+   "anchor": [
+    -2.85,
+    1.25,
+    -0.3
+   ],
+   "distance": 7.2,
+   "yaw": -6,
+   "pitch": 4,
+   "zoom": 9,
+   "pan": [
+    -10,
+    0
+   ],
+   "frameY": 0.0,
+   "actions": [
+    {
+     "at": 0,
+     "who": "estudio",
+     "face": "happy"
+    }
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 12.22,
+   "anchor": [
+    -2.2,
+    2.0,
+    -0.6
+   ],
+   "distance": 3.4,
+   "yaw": 6,
+   "zoom": 14,
+   "pan": [
+    -8,
+    0
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "cut"
+  },
+  {
+   "start": 15.0,
+   "target": "estudio",
+   "headWidth": 0.32,
+   "yaw": 10,
+   "zoom": 12,
+   "pan": [
+    -8,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "estudio",
+     "face": "neutral"
+    }
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 16.18,
+   "anchor": [
+    10.425,
+    1.25,
+    -0.3
+   ],
+   "distance": 7.6,
+   "yaw": -6,
+   "pitch": 4,
+   "zoom": 9,
+   "pan": [
+    -10,
+    0
+   ],
+   "frameY": 0.0,
+   "actions": [
+    {
+     "at": 0,
+     "who": "lab",
+     "face": "happy",
+     "pose": {
+      "armR": -60
+     }
+    }
+   ],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 19.44,
+   "anchor": [
+    -93.5,
+    1.85,
+    -3.0
+   ],
+   "distance": 4.3,
+   "yaw": 4,
+   "zoom": 4,
+   "pan": [
+    0,
+    6
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 22.82,
+   "target": "estudio",
+   "headWidth": 0.32,
+   "yaw": 10,
+   "zoom": 12,
+   "pan": [
+    -8,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "estudio",
+     "face": "neutral",
+     "pose": {
+      "head": 10
+     }
+    }
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 26.28,
+   "anchor": [
+    3.425,
+    1.25,
+    -0.3
+   ],
+   "distance": 7.2,
+   "yaw": 6,
+   "pitch": 4,
+   "zoom": 9,
+   "pan": [
+    10,
+    0
+   ],
+   "frameY": 0.0,
+   "actions": [
+    {
+     "at": 0,
+     "who": "cliente",
+     "face": "happy"
+    }
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 27.18,
+   "anchor": [
+    4.8,
+    2.0,
+    -0.6
+   ],
+   "distance": 3.4,
+   "yaw": -6,
+   "zoom": 14,
+   "pan": [
+    8,
+    0
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 29.92,
+   "anchor": [
+    -90.5,
+    1.85,
+    -3.0
+   ],
+   "distance": 4.3,
+   "yaw": 4,
+   "zoom": 3,
+   "pan": [
+    0,
+    6
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 31.9,
+   "target": "cliente",
+   "headWidth": 0.32,
+   "yaw": -10,
+   "zoom": 12,
+   "pan": [
+    8,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "cliente",
+     "face": "happy",
+     "hop": 0.12
+    }
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 33.08,
+   "target": "oficina",
+   "headWidth": 0.32,
+   "yaw": 10,
+   "zoom": 12,
+   "pan": [
+    -8,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "oficina",
+     "face": "nervous"
+    }
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 34.12,
+   "anchor": [
+    -19.4,
+    1.1,
+    -0.6
+   ],
+   "distance": 3.6,
+   "yaw": -6,
+   "zoom": 14,
+   "pan": [
+    8,
+    0
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "cut"
+  },
+  {
+   "start": 36.14,
+   "anchor": [
+    3.425,
+    1.25,
+    -0.3
+   ],
+   "distance": 7.2,
+   "yaw": 6,
+   "pitch": 4,
+   "zoom": 9,
+   "pan": [
+    10,
+    0
+   ],
+   "frameY": 0.0,
+   "actions": [
+    {
+     "at": 0,
+     "who": "cliente",
+     "face": "happy",
+     "pose": {
+      "armL": 150,
+      "armR": -150
+     }
+    }
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 36.52,
+   "anchor": [
+    -87.5,
+    1.85,
+    -3.0
+   ],
+   "distance": 4.3,
+   "yaw": -4,
+   "zoom": 3,
+   "pan": [
+    0,
+    6
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "cut"
+  },
+  {
+   "start": 37.58,
+   "target": "cliente",
+   "headWidth": 0.32,
+   "yaw": 10,
+   "zoom": 12,
+   "pan": [
+    -8,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "cliente",
+     "face": "happy"
+    }
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 38.7,
+   "anchor": [
+    -2.2,
+    2.0,
+    -0.6
+   ],
+   "distance": 3.4,
+   "yaw": -6,
+   "zoom": 14,
+   "pan": [
+    8,
+    0
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "cut"
+  },
+  {
+   "start": 41.08,
+   "target": "casa",
+   "headWidth": 0.32,
+   "yaw": 10,
+   "zoom": 12,
+   "pan": [
+    -8,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "casa",
+     "face": "nervous"
+    }
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 41.7,
+   "anchor": [
+    -84.5,
+    1.85,
+    -3.0
+   ],
+   "distance": 4.3,
+   "yaw": -4,
+   "zoom": 4,
+   "pan": [
+    0,
+    6
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 43.44,
+   "anchor": [
+    -13.0,
+    0.9,
+    -0.6
+   ],
+   "distance": 4.0,
+   "yaw": 6,
+   "zoom": 14,
+   "pan": [
+    -8,
+    0
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "cut"
+  },
+  {
+   "start": 45.06,
+   "target": "casa",
+   "headWidth": 0.32,
+   "yaw": 10,
+   "zoom": 12,
+   "pan": [
+    -8,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "casa",
+     "face": "confused",
+     "pose": {
+      "head": -10
+     }
+    }
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 46.6,
+   "anchor": [
+    10.425,
+    1.25,
+    -0.3
+   ],
+   "distance": 7.6,
+   "yaw": -6,
+   "pitch": 4,
+   "zoom": 9,
+   "pan": [
+    -10,
+    0
+   ],
+   "frameY": 0.0,
+   "actions": [
+    {
+     "at": 0,
+     "who": "lab",
+     "face": "happy"
+    }
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 47.58,
+   "target": "lab",
+   "headWidth": 0.32,
+   "yaw": 10,
+   "zoom": 12,
+   "pan": [
+    -8,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "lab",
+     "face": "neutral"
+    }
+   ],
+   "out": "cut"
+  },
+  {
+   "start": 48.2,
+   "anchor": [
+    -81.5,
+    1.85,
+    -3.0
+   ],
+   "distance": 4.3,
+   "yaw": -4,
+   "zoom": 4,
+   "pan": [
+    0,
+    6
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "cut"
+  },
+  {
+   "start": 49.94,
+   "anchor": [
+    -78.5,
+    1.85,
+    -3.0
+   ],
+   "distance": 4.3,
+   "yaw": 4,
+   "zoom": 4,
+   "pan": [
+    0,
+    6
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "cut"
+  },
+  {
+   "start": 53.68,
+   "anchor": [
+    -75.5,
+    1.85,
+    -3.0
+   ],
+   "distance": 4.3,
+   "yaw": -4,
+   "zoom": 4,
+   "pan": [
+    0,
+    6
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 55.78,
+   "target": "oficina",
+   "headWidth": 0.32,
+   "yaw": 10,
+   "zoom": 12,
+   "pan": [
+    -8,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "oficina",
+     "face": "shocked",
+     "shake": 0.4
+    }
+   ],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 57.82,
+   "anchor": [
+    -72.5,
+    1.85,
+    -3.0
+   ],
+   "distance": 4.3,
+   "yaw": -4,
+   "zoom": 3,
+   "pan": [
+    0,
+    6
+   ],
+   "frameY": 0.0,
+   "actions": [],
+   "out": "cut"
+  },
+  {
+   "start": 58.98,
+   "anchor": [
+    18.15,
+    1.25,
+    -0.3
+   ],
+   "distance": 7.2,
+   "yaw": 6,
+   "pitch": 4,
+   "zoom": 9,
+   "pan": [
+    10,
+    0
+   ],
+   "frameY": 0.0,
+   "actions": [
+    {
+     "at": 0,
+     "who": "final",
+     "face": "happy",
+     "pose": {
+      "armL": 150,
+      "armR": -150
+     },
+     "hop": 0.12
+    }
+   ],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 60.34,
+   "anchor": [
+    -69.5,
+    1.85,
+    -3.0
+   ],
+   "distance": 4.3,
+   "yaw": -4,
+   "zoom": 4,
+   "pan": [
+    0,
+    6
+   ],
+   "frameY": 0.0,
+   "actions": []
+  }
+ ],
+ "end": 65.04
+}
