@@ -11,24 +11,24 @@ OUT = os.path.join(HERE, "salida"); os.makedirs(OUT, exist_ok=True)
 GOLD = (255, 212, 90); RED = (200, 30, 40)
 
 # nombre: (imagen, gancho arriba, frase, cita, llamado)
+# (fecha de publicación, imagen[@recorte], gancho arriba, frase, cita, llamado en la imagen, pregunta para el texto)
 FRASES = {
- "mano":     ("agua-anim/img/30.png", "SI ESTÁS LEYENDO ESTO, ES PARA TI",
-              "No tengas miedo. *Toma mi mano*, yo no te voy a soltar.", "Inspirado en Mateo 14:31",
-              "ESCRIBE \"AMÉN\" SI LA RECIBES"),
- "tormenta": ("tormenta-anim/img/21.png", "PARA QUIEN ESTÁ EN MEDIO DE UNA TORMENTA",
-              "La misma voz que calmó el mar *puede calmar tu corazón*.", "Inspirado en Marcos 4:39",
-              "COMPÁRTELO CON QUIEN LO NECESITA"),
- "lloro":    ("lazaro-anim/img/17.png", "DIOS NO ESTÁ LEJOS DE TU DOLOR",
-              "Jesús *lloró* con sus amigos antes de devolverles la alegría.", "Inspirado en Juan 11:35",
-              "ESCRIBE \"AMÉN\" SI CREES QUE VIENE TU ALEGRÍA"),
+ "mano":     ("2026-12-15", "agua-anim/img/30.png", "SI ESTÁS LEYENDO ESTO, ES PARA TI", "No tengas miedo. *Toma mi mano*, yo no te voy a soltar.", "Inspirado en Mateo 14:31", "ESCRIBE \"AMÉN\" SI LA RECIBES"),
+ "tormenta": ("2026-12-16", "tormenta-anim/img/21.png", "PARA QUIEN ESTÁ EN MEDIO DE UNA TORMENTA", "La misma voz que calmó el mar *puede calmar tu corazón*.", "Inspirado en Marcos 4:39", "COMPÁRTELO CON QUIEN LO NECESITA"),
+ "lloro":    ("2026-12-17", "lazaro-anim/img/17.png", "DIOS NO ESTÁ LEJOS DE TU DOLOR", "Jesús *lloró* con sus amigos antes de devolverles la alegría.", "Inspirado en Juan 11:35", "ESCRIBE \"AMÉN\" SI CREES QUE VIENE TU ALEGRÍA"),
+ "soyyo":    ("2026-12-18", "agua-anim/img/17.png@0.0", "CUANDO TODO SE MUEVE A TU ALREDEDOR", "\"No tengas miedo, *soy yo*.\"", "Inspirado en Mateo 14:27", "ESCRIBE \"AMÉN\" SI HOY NECESITABAS ESTO"),
+ "nombre":   ("2026-12-19", "zaqueo-anim/img/30.png", "DIOS NO SE OLVIDÓ DE TI", "Te conoce *por tu nombre*, aunque te escondas entre la multitud.", "Inspirado en Lucas 19:5", "ESCRIBE TU NOMBRE EN LOS COMENTARIOS"),
+ "tefe":     ("2026-12-20", "manto-anim/img/23.png", "SI LLEVAS AÑOS ESPERANDO UN MILAGRO", "Tu fe *no pasó desapercibida*. Él te vio.", "Inspirado en Marcos 5:34", "ESCRIBE \"AMÉN\" SI LO CREES"),
+ "sed":      ("2026-12-21", "samaritana-anim/img/20.png", "SI NADA TE LLENA EL CORAZÓN", "\"Yo tengo agua para *tu sed más profunda*.\"", "Inspirado en Juan 4:14", "COMPÁRTELO CON QUIEN LO NECESITA"),
+ "levantate":("2026-12-22", "jairo-anim/img/22.png", "PARA QUIEN SIENTE QUE YA NO PUEDE", "Él toma tu mano y te dice: *levántate*.", "Inspirado en Marcos 5:41", "ESCRIBE \"ME LEVANTO\" SI LO RECIBES"),
+ "poco":     ("2026-12-23", "panes-anim/img/21.png", "SI SIENTES QUE NO TIENES SUFICIENTE", "Lo poco que tienes, en sus manos, *alcanza para muchos*.", "Inspirado en Juan 6:9", "ESCRIBE \"AMÉN\" SI LO CREES"),
+ "nolugar":  ("2026-12-24", "nacimiento-anim/img/8.png", "ESTA NOCHE ES NOCHEBUENA", "No había lugar para ellos… *y Dios igual llegó*.", "Inspirado en Lucas 2:7", "COMENTA \"FELIZ NAVIDAD\""),
+ "pequeno":  ("2026-12-25", "nacimiento-anim/img/7.png@0.75", "FELIZ NAVIDAD", "Dios vino *pequeño* para que nadie tuviera miedo de acercarse.", "Inspirado en Lucas 2:11", "COMPÁRTELO CON TU FAMILIA"),
+ "descanso": ("2026-12-26", "panes-anim/img/31.png", "SI HOY ESTÁS CANSADO", "Jesús también *se apartaba a orar*. Descansar en Dios no es perder el tiempo.", "Inspirado en Lucas 5:16", "ESCRIBE \"AMÉN\" SI NECESITAS DESCANSO"),
+ "nosolto":  ("2026-12-27", "agua-anim/img/25.png", "PARA QUIEN SE EQUIVOCÓ ESTE AÑO", "Te hundiste, pero *Él no te soltó*.", "Inspirado en Mateo 14:31", "ESCRIBE \"AMÉN\" SI ESTO ES PARA TI"),
+ "terminado":("2026-12-28", "lazaro-anim/img/23.png", "SI ALGO EN TU VIDA PARECE TERMINADO", "Lo que parecía perdido, *Él lo puede levantar*.", "Inspirado en Juan 11:43", "ESCRIBE \"AMÉN\" SI LO CREES"),
 }
-# carrusel: lista de diapositivas (imagen, gancho, frase, cita, llamado)
-CARRUSEL = {"tres": [
- ("lazaro-anim/img/12.png", "", "*3 cosas* que Jesús te dice hoy", "", "DESLIZA  >>>"),
- ("agua-anim/img/17.png@0.0", "1", "\"No tengas miedo, *soy yo*.\"", "Inspirado en Mateo 14:27", ""),
- ("samaritana-anim/img/20.png", "2", "\"Yo tengo agua para *tu sed* más profunda.\"", "Inspirado en Juan 4:14", ""),
- ("agua-anim/img/25.png", "3", "\"*Nunca* te voy a dejar solo.\"", "Inspirado en Hebreos 13:5", "COMENTA: ¿CUÁL NECESITABAS, 1, 2 O 3?"),
-]}
+CARRUSEL = {}
 
 def cover(im, W, H, yf=0.30):
     w, h = im.size; s = max(W / w, H / h); im = im.resize((int(w * s + .5), int(h * s + .5)), Image.LANCZOS)
@@ -95,7 +95,7 @@ def render(src, hook, phrase, ref, cta, W, H, path, num=False):
     fm = ImageFont.truetype(SERIF_R, 32); d.text((W/2, H - 60), "Fe Animada", font=fm, fill=(255, 255, 255), anchor="mm")
     im.save(path, quality=92)
 
-for n, (src, hook, ph, ref, cta) in FRASES.items():
+for n, (_, src, hook, ph, ref, cta) in FRASES.items():
     for tag, (W, H) in {"fb_ig": (1080, 1350), "tiktok": (1080, 1920)}.items():
         render(src, hook, ph, ref, cta, W, H, os.path.join(OUT, f"frase_{n}_{tag}.jpg"))
 for n, slides in CARRUSEL.items():
