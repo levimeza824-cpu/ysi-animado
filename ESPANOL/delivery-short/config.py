@@ -15,6 +15,7 @@ P = lambda st, dx, ay=1.9, dist=2.6: ("prop", st, {"dx": dx, "ay": ay, "dist": d
 NAME = "delivery"
 TITLE = "¿Qué pasaría si pides DELIVERY todos los días? 🛵🍱"
 OUTFILE = "Delivery.mp4"
+HOOK_CARD = ('DELIVERY VS. TÁPER', 'S/ 4.680', 'DE DIFERENCIA AL AÑO')
 HOOK = ["¿QUÉ PASARÍA SI PIDES", "DELIVERY TODOS LOS DÍAS?"]
 TEASER = ("EN EL PRÓXIMO VIDEO:", "¿QUÉ PASARÍA SI ACEPTAS\nLA TARJETA DE LA CAJA?")
 QUEDATE = "p4"

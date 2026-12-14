@@ -15,6 +15,7 @@ P = lambda st, dx, ay=1.9, dist=2.6: ("prop", st, {"dx": dx, "ay": ay, "dist": d
 NAME = "dosxuno"
 TITLE = "¿Qué pasaría si SIEMPRE compras el 2x1? 🛒🏷️"
 OUTFILE = "Dos_por_uno.mp4"
+HOOK_CARD = ('EL 2X1 TE CUESTA', 'S/ 1.200', 'AL AÑO')
 HOOK = ["¿QUÉ PASARÍA SI SIEMPRE", "COMPRAS EL 2X1?"]
 TEASER = ("EN EL PRÓXIMO VIDEO:", "¿QUÉ PASARÍA SI PIDES\nDELIVERY TODOS LOS DÍAS?")
 QUEDATE = "p3"

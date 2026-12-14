@@ -15,6 +15,7 @@ P = lambda st, dx, ay=1.9, dist=2.6: ("prop", st, {"dx": dx, "ay": ay, "dist": d
 NAME = "vecino"
 TITLE = "¿Qué pasaría si tu vecino se compra un AUTO NUEVO? 🚗💸"
 OUTFILE = "Vecino.mp4"
+HOOK_CARD = ("EN 5 AÑOS AHORRA CASI", "S/ 140.000", "SIN AUTO NUEVO")
 HOOK = ["¿QUÉ PASARÍA SI TU VECINO", "SE COMPRA UN AUTO NUEVO?"]
 TEASER = ("EN EL PRÓXIMO VIDEO:", "¿QUÉ PASARÍA SI DEJAS\nLAS HORAS EXTRA?")
 QUEDATE = "p6"

@@ -1169,6 +1169,36 @@ def final(cfg):
         d.text(((w - fh.getlength(ln)) / 2, 20 * k + i * lh), ln, font=fh, fill=(255, 214, 64, 255) if i == len(lines) - 1 else WHITE,
                stroke_width=int(9 * k), stroke_fill=LINE)
     im.save(hook)
+    # tarjeta del primer cuadro (pedido del usuario, 14 dic 2026): el número sorpresa grande desde el cuadro 0
+    card = None
+    if hasattr(cfg, "HOOK_CARD"):
+        top, big, sub = cfg.HOOK_CARD
+        cw = int(vw * 0.70)
+
+        def fit1(t, mw, px):
+            while px > 10 and ImageFont.truetype(BLACK, px).getlength(t) > mw:
+                px -= 2
+            return ImageFont.truetype(BLACK, px)
+        ft = fit1(top, cw - int(60 * k), int(56 * k))
+        fb = fit1(big, cw - int(60 * k), int(160 * k))
+        fs_ = fit1(sub, cw - int(60 * k), int(60 * k))
+        hb = int(ft.size * 1.7)
+        ch = hb + int(fb.size * 1.15) + int(fs_.size * 1.3) + int(70 * k)
+        im = Image.new("RGBA", (cw + int(16 * k), ch + int(16 * k)), (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+        r = int(36 * k)
+        d.rounded_rectangle([int(12 * k), int(12 * k), cw + int(12 * k), ch + int(12 * k)], r, fill=(0, 0, 0, 110))
+        d.rounded_rectangle([0, 0, cw, ch], r, fill=(248, 246, 240, 255), outline=LINE, width=int(7 * k))
+        d.rounded_rectangle([0, 0, cw, hb], r, fill=RED, outline=LINE, width=int(7 * k))
+        d.rectangle([int(4 * k), hb - r, cw - int(4 * k), hb - int(4 * k)], fill=RED)
+        d.line([0, hb, cw, hb], fill=LINE, width=int(7 * k))
+        d.text(((cw - ft.getlength(top)) / 2, (hb - ft.size) / 2 - ft.size * 0.08), top, font=ft, fill=WHITE)
+        y = hb + int(25 * k)
+        d.text(((cw - fb.getlength(big)) / 2, y), big, font=fb, fill=LINE)
+        y += int(fb.size * 1.15)
+        d.text(((cw - fs_.getlength(sub)) / 2, y), sub, font=fs_, fill=RED)
+        card = os.path.join(cfg.HERE, "hook_card.png")
+        im.save(card)
     # cierre: "MAÑANA:" + adelanto (tapa los últimos segundos)
     tease = os.path.join(cfg.HERE, "teaser.png")
     t1, t2 = cfg.TEASER
@@ -1248,7 +1278,14 @@ def final(cfg):
         base_n = f"v{n}"
     f.append(f"[3:v]format=rgba,fade=t=in:st=0:d=0.25:alpha=1,setpts=PTS+{tz:.2f}/TB[tz]")
     f.append(f"[{base_n}][tz]overlay=x=(W-w)/2:y=(H-h)/2-{int(120 * k)}:eof_action=pass[v{n + 1}]")
-    f.append(f"[v{n + 1}]subtitles={ass}:fontsdir={os.path.dirname(BLACK)}[vout]")
+    last = f"v{n + 1}"
+    if card:
+        cmd += ["-loop", "1", "-t", "2.6", "-i", card]
+        ci = len([x for x in cmd if x == "-i"]) - 1
+        f.append(f"[{ci}:v]format=rgba,fade=t=out:st=2.2:d=0.35:alpha=1[hc]")
+        f.append(f"[{last}][hc]overlay=x=(W-w)/2:y=H*0.80-h:eof_action=pass[vhc]")
+        last = "vhc"
+    f.append(f"[{last}]subtitles={ass}:fontsdir={os.path.dirname(BLACK)}[vout]")
     cmd += ["-filter_complex", ";".join(f), "-map", "[vout]", "-map", "1:a:0", "-t", f"{TOTAL:.2f}",
             "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", out]
     subprocess.run(cmd, check=True)

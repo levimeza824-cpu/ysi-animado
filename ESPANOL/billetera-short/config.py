@@ -15,6 +15,7 @@ P = lambda st, dx, ay=1.9, dist=2.6: ("prop", st, {"dx": dx, "ay": ay, "dist": d
 NAME = "billetera"
 TITLE = "¿Qué pasaría si tu amigo SIEMPRE olvida la billetera? 👛😬"
 OUTFILE = "Billetera.mp4"
+HOOK_CARD = ('TU AMIGO TE CUESTA CASI', 'S/ 8.000', 'EN 10 AÑOS')
 HOOK = ["¿QUÉ PASARÍA SI TU AMIGO", "SIEMPRE OLVIDA LA BILLETERA?"]
 TEASER = ("EN EL PRÓXIMO VIDEO:", "¿QUÉ PASARÍA SI SIEMPRE\nCOMPRAS EL 2X1?")
 QUEDATE = "p3"

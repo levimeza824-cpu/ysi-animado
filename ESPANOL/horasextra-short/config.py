@@ -15,6 +15,7 @@ P = lambda st, dx, ay=1.9, dist=2.6: ("prop", st, {"dx": dx, "ay": ay, "dist": d
 NAME = "horasextra"
 TITLE = "¿Qué pasaría si dejas las HORAS EXTRA para aprender algo? ⏰📚"
 OUTFILE = "Horas_extra.mp4"
+HOOK_CARD = ('HORAS EXTRA VS. APRENDER', 'S/ 18.000', 'EN 2 AÑOS')
 HOOK = ["¿QUÉ PASARÍA SI DEJAS", "LAS HORAS EXTRA?"]
 TEASER = ("EN EL PRÓXIMO VIDEO:", "¿QUÉ PASARÍA SI EMPIEZAS\nEL 2027 SIN DEUDAS?")
 QUEDATE = "p7"

@@ -6,6 +6,7 @@ import props_extra
 NAME = "invito"
 TITLE = "¿Qué pasaría si pagas la cuenta de TODOS una vez al mes? 🍽️💸"
 OUTFILE = "Invito_yo.mp4"
+HOOK_CARD = ('1 CENA AL MES', 'S/ 2.880', 'AL AÑO')
 HOOK = ["¿QUÉ PASARÍA SI SIEMPRE", "DICES \"INVITO YO\"?"]
 TEASER = ("EN EL PRÓXIMO VIDEO:", "¿QUÉ PASARÍA SI TU AMIGO\nSIEMPRE OLVIDA LA BILLETERA?")
 QUEDATE = "p5"

@@ -15,6 +15,7 @@ P = lambda st, dx, ay=1.9, dist=2.6: ("prop", st, {"dx": dx, "ay": ay, "dist": d
 NAME = "tarjetacaja"
 TITLE = "¿Qué pasaría si aceptas la TARJETA que te ofrecen en la caja? 💳🛒"
 OUTFILE = "Tarjeta_caja.mp4"
+HOOK_CARD = ('AHORRAS S/ 20 HOY…', '+S/ 200', 'DE DEUDA EN UN AÑO')
 HOOK = ["¿QUÉ PASARÍA SI ACEPTAS", "LA TARJETA DE LA CAJA?"]
 TEASER = ("EN EL PRÓXIMO VIDEO:", "¿QUÉ PASARÍA SI TU VECINO\nSE COMPRA UN AUTO NUEVO?")
 QUEDATE = "p2"
