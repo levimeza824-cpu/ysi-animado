@@ -1,0 +1,10 @@
+render bartimeo-anim Bartimeo.mp4
+sound magos-anim
+sound prodigo-anim
+render magos-anim Magos.mp4
+render tormenta-anim Tormenta.mp4
+render prodigo-anim Prodigo.mp4
+sound samaritana-anim
+render samaritana-anim Samaritana.mp4
+sound leprosos-anim
+render leprosos-anim Leprosos.mp4

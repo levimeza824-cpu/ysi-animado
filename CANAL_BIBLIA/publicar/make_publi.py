@@ -57,6 +57,18 @@ V = {  # nombre: (carpeta, video, [(imagen, línea normal, palabra roja, línea 
     ("10.png", "Jesús dormía sobre", "UNA ALMOHADA", "detalle que solo cuenta Marcos (4:38)"),
     ("28.png", "Esa noche había", "OTRAS BARCAS", "en el mar con ellos (Marcos 4:36)"),
     ("17.png", "Los que tenían pánico eran", "PESCADORES", "conocían ese mar de memoria"),]),
+ "prodigo": ("prodigo-anim", "Prodigo.mp4", [
+    ("3.png", "Pedir la herencia en vida era como", "DESEARLE LA MUERTE", "a su padre, en esa cultura"),
+    ("12.png", "Para un judío, cuidar", "CERDOS", "era lo más bajo que podía caer"),
+    ("22.png", "Un anciano respetable", "NUNCA CORRÍA", "pero este padre corrió hacia su hijo"),]),
+ "samaritana": ("samaritana-anim", "Samaritana.mp4", [
+    ("9.png", "El pozo de Jacob", "TODAVÍA EXISTE", "y tiene unos 40 metros de profundidad"),
+    ("27.png", "Dejó su cántaro", "EN EL POZO", "y corrió a contarle a todo su pueblo"),
+    ("31.png", "Es una de las charlas más largas", "DE JESÚS", "con una sola persona en los Evangelios"),]),
+ "leprosos": ("leprosos-anim", "Leprosos.mp4", [
+    ("8.png", "Los leprosos debían gritar", "«¡IMPURO!»", "para que nadie se les acercara"),
+    ("17.png", "Fueron sanados", "EN EL CAMINO", "mientras obedecían (Lucas 17:14)"),
+    ("27.png", "El único que volvió era", "SAMARITANO", "un extranjero despreciado"),]),
 }
 def wrap(d, t, f, maxw):
     out, line = [], ""
