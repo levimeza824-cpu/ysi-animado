@@ -59,6 +59,27 @@ MEMES = {
  "diciembre": dict(sfx="trombon", beats=[
    ("reto52", 17.0, 17.9, 0.4, 2.9, "YO EN ENERO:\n\"ESTE AÑO\nSÍ AHORRO\"", None),
    ("reto52", 39.0, 39.9, 0.4, 5.0, "YO EN DICIEMBRE\nCUANDO TOCA\nGUARDAR $10.100", "GUARDAR $10.100")]),
+ "cuenta": dict(sfx="trombon", beats=[
+   ("invito", 3.1, 4.6, 0.5, 2.9, "YO: \"TRANQUILOS,\nINVITO YO\"", None),
+   ("invito", 53.1, 55.5, 0.48, 5.0, "YO CUANDO LLEGA\nLA CUENTA:\nS/ 300", "S/ 300")]),
+ "amigo": dict(sfx="dundun", beats=[
+   ("billetera", 37.1, 38.8, 0.6, 2.9, "MI AMIGO: \"UY,\nME OLVIDÉ\nLA BILLETERA\"", None),
+   ("billetera", 53.3, 54.9, 0.4, 5.0, "YO CUANDO VEO QUE\nESE AMIGO ME COSTÓ\nCASI S/ 8.000", "CASI S/ 8.000")]),
+ "barato": dict(sfx="caja", beats=[
+   ("dosxuno", 16.45, 18.1, 0.6, 2.9, "YO COMPRANDO EL 2X1:\n\"ESTÁ BARATÍSIMO\"", None),
+   ("dosxuno", 50.3, 52.9, 0.6, 5.0, "YO EN CASA CON\n12 LATAS DE SOPA\nQUE NO NECESITABA", None)]),
+ "app30": dict(sfx="caja", beats=[
+   ("delivery", 6.1, 7.5, 0.48, 2.9, "YO: \"SOLO SON S/ 30,\nPIDO DELIVERY\"", None),
+   ("delivery", 55.0, 56.8, 0.4, 5.0, "YO CUANDO SUMO\nTODO EL AÑO:\nS/ 4.680", "S/ 4.680")]),
+ "descuento": dict(sfx="dundun", beats=[
+   ("tarjetacaja", 16.3, 18.7, 0.8, 2.9, "YO SACANDO LA TARJETA\nPOR 10 % DE\nDESCUENTO", None),
+   ("tarjetacaja", 25.0, 27.9, 0.6, 5.0, "YO UN AÑO DESPUÉS:\nDEBO S/ 400", "DEBO S/ 400")]),
+ "estreno": dict(sfx="trombon", nozoom=1, beats=[
+   ("vecino", 4.3, 6.0, 0.6, 2.9, "MI VECINO ESTRENANDO\nAUTO DE S/ 80.000", None),
+   ("vecino", 29.0, 31.9, 0.6, 5.0, "SU AUTO 5 AÑOS\nDESPUÉS: VALE\nLA MITAD", "LA MITAD")]),
+ "horas": dict(sfx="trombon", beats=[
+   ("horasextra", 4.2, 5.9, 0.6, 2.9, "YO HACIENDO HORAS\nEXTRA TODA\nLA SEMANA", None),
+   ("horasextra", 56.0, 57.9, 0.4, 5.0, "YO CUANDO ME LAS\nPAGAN COMO\nHORA NORMAL", None)]),
 }
 
 def caption(text, hi, path):
