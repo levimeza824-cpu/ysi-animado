@@ -111,3 +111,30 @@ Datos de Blotato (1 foto de las cifras ~24 h después de publicar). YouTube y Ti
 - [ ] Los memes de 8 s se deslizan (3–5 s vistos): probar memes que terminan en una pregunta en pantalla, o cambiarlos por 1 short más cuando haya presupuesto de voz.
 - [ ] Subir 1 short a mano en YouTube (desde la app, con título y miniatura) para comparar con los que suben por Blotato.
 - [ ] Captura de YouTube Studio → Análisis (últimos 7 días: vistas, vistos vs. deslizados, % medio visto, suscriptores): **pendiente del usuario**.
+
+#### YouTube (grabación del canal enviada por el usuario, 14 dic 2026 16:46)
+Canal: **10 suscriptores**, 26 shorts, unas **11,800 vistas** en total.
+
+| Short o meme (fecha de salida) | Vistas YouTube |
+|---|---|
+| Una hora de tu trabajo (10 dic, 8 PM) | **1.3 K** |
+| Meme "solo es una suscripción más" (10 dic) | **1.2 K** |
+| Meme tarjeta vs estado de cuenta (9 dic) | 1.1 K |
+| Meme diciembre vs enero (12 dic) | 1 K |
+| Meme auto 1 de 60 (13 dic) | 1 K |
+| 5 suscripciones (11 dic) | 987 |
+| Todos sacan su dinero del banco (12 dic) | 922 |
+| Auto a crédito (12 dic) | 876 |
+| Regla del 72 (11 dic) | 845 |
+| Cajetilla (13 dic) | 677 |
+| Si mañana te despiden (14 dic, 1 PM, horas) | 485 |
+| Meme boleto/sorteo (11 dic) | 230 |
+| Rentas 30 años (13 dic, 8 PM, horas) | 114 |
+| Todo lo publicado antes del 10 dic, 8 PM (Dos amigos, Colchón, café, app, millón, celular, gota a gota, tarjeta, centavo, aguinaldo, lotería…) | 0–11 cada uno |
+
+- **El canal despertó el 10 dic en la noche.** Desde ahí casi todo pasa de 800 vistas (≈ 2,700 al día y subiendo); antes todo se quedaba en 0–11.
+- En YouTube los memes rinden igual que los shorts (1–1.2 K): se mantienen.
+- Los ganadores de Facebook (Dos amigos, Colchón) salieron con el canal "dormido" y nunca se probaron de verdad en YouTube: sus segundas partes van primero.
+- Meta 1: a 2,700 vistas/día, 3 M tardaría ≈ 3 años; hay que multiplicar por 11. Suscriptores: 10 de 500 (≈ 1 por cada 1,200 vistas).
+- [ ] Pedir captura de Studio → Análisis → Contenido (vistos vs. deslizados, % medio visto) para saber si el freno es el gancho o el medio.
+- [ ] Probar en el pin y al final del video una razón concreta para suscribirse ("cada día una cuenta que tu banco no te hace").
