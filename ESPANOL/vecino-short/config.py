@@ -42,33 +42,33 @@ WALL = [n + ".png" for n in BOARDS]
 STICKERS_IMG = [("s80k", "S/ 80.000"), ("s2000", "AHORRA S/ 2.000", GREEN_T), ("s140", "S/ 140.000", GREEN_T)]
 STICKERS = [("p2", "s80k", 1.8), ("p5", "s2000", 1.8), ("p19", "s140", 2.0)]
 STATIONS = {
-    "vecA": {"props": [("auto_sobrado.png", 1.5, 1.9, -0.6, False)], "hx": -0.6, "face": "happy",
-             "extra": [("c1", "x_town0", -2.6, "happy")]},
+    "vecA": {"props": [("auto_sobrado.png", 1.2, 0.9, -0.6, False)], "hx": -0.6, "face": "happy",
+             "extra": [("c1", "x_town0", -1.9, "happy")]},
     "vecB": {"who": "x_town2", "props": [("auto_viejo.png", 1.5, 1.9, -0.6, False), ("alcancia.png", 0.8, -1.7, -0.4, "rosa")], "face": "happy"},
-    "vecA5": {"props": [("auto_susto.png", 1.5, 1.9, -0.6, False), ("pila.png", 0.8, -1.8, -0.5, False)], "face": "nervous"},
+    "vecA5": {"props": [("auto_susto.png", 1.2, 0.9, -0.6, False), ("pila.png", 0.8, -1.9, -0.5, False)], "hx": -0.6, "face": "nervous"},
     "ahorro": {"who": "x_town2", "props": [("pila.png", 1.3, 1.5, -0.5, False), ("alcancia_feliz.png", 0.9, -1.7, -0.4, "azul")], "face": "happy"},
     "lab": {"who": "prof", "props": [("libro_feliz.png", 0.8, 1.4, -0.4, "azul"), ("auto_viejo_feliz.png", 1.4, -2.1, -0.6, False)], "face": "happy"},
-    "final": {"props": [("auto_viejo_sobrado.png", 1.5, 1.9, -0.6, False)], "hx": -0.4, "face": "happy"},
+    "final": {"props": [("auto_viejo_sobrado.png", 1.2, 0.9, -0.6, False)], "hx": -0.6, "face": "happy"},
 }
 
 SHOTS = [
-    ("st", "vecA", {"dist": 8.6, "dx": 0.0, "zoom": 4, "acts": [(0, "vecA", {"face": "happy", "pose": {"armL": 150, "armR": -150}, "hop": 0.12}),
+    ("st", "vecA", {"dist": 8.8, "dx": 0.6, "zoom": 4, "acts": [(0, "vecA", {"face": "happy", "pose": {"armL": 150, "armR": -150}, "hop": 0.12}),
                                                               (0, "c1", {"face": "happy"})]}),  # 0 hook
-    P("vecA", 1.9, ay=1.0, dist=3.8),                 # 1 A estrena
+    P("vecA", 0.9, ay=0.9, dist=3.6),                 # 1 A estrena
     WL("b_nuevo", zoom=3),                            # 2 80 mil
     WL("b_cuota"),                                    # 3 cuotas
     ST("vecB", "happy", 7.6),                         # 4 B auto viejo
     P("vecB", -1.7),                                  # 5 ahorra 2000
     F("vecB", "neutral"),                             # 6 quédate
     ST("lab", "happy", 7.6, pose={"armR": -60}),      # 7 millonarios
-    ST("vecA", "happy", 8.0),                         # 8 al principio
-    ("st", "vecA", {"dist": 7.6, "acts": [(0, "c1", {"face": "happy", "hop": 0.12}),
+    ("st", "vecA", {"dist": 8.8, "dx": 0.6, "acts": [(0, "vecA", {"face": "happy"})]}),                         # 8 al principio
+    ("st", "vecA", {"dist": 6.6, "dx": -1.25, "acts": [(0, "c1", {"face": "happy", "hop": 0.12}),
                                           (0, "vecA", {"face": "happy", "pose": {"armL": 150, "armR": -150}})]}),  # 9 estrella
     F("vecA", "happy", hop=0.1),                      # 10 le preguntan
     F("vecB", "neutral", pose={"head": 10}),          # 11 B no avanza
-    ST("vecA5", "neutral", 8.0),                      # 12 pasan cinco años
+    ("st", "vecA5", {"dist": 8.8, "dx": 0.6, "acts": [(0, "vecA5", {"face": "neutral"})]}),                      # 12 pasan cinco años
     WL("b_mitad"),                                    # 13 vale la mitad
-    P("vecA5", 1.9, ay=1.0, dist=3.8),                # 14 pierde valor
+    P("vecA5", 0.9, ay=0.9, dist=3.6),                # 14 pierde valor
     F("vecA5", "nervous"),                            # 15 seguro
     WL("b_extra"),                                    # 16 mantenimiento
     ST("ahorro", "happy", 7.6),                       # 17 B
@@ -85,6 +85,6 @@ SHOTS = [
     WL("b_usados"),                                   # 28 autos usados
     WL("b_libro"),                                    # 29 el libro
     F("vecA5", "shocked", shake=0.4),                 # 30 el que parece rico
-    ST("final", "happy", 7.6, pose={"armL": 150, "armR": -150}),  # 31 ¿quién es más rico?
+    ("st", "final", {"dist": 8.8, "dx": 0.6, "acts": [(0, "final", {"face": "happy", "pose": {"armL": 150, "armR": -150}})]}),  # 31 ¿quién es más rico?
     WL("b_coment"),                                   # 32 A o B
 ]

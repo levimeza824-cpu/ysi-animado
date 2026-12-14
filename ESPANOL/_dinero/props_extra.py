@@ -74,10 +74,10 @@ def lata(dr):
     d.rectangle(B([44, 140, 336, 400]), fill=RED)
     d.line(B([44, 140, 336, 140]), fill=LINE, width=5 * S)
     d.line(B([44, 400, 336, 400]), fill=LINE, width=5 * S)
-    f = fit_font("SOPA", 240, 70)
-    d.text(B([190 - f.getlength("SOPA") / S / 2, 300]), "SOPA", font=f, fill=WHITE)
+    f = fit_font("SOPA", 200, 60)
+    d.text(B([190 - f.getlength("SOPA") / S / 2, 418]), "SOPA", font=f, fill=LINE)
     dr.save(im, "lata.png", w, h)
-    dr.faces("lata", 0.5, 0.42, 0.55, ("feliz", "susto", "dormido"))
+    dr.faces("lata", 0.5, 0.5, 0.55, ("feliz", "susto", "dormido"))
 
 
 def taper(dr):

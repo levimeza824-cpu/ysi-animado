@@ -42,8 +42,8 @@ WALL = [n + ".png" for n in BOARDS]
 STICKERS_IMG = [("s20", "AHORRAS S/ 20", GREEN_T), ("s400", "DEBES S/ 400", RED_T, "x"), ("s3000", "S/ 3.000")]
 STICKERS = [("p5", "s20", 1.8), ("p12", "s400", 2.0), ("p21", "s3000", 1.8)]
 STATIONS = {
-    "caja": {"props": [("caja.png", 1.0, 1.2, -0.4, "azul"), ("carrito.png", 1.2, -1.8, -0.5, False)], "hx": -0.4, "face": "happy",
-             "extra": [("k1", "x_mum", 2.6, "happy", True)]},
+    "caja": {"props": [("caja.png", 1.0, 0.4, -0.4, "azul"), ("carrito.png", 1.2, -2.4, -0.5, False)], "hx": -0.8, "face": "happy",
+             "extra": [("k1", "x_mum", 1.5, "happy", True)]},
     "tarjeta": {"props": [("tarjeta.png", 0.8, 1.3, -0.4, "azul"), ("fajo_s.png", 0.3, -1.6, -0.5, False, 0.4)], "face": "happy"},
     "deuda": {"props": [("tarjeta_enojado.png", 0.8, 1.3, -0.4, "rosa"), ("pila.png", 1.0, -1.8, -0.5, False)], "face": "nervous"},
     "banco": {"who": "x_official", "props": [("banco_sobrado.png", 1.4, 1.4, -0.4, "rosa"), ("casa.png", 2.0, -2.2, -1.6, False)], "face": "happy"},
@@ -51,31 +51,31 @@ STATIONS = {
 }
 
 SHOTS = [
-    ("st", "caja", {"dist": 8.6, "dx": 0.6, "zoom": 4, "acts": [(0, "caja", {"face": "happy", "hop": 0.12}),
+    ("st", "caja", {"dist": 7.6, "dx": 0.3, "zoom": 4, "acts": [(0, "caja", {"face": "happy", "hop": 0.12}),
                                                               (0, "k1", {"face": "happy", "pose": {"armR": -60}})]}),  # 0 hook
     ("face", "k1", {"acts": [(0, "k1", {"face": "happy", "pose": {"armR": -60}})]}),  # 1 sáquela ahora
     F("caja", "neutral"),                             # 2 quédate
     ST("banco", "happy", 7.4),                        # 3 cerrar una puerta
-    P("caja", -1.8, ay=1.1, dist=3.6),                # 4 compras 200
+    P("caja", -2.4, ay=1.1, dist=3.6),                # 4 compras 200
     WL("b_compra"),                                   # 5 ahorras 20
     F("caja", "happy"),                               # 6 hasta ahí
     E,                                                # 7 perfecto
     ST("tarjeta", "happy", 7.2, pose={"armR": -60}, hop=0.12),  # 8 firmas
-    P("tarjeta", 1.3),                                # 9 intereses altos
+    P("tarjeta", 1.3, ay=1.8, dist=3.6),              # 9 intereses altos
     WL("b_interes"),                                  # 10 6 % al mes
     F("tarjeta", "nervous"),                          # 11 si no pagas
     WL("b_400", zoom=3),                              # 12 200 -> 400
     WL("b_cambio"),                                   # 13 ahorraste 20
     F("deuda", "neutral"),                            # 14 y ojo
     WL("b_hoy"),                                      # 15 solo hoy
-    P("deuda", 1.3),                                  # 16 todos los meses
+    P("deuda", 1.3, ay=1.8, dist=3.6),                                  # 16 todos los meses
     F("deuda", "confused"),                           # 17 mantenimiento
     E,                                                # 18 aunque no la uses
     ST("banco", "happy", 7.2),                        # 19 sorpresa
     ("st", "tarjeta", {"dist": 7.2, "acts": [(0, "tarjeta", {"face": "neutral"})]}),  # 20 línea
     WL("b_linea", zoom=3),                            # 21 3000
     F("tarjeta", "confused", pose={"head": 10}),      # 22 aunque nunca la uses
-    P("banco", 1.4),                                  # 23 deuda posible
+    P("banco", 1.4, ay=2.1, dist=3.8),                                  # 23 deuda posible
     F("banco", "neutral"),                            # 24 gastarla mañana
     P("banco", -2.2, ay=1.0, dist=4.4),               # 25 préstamo casa
     WL("b_menos", zoom=3),                            # 26 te prestan menos

@@ -219,7 +219,7 @@ class Drawer:
         self.save(im, "telefono.png", w, h)
         self.faces("telefono", 0.5, 0.48, 0.6, ("sobrado", "feliz"))
 
-    def taza(self):
+    def taza(self, txt="$50"):
         w, h = 520, 520
         im, d = new(w, h)
         for k in range(3):
@@ -231,7 +231,8 @@ class Drawer:
         d.line(B([60, 160, 400, 160, 360, 490, 100, 490, 60, 160]), fill=LINE, width=LW, joint="curve")
         d.ellipse(B([60, 130, 400, 190]), fill=(120, 72, 40, 255), outline=LINE, width=LW)
         d.rectangle(B([92, 270, 372, 330]), fill=(200, 80, 60, 255))
-        d.text(B([150, 274]), "$50", font=font(46, BLACK), fill=WHITE)
+        fw = font(46, BLACK)
+        d.text(B([232 - fw.getlength(txt) / S / 2, 274]), txt, font=fw, fill=WHITE)
         self.save(im, "taza.png", w, h)
         self.faces("taza", 0.44, 0.75, 0.42, ("sobrado", "feliz"))
 

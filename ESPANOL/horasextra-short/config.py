@@ -43,8 +43,8 @@ WALL = [n + ".png" for n in BOARDS]
 STICKERS_IMG = [("s500", "+ S/ 500 AL MES"), ("s3000", "A: + S/ 3.000"), ("s12k", "A: S/ 12.000"), ("s18k", "B: S/ 18.000", GREEN_T)]
 STICKERS = [("p2", "s500", 1.8), ("p10", "s3000", 1.8), ("p18", "s12k", 1.8), ("p20", "s18k", 2.0)]
 STATIONS = {
-    "oficina": {"props": [("reloj_susto.png", 0.9, 1.3, -0.4, "azul"), ("pila.png", 1.0, -1.8, -0.5, False)], "face": "nervous"},
-    "casa": {"props": [("cama.png", 1.0, 1.9, -0.6, False), ("auto.png", 1.3, -2.3, -0.8, False)], "hx": -0.2, "face": "nervous"},
+    "oficina": {"props": [("reloj_susto.png", 0.9, 0.7, -0.4, "azul"), ("pila.png", 1.0, -1.9, -0.5, False)], "hx": -0.4, "face": "nervous"},
+    "casa": {"props": [("cama.png", 0.9, 0.9, -0.6, False), ("auto.png", 1.3, -2.5, -0.8, False)], "hx": -0.5, "face": "nervous"},
     "estudio": {"who": "x_town3", "props": [("libro_feliz.png", 0.8, 1.3, -0.4, "rosa")], "face": "happy"},
     "cliente": {"who": "x_town3", "props": [("maletin_feliz.png", 0.8, 1.3, -0.4, "azul"), ("fajo_s.png", 0.3, -1.6, -0.5, False, 0.4)], "face": "happy"},
     "lab": {"who": "prof", "props": [("reloj_feliz.png", 0.9, 1.4, -0.4, "azul"), ("libro_sobrado.png", 0.7, -1.7, -0.4, "rosa")], "face": "happy"},
@@ -52,12 +52,12 @@ STATIONS = {
 }
 
 SHOTS = [
-    ("st", "oficina", {"dist": 7.8, "zoom": 4, "acts": [(0, "oficina", {"face": "nervous", "pose": {"armR": -60}})]}),  # 0 hook
+    ("st", "oficina", {"dist": 6.4, "dx": 0.15, "zoom": 4, "acts": [(0, "oficina", {"face": "nervous", "pose": {"armR": -60}})]}),  # 0 hook
     F("oficina", "nervous"),                          # 1 A hace horas extra
     WL("b_a", zoom=3),                                # 2 500 más
-    ST("casa", "nervous", 8.0, pose={"head": 12}),    # 3 llega muerta
+    ("st", "casa", {"dist": 7.6, "dx": 0.3, "acts": [(0, "casa", {"face": "nervous", "pose": {"head": 12}})]}),    # 3 llega muerta
     ST("estudio", "happy", 7.2),                      # 4 B usa esas horas
-    P("estudio", 1.3),                                # 5 seis meses
+    P("estudio", 1.3, ay=2.0, dist=3.4),                                # 5 seis meses
     E,                                                # 6 aprender
     F("estudio", "neutral"),                          # 7 quédate
     ST("lab", "happy", 7.6, pose={"armR": -60}),      # 8 regla
@@ -66,18 +66,18 @@ SHOTS = [
     F("estudio", "neutral", pose={"head": 10}),       # 11 B no gana
     E,                                                # 12 pierde el tiempo
     ST("cliente", "happy", 7.2),                      # 13 pero después
-    P("cliente", 1.3),                                # 14 trabajo mejor
+    P("cliente", 1.3, ay=2.0, dist=3.4),                                # 14 trabajo mejor
     WL("b_mil", zoom=3),                              # 15 mil más
     F("cliente", "happy", hop=0.12),                  # 16 sin horas extra
     F("oficina", "nervous"),                          # 17 a los dos años
-    P("oficina", -1.8, ay=1.1, dist=3.6),             # 18 A 12 mil
+    P("oficina", -1.9, ay=1.1, dist=3.6),             # 18 A 12 mil
     ST("cliente", "happy", 7.2, pose={"armL": 150, "armR": -150}),  # 19 B
     WL("b_2a", zoom=3),                               # 20 18 mil
     F("cliente", "happy"),                            # 21 sigue subiendo
-    P("estudio", 1.3),                                # 22 nadie te lo quita
+    P("estudio", 1.3, ay=2.0, dist=3.4),                                # 22 nadie te lo quita
     F("casa", "nervous"),                             # 23 y ojo
     WL("b_cansa"),                                    # 24 cansancio cuesta
-    P("casa", -2.3, ay=0.9, dist=4.0),                # 25 taxi
+    P("casa", -2.5, ay=0.9, dist=4.0),                # 25 taxi
     E,                                                # 26 comida de la calle
     F("casa", "confused", pose={"head": -10}),        # 27 familia
     ST("lab", "happy", 7.6),                          # 28 ahora la regla

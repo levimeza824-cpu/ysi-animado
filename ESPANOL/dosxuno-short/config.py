@@ -40,8 +40,7 @@ WALL = [n + ".png" for n in BOARDS]
 STICKERS_IMG = [("s50", "S/ 50"), ("s100", "S/ 100 AL MES", RED_T, "x"), ("s1200", "S/ 1.200 AL AÑO", RED_T, "x")]
 STICKERS = [("p6", "s50", 1.8), ("p12", "s100", 2.0), ("p14", "s1200", 2.0)]
 STATIONS = {
-    "super": {"props": [("cartel2x1.png", 1.0, 1.4, -0.4, "azul"), ("carrito.png", 1.2, -1.8, -0.5, False)], "hx": -0.2, "face": "happy",
-              "extra": [("c1", "x_mum", -3.4, "happy")]},
+    "super": {"props": [("cartel2x1.png", 1.3, 1.3, -0.4, "azul"), ("carrito.png", 1.2, -1.8, -0.5, False)], "hx": -0.1, "face": "happy"},
     "casa": {"props": [("lata_dormido.png", 0.8, 1.3, -0.4, "rosa"), ("lata_susto.png", 0.7, -1.6, -0.5, False)], "face": "confused"},
     "tienda": {"who": "x_official", "props": [("cartel2x1_sobrado.png", 1.0, 1.3, -0.4, "rosa"), ("pila.png", 1.0, -1.8, -0.5, False)], "face": "happy"},
     "lab": {"who": "prof", "props": [("lata_feliz.png", 0.8, 1.4, -0.4, "azul"), ("carrito.png", 1.2, -1.9, -0.5, False)], "face": "happy"},
@@ -49,13 +48,12 @@ STATIONS = {
 }
 
 SHOTS = [
-    ("st", "super", {"dist": 8.6, "dx": 0.0, "zoom": 4, "acts": [(0, "super", {"face": "happy", "pose": {"armL": 150, "armR": -150}, "hop": 0.12}),
-                                                                (0, "c1", {"face": "happy"})]}),  # 0 hook
+    ("st", "super", {"dist": 7.4, "dx": 0.5, "zoom": 4, "acts": [(0, "super", {"face": "happy", "pose": {"armL": 150, "armR": -150}, "hop": 0.12})]}),  # 0 hook
     F("super", "happy"),                              # 1 parece que ahorras
     F("super", "nervous", pose={"head": 10}),         # 2 pero mira
     F("super", "neutral"),                            # 3 quédate
     ST("tienda", "happy", 7.4),                       # 4 truco del supermercado
-    P("super", 1.4),                                  # 5 ves un 2x1
+    P("super", 1.3, ay=2.1, dist=3.0),                                  # 5 ves un 2x1
     WL("b_50", zoom=3),                               # 6 cincuenta
     F("super", "happy", pose={"armR": -60}),          # 7 porque está barato
     ST("casa", "happy", 7.2),                         # 8 llegas a casa

@@ -43,8 +43,8 @@ WALL = [n + ".png" for n in BOARDS]
 STICKERS_IMG = [("s90", "S/ 90 A LA SEMANA", RED_T, "x"), ("s4680", "S/ 4.680 AL AÑO", RED_T, "x"), ("s23k", "S/ 23.400")]
 STICKERS = [("p14", "s90", 1.8), ("p18", "s4680", 2.0), ("p24", "s23k", 2.0)]
 STATIONS = {
-    "calle": {"props": [("mochila.png", 1.0, 1.1, -0.5, False)], "hx": -0.6, "face": "happy",
-              "extra": [("b1", "x_town1", 2.6, "happy", True)]},
+    "calle": {"props": [("mochila.png", 0.9, 0.2, -0.6, False)], "hx": -0.9, "face": "happy",
+              "extra": [("b1", "x_town1", 1.3, "happy", True)]},
     "vecA": {"props": [("telefono.png", 1.0, 1.3, -0.4, "azul"), ("mochila_sobrado.png", 1.0, -1.8, -0.5, False)], "face": "happy"},
     "vecB": {"who": "x_town1", "props": [("taper_feliz.png", 0.6, 1.3, -0.4, "rosa")], "face": "happy"},
     "local": {"who": "x_official", "props": [("plato.png", 0.75, 1.3, -0.4, "azul")], "face": "happy"},
@@ -52,9 +52,9 @@ STATIONS = {
 }
 
 SHOTS = [
-    ("st", "calle", {"dist": 8.6, "dx": 0.6, "zoom": 4, "acts": [(0, "calle", {"face": "happy", "pose": {"armR": -60}, "hop": 0.12}),
+    ("st", "calle", {"dist": 7.4, "dx": 0.2, "zoom": 4, "acts": [(0, "calle", {"face": "happy", "pose": {"armR": -60}, "hop": 0.12}),
                                                                (0, "b1", {"face": "happy"})]}),  # 0 hook
-    ("st", "calle", {"dist": 8.4, "dx": 0.6, "acts": [(0, "calle", {"face": "happy", "hop": 0.1}), (0, "b1", {"face": "happy", "hop": 0.1})]}),  # 1 dos vecinos
+    ("st", "calle", {"dist": 7.4, "dx": 0.2, "acts": [(0, "calle", {"face": "happy", "hop": 0.1}), (0, "b1", {"face": "happy", "hop": 0.1})]}),  # 1 dos vecinos
     P("vecA", 1.3),                                   # 2 pide por app
     ST("vecB", "happy", 7.2),                         # 3 cocina
     F("vecA", "neutral"),                             # 4 quédate

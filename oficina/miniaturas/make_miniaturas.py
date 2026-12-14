@@ -32,6 +32,20 @@ M = {
     "matusita": (1.6, "¿UNA NOCHE EN LA", "CASA MATUSITA?", "¿TÚ ENTRARÍAS?", (110, 60, 190, 255)),
     "chilca": (37.6, "SI VES UNA LUZ QUE", "NO PARPADEA… NO MIRES", "¿TE ATREVERÍAS?", (110, 60, 190, 255)),
     "tunche": (14.2, "SI OYES ESTE SILBIDO", "NO CONTESTES", "¿QUÉ ES EL TUNCHE?", (110, 60, 190, 255)),
+    "invito": (1.6, "SIEMPRE DICES", "\"INVITO YO\"", "¿CUÁNTO TE CUESTA?", RED),
+    "invito_b": (1.6, "1 CENA AL MES", "= S/ 2.880 AL AÑO", "¿TÚ INVITAS?", RED),
+    "billetera": (1.6, "TU AMIGO SIEMPRE", "OLVIDA LA BILLETERA", "¿CUÁNTO TE CUESTA?", RED),
+    "billetera_b": (1.6, "S/ 25 DOS VECES AL MES", "= CASI S/ 8.000", "¿TIENES UN AMIGO ASÍ?", RED),
+    "dosxuno": (1.6, "EL 2X1", "ES UNA TRAMPA", "¿POR QUÉ?", RED),
+    "dosxuno_b": (1.6, "S/ 50 EN 2X1", "= S/ 1.200 AL AÑO", "¿CAÍSTE ALGUNA VEZ?", RED),
+    "delivery": (1.6, "DELIVERY TODOS LOS DÍAS", "= S/ 4.680 AL AÑO", "¿ERES EL VECINO A O B?", RED),
+    "delivery_b": (1.6, "APP VS. TÁPER", "+S/ 23.000", "¿EN CUÁNTOS AÑOS?", RED),
+    "tarjetacaja": (1.6, "LA TARJETA DE LA CAJA", "−10 % HOY…", "¿Y DESPUÉS?", RED),
+    "tarjetacaja_b": (1.6, "AHORRAS S/ 20", "DEBES S/ 200 MÁS", "¿TE LA SACASTE?", RED),
+    "vecino": (1.6, "TU VECINO APARENTA", "AUTO NUEVO", "¿QUIÉN ES MÁS RICO?", RED),
+    "vecino_b": (1.6, "AUTO NUEVO VS. AHORRO", "= S/ 140.000", "¿A O B?", RED),
+    "horasextra": (1.6, "HORAS EXTRA", "VS. APRENDER", "¿QUIÉN GANA MÁS?", RED),
+    "horasextra_b": (1.6, "+S/ 500 AL MES", "O +S/ 18.000", "¿QUÉ ELIGES?", RED),
     "colchon": (1.6, "S/ 10.000 EN EL COLCHÓN", "= −S/ 1.400 EN 5 AÑOS", "¿POR QUÉ?", RED),
     "gotagota": (13.0, "S/ 500 DEL GOTA A GOTA", "= +200 % AL AÑO", "¿Y SI NO PAGAS?", RED),
     "vender": (1.6, "LO QUE HACES GRATIS", "= +S/ 800 AL MES", "¿CÓMO?", RED),
@@ -56,6 +70,7 @@ HIPER = {"cajetilla": "cajetilla", "renta": "renta", "gotagota": "gotagota"}
 YTOP = {"centavo": 120}  # dónde empieza el recorte de la miniatura de YouTube (por defecto 560)
 
 def frame(name, t):
+    name_out = name; name = name[:-2] if name.endswith("_b") else name
     src = os.path.join(ROOT, "HIPERREAL", HIPER[name], "out", "pic.mp4") if name in HIPER else os.path.join(ROOT, "canal", name, "out", "v1.mp4"); tmp = os.path.join(OUT, f"_{name}.png")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(t), "-i", src, "-frames:v", "1", "-vf", "scale=1080:1920", tmp], check=True)
     im = Image.open(tmp).convert("RGBA"); os.remove(tmp); return im

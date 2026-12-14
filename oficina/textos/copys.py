@@ -213,6 +213,48 @@ D = {
   cta="👇 Comenta dónde guardas tus ahorros tú.\n🔁 Compártelo con quien todavía ahorra en el colchón.",
   manana="⏭️ En el próximo video: ¿qué pasaría si pides un préstamo a un gota a gota? ⚠️",
   tags="#ahorro #inflacion #finanzaspersonales #peru"),
+"invito": dict(
+  title="¿Qué pasaría si SIEMPRE dices \"invito yo\"? 🍽️💸",
+  body="Suena bonito: tú pagas la cena de todos y quedas como el mejor amigo 😎\n\nPero hicimos la cuenta de un año entero… y hay un experimento que muestra que cuando paga otro, todos piden más 👀",
+  cta="👇 ¿Tú eres el que invita o el invitado? Comenta A o B.\n🔁 Compártelo con el amigo que siempre dice \"invito yo\".",
+  manana="⏭️ En el próximo video: ¿qué pasaría si tu amigo SIEMPRE olvida la billetera? 👛",
+  tags="#amigos #ahorro #finanzaspersonales #peru"),
+"billetera": dict(
+  title="¿Qué pasaría si tu amigo SIEMPRE olvida la billetera? 👛😬",
+  body="Una vez es mala suerte. Dos veces al mes… ya es un sistema 🙃\n\nHicimos la cuenta de cuánto te cuesta ese amigo en diez años. El número final no es el que crees 👀",
+  cta="👇 ¿Tienes un amigo así: sí o no? Etiquétalo 😅\n🔁 Compártelo en el grupo de amigos.",
+  manana="⏭️ En el próximo video: ¿qué pasaría si SIEMPRE compras el 2x1? 🛒",
+  tags="#amigos #ahorro #finanzaspersonales #peru"),
+"dosxuno": dict(
+  title="¿Qué pasaría si SIEMPRE compras el 2x1? 🛒🏷️",
+  body="Parece que ahorras… pero llegas a casa con cosas que no pensabas comprar 🙃\n\nTe contamos el truco del cartel del supermercado que hace que la gente compre casi el doble 👀",
+  cta="👇 ¿Tú caíste alguna vez: sí o no?\n📌 Guárdalo para tu próxima compra.",
+  manana="⏭️ En el próximo video: ¿qué pasaría si pides delivery todos los días? 🛵",
+  tags="#supermercado #ofertas #ahorro #finanzaspersonales"),
+"delivery": dict(
+  title="¿Qué pasaría si pides DELIVERY todos los días? 🛵🍱",
+  body="Dos vecinos ganan lo mismo: uno pide por app y el otro lleva táper 🍱\n\nHicimos la cuenta en un año y en cinco… y hay un cobro escondido en la app que casi nadie revisa 👀",
+  cta="👇 ¿Tú eres el vecino A o el B?\n🔁 Compártelo con el que pide delivery todos los días.",
+  manana="⏭️ En el próximo video: ¿qué pasaría si aceptas la tarjeta que te ofrecen en la caja? 💳",
+  tags="#delivery #ahorro #finanzaspersonales #peru"),
+"tarjetacaja": dict(
+  title="¿Qué pasaría si aceptas la TARJETA que te ofrecen en la caja? 💳🛒",
+  body="\"Sáquela ahora y tiene 10 % de descuento\"… firmas en dos minutos y te vas contento 😊\n\nPero hicimos la cuenta, y esa tarjeta te puede cerrar una puerta que ni imaginas 👀",
+  cta="👇 ¿Tú te la sacaste: sí o no?\n🔁 Compártelo con quien siempre dice que sí en la caja.",
+  manana="⏭️ En el próximo video: ¿qué pasaría si tu vecino se compra un auto nuevo? 🚗",
+  tags="#tarjetadecredito #deudas #finanzaspersonales #peru"),
+"vecino": dict(
+  title="¿Qué pasaría si tu vecino se compra un AUTO NUEVO? 🚗💸",
+  body="Dos vecinos ganan lo mismo. Uno estrena auto y el otro ahorra la cuota cada mes 🤔\n\nPasan cinco años… y al final te contamos qué autos manejan los millonarios de verdad 👀",
+  cta="👇 ¿Quién es más rico: el vecino A o el B?\n🔁 Compártelo con el que quiere un auto nuevo.",
+  manana="⏭️ En el próximo video: ¿qué pasaría si dejas las horas extra para aprender algo? ⏰",
+  tags="#autos #ahorro #finanzaspersonales #peru"),
+"horasextra": dict(
+  title="¿Qué pasaría si dejas las HORAS EXTRA para aprender algo? ⏰📚",
+  body="Una persona hace horas extra. La otra usa ese tiempo para aprender algo que se paga mejor 📚\n\nHicimos la cuenta a dos años… y al final te contamos una regla de las horas extra en Perú que casi nadie conoce 👀",
+  cta="👇 ¿Qué te gustaría aprender? Coméntalo en una palabra.\n📌 Guárdalo para revisar tu boleta.",
+  manana="⏭️ En el próximo video: más cuentas de la vida diaria que nadie te hace 💡",
+  tags="#trabajo #horasextra #finanzaspersonales #peru"),
 "gotagota": dict(
   title="¿Qué pasaría si pides un préstamo a un GOTA A GOTA? 🌧️💀",
   body="Te prestan S/ 500 al toque, sin papeles y sin preguntas. Solo S/ 25 al día… ¿qué podría salir mal? 👀\n\nHicimos la cuenta y te contamos qué pasa el día que no pagas 😰",
