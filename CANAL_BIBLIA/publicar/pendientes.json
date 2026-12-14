@@ -1439,7 +1439,7 @@
  },
  {
   "key": "m7_agua_youtube",
-  "done": "21f5ba4a",
+  "done": "reemplazado por zaqueo (8550813)",
   "post": {
    "accountId": "61878",
    "platform": "youtube",
@@ -1456,66 +1456,12 @@
   }
  },
  {
-  "key": "m7_agua_facebook",
-  "done": null,
-  "post": {
-   "accountId": "70152",
-   "platform": "facebook",
-   "pageId": "1076409892232627",
-   "mediaType": "reel",
-   "isAiGenerated": true,
-   "scheduledTime": "2026-12-14T12:00:00Z",
-   "mediaUrls": [
-    "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/2fef7b786215b8acd392498f459599f0cb593feb/CANAL_BIBLIA/publicar/salida/momento_agua_portada.mp4"
-   ],
-   "text": "El momento en que Pedro empezó a hundirse 🌊\nNo mires las olas: mira a Jesús. 🙏\n📖 Mateo 14:22-33\n🎬 La historia completa está en esta página.\n👉 Comenta \"AMÉN\" si hoy decides mirar a Jesús y no a las olas.\n#Jesús #Biblia #PedroSobreElAgua #FeAnimada #Fe"
-  }
- },
- {
-  "key": "m7_agua_tiktok",
-  "done": null,
-  "post": {
-   "accountId": "74276",
-   "platform": "tiktok",
-   "title": "El momento en que Pedro empezó a hundirse",
-   "privacyLevel": "PUBLIC_TO_EVERYONE",
-   "disabledComments": false,
-   "disabledDuet": false,
-   "disabledStitch": false,
-   "isBrandedContent": false,
-   "isYourBrand": false,
-   "isAiGenerated": true,
-   "videoCoverTimestamp": 100,
-   "scheduledTime": "2026-12-14T12:00:00Z",
-   "mediaUrls": [
-    "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/2fef7b786215b8acd392498f459599f0cb593feb/CANAL_BIBLIA/publicar/salida/momento_agua_portada.mp4"
-   ],
-   "text": "El momento en que Pedro empezó a hundirse 🌊 No mires las olas: mira a Jesús. 🙏 La historia completa está en mi perfil. Comenta \"AMÉN\" si hoy decides mirar a Jesús y no a las olas 👇 #Jesús #Biblia #PedroSobreElAgua #FeAnimada #fyp"
-  }
- },
- {
-  "key": "m7_agua_instagram",
-  "done": null,
-  "post": {
-   "accountId": "93795",
-   "platform": "instagram",
-   "mediaType": "reel",
-   "shareToFeed": true,
-   "isAiGenerated": true,
-   "scheduledTime": "2026-12-14T12:00:00Z",
-   "mediaUrls": [
-    "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/2fef7b786215b8acd392498f459599f0cb593feb/CANAL_BIBLIA/publicar/salida/momento_agua.mp4"
-   ],
-   "text": "El momento en que Pedro empezó a hundirse 🌊\nNo mires las olas: mira a Jesús. 🙏\n📖 Mateo 14:22-33\n🎬 La historia completa está en mi perfil.\nComenta \"AMÉN\" si hoy decides mirar a Jesús y no a las olas.\n#Jesús #Biblia #PedroSobreElAgua #FeAnimada #Fe"
-  }
- },
- {
   "key": "m7_zaqueo_youtube",
-  "done": null,
+  "done": "8550813 (era agua 21f5ba4a)",
   "post": {
    "accountId": "61878",
    "platform": "youtube",
-   "scheduledTime": "2026-12-15T12:00:00Z",
+   "scheduledTime": "2026-12-14T12:00:00Z",
    "title": "Jesús se detuvo bajo el árbol… y lo llamó por su nombre #Shorts",
    "privacyStatus": "public",
    "shouldNotifySubscribers": true,
@@ -1536,7 +1482,7 @@
    "pageId": "1076409892232627",
    "mediaType": "reel",
    "isAiGenerated": true,
-   "scheduledTime": "2026-12-15T12:00:00Z",
+   "scheduledTime": "2026-12-14T12:00:00Z",
    "mediaUrls": [
     "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/2fef7b786215b8acd392498f459599f0cb593feb/CANAL_BIBLIA/publicar/salida/momento_zaqueo_portada.mp4"
    ],
@@ -1558,7 +1504,7 @@
    "isYourBrand": false,
    "isAiGenerated": true,
    "videoCoverTimestamp": 100,
-   "scheduledTime": "2026-12-15T12:00:00Z",
+   "scheduledTime": "2026-12-14T12:00:00Z",
    "mediaUrls": [
     "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/2fef7b786215b8acd392498f459599f0cb593feb/CANAL_BIBLIA/publicar/salida/momento_zaqueo_portada.mp4"
    ],
@@ -1574,7 +1520,7 @@
    "mediaType": "reel",
    "shareToFeed": true,
    "isAiGenerated": true,
-   "scheduledTime": "2026-12-15T12:00:00Z",
+   "scheduledTime": "2026-12-14T12:00:00Z",
    "mediaUrls": [
     "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/2fef7b786215b8acd392498f459599f0cb593feb/CANAL_BIBLIA/publicar/salida/momento_zaqueo.mp4"
    ],
@@ -1587,7 +1533,7 @@
   "post": {
    "accountId": "61878",
    "platform": "youtube",
-   "scheduledTime": "2026-12-16T12:00:00Z",
+   "scheduledTime": "2026-12-15T12:00:00Z",
    "title": "La respuesta de María que cambió la historia #Shorts",
    "privacyStatus": "public",
    "shouldNotifySubscribers": true,
@@ -1608,7 +1554,7 @@
    "pageId": "1076409892232627",
    "mediaType": "reel",
    "isAiGenerated": true,
-   "scheduledTime": "2026-12-16T12:00:00Z",
+   "scheduledTime": "2026-12-15T12:00:00Z",
    "mediaUrls": [
     "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/2fef7b786215b8acd392498f459599f0cb593feb/CANAL_BIBLIA/publicar/salida/momento_anunciacion_portada.mp4"
    ],
@@ -1630,7 +1576,7 @@
    "isYourBrand": false,
    "isAiGenerated": true,
    "videoCoverTimestamp": 100,
-   "scheduledTime": "2026-12-16T12:00:00Z",
+   "scheduledTime": "2026-12-15T12:00:00Z",
    "mediaUrls": [
     "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/2fef7b786215b8acd392498f459599f0cb593feb/CANAL_BIBLIA/publicar/salida/momento_anunciacion_portada.mp4"
    ],
@@ -1646,7 +1592,7 @@
    "mediaType": "reel",
    "shareToFeed": true,
    "isAiGenerated": true,
-   "scheduledTime": "2026-12-16T12:00:00Z",
+   "scheduledTime": "2026-12-15T12:00:00Z",
    "mediaUrls": [
     "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/2fef7b786215b8acd392498f459599f0cb593feb/CANAL_BIBLIA/publicar/salida/momento_anunciacion.mp4"
    ],
@@ -1659,7 +1605,7 @@
   "post": {
    "accountId": "61878",
    "platform": "youtube",
-   "scheduledTime": "2026-12-17T12:00:00Z",
+   "scheduledTime": "2026-12-16T12:00:00Z",
    "title": "La noche que José casi deja a María #Shorts",
    "privacyStatus": "public",
    "shouldNotifySubscribers": true,
@@ -1680,7 +1626,7 @@
    "pageId": "1076409892232627",
    "mediaType": "reel",
    "isAiGenerated": true,
-   "scheduledTime": "2026-12-17T12:00:00Z",
+   "scheduledTime": "2026-12-16T12:00:00Z",
    "mediaUrls": [
     "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/2fef7b786215b8acd392498f459599f0cb593feb/CANAL_BIBLIA/publicar/salida/momento_jose_portada.mp4"
    ],
@@ -1702,7 +1648,7 @@
    "isYourBrand": false,
    "isAiGenerated": true,
    "videoCoverTimestamp": 100,
-   "scheduledTime": "2026-12-17T12:00:00Z",
+   "scheduledTime": "2026-12-16T12:00:00Z",
    "mediaUrls": [
     "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/2fef7b786215b8acd392498f459599f0cb593feb/CANAL_BIBLIA/publicar/salida/momento_jose_portada.mp4"
    ],
@@ -1718,7 +1664,7 @@
    "mediaType": "reel",
    "shareToFeed": true,
    "isAiGenerated": true,
-   "scheduledTime": "2026-12-17T12:00:00Z",
+   "scheduledTime": "2026-12-16T12:00:00Z",
    "mediaUrls": [
     "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/2fef7b786215b8acd392498f459599f0cb593feb/CANAL_BIBLIA/publicar/salida/momento_jose.mp4"
    ],
@@ -1731,7 +1677,7 @@
   "post": {
    "accountId": "61878",
    "platform": "youtube",
-   "scheduledTime": "2026-12-18T12:00:00Z",
+   "scheduledTime": "2026-12-17T12:00:00Z",
    "title": "Lo que el ángel les dijo a los pastores #Shorts",
    "privacyStatus": "public",
    "shouldNotifySubscribers": true,
@@ -1752,7 +1698,7 @@
    "pageId": "1076409892232627",
    "mediaType": "reel",
    "isAiGenerated": true,
-   "scheduledTime": "2026-12-18T12:00:00Z",
+   "scheduledTime": "2026-12-17T12:00:00Z",
    "mediaUrls": [
     "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/2fef7b786215b8acd392498f459599f0cb593feb/CANAL_BIBLIA/publicar/salida/momento_nacimiento_portada.mp4"
    ],
@@ -1774,7 +1720,7 @@
    "isYourBrand": false,
    "isAiGenerated": true,
    "videoCoverTimestamp": 100,
-   "scheduledTime": "2026-12-18T12:00:00Z",
+   "scheduledTime": "2026-12-17T12:00:00Z",
    "mediaUrls": [
     "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/2fef7b786215b8acd392498f459599f0cb593feb/CANAL_BIBLIA/publicar/salida/momento_nacimiento_portada.mp4"
    ],
@@ -1790,7 +1736,7 @@
    "mediaType": "reel",
    "shareToFeed": true,
    "isAiGenerated": true,
-   "scheduledTime": "2026-12-18T12:00:00Z",
+   "scheduledTime": "2026-12-17T12:00:00Z",
    "mediaUrls": [
     "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/2fef7b786215b8acd392498f459599f0cb593feb/CANAL_BIBLIA/publicar/salida/momento_nacimiento.mp4"
    ],
@@ -1803,7 +1749,7 @@
   "post": {
    "accountId": "61878",
    "platform": "youtube",
-   "scheduledTime": "2026-12-19T12:00:00Z",
+   "scheduledTime": "2026-12-18T12:00:00Z",
    "title": "Le gritaron que se callara… y gritó más fuerte #Shorts",
    "privacyStatus": "public",
    "shouldNotifySubscribers": true,
@@ -1824,7 +1770,7 @@
    "pageId": "1076409892232627",
    "mediaType": "reel",
    "isAiGenerated": true,
-   "scheduledTime": "2026-12-19T12:00:00Z",
+   "scheduledTime": "2026-12-18T12:00:00Z",
    "mediaUrls": [
     "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/2fef7b786215b8acd392498f459599f0cb593feb/CANAL_BIBLIA/publicar/salida/momento_bartimeo_portada.mp4"
    ],
@@ -1846,7 +1792,7 @@
    "isYourBrand": false,
    "isAiGenerated": true,
    "videoCoverTimestamp": 100,
-   "scheduledTime": "2026-12-19T12:00:00Z",
+   "scheduledTime": "2026-12-18T12:00:00Z",
    "mediaUrls": [
     "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/2fef7b786215b8acd392498f459599f0cb593feb/CANAL_BIBLIA/publicar/salida/momento_bartimeo_portada.mp4"
    ],
@@ -1862,7 +1808,7 @@
    "mediaType": "reel",
    "shareToFeed": true,
    "isAiGenerated": true,
-   "scheduledTime": "2026-12-19T12:00:00Z",
+   "scheduledTime": "2026-12-18T12:00:00Z",
    "mediaUrls": [
     "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/2fef7b786215b8acd392498f459599f0cb593feb/CANAL_BIBLIA/publicar/salida/momento_bartimeo.mp4"
    ],
@@ -1875,7 +1821,7 @@
   "post": {
    "accountId": "61878",
    "platform": "youtube",
-   "scheduledTime": "2026-12-20T12:00:00Z",
+   "scheduledTime": "2026-12-19T12:00:00Z",
    "title": "«¡Lázaro, sal fuera!»: el momento exacto #Shorts",
    "privacyStatus": "public",
    "shouldNotifySubscribers": true,
@@ -1896,7 +1842,7 @@
    "pageId": "1076409892232627",
    "mediaType": "reel",
    "isAiGenerated": true,
-   "scheduledTime": "2026-12-20T12:00:00Z",
+   "scheduledTime": "2026-12-19T12:00:00Z",
    "mediaUrls": [
     "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/2fef7b786215b8acd392498f459599f0cb593feb/CANAL_BIBLIA/publicar/salida/momento_lazaro_portada.mp4"
    ],
@@ -1918,7 +1864,7 @@
    "isYourBrand": false,
    "isAiGenerated": true,
    "videoCoverTimestamp": 100,
-   "scheduledTime": "2026-12-20T12:00:00Z",
+   "scheduledTime": "2026-12-19T12:00:00Z",
    "mediaUrls": [
     "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/2fef7b786215b8acd392498f459599f0cb593feb/CANAL_BIBLIA/publicar/salida/momento_lazaro_portada.mp4"
    ],
@@ -1934,7 +1880,7 @@
    "mediaType": "reel",
    "shareToFeed": true,
    "isAiGenerated": true,
-   "scheduledTime": "2026-12-20T12:00:00Z",
+   "scheduledTime": "2026-12-19T12:00:00Z",
    "mediaUrls": [
     "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/2fef7b786215b8acd392498f459599f0cb593feb/CANAL_BIBLIA/publicar/salida/momento_lazaro.mp4"
    ],
@@ -1947,7 +1893,7 @@
   "post": {
    "accountId": "61878",
    "platform": "youtube",
-   "scheduledTime": "2026-12-21T12:00:00Z",
+   "scheduledTime": "2026-12-20T12:00:00Z",
    "title": "El plan secreto de Herodes contra el niño #Shorts",
    "privacyStatus": "public",
    "shouldNotifySubscribers": true,
@@ -1968,7 +1914,7 @@
    "pageId": "1076409892232627",
    "mediaType": "reel",
    "isAiGenerated": true,
-   "scheduledTime": "2026-12-21T12:00:00Z",
+   "scheduledTime": "2026-12-20T12:00:00Z",
    "mediaUrls": [
     "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/2fef7b786215b8acd392498f459599f0cb593feb/CANAL_BIBLIA/publicar/salida/momento_magos_portada.mp4"
    ],
@@ -1990,7 +1936,7 @@
    "isYourBrand": false,
    "isAiGenerated": true,
    "videoCoverTimestamp": 100,
-   "scheduledTime": "2026-12-21T12:00:00Z",
+   "scheduledTime": "2026-12-20T12:00:00Z",
    "mediaUrls": [
     "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/2fef7b786215b8acd392498f459599f0cb593feb/CANAL_BIBLIA/publicar/salida/momento_magos_portada.mp4"
    ],
@@ -2006,7 +1952,7 @@
    "mediaType": "reel",
    "shareToFeed": true,
    "isAiGenerated": true,
-   "scheduledTime": "2026-12-21T12:00:00Z",
+   "scheduledTime": "2026-12-20T12:00:00Z",
    "mediaUrls": [
     "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/2fef7b786215b8acd392498f459599f0cb593feb/CANAL_BIBLIA/publicar/salida/momento_magos.mp4"
    ],
@@ -2019,7 +1965,7 @@
   "post": {
    "accountId": "61878",
    "platform": "youtube",
-   "scheduledTime": "2026-12-22T12:00:00Z",
+   "scheduledTime": "2026-12-21T12:00:00Z",
    "title": "«Calla, enmudece»: Jesús frente a la tormenta #Shorts",
    "privacyStatus": "public",
    "shouldNotifySubscribers": true,
@@ -2040,7 +1986,7 @@
    "pageId": "1076409892232627",
    "mediaType": "reel",
    "isAiGenerated": true,
-   "scheduledTime": "2026-12-22T12:00:00Z",
+   "scheduledTime": "2026-12-21T12:00:00Z",
    "mediaUrls": [
     "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/2fef7b786215b8acd392498f459599f0cb593feb/CANAL_BIBLIA/publicar/salida/momento_tormenta_portada.mp4"
    ],
@@ -2062,7 +2008,7 @@
    "isYourBrand": false,
    "isAiGenerated": true,
    "videoCoverTimestamp": 100,
-   "scheduledTime": "2026-12-22T12:00:00Z",
+   "scheduledTime": "2026-12-21T12:00:00Z",
    "mediaUrls": [
     "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/2fef7b786215b8acd392498f459599f0cb593feb/CANAL_BIBLIA/publicar/salida/momento_tormenta_portada.mp4"
    ],
@@ -2078,7 +2024,7 @@
    "mediaType": "reel",
    "shareToFeed": true,
    "isAiGenerated": true,
-   "scheduledTime": "2026-12-22T12:00:00Z",
+   "scheduledTime": "2026-12-21T12:00:00Z",
    "mediaUrls": [
     "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/2fef7b786215b8acd392498f459599f0cb593feb/CANAL_BIBLIA/publicar/salida/momento_tormenta.mp4"
    ],
@@ -2091,7 +2037,7 @@
   "post": {
    "accountId": "61878",
    "platform": "youtube",
-   "scheduledTime": "2026-12-23T12:00:00Z",
+   "scheduledTime": "2026-12-22T12:00:00Z",
    "title": "El padre corrió… y no lo dejó terminar #Shorts",
    "privacyStatus": "public",
    "shouldNotifySubscribers": true,
@@ -2112,7 +2058,7 @@
    "pageId": "1076409892232627",
    "mediaType": "reel",
    "isAiGenerated": true,
-   "scheduledTime": "2026-12-23T12:00:00Z",
+   "scheduledTime": "2026-12-22T12:00:00Z",
    "mediaUrls": [
     "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/2fef7b786215b8acd392498f459599f0cb593feb/CANAL_BIBLIA/publicar/salida/momento_prodigo_portada.mp4"
    ],
@@ -2134,7 +2080,7 @@
    "isYourBrand": false,
    "isAiGenerated": true,
    "videoCoverTimestamp": 100,
-   "scheduledTime": "2026-12-23T12:00:00Z",
+   "scheduledTime": "2026-12-22T12:00:00Z",
    "mediaUrls": [
     "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/2fef7b786215b8acd392498f459599f0cb593feb/CANAL_BIBLIA/publicar/salida/momento_prodigo_portada.mp4"
    ],
@@ -2150,7 +2096,7 @@
    "mediaType": "reel",
    "shareToFeed": true,
    "isAiGenerated": true,
-   "scheduledTime": "2026-12-23T12:00:00Z",
+   "scheduledTime": "2026-12-22T12:00:00Z",
    "mediaUrls": [
     "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/2fef7b786215b8acd392498f459599f0cb593feb/CANAL_BIBLIA/publicar/salida/momento_prodigo.mp4"
    ],
@@ -2163,7 +2109,7 @@
   "post": {
    "accountId": "61878",
    "platform": "youtube",
-   "scheduledTime": "2026-12-24T12:00:00Z",
+   "scheduledTime": "2026-12-23T12:00:00Z",
    "title": "Un desconocido sabía toda su historia #Shorts",
    "privacyStatus": "public",
    "shouldNotifySubscribers": true,
@@ -2184,7 +2130,7 @@
    "pageId": "1076409892232627",
    "mediaType": "reel",
    "isAiGenerated": true,
-   "scheduledTime": "2026-12-24T12:00:00Z",
+   "scheduledTime": "2026-12-23T12:00:00Z",
    "mediaUrls": [
     "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/2fef7b786215b8acd392498f459599f0cb593feb/CANAL_BIBLIA/publicar/salida/momento_samaritana_portada.mp4"
    ],
@@ -2206,7 +2152,7 @@
    "isYourBrand": false,
    "isAiGenerated": true,
    "videoCoverTimestamp": 100,
-   "scheduledTime": "2026-12-24T12:00:00Z",
+   "scheduledTime": "2026-12-23T12:00:00Z",
    "mediaUrls": [
     "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/2fef7b786215b8acd392498f459599f0cb593feb/CANAL_BIBLIA/publicar/salida/momento_samaritana_portada.mp4"
    ],
@@ -2222,7 +2168,7 @@
    "mediaType": "reel",
    "shareToFeed": true,
    "isAiGenerated": true,
-   "scheduledTime": "2026-12-24T12:00:00Z",
+   "scheduledTime": "2026-12-23T12:00:00Z",
    "mediaUrls": [
     "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/2fef7b786215b8acd392498f459599f0cb593feb/CANAL_BIBLIA/publicar/salida/momento_samaritana.mp4"
    ],
@@ -2235,7 +2181,7 @@
   "post": {
    "accountId": "61878",
    "platform": "youtube",
-   "scheduledTime": "2026-12-25T12:00:00Z",
+   "scheduledTime": "2026-12-24T12:00:00Z",
    "title": "Diez fueron sanados… solo uno volvió #Shorts",
    "privacyStatus": "public",
    "shouldNotifySubscribers": true,
@@ -2256,7 +2202,7 @@
    "pageId": "1076409892232627",
    "mediaType": "reel",
    "isAiGenerated": true,
-   "scheduledTime": "2026-12-25T12:00:00Z",
+   "scheduledTime": "2026-12-24T12:00:00Z",
    "mediaUrls": [
     "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/2fef7b786215b8acd392498f459599f0cb593feb/CANAL_BIBLIA/publicar/salida/momento_leprosos_portada.mp4"
    ],
@@ -2278,7 +2224,7 @@
    "isYourBrand": false,
    "isAiGenerated": true,
    "videoCoverTimestamp": 100,
-   "scheduledTime": "2026-12-25T12:00:00Z",
+   "scheduledTime": "2026-12-24T12:00:00Z",
    "mediaUrls": [
     "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/2fef7b786215b8acd392498f459599f0cb593feb/CANAL_BIBLIA/publicar/salida/momento_leprosos_portada.mp4"
    ],
@@ -2294,7 +2240,7 @@
    "mediaType": "reel",
    "shareToFeed": true,
    "isAiGenerated": true,
-   "scheduledTime": "2026-12-25T12:00:00Z",
+   "scheduledTime": "2026-12-24T12:00:00Z",
    "mediaUrls": [
     "https://raw.githubusercontent.com/levimeza824-cpu/ysi-animado/2fef7b786215b8acd392498f459599f0cb593feb/CANAL_BIBLIA/publicar/salida/momento_leprosos.mp4"
    ],
