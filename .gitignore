@@ -35,3 +35,4 @@ HIPERREAL/*/out/seg/
 CANAL_BIBLIA/*-anim/out/master.mp4
 CANAL_BIBLIA/*-anim/*.log
 CANAL_BIBLIA/_motor/cola.log
+CANAL_BIBLIA/publicar/__pycache__/
