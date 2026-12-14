@@ -4249,7 +4249,7 @@
  },
  {
   "key": "frase_mano_facebook",
-  "done": null,
+  "done": "a965c698-10e5-4f39-bcb4-21d48ec94460",
   "post": {
    "accountId": "70152",
    "platform": "facebook",
@@ -4263,7 +4263,7 @@
  },
  {
   "key": "frase_mano_instagram",
-  "done": null,
+  "done": "e5016d40-eabc-4bbd-b7a1-affdb305190f",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
@@ -4277,7 +4277,7 @@
  },
  {
   "key": "frase_mano_tiktok",
-  "done": null,
+  "done": "9d50c9b5-d76e-4810-b5cd-e66216ad491d",
   "post": {
    "accountId": "74276",
    "platform": "tiktok",
