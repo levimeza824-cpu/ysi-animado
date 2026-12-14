@@ -138,3 +138,14 @@ Canal: **10 suscriptores**, 26 shorts, unas **11,800 vistas** en total.
 - Meta 1: a 2,700 vistas/día, 3 M tardaría ≈ 3 años; hay que multiplicar por 11. Suscriptores: 10 de 500 (≈ 1 por cada 1,200 vistas).
 - [ ] Pedir captura de Studio → Análisis → Contenido (vistos vs. deslizados, % medio visto) para saber si el freno es el gancho o el medio.
 - [ ] Probar en el pin y al final del video una razón concreta para suscribirse ("cada día una cuenta que tu banco no te hace").
+
+#### Studio: "¿Cuánto vale DE VERDAD una hora de tu trabajo?" (grabación del usuario, 14 dic 17:10)
+- 1.3 K vistas, 4.3 h de reproducción (≈ 12 s por vista de 61 s, un 20 %), +3 suscriptores, 11 me gusta.
+- **Vistos vs. deslizados: 51.4 % / 48.6 %** (meta ≥ 70 %). Casi la mitad se va en el primer segundo.
+- Retención: cae a ≈ 35 % hacia el segundo 8–10, ≈ 25 % al 15, ≈ 10 % al 40 y ≈ 3 % al final.
+- Casi todas las vistas llegaron en las primeras horas; últimas 48 h: 7 vistas. YouTube lo probó y dejó de empujarlo.
+- Fuentes (48 h): otras funciones de YouTube 42 %, feed de Shorts 28 %, otras 28 %.
+- Diagnóstico: fallan **el gancho** (primer cuadro = muñeco solo en fondo morado, sin el número) y **los primeros 10 s** ("Hagamos la cuenta. Trabajas 48 horas…": cuentas antes de la sorpresa).
+- [ ] Primer cuadro: el número sorpresa grande + el objeto, nunca el muñeco solo.
+- [ ] Primera frase = el resultado que sorprende ("Tu hora no vale 57: vale 31, y te digo quién se queda el resto"); la cuenta va después del segundo 10.
+- [ ] Cifras en soles (S/) para el público de Perú, no "pesos".
