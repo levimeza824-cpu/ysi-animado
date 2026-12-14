@@ -1,5 +1,8 @@
 """cuento-3d: convierte una escena del escenario (canal/<n>.json) al ritmo de la ficha.
-Uso: escena.py canal/invito.json canal/invito_cuento.json [planos=24]"""
+Uso: escena.py canal/invito.json canal/invito_cuento.json [planos=24] [insertos.json]
+insertos.json: [{"t": 22.44, "replace": false, "shot": {...plano del escenario sin start...}}, ...]
+  Planos de personajes que se meten en ese segundo (replace=true sustituye al plano que empieza ahí).
+  Úsalos cuando muchos planos seguidos son carteles: la referencia muestra personajes casi todo el tiempo."""
 import json, sys, copy
 src, dst = sys.argv[1], sys.argv[2]
 N = int(sys.argv[3]) if len(sys.argv) > 3 else 24
@@ -13,9 +16,17 @@ if dur(0, S) > 2.0:
     b = copy.deepcopy(s0); b["start"] = round(min(2.2, S[1]["start"] - 0.6), 2); b["yaw"] = -s0.get("yaw", 0); b["distance"] = s0.get("distance", 8) * 0.8
     first = [s0, a, b]
 L = first + [copy.deepcopy(x) for x in S[1:]]
+# 1b) insertos de personajes
+if len(sys.argv) > 4:
+    for ins in json.load(open(sys.argv[4])):
+        sh = dict(ins["shot"]); sh["start"] = ins["t"]; sh["_keep"] = True
+        if ins.get("replace"):
+            L = [x for x in L if abs(x["start"] - ins["t"]) > 0.05]
+        L.append(sh)
+    L.sort(key=lambda x: x["start"])
 # 2) quitar planos cortos (fuera del gancho) hasta N planos: el más corto se une al anterior
 while len(L) > N:
-    cand = [(dur(i, L), i) for i in range(3, len(L))]
+    cand = [(dur(i, L), i) for i in range(3, len(L)) if not L[i].get("_keep")]
     _, i = min(cand)
     L.pop(i)
 # 3) movimiento y transiciones de la ficha
@@ -43,6 +54,7 @@ L[1]["out"] = "glide"; L[1]["outDur"] = 0.6 if L[2].get("anchor") == L[0].get("a
 if L[1]["out"] == "glide" and "target" in L[1]: L[1]["out"] = "cut"; L[1].pop("outDur")
 L[2]["out"] = "cut"; L[2].pop("outDur")
 L[-1].pop("out", None); L[-1].pop("outDur", None)
+for x in L: x.pop("_keep", None)
 d["shots"] = L; d["captions"] = False
 json.dump(d, open(dst, "w"), ensure_ascii=False, indent=1)
 ds = [round(dur(i, L), 2) for i in range(len(L))]
