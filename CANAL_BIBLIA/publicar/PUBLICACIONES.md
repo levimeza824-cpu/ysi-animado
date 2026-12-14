@@ -186,3 +186,9 @@ Blotato quedó en 199/200; los 18 pendientes los programa la tarea diaria de 8:3
 1 por día a las 7 AM (12:00Z), del video que salió la noche anterior (`make_momentos.py`, textos en `plan_momentos.py`). YouTube/Facebook/TikTok con `momento_<n>_portada.mp4`, Instagram con `momento_<n>.mp4`.
 lun 14 agua · mar 15 zaqueo · mié 16 anunciación · jue 17 josé · vie 18 nacimiento · sáb 19 bartimeo · dom 20 lázaro · lun 21 magos · mar 22 tormenta · mié 23 pródigo · jue 24 samaritana · vie 25 leprosos.
 Blotato en 200: hoy solo cupo el YouTube de agua (21f5ba4a); FB/TT/IG de hoy se publican al momento a las 7 AM. El resto está en pendientes.json (claves m7_*), lo programa la tarea diaria de 8:37 PM.
+
+### Cambio 14 dic 2026 (pedido del usuario): momentos de 7 AM
+- Pedro sobre el agua ya se publicó antes; se quitó de la lista.
+- Hoy lun 14, 7 AM: **Zaqueo** (YouTube schedule 8550813, el que era agua; Facebook/TikTok/Instagram se publican al momento a las 7:01 AM con la tarea trig_01THqYYaDfaWawinQsJnC14X porque Blotato está en 200).
+- Cada mañana adelanta el video de esa noche: 15 Anunciación, 16 José, 17 Nacimiento, 18 Bartimeo, 19 Lázaro, 20 Magos, 21 Tormenta, 22 Pródigo, 23 Samaritana, 24 Leprosos (7 AM = 12:00Z).
+- Los videos completos siguen a las 7 PM (hoy Zaqueo, 15T00Z).
