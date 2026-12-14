@@ -30,3 +30,8 @@ ESPANOL/*-short/*.mp4
 canal/*/out/
 oficina/miniaturas/salida/
 HIPERREAL/*/out/seg/
+
+# Fe Animada: archivos intermedios del render
+CANAL_BIBLIA/*-anim/out/master.mp4
+CANAL_BIBLIA/*-anim/*.log
+CANAL_BIBLIA/_motor/cola.log
