@@ -181,3 +181,8 @@ Se movieron 59 publicaciones (video + 3 datos a la misma hora, 00:00Z del día s
 | mié 23 | Samaritana (en pendientes.json) |
 | jue 24 | Diez leprosos (en pendientes.json) |
 Blotato quedó en 199/200; los 18 pendientes los programa la tarea diaria de 8:37 PM Lima.
+
+## Momentos de 60 s a las 7 AM Lima (pedido del usuario, 14 dic 2026)
+1 por día a las 7 AM (12:00Z), del video que salió la noche anterior (`make_momentos.py`, textos en `plan_momentos.py`). YouTube/Facebook/TikTok con `momento_<n>_portada.mp4`, Instagram con `momento_<n>.mp4`.
+lun 14 agua · mar 15 zaqueo · mié 16 anunciación · jue 17 josé · vie 18 nacimiento · sáb 19 bartimeo · dom 20 lázaro · lun 21 magos · mar 22 tormenta · mié 23 pródigo · jue 24 samaritana · vie 25 leprosos.
+Blotato en 200: hoy solo cupo el YouTube de agua (21f5ba4a); FB/TT/IG de hoy se publican al momento a las 7 AM. El resto está en pendientes.json (claves m7_*), lo programa la tarea diaria de 8:37 PM.
