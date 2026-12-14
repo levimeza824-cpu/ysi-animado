@@ -1,0 +1,1046 @@
+[
+ {
+  "s": 0.0,
+  "e": 0.133,
+  "texto": "He",
+  "palabras": 1
+ },
+ {
+  "s": 0.133,
+  "e": 0.333,
+  "texto": "put a",
+  "palabras": 2
+ },
+ {
+  "s": 0.333,
+  "e": 0.8,
+  "texto": "bronze",
+  "palabras": 1
+ },
+ {
+  "s": 0.8,
+  "e": 1.267,
+  "texto": "ball in",
+  "palabras": 2
+ },
+ {
+  "s": 1.267,
+  "e": 1.8,
+  "texto": "a dragon's",
+  "palabras": 2
+ },
+ {
+  "s": 1.8,
+  "e": 2.2,
+  "texto": "mouth",
+  "palabras": 1
+ },
+ {
+  "s": 2.2,
+  "e": 2.4,
+  "texto": "and",
+  "palabras": 1
+ },
+ {
+  "s": 2.4,
+  "e": 2.667,
+  "texto": "told",
+  "palabras": 1
+ },
+ {
+  "s": 2.667,
+  "e": 3.2,
+  "texto": "the emperor,",
+  "palabras": 2
+ },
+ {
+  "s": 3.2,
+  "e": 3.4,
+  "texto": "if",
+  "palabras": 1
+ },
+ {
+  "s": 3.4,
+  "e": 3.933,
+  "texto": "this ever",
+  "palabras": 2
+ },
+ {
+  "s": 3.933,
+  "e": 4.2,
+  "texto": "falls",
+  "palabras": 1
+ },
+ {
+  "s": 4.2,
+  "e": 4.533,
+  "texto": "out,",
+  "palabras": 1
+ },
+ {
+  "s": 4.533,
+  "e": 5.133,
+  "texto": "run.",
+  "palabras": 1
+ },
+ {
+  "s": 5.133,
+  "e": 6.0,
+  "texto": "The whole court",
+  "palabras": 3
+ },
+ {
+  "s": 6.0,
+  "e": 6.467,
+  "texto": "burst",
+  "palabras": 1
+ },
+ {
+  "s": 6.467,
+  "e": 6.6,
+  "texto": "out",
+  "palabras": 1
+ },
+ {
+  "s": 6.6,
+  "e": 7.133,
+  "texto": "laughing.",
+  "palabras": 1
+ },
+ {
+  "s": 7.133,
+  "e": 7.267,
+  "texto": "You",
+  "palabras": 1
+ },
+ {
+  "s": 7.267,
+  "e": 7.6,
+  "texto": "see,",
+  "palabras": 1
+ },
+ {
+  "s": 7.6,
+  "e": 7.8,
+  "texto": "there",
+  "palabras": 1
+ },
+ {
+  "s": 7.8,
+  "e": 8.0,
+  "texto": "were",
+  "palabras": 1
+ },
+ {
+  "s": 8.0,
+  "e": 8.267,
+  "texto": "eight",
+  "palabras": 1
+ },
+ {
+  "s": 8.267,
+  "e": 8.8,
+  "texto": "dragons",
+  "palabras": 1
+ },
+ {
+  "s": 8.8,
+  "e": 9.2,
+  "texto": "coiled",
+  "palabras": 1
+ },
+ {
+  "s": 9.2,
+  "e": 9.533,
+  "texto": "around",
+  "palabras": 1
+ },
+ {
+  "s": 9.533,
+  "e": 10.067,
+  "texto": "a giant",
+  "palabras": 2
+ },
+ {
+  "s": 10.067,
+  "e": 10.4,
+  "texto": "bronze",
+  "palabras": 1
+ },
+ {
+  "s": 10.4,
+  "e": 10.867,
+  "texto": "jar,",
+  "palabras": 1
+ },
+ {
+  "s": 10.867,
+  "e": 11.133,
+  "texto": "each",
+  "palabras": 1
+ },
+ {
+  "s": 11.133,
+  "e": 11.4,
+  "texto": "holding",
+  "palabras": 1
+ },
+ {
+  "s": 11.4,
+  "e": 11.867,
+  "texto": "a ball",
+  "palabras": 2
+ },
+ {
+  "s": 11.867,
+  "e": 12.133,
+  "texto": "over",
+  "palabras": 1
+ },
+ {
+  "s": 12.133,
+  "e": 12.6,
+  "texto": "a frog's",
+  "palabras": 2
+ },
+ {
+  "s": 12.6,
+  "e": 12.933,
+  "texto": "open",
+  "palabras": 1
+ },
+ {
+  "s": 12.933,
+  "e": 13.267,
+  "texto": "mouth.",
+  "palabras": 1
+ },
+ {
+  "s": 13.267,
+  "e": 13.467,
+  "texto": "But",
+  "palabras": 1
+ },
+ {
+  "s": 13.467,
+  "e": 14.0,
+  "texto": "the emperor",
+  "palabras": 2
+ },
+ {
+  "s": 14.0,
+  "e": 14.267,
+  "texto": "had the",
+  "palabras": 2
+ },
+ {
+  "s": 14.267,
+  "e": 14.733,
+  "texto": "biggest",
+  "palabras": 1
+ },
+ {
+  "s": 14.733,
+  "e": 15.0,
+  "texto": "army",
+  "palabras": 1
+ },
+ {
+  "s": 15.0,
+  "e": 15.667,
+  "texto": "in the world,",
+  "palabras": 3
+ },
+ {
+  "s": 15.667,
+  "e": 15.867,
+  "texto": "and",
+  "palabras": 1
+ },
+ {
+  "s": 15.867,
+  "e": 16.267,
+  "texto": "he wasn't",
+  "palabras": 2
+ },
+ {
+  "s": 16.267,
+  "e": 16.533,
+  "texto": "about",
+  "palabras": 1
+ },
+ {
+  "s": 16.533,
+  "e": 16.867,
+  "texto": "to run",
+  "palabras": 2
+ },
+ {
+  "s": 16.867,
+  "e": 17.067,
+  "texto": "from",
+  "palabras": 1
+ },
+ {
+  "s": 17.067,
+  "e": 17.667,
+  "texto": "a jar.",
+  "palabras": 2
+ },
+ {
+  "s": 17.667,
+  "e": 18.0,
+  "texto": "Weeks",
+  "palabras": 1
+ },
+ {
+  "s": 18.0,
+  "e": 18.4,
+  "texto": "later,",
+  "palabras": 1
+ },
+ {
+  "s": 18.4,
+  "e": 18.867,
+  "texto": "a ball",
+  "palabras": 2
+ },
+ {
+  "s": 18.867,
+  "e": 19.2,
+  "texto": "fell,",
+  "palabras": 1
+ },
+ {
+  "s": 19.2,
+  "e": 19.4,
+  "texto": "but",
+  "palabras": 1
+ },
+ {
+  "s": 19.4,
+  "e": 19.8,
+  "texto": "nothing",
+  "palabras": 1
+ },
+ {
+  "s": 19.8,
+  "e": 20.267,
+  "texto": "happened.",
+  "palabras": 1
+ },
+ {
+  "s": 20.267,
+  "e": 20.467,
+  "texto": "Not",
+  "palabras": 1
+ },
+ {
+  "s": 20.467,
+  "e": 20.733,
+  "texto": "even a",
+  "palabras": 2
+ },
+ {
+  "s": 20.733,
+  "e": 21.2,
+  "texto": "ripple",
+  "palabras": 1
+ },
+ {
+  "s": 21.2,
+  "e": 21.333,
+  "texto": "in the",
+  "palabras": 2
+ },
+ {
+  "s": 21.333,
+  "e": 21.8,
+  "texto": "emperor's",
+  "palabras": 1
+ },
+ {
+  "s": 21.8,
+  "e": 22.2,
+  "texto": "wine.",
+  "palabras": 1
+ },
+ {
+  "s": 22.2,
+  "e": 22.6,
+  "texto": "Now",
+  "palabras": 1
+ },
+ {
+  "s": 22.6,
+  "e": 23.133,
+  "texto": "they laughed",
+  "palabras": 2
+ },
+ {
+  "s": 23.133,
+  "e": 23.467,
+  "texto": "even",
+  "palabras": 1
+ },
+ {
+  "s": 23.467,
+  "e": 24.067,
+  "texto": "harder.",
+  "palabras": 1
+ },
+ {
+  "s": 24.067,
+  "e": 24.6,
+  "texto": "The Emperor",
+  "palabras": 2
+ },
+ {
+  "s": 24.6,
+  "e": 24.867,
+  "texto": "called",
+  "palabras": 1
+ },
+ {
+  "s": 24.867,
+  "e": 25.4,
+  "texto": "the world's",
+  "palabras": 2
+ },
+ {
+  "s": 25.4,
+  "e": 25.667,
+  "texto": "most",
+  "palabras": 1
+ },
+ {
+  "s": 25.667,
+  "e": 26.267,
+  "texto": "expensive",
+  "palabras": 1
+ },
+ {
+  "s": 26.267,
+  "e": 26.733,
+  "texto": "toy",
+  "palabras": 1
+ },
+ {
+  "s": 26.733,
+  "e": 26.933,
+  "texto": "and",
+  "palabras": 1
+ },
+ {
+  "s": 26.933,
+  "e": 27.2,
+  "texto": "threw",
+  "palabras": 1
+ },
+ {
+  "s": 27.2,
+  "e": 27.333,
+  "texto": "the",
+  "palabras": 1
+ },
+ {
+  "s": 27.333,
+  "e": 27.733,
+  "texto": "inventor",
+  "palabras": 1
+ },
+ {
+  "s": 27.733,
+  "e": 28.067,
+  "texto": "out of",
+  "palabras": 2
+ },
+ {
+  "s": 28.067,
+  "e": 28.533,
+  "texto": "the city",
+  "palabras": 2
+ },
+ {
+  "s": 28.533,
+  "e": 28.933,
+  "texto": "jar",
+  "palabras": 1
+ },
+ {
+  "s": 28.933,
+  "e": 29.067,
+  "texto": "and",
+  "palabras": 1
+ },
+ {
+  "s": 29.067,
+  "e": 29.333,
+  "texto": "all.",
+  "palabras": 1
+ },
+ {
+  "s": 29.333,
+  "e": 29.867,
+  "texto": "So he",
+  "palabras": 2
+ },
+ {
+  "s": 29.867,
+  "e": 30.333,
+  "texto": "dragged it",
+  "palabras": 2
+ },
+ {
+  "s": 30.333,
+  "e": 30.467,
+  "texto": "up",
+  "palabras": 1
+ },
+ {
+  "s": 30.467,
+  "e": 30.733,
+  "texto": "a hill",
+  "palabras": 2
+ },
+ {
+  "s": 30.733,
+  "e": 31.2,
+  "texto": "outside",
+  "palabras": 1
+ },
+ {
+  "s": 31.2,
+  "e": 31.667,
+  "texto": "the walls",
+  "palabras": 2
+ },
+ {
+  "s": 31.667,
+  "e": 31.867,
+  "texto": "and",
+  "palabras": 1
+ },
+ {
+  "s": 31.867,
+  "e": 32.133,
+  "texto": "lived",
+  "palabras": 1
+ },
+ {
+  "s": 32.133,
+  "e": 32.333,
+  "texto": "there",
+  "palabras": 1
+ },
+ {
+  "s": 32.333,
+  "e": 32.733,
+  "texto": "alone.",
+  "palabras": 1
+ },
+ {
+  "s": 32.733,
+  "e": 33.2,
+  "texto": "Then",
+  "palabras": 1
+ },
+ {
+  "s": 33.2,
+  "e": 33.467,
+  "texto": "one",
+  "palabras": 1
+ },
+ {
+  "s": 33.467,
+  "e": 33.867,
+  "texto": "night,",
+  "palabras": 1
+ },
+ {
+  "s": 33.867,
+  "e": 34.267,
+  "texto": "a ball",
+  "palabras": 2
+ },
+ {
+  "s": 34.267,
+  "e": 34.733,
+  "texto": "dropped,",
+  "palabras": 1
+ },
+ {
+  "s": 34.733,
+  "e": 34.933,
+  "texto": "then",
+  "palabras": 1
+ },
+ {
+  "s": 34.933,
+  "e": 35.4,
+  "texto": "another.",
+  "palabras": 1
+ },
+ {
+  "s": 35.4,
+  "e": 35.667,
+  "texto": "Then",
+  "palabras": 1
+ },
+ {
+  "s": 35.667,
+  "e": 36.333,
+  "texto": "all eight",
+  "palabras": 2
+ },
+ {
+  "s": 36.333,
+  "e": 36.467,
+  "texto": "at",
+  "palabras": 1
+ },
+ {
+  "s": 36.467,
+  "e": 36.933,
+  "texto": "once.",
+  "palabras": 1
+ },
+ {
+  "s": 36.933,
+  "e": 37.467,
+  "texto": "He ran",
+  "palabras": 2
+ },
+ {
+  "s": 37.467,
+  "e": 37.667,
+  "texto": "to the",
+  "palabras": 2
+ },
+ {
+  "s": 37.667,
+  "e": 37.867,
+  "texto": "city",
+  "palabras": 1
+ },
+ {
+  "s": 37.867,
+  "e": 38.267,
+  "texto": "gates,",
+  "palabras": 1
+ },
+ {
+  "s": 38.267,
+  "e": 38.933,
+  "texto": "screaming",
+  "palabras": 1
+ },
+ {
+  "s": 38.933,
+  "e": 39.067,
+  "texto": "for",
+  "palabras": 1
+ },
+ {
+  "s": 39.067,
+  "e": 39.533,
+  "texto": "everyone",
+  "palabras": 1
+ },
+ {
+  "s": 39.533,
+  "e": 40.333,
+  "texto": "to get out.",
+  "palabras": 3
+ },
+ {
+  "s": 40.333,
+  "e": 40.8,
+  "texto": "Hey,",
+  "palabras": 1
+ },
+ {
+  "s": 40.8,
+  "e": 41.0,
+  "texto": "it's",
+  "palabras": 1
+ },
+ {
+  "s": 41.0,
+  "e": 41.4,
+  "texto": "the toy",
+  "palabras": 2
+ },
+ {
+  "s": 41.4,
+  "e": 41.8,
+  "texto": "guy.",
+  "palabras": 1
+ },
+ {
+  "s": 41.8,
+  "e": 42.0,
+  "texto": "Did",
+  "palabras": 1
+ },
+ {
+  "s": 42.0,
+  "e": 42.467,
+  "texto": "your frogs",
+  "palabras": 2
+ },
+ {
+  "s": 42.467,
+  "e": 42.6,
+  "texto": "get",
+  "palabras": 1
+ },
+ {
+  "s": 42.6,
+  "e": 43.0,
+  "texto": "hungry",
+  "palabras": 1
+ },
+ {
+  "s": 43.0,
+  "e": 43.4,
+  "texto": "again?",
+  "palabras": 1
+ },
+ {
+  "s": 43.4,
+  "e": 43.867,
+  "texto": "The guards",
+  "palabras": 2
+ },
+ {
+  "s": 43.867,
+  "e": 44.2,
+  "texto": "laughed",
+  "palabras": 1
+ },
+ {
+  "s": 44.2,
+  "e": 44.667,
+  "texto": "him all",
+  "palabras": 2
+ },
+ {
+  "s": 44.667,
+  "e": 44.933,
+  "texto": "the way",
+  "palabras": 2
+ },
+ {
+  "s": 44.933,
+  "e": 45.333,
+  "texto": "back up",
+  "palabras": 2
+ },
+ {
+  "s": 45.333,
+  "e": 45.733,
+  "texto": "the hill.",
+  "palabras": 2
+ },
+ {
+  "s": 45.733,
+  "e": 46.533,
+  "texto": "The next morning,",
+  "palabras": 3
+ },
+ {
+  "s": 46.533,
+  "e": 47.2,
+  "texto": "the palace",
+  "palabras": 2
+ },
+ {
+  "s": 47.2,
+  "e": 47.4,
+  "texto": "was a",
+  "palabras": 2
+ },
+ {
+  "s": 47.4,
+  "e": 48.0,
+  "texto": "pile of",
+  "palabras": 2
+ },
+ {
+  "s": 48.0,
+  "e": 48.4,
+  "texto": "rubble.",
+  "palabras": 1
+ },
+ {
+  "s": 48.4,
+  "e": 48.933,
+  "texto": "Inside",
+  "palabras": 1
+ },
+ {
+  "s": 48.933,
+  "e": 49.4,
+  "texto": "the jar",
+  "palabras": 2
+ },
+ {
+  "s": 49.4,
+  "e": 49.6,
+  "texto": "hung",
+  "palabras": 1
+ },
+ {
+  "s": 49.6,
+  "e": 50.0,
+  "texto": "a heavy",
+  "palabras": 2
+ },
+ {
+  "s": 50.0,
+  "e": 50.533,
+  "texto": "pendulum",
+  "palabras": 1
+ },
+ {
+  "s": 50.533,
+  "e": 50.733,
+  "texto": "with",
+  "palabras": 1
+ },
+ {
+  "s": 50.733,
+  "e": 51.133,
+  "texto": "a rod",
+  "palabras": 2
+ },
+ {
+  "s": 51.133,
+  "e": 51.533,
+  "texto": "pointing",
+  "palabras": 1
+ },
+ {
+  "s": 51.533,
+  "e": 51.867,
+  "texto": "at each",
+  "palabras": 2
+ },
+ {
+  "s": 51.867,
+  "e": 52.4,
+  "texto": "dragon.",
+  "palabras": 1
+ },
+ {
+  "s": 52.4,
+  "e": 53.0,
+  "texto": "The slightest",
+  "palabras": 2
+ },
+ {
+  "s": 53.0,
+  "e": 53.4,
+  "texto": "nudge",
+  "palabras": 1
+ },
+ {
+  "s": 53.4,
+  "e": 53.667,
+  "texto": "and the",
+  "palabras": 2
+ },
+ {
+  "s": 53.667,
+  "e": 54.067,
+  "texto": "pendulum",
+  "palabras": 1
+ },
+ {
+  "s": 54.067,
+  "e": 54.467,
+  "texto": "swung",
+  "palabras": 1
+ },
+ {
+  "s": 54.467,
+  "e": 54.667,
+  "texto": "into",
+  "palabras": 1
+ },
+ {
+  "s": 54.667,
+  "e": 55.133,
+  "texto": "a rod.",
+  "palabras": 2
+ },
+ {
+  "s": 55.133,
+  "e": 55.533,
+  "texto": "The rod",
+  "palabras": 2
+ },
+ {
+  "s": 55.533,
+  "e": 55.933,
+  "texto": "snapped,",
+  "palabras": 1
+ },
+ {
+  "s": 55.933,
+  "e": 56.4,
+  "texto": "the dragon's",
+  "palabras": 2
+ },
+ {
+  "s": 56.4,
+  "e": 56.667,
+  "texto": "jaw",
+  "palabras": 1
+ },
+ {
+  "s": 56.667,
+  "e": 57.0,
+  "texto": "opened",
+  "palabras": 1
+ },
+ {
+  "s": 57.0,
+  "e": 57.333,
+  "texto": "and the",
+  "palabras": 2
+ },
+ {
+  "s": 57.333,
+  "e": 57.6,
+  "texto": "ball",
+  "palabras": 1
+ },
+ {
+  "s": 57.6,
+  "e": 58.133,
+  "texto": "dropped.",
+  "palabras": 1
+ },
+ {
+  "s": 58.133,
+  "e": 58.533,
+  "texto": "One",
+  "palabras": 1
+ },
+ {
+  "s": 58.533,
+  "e": 58.8,
+  "texto": "ball",
+  "palabras": 1
+ },
+ {
+  "s": 58.8,
+  "e": 59.0,
+  "texto": "meant",
+  "palabras": 1
+ },
+ {
+  "s": 59.0,
+  "e": 59.4,
+  "texto": "a nudge",
+  "palabras": 2
+ },
+ {
+  "s": 59.4,
+  "e": 59.6,
+  "texto": "from",
+  "palabras": 1
+ },
+ {
+  "s": 59.6,
+  "e": 59.8,
+  "texto": "far",
+  "palabras": 1
+ },
+ {
+  "s": 59.8,
+  "e": 60.267,
+  "texto": "away.",
+  "palabras": 1
+ },
+ {
+  "s": 60.267,
+  "e": 60.6,
+  "texto": "All",
+  "palabras": 1
+ },
+ {
+  "s": 60.6,
+  "e": 60.933,
+  "texto": "eight",
+  "palabras": 1
+ },
+ {
+  "s": 60.933,
+  "e": 61.133,
+  "texto": "meant",
+  "palabras": 1
+ },
+ {
+  "s": 61.133,
+  "e": 61.667,
+  "texto": "the biggest",
+  "palabras": 2
+ },
+ {
+  "s": 61.667,
+  "e": 62.133,
+  "texto": "earthquake",
+  "palabras": 1
+ },
+ {
+  "s": 62.133,
+  "e": 62.733,
+  "texto": "the Empire",
+  "palabras": 2
+ },
+ {
+  "s": 62.733,
+  "e": 62.867,
+  "texto": "had",
+  "palabras": 1
+ },
+ {
+  "s": 62.867,
+  "e": 63.2,
+  "texto": "ever",
+  "palabras": 1
+ },
+ {
+  "s": 63.2,
+  "e": 63.6,
+  "texto": "seen",
+  "palabras": 1
+ },
+ {
+  "s": 63.6,
+  "e": 63.8,
+  "texto": "was",
+  "palabras": 1
+ },
+ {
+  "s": 63.8,
+  "e": 64.133,
+  "texto": "right",
+  "palabras": 1
+ },
+ {
+  "s": 64.133,
+  "e": 64.6,
+  "texto": "underneath",
+  "palabras": 1
+ },
+ {
+  "s": 64.6,
+  "e": 64.9,
+  "texto": "them.",
+  "palabras": 1
+ }
+]

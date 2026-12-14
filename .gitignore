@@ -38,3 +38,15 @@ CANAL_BIBLIA/_motor/cola.log
 CANAL_BIBLIA/publicar/__pycache__/
 canal/*/render.log
 canal/*/stills.log
+referencias/ref2/*.mp4
+referencias/ref2/*.wav
+referencias/ref2/*.mp3
+referencias/ref2/stems/
+referencias/ref2/f1s/
+referencias/ref2/f10/
+referencias/ref2/f30/
+referencias/ref2/fc/
+referencias/ref2/band/
+referencias/ref2/*.jpg
+referencias/ref2/*.npy
+referencias/ref2/sc.txt
