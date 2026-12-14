@@ -1,0 +1,3 @@
+# uso: bash dl.sh <carpeta> <ext> id url id url ...
+d=$1; e=$2; shift 2
+while [ $# -gt 1 ]; do curl -sS -o "$d/$1.$e" "$2" & shift 2; done; wait

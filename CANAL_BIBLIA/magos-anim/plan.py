@@ -1,0 +1,82 @@
+# Planos de "Los magos": (id, palabra donde empieza, imagen | ("reuse", ruta), movimiento, refs)
+# refs: M = lámina María + José + ángel (fd6bc153)
+REF = {"M": "fd6bc153-86a1-4e47-8e2e-5ba607c19897"}
+STYLE = ("Polished flat 2D vector motion-graphics illustration, same flat style as the reference sheet, "
+         "ancient Middle East: Jerusalem with golden stone walls and a grand palace, Bethlehem a humble village of small stone houses, "
+         "night scenes in deep blues and purples with warm golden lantern light, never pitch black, "
+         "smooth gradients, soft glow, no outlines, no text, no letters, single image (not a comic, no panels), vertical 9:16 composition. ")
+MAGI = ("the three wise men: an old scholar with a long white beard in a deep green robe and turban, a middle-aged scholar with a black beard "
+        "in a rich purple robe and turban, and a young scholar with dark skin in an orange-and-gold robe and turban (scholars, NOT kings, no crowns), ")
+HEROD = "King Herod: older man with a short gray beard, golden crown, heavy red-and-gold royal robe, narrow suspicious eyes, "
+MARY = "Mary (from the reference sheet: young woman, long dark wavy hair, white veil, blue mantle) holding toddler Jesus, a one-year-old child in a small white tunic, "
+NOM = "Mary is NOT in this scene. No angel. "
+MOV = "2D flat vector animation, keep the exact illustration style and characters, smooth character animation. "
+S = [
+ (1, "Viajaron", MAGI + "riding camels across moonlit desert dunes toward the horizon, following one huge brilliant shining star, long journey, starry sky. " + NOM,
+     "the camels walk steadily across the dunes, the huge star sparkles and sends soft rays, slow camera follow.", "M"),
+ (2, "Y", HEROD + "sitting on a golden throne in a dark palace hall, leaning forward jealous and angry, gripping the armrests, torchlight. " + NOM,
+     "Herod narrows his eyes and clenches his fist on the throne, the torch flames shake, slow push-in.", "M"),
+ (3, "Y", "the classic traditional Christmas picture: three kings with golden crowns and named-looking royal outfits riding camels in a neat row in front of a stable, like a greeting card, soft golden glow. " + NOM,
+     "the three crowned kings ride slowly in a row, the greeting-card glow sparkles, gentle pan.", ""),
+ (4, "no", "an old open scroll of scripture on a wooden table lit by a single candle, ancient unreadable marks, soft mysterious golden light. No people appear at any moment.",
+     "the candle flame flickers, golden dust floats over the scroll, very slow push-in.", ""),
+ (5, "Después", MAGI + "arriving on camels at the huge golden stone gate of Jerusalem at sunset, guards and travelers looking at them with curiosity. " + NOM,
+     "the camels walk through the gate, people turn to look, banners move in the wind.", "M"),
+ (6, "Eran", MAGI + "on a flat rooftop at night studying the sky with a brass astrolabe and open scrolls, one pointing at a bright new star. " + NOM,
+     "the young scholar points at the star, the old one lifts the astrolabe, stars twinkle.", "M"),
+ (7, "Y", MAGI + "asking merchants in a busy Jerusalem market street, the merchants shrugging and whispering to each other, fruit stalls and lanterns. " + NOM,
+     "the wise men ask with open hands, the merchants shrug and whisper, people pass by.", "M"),
+ (37, "Vimos", ("reuse", "vid/6.mp4"), None, None),
+ (8, "Esa", "a palace servant running fast through tall marble columns of a grand palace hall carrying news, torches on the walls. " + NOM,
+     "the servant runs through the columns, his robe flies, torch flames shake.", ""),
+ (9, "Y", "close-up of " + HEROD + "very nervous, sweating, eyes wide, rubbing his hands, dark palace behind him. " + NOM,
+     "Herod rubs his hands nervously, a drop of sweat falls, his eyes dart left and right.", ""),
+ (38, "Él", ("reuse", "vid/2.mp4"), None, None),
+ (10, "Toda", "people of Jerusalem in a narrow stone street at dusk whispering worried to each other, a mother pulling her child close, palace towers behind. " + NOM,
+     "the people whisper and look toward the palace, the mother hugs her child, lanterns flicker.", ""),
+ (11, "Herodes", HEROD + "standing in his palace hall while old priests in white robes unroll a long scroll in front of him, searching, oil lamps. " + NOM,
+     "the priests unroll the scroll and search with their fingers, Herod leans in impatiently.", ""),
+ (12, "Le", ("reuse", "../jose-anim/vid/26.mp4"), None, None),
+ (13, "Entonces", HEROD + "meeting " + MAGI + "secretly in a small dark room lit by one oil lamp, Herod whispering to them. " + NOM,
+     "Herod leans in and whispers, the wise men listen, the lamp flickers, shadows on the wall.", "M"),
+ (14, "Con", "close-up of " + HEROD + "smiling a big fake friendly smile with open hands, but his eyes are cold, warm lamp light. " + NOM,
+     "Herod smiles widely and opens his hands kindly, his eyes stay cold.", ""),
+ (39, "avísenme", ("reuse", "vid/13.mp4"), None, None),
+ (15, "Pero", HEROD + "alone in the dark after they left, his smile turning into a cold angry look, a big dark shadow of him on the wall behind, soldiers with spears waiting at the door. " + NOM,
+     "Herod's smile fades into a cold stare, his shadow grows on the wall, the soldiers tighten their grip on their spears.", ""),
+ (16, "Los", MAGI + "leaving the gate of Jerusalem on their camels at night, the city lights behind them, a bright star appearing ahead. " + NOM,
+     "the camels walk out of the gate, the star appears and shines ahead, camera follows.", "M"),
+ (17, "Y", ("reuse", "../lazaro-anim/vid/33.mp4"), None, None),
+ (18, "hasta", ("reuse", "../nacimiento-anim/vid/3.mp4"), None, None),
+ (19, "Y", MAGI + "jumping and raising their arms with great joy under the brilliant star, the camels looking at them, golden light washing over them. " + NOM,
+     "the wise men laugh and raise their arms with joy, golden light pulses from the star.", "M"),
+ (20, "Y", ("reuse", "../lazaro-anim/vid/35.mp4"), None, None),
+ (21, "No", "an empty old stable in daylight with an empty wooden manger full of straw, dust floating in sunbeams, nobody there. No people appear at any moment.",
+     "dust floats in the sunbeams, the straw moves slightly in the breeze, slow push-in on the empty manger.", ""),
+ (22, "Vieron", "inside a simple cozy stone house, " + MARY + "sitting by the window, " + MAGI + "entering through the door amazed, warm lamp light. ",
+     "the wise men step in amazed, Mary smiles holding the child, the child waves his little hand.", "M"),
+ (23, "Se", MAGI + "kneeling and bowing with deep respect in front of " + MARY + "inside the stone house, soft golden glow around the child. ",
+     "the wise men bow slowly to the ground, the child smiles, the golden glow grows.", "M"),
+ (24, "Y", "close-up of three gifts on a wooden floor: an open small chest of shining gold coins, a bronze bowl of incense with smoke, and an alabaster jar of myrrh, golden light. No people appear at any moment.",
+     "the gold coins shine, incense smoke curls up, the light sparkles on the jar, slow push-in.", ""),
+ (25, "Oro", "close-up of a small open treasure chest overflowing with glowing gold coins, a tiny golden crown shape reflected in the light. No people appear at any moment.",
+     "the gold coins sparkle and glitter, rays of golden light rise, slow push-in.", ""),
+ (26, "Incienso", "close-up of a bronze incense bowl with white fragrant smoke rising up in soft spirals toward rays of heavenly light. No people appear at any moment.",
+     "the smoke rises in slow spirals toward the light, the light glows brighter.", ""),
+ (27, "Y", "close-up of a white alabaster jar of myrrh on a stone table at dusk, through the window in the far distance a lonely hill with a single wooden cross under a red sunset sky. No people appear at any moment.",
+     "the sunset light slowly fades, the far cross becomes a silhouette, slow push-in on the jar.", ""),
+ (28, "Esa", MAGI + "sleeping on mats in a tent at night while the angel from the reference sheet appears in a soft golden dream light above them, warning them with a raised hand. ",
+     "the angel glows and raises his hand, the wise men move in their sleep, golden mist swirls.", "M"),
+ (29, "Y", MAGI + "riding camels at dawn on a different desert road that turns away from Jerusalem, the city small in the distance behind them. " + NOM,
+     "the camels turn onto the new road and walk toward the sunrise, the camera follows.", "M"),
+ (30, "Cuando", ("reuse", "../lazaro-anim/vid/28.mp4"), None, None),
+ (31, "Y", ("reuse", "vid/3.mp4"), None, None),
+ (32, "Tampoco", MAGI + "shown as they really were: humble traveling scholars without crowns, studying scrolls together by a campfire under the stars. " + NOM,
+     "the scholars read the scrolls and talk, the campfire crackles, stars twinkle.", "M"),
+ (33, "Melchor", "a medieval monk centuries later writing carefully in a big decorated book by candlelight in a stone monastery room, small painted pictures of three kings on the page. No other people.",
+     "the monk writes slowly with a quill, the candle flickers, slow push-in.", ""),
+ (34, "Lo", ("reuse", "vid/24.mp4"), None, None),
+ (35, "En", "a small wooden fishing boat in a violent storm on a lake at night, huge waves, lightning, the disciples holding the ropes terrified, rain. Jesus is not visible. No angel.",
+     "huge waves crash over the boat, lightning flashes, the disciples hold on, rain pours.", ""),
+ (36, "Suscríbete", ("reuse", "../manto-anim/vid/32.mp4"), None, None),
+]

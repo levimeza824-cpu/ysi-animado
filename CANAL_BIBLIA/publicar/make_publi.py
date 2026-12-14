@@ -41,9 +41,23 @@ V = {  # nombre: (carpeta, video, [(imagen, línea normal, palabra roja, línea 
     ("10.png", "Belén significa", "CASA DEL PAN", "y ahí nació el que dijo «yo soy el pan de vida»"),
     ("9.png", "Un pesebre no era una cuna: era el", "COMEDERO", "donde comían los animales"),
     ("30.png", "La Biblia nunca menciona al", "BUEY NI LA MULA", "en el relato del nacimiento de Jesús")]),
+ "bartimeo": ("bartimeo-anim", "Bartimeo.mp4", [
+    ("10.png", "Bartimeo no era su nombre: significa", "HIJO DE TIMEO", "nadie lo conocía por su propio nombre"),
+    ("22.png", "Tiró su manto, lo único que tenía,", "ANTES DE VER", "confió antes de recibir el milagro"),
+    ("27.png", "Pasó en Jericó, la ciudad de", "ZAQUEO", "Lucas cuenta las dos historias seguidas"),]),
+ "lazaro": ("lazaro-anim", "Lazaro.mp4", [
+    ("17.png", "«Jesús lloró» es uno de los", "VERSÍCULOS MÁS CORTOS", "de toda la Biblia: solo dos palabras"),
+    ("25.png", "Lázaro llevaba", "4 DÍAS", "en la tumba cuando Jesús llegó"),
+    ("31.png", "Después del milagro, querían", "MATAR A LÁZARO", "otra vez (Juan 12:10)"),]),
+ "magos": ("magos-anim", "Magos.mp4", [
+    ("21.png", "Los magos no fueron al", "ESTABLO", "la Biblia dice que entraron a una casa"),
+    ("27.png", "La mirra se usaba para", "LOS MUERTOS", "desde bebé ya se anunciaba su sacrificio"),
+    ("33.png", "Melchor, Gaspar y Baltasar", "NO ESTÁN EN LA BIBLIA", "esos nombres llegaron siglos después"),]),
+ "tormenta": ("tormenta-anim", "Tormenta.mp4", [
+    ("10.png", "Jesús dormía sobre", "UNA ALMOHADA", "detalle que solo cuenta Marcos (4:38)"),
+    ("28.png", "Esa noche había", "OTRAS BARCAS", "en el mar con ellos (Marcos 4:36)"),
+    ("17.png", "Los que tenían pánico eran", "PESCADORES", "conocían ese mar de memoria"),]),
 }
-
-
 def wrap(d, t, f, maxw):
     out, line = [], ""
     for w in t.split():

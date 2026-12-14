@@ -1,0 +1,71 @@
+# Planos de "El hijo pródigo": (id, palabra donde empieza, imagen | ("reuse", ruta), movimiento, refs)
+# refs: J = Jesús, R = imagen del hijo y el padre (tormenta-anim img 30)
+REF = {"J": "6048388b-3148-482f-b4d3-9c5fa1f4eab7", "R": "c5d9fafa-1267-4366-a6e3-06de74305a01"}
+STYLE = ("Polished flat 2D vector motion-graphics illustration, same style and same characters as the reference images "
+         "(the younger son: young man about 20, short black curly hair, no beard, fine teal tunic with a gold belt; "
+         "the father: old man with a long gray beard, kind face, cream tunic and brown mantle; "
+         "the older brother: man about 30 with a short black beard, dark-red tunic), "
+         "ancient Israel countryside: family farmhouse of golden stone with olive trees and wheat fields, "
+         "warm light, smooth gradients, soft glow, no outlines, no text, no letters, single image (not a comic, no panels), vertical 9:16 composition. ")
+NOJ = "Jesus is NOT in this scene. "
+MOV = "2D flat vector animation, keep the exact illustration style and characters, smooth character animation. "
+S = [
+ (1, "Un", ("reuse", "../tormenta-anim/vid/30.mp4"), None, None),
+ (2, "Era", "close-up of the father's face deeply hurt, eyes full of tears, looking at his son who turns his back, warm afternoon light. " + NOJ,
+     "a tear rolls down the father's cheek, the son's shadow moves away, slow push-in.", "R"),
+ (3, "Y", "the father sadly placing two heavy leather money bags full of coins into the hands of his younger son in the farmhouse courtyard. " + NOJ,
+     "the father slowly hands over the heavy bags, coins clink, the son grabs them eagerly.", "R"),
+ (4, "Y", ("reuse", "../magos-anim/vid/4.mp4"), None, None),
+ (5, "Jesús", "Jesus sitting on a rock telling a story to a group of listeners on a grassy hillside, some simple people and some proud religious teachers with tall turbans listening with crossed arms. ",
+     "Jesus speaks and gestures gently, the people listen, the teachers cross their arms, the grass moves.", "J"),
+ (6, "Un", "the father standing happily between his two sons in front of the golden stone farmhouse, the older brother serious with a farming tool, the younger one restless looking at the road. " + NOJ,
+     "the father smiles and puts his hands on their shoulders, the younger son looks away at the road.", "R"),
+ (7, "Pidió", "the younger son riding away on a donkey loaded with bags down a long road, the father standing at the farm gate watching him leave, sunset. " + NOJ,
+     "the donkey trots away down the road, the father raises his hand to say goodbye, the sun sets.", "R"),
+ (8, "Allá", "a wild party in a rich city house at night, the younger son in fancy clothes laughing and throwing gold coins in the air, friends dancing and drinking around him, lanterns. " + NOJ,
+     "the son throws coins in the air laughing, the friends dance and cheer, the lanterns sway.", "R"),
+ (9, "Pero", "the younger son alone shaking an empty leather money bag upside down, shocked face, an empty table with spilled cups, his friends leaving through the door. " + NOJ,
+     "he shakes the empty bag, nothing falls out, his face drops, the friends walk out the door.", "R"),
+ (11, "Y", "the younger son sitting alone on the steps of an empty dusty street in a foreign city during a famine, dry land, closed shops, thin face, torn fancy clothes. " + NOJ,
+     "a dry wind blows dust down the empty street, the son hugs his knees, a door closes.", "R"),
+ (12, "Desesperado", "the younger son in torn dirty clothes working in a muddy pig pen, feeding a group of pigs, tired sad face, gray sky. " + NOJ,
+     "the pigs push and grunt around him, he throws food with a tired face, mud splashes.", "R"),
+ (13, "ojo", "close-up of muddy pigs eating from a wooden trough full of carob pods, the son's dirty bare feet in the mud beside them. " + NOJ,
+     "the pigs eat and grunt noisily, mud bubbles, flies buzz, slow push-in.", "R"),
+ (14, "Tenía", "the starving younger son kneeling in the mud looking with hunger at the carob pods in the pig trough, his hand reaching out, very thin, gray light. " + NOJ,
+     "he reaches slowly toward the pods, his stomach growls, a pig pushes him away.", "R"),
+ (15, "Ahí", "the younger son sitting in the mud of the pig pen looking up at the sky with tears, a ray of sunlight breaking through the clouds on his face, realization. " + NOJ,
+     "a ray of light breaks through the clouds onto his face, he lifts his eyes slowly, tears fall.", "R"),
+ (16, "En", "a warm memory vision: the father's farm at golden hour, workers sitting at a long table eating fresh bread and laughing, baskets full of bread. " + NOJ,
+     "the workers break bread and laugh, warm golden light glows, steam rises from the bread.", "R"),
+ (17, "Volveré", "the younger son standing up in the pig pen with a determined face, wiping his tears, looking toward the horizon, mud on his clothes. " + NOJ,
+     "he stands up slowly, wipes his tears and looks toward the horizon with determination.", "R"),
+ (18, "Ya", ("reuse", "vid/15.mp4"), None, None),
+ (19, "Y", "the younger son walking alone barefoot on a long dusty road toward the hills, dirty torn clothes, thin, ashamed, head down, hot sun. " + NOJ,
+     "he walks slowly with his head down, dust rises from his feet, the heat shimmers.", "R"),
+ (21, "Pero", "the old father standing on the flat roof of his farmhouse shading his eyes with his hand, looking far down the road where a tiny figure appears on the horizon. " + NOJ,
+     "the father shades his eyes and leans forward, his face lights up with surprise.", "R"),
+ (22, "Y", "the old father running down the dusty road with open arms, lifting his long robe to run, gray beard flying, joy on his face, villagers turning their heads surprised. " + NOJ,
+     "the father runs fast with open arms, his robe and beard fly, the villagers stare amazed.", "R"),
+ (24, "Corrió", "the father hugging his dirty ragged son tightly on the road, kissing his head, both crying, golden sunset light. " + NOJ,
+     "the father hugs his son tightly and kisses his head, they both cry, the light glows warm.", "R"),
+ (25, "El", "the ragged son kneeling on the road with his head down speaking, and the father lifting him up by the shoulders smiling, not letting him finish. " + NOJ,
+     "the son kneels and speaks, the father lifts him up smiling and shaking his head.", "R"),
+ (26, "Gritó", "servants running from the farmhouse carrying a beautiful white-and-gold robe, a golden ring and new sandals, the father calling them with a raised arm, the son amazed. " + NOJ,
+     "the servants run with the robe, ring and sandals, the father waves them closer, the son stares amazed.", "R"),
+ (27, "Hagamos", "a joyful feast in the farmhouse courtyard at night, musicians with drums and flutes, people dancing in a circle, the son in the new white robe and the father laughing, lanterns. " + NOJ,
+     "people dance in a circle, the musicians play, the father and son laugh, the lanterns sway.", "R"),
+ (28, "Estaba", ("reuse", "vid/24.mp4"), None, None),
+ (29, "No", ("reuse", "../agua-anim/vid/30.mp4"), None, None),
+ (36, "Te", ("reuse", "vid/22.mp4"), None, None),
+ (30, "Y", "the older brother standing outside the farmhouse at night with an angry face and crossed arms, the bright party light and dancing shadows coming from the windows behind him. " + NOJ,
+     "the older brother frowns and turns away from the music, the shadows dance in the windows.", "R"),
+ (31, "salió", "the old father outside at night gently pleading with his angry older son, holding his arm, the party lights behind them. " + NOJ,
+     "the father pleads with open hands, the older brother looks away angry, the lanterns flicker.", "R"),
+ (32, "Y", ("reuse", "vid/5.mp4"), None, None),
+ (33, "El", "the older brother standing alone in front of the open farmhouse door at night, warm light and music coming out, his face undecided, one foot forward. " + NOJ,
+     "the brother hesitates at the door, the warm light flickers on his face, he looks inside.", "R"),
+ (34, "En", "a Samaritan woman about 30, dark hair under a terracotta-orange headscarf, mustard-yellow dress, walking alone with a clay water jar on her shoulder toward an old stone well under the hot noon sun, empty village behind her. " + NOJ,
+     "the woman walks alone toward the well, the heat shimmers, she looks around to see if anyone watches.", ""),
+ (35, "Suscríbete", ("reuse", "../manto-anim/vid/32.mp4"), None, None),
+]
