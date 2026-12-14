@@ -48,7 +48,7 @@ V = {  # nombre: (carpeta, video, [(imagen, línea normal, palabra roja, línea 
  "lazaro": ("lazaro-anim", "Lazaro.mp4", [
     ("17.png", "«Jesús lloró» es uno de los", "VERSÍCULOS MÁS CORTOS", "de toda la Biblia: solo dos palabras"),
     ("25.png", "Lázaro llevaba", "4 DÍAS", "en la tumba cuando Jesús llegó"),
-    ("31.png", "Después del milagro, querían", "MATAR A LÁZARO", "otra vez (Juan 12:10)"),]),
+    ("31.png", "Después del milagro, los sacerdotes querían", "MATAR A LÁZARO", "porque por él muchos creían (Juan 12:10)"),]),
  "magos": ("magos-anim", "Magos.mp4", [
     ("21.png", "Los magos no fueron al", "ESTABLO", "la Biblia dice que entraron a una casa"),
     ("27.png", "La mirra se usaba para", "LOS MUERTOS", "desde bebé ya se anunciaba su sacrificio"),
