@@ -69,5 +69,45 @@ Datos de Blotato (1 foto de las cifras unas 24 h después de publicar; YouTube n
 **Cambios desde esta semana**
 - [ ] Segundas partes de ganadores tras el día 30: "¿Qué pasaría si pagas el DOBLE del mínimo?", "¿Qué pasaría si duplicas $1 cada semana un año?", "¿Qué pasaría si pagas la app con otra app?" (bola de nieve de deudas).
 - [ ] Medio del video más corto: dato nuevo cada 2–3 s y el número grande antes del segundo 40.
-- [ ] Revisar en TikTok si el video de la tarjeta (6 dic, 8 PM) se publicó; si no, resubirlo.
+- [ ] Revisar en TikTok si el video de la tarjeta (6 dic, 8 PM) se publicó; si no, resubirlo. (sigue pendiente: Blotato no da cifras de TikTok)
 - [ ] Pedir captura de YouTube Studio → Análisis (vistos vs. deslizados, % medio visto, suscriptores).
+
+### Lunes 14 dic 2026 (semana 1: 7–13 dic)
+Datos de Blotato (1 foto de las cifras ~24 h después de publicar). YouTube y TikTok no dan cifras por Blotato.
+
+| Short | Facebook | Instagram (vistas · seg. medios) | Total |
+|---|---|---|---|
+| Dos amigos ahorran lo mismo (9 dic) | **6,352** | 1,289 · 22 s | **7,641** |
+| Colchón te hace más pobre (8 dic) | **5,721** | 126 · 12 s | **5,847** |
+| Todos sacan su dinero del banco (12 dic) | **2,393** | 1,352 · 23 s | **3,745** |
+| Lotería cada semana (9 dic) | 409 | 1,299 · **38 s** | 1,708 |
+| Un millón en el banco (7 dic) | sin dato | 1,254 · **41 s** | 1,254+ |
+| Una hora de tu trabajo (10 dic) | sin dato | 1,325 · 20 s | 1,325+ |
+| Celular a $400 por semana (8 dic) | sin dato | 1,202 · 20 s | 1,202+ |
+| Auto a crédito (12 dic) | 203 | 1,181 · 22 s | 1,384 |
+| Cajetilla al día (13 dic) | 237 | 630 · 15 s | 867 |
+| Regla del 72 (11 dic) | 449 | 124 · 11 s | 573 |
+| Aguinaldo (10 dic) | 439 | 158 · 14 s | 597 |
+| Préstamo por app (6 dic) | 247 | 128 · 16 s | 375 |
+| Café = una casa (7 dic) | 205 | 140 · 14 s | 345 |
+| 5 suscripciones (11 dic) | 2 | 148 · 14 s | 150 |
+| Memes (7 en la semana) | 197–253 c/u | 109–163 · 3–5 s | ~350 c/u |
+
+- Total de la semana fuera de YouTube: unas **29,200 vistas** (Facebook 17,900 + Instagram 11,300), unas **4,200 al día**: 8 veces más que la semana 0 (≈ 520 al día).
+- Meta 1 (3 M en 90 días) pide ≈ 33,000 vistas de Shorts AL DÍA **en YouTube**. YouTube sigue sin cifras (la última captura daba 0 vistas). Aunque YouTube rindiera como Facebook + Instagram juntos, 3 M tardarían ≈ 720 días: **la meta 1 no se alcanza en 90 días a este ritmo**. Lo que hay que destrabar es YouTube.
+- Retención en Instagram: 11–41 s de ~62 s (18–66 %). Los que mejor retienen son los "¿cuánto tendrías/ganarías?" con una pregunta clara (millón en el banco 41 s, lotería 38 s). Los memes se ven 3–5 s: se deslizan.
+- **3 mejores:** interés compuesto con dos personas (Dos amigos), "te hace más pobre sin gastar nada" (Colchón/inflación) y la catástrofe colectiva "¿qué pasa si TODOS…?" (Banco). Ganchos: comparación entre 2 personas, paradoja, y "todos a la vez".
+- **3 peores:** 5 suscripciones, café = una casa y préstamo por app. Ganchos de gasto hormiga con cifras chicas y "te está costando X": no frenan el dedo. Los temas de gasto hormiga no se repiten.
+- Facebook es la red que empuja (2 videos > 5,700). Instagram da un piso de ~1,200 a la mitad de los shorts.
+
+**Temas de los próximos videos (segundas partes de ganadores, después del 30 dic)**
+1. "Dos hermanos: uno empieza a ahorrar a los 20 y otro a los 30, en soles. ¿Quién tiene más a los 60?" (parte 2 de Dos amigos).
+2. "¿Qué pasa si guardas S/ 10,000 en el colchón, en el banco o en dólares durante 10 años?" (parte 2 de Colchón).
+3. "Si tu banco quiebra mañana, ¿te devuelven tu dinero? (Fondo de Seguro de Depósitos)" (parte 2 de Banco).
+4. "¿Qué pasaría si todos los peruanos dejan de pagar su tarjeta el mismo mes?" (formato "todos a la vez").
+
+**Cambios desde esta semana**
+- [ ] Ganchos: siempre 2 personas que comparar, una paradoja o "¿qué pasa si TODOS…?". No más "tu gasto hormiga te cuesta X".
+- [ ] Los memes de 8 s se deslizan (3–5 s vistos): probar memes que terminan en una pregunta en pantalla, o cambiarlos por 1 short más cuando haya presupuesto de voz.
+- [ ] Subir 1 short a mano en YouTube (desde la app, con título y miniatura) para comparar con los que suben por Blotato.
+- [ ] Captura de YouTube Studio → Análisis (últimos 7 días: vistas, vistos vs. deslizados, % medio visto, suscriptores): **pendiente del usuario**.
