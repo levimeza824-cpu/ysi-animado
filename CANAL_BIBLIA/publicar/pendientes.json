@@ -1212,7 +1212,7 @@
  },
  {
   "key": "samaritana_tiktok",
-  "done": null,
+  "done": "bd29aeb9",
   "post": {
    "accountId": "74276",
    "platform": "tiktok",
@@ -1234,7 +1234,7 @@
  },
  {
   "key": "samaritana_instagram",
-  "done": null,
+  "done": "087cc9b7",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
@@ -1251,7 +1251,7 @@
  },
  {
   "key": "samaritana_datos_facebook",
-  "done": null,
+  "done": "84145cd3",
   "post": {
    "accountId": "70152",
    "platform": "facebook",
@@ -1267,7 +1267,7 @@
  },
  {
   "key": "samaritana_datos_tiktok",
-  "done": null,
+  "done": "93d04d8a",
   "post": {
    "accountId": "74276",
    "platform": "tiktok",
@@ -1292,7 +1292,7 @@
  },
  {
   "key": "samaritana_datos_instagram",
-  "done": null,
+  "done": "06dd0f22",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
@@ -2742,7 +2742,7 @@
  },
  {
   "key": "din_invito_foto_ig",
-  "done": null,
+  "done": "b9ef726a",
   "post": {
    "accountId": "91904",
    "platform": "instagram",
@@ -2755,7 +2755,7 @@
  },
  {
   "key": "din_invito_foto_fb",
-  "done": null,
+  "done": "ca44e81f",
   "post": {
    "accountId": "70152",
    "pageId": "1171848346011744",
