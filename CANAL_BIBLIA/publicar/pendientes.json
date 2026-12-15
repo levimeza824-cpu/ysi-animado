@@ -1529,7 +1529,7 @@
  },
  {
   "key": "m7_anunciacion_youtube",
-  "done": "9212534c",
+  "done": "9212534c BORRADO de Blotato 15 dic (solo videos completos)",
   "post": {
    "accountId": "61878",
    "platform": "youtube",
@@ -1547,7 +1547,7 @@
  },
  {
   "key": "m7_anunciacion_facebook",
-  "done": "4b2ae179",
+  "done": "4b2ae179 BORRADO de Blotato 15 dic (solo videos completos)",
   "post": {
    "accountId": "70152",
    "platform": "facebook",
@@ -1563,7 +1563,7 @@
  },
  {
   "key": "m7_anunciacion_tiktok",
-  "done": "5b27d9bf",
+  "done": "5b27d9bf BORRADO de Blotato 15 dic (solo videos completos)",
   "post": {
    "accountId": "74276",
    "platform": "tiktok",
@@ -1585,7 +1585,7 @@
  },
  {
   "key": "m7_anunciacion_instagram",
-  "done": "9223ab7c",
+  "done": "9223ab7c BORRADO de Blotato 15 dic (solo videos completos)",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
@@ -1601,7 +1601,7 @@
  },
  {
   "key": "m7_jose_youtube",
-  "done": "abe85d56",
+  "done": "abe85d56 BORRADO de Blotato 15 dic (solo videos completos)",
   "post": {
    "accountId": "61878",
    "platform": "youtube",
@@ -1619,7 +1619,7 @@
  },
  {
   "key": "m7_jose_facebook",
-  "done": "bb736a78",
+  "done": "bb736a78 BORRADO de Blotato 15 dic (solo videos completos)",
   "post": {
    "accountId": "70152",
    "platform": "facebook",
@@ -1635,7 +1635,7 @@
  },
  {
   "key": "m7_jose_tiktok",
-  "done": "ea4f366f",
+  "done": "ea4f366f BORRADO de Blotato 15 dic (solo videos completos)",
   "post": {
    "accountId": "74276",
    "platform": "tiktok",
@@ -1657,7 +1657,7 @@
  },
  {
   "key": "m7_jose_instagram",
-  "done": "d2b275fd",
+  "done": "d2b275fd BORRADO de Blotato 15 dic (solo videos completos)",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
@@ -1673,7 +1673,7 @@
  },
  {
   "key": "m7_nacimiento_youtube",
-  "done": "c5f905ce",
+  "done": "c5f905ce BORRADO de Blotato 15 dic (solo videos completos)",
   "post": {
    "accountId": "61878",
    "platform": "youtube",
@@ -1691,7 +1691,7 @@
  },
  {
   "key": "m7_nacimiento_facebook",
-  "done": "7fb2e526",
+  "done": "7fb2e526 BORRADO de Blotato 15 dic (solo videos completos)",
   "post": {
    "accountId": "70152",
    "platform": "facebook",
@@ -1707,7 +1707,7 @@
  },
  {
   "key": "m7_nacimiento_tiktok",
-  "done": "d50027e5",
+  "done": "d50027e5 BORRADO de Blotato 15 dic (solo videos completos)",
   "post": {
    "accountId": "74276",
    "platform": "tiktok",
@@ -1729,7 +1729,7 @@
  },
  {
   "key": "m7_nacimiento_instagram",
-  "done": "9fd471f4",
+  "done": "9fd471f4 BORRADO de Blotato 15 dic (solo videos completos)",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
@@ -1745,7 +1745,7 @@
  },
  {
   "key": "m7_bartimeo_youtube",
-  "done": "0faef0cb",
+  "done": "0faef0cb BORRADO de Blotato 15 dic (solo videos completos)",
   "post": {
    "accountId": "61878",
    "platform": "youtube",
@@ -1763,7 +1763,7 @@
  },
  {
   "key": "m7_bartimeo_facebook",
-  "done": "8ab5dc7a",
+  "done": "8ab5dc7a BORRADO de Blotato 15 dic (solo videos completos)",
   "post": {
    "accountId": "70152",
    "platform": "facebook",
@@ -1779,7 +1779,7 @@
  },
  {
   "key": "m7_bartimeo_tiktok",
-  "done": "bbbda38f",
+  "done": "bbbda38f BORRADO de Blotato 15 dic (solo videos completos)",
   "post": {
    "accountId": "74276",
    "platform": "tiktok",
@@ -1801,7 +1801,7 @@
  },
  {
   "key": "m7_bartimeo_instagram",
-  "done": "74ea00d8",
+  "done": "74ea00d8 BORRADO de Blotato 15 dic (solo videos completos)",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
@@ -1817,7 +1817,7 @@
  },
  {
   "key": "m7_lazaro_youtube",
-  "done": null,
+  "done": "CANCELADO 15 dic: solo videos completos",
   "post": {
    "accountId": "61878",
    "platform": "youtube",
@@ -1835,7 +1835,7 @@
  },
  {
   "key": "m7_lazaro_facebook",
-  "done": null,
+  "done": "CANCELADO 15 dic: solo videos completos",
   "post": {
    "accountId": "70152",
    "platform": "facebook",
@@ -1851,7 +1851,7 @@
  },
  {
   "key": "m7_lazaro_tiktok",
-  "done": null,
+  "done": "CANCELADO 15 dic: solo videos completos",
   "post": {
    "accountId": "74276",
    "platform": "tiktok",
@@ -1873,7 +1873,7 @@
  },
  {
   "key": "m7_lazaro_instagram",
-  "done": null,
+  "done": "CANCELADO 15 dic: solo videos completos",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
@@ -1889,7 +1889,7 @@
  },
  {
   "key": "m7_magos_youtube",
-  "done": null,
+  "done": "CANCELADO 15 dic: solo videos completos",
   "post": {
    "accountId": "61878",
    "platform": "youtube",
@@ -1907,7 +1907,7 @@
  },
  {
   "key": "m7_magos_facebook",
-  "done": null,
+  "done": "CANCELADO 15 dic: solo videos completos",
   "post": {
    "accountId": "70152",
    "platform": "facebook",
@@ -1923,7 +1923,7 @@
  },
  {
   "key": "m7_magos_tiktok",
-  "done": null,
+  "done": "CANCELADO 15 dic: solo videos completos",
   "post": {
    "accountId": "74276",
    "platform": "tiktok",
@@ -1945,7 +1945,7 @@
  },
  {
   "key": "m7_magos_instagram",
-  "done": null,
+  "done": "CANCELADO 15 dic: solo videos completos",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
@@ -1961,7 +1961,7 @@
  },
  {
   "key": "m7_tormenta_youtube",
-  "done": null,
+  "done": "CANCELADO 15 dic: solo videos completos",
   "post": {
    "accountId": "61878",
    "platform": "youtube",
@@ -1979,7 +1979,7 @@
  },
  {
   "key": "m7_tormenta_facebook",
-  "done": null,
+  "done": "CANCELADO 15 dic: solo videos completos",
   "post": {
    "accountId": "70152",
    "platform": "facebook",
@@ -1995,7 +1995,7 @@
  },
  {
   "key": "m7_tormenta_tiktok",
-  "done": null,
+  "done": "CANCELADO 15 dic: solo videos completos",
   "post": {
    "accountId": "74276",
    "platform": "tiktok",
@@ -2017,7 +2017,7 @@
  },
  {
   "key": "m7_tormenta_instagram",
-  "done": null,
+  "done": "CANCELADO 15 dic: solo videos completos",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
@@ -2033,7 +2033,7 @@
  },
  {
   "key": "m7_prodigo_youtube",
-  "done": null,
+  "done": "CANCELADO 15 dic: solo videos completos",
   "post": {
    "accountId": "61878",
    "platform": "youtube",
@@ -2051,7 +2051,7 @@
  },
  {
   "key": "m7_prodigo_facebook",
-  "done": null,
+  "done": "CANCELADO 15 dic: solo videos completos",
   "post": {
    "accountId": "70152",
    "platform": "facebook",
@@ -2067,7 +2067,7 @@
  },
  {
   "key": "m7_prodigo_tiktok",
-  "done": null,
+  "done": "CANCELADO 15 dic: solo videos completos",
   "post": {
    "accountId": "74276",
    "platform": "tiktok",
@@ -2089,7 +2089,7 @@
  },
  {
   "key": "m7_prodigo_instagram",
-  "done": null,
+  "done": "CANCELADO 15 dic: solo videos completos",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
@@ -2105,7 +2105,7 @@
  },
  {
   "key": "m7_samaritana_youtube",
-  "done": null,
+  "done": "CANCELADO 15 dic: solo videos completos",
   "post": {
    "accountId": "61878",
    "platform": "youtube",
@@ -2123,7 +2123,7 @@
  },
  {
   "key": "m7_samaritana_facebook",
-  "done": null,
+  "done": "CANCELADO 15 dic: solo videos completos",
   "post": {
    "accountId": "70152",
    "platform": "facebook",
@@ -2139,7 +2139,7 @@
  },
  {
   "key": "m7_samaritana_tiktok",
-  "done": null,
+  "done": "CANCELADO 15 dic: solo videos completos",
   "post": {
    "accountId": "74276",
    "platform": "tiktok",
@@ -2161,7 +2161,7 @@
  },
  {
   "key": "m7_samaritana_instagram",
-  "done": null,
+  "done": "CANCELADO 15 dic: solo videos completos",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
@@ -2177,7 +2177,7 @@
  },
  {
   "key": "m7_leprosos_youtube",
-  "done": null,
+  "done": "CANCELADO 15 dic: solo videos completos",
   "post": {
    "accountId": "61878",
    "platform": "youtube",
@@ -2195,7 +2195,7 @@
  },
  {
   "key": "m7_leprosos_facebook",
-  "done": null,
+  "done": "CANCELADO 15 dic: solo videos completos",
   "post": {
    "accountId": "70152",
    "platform": "facebook",
@@ -2211,7 +2211,7 @@
  },
  {
   "key": "m7_leprosos_tiktok",
-  "done": null,
+  "done": "CANCELADO 15 dic: solo videos completos",
   "post": {
    "accountId": "74276",
    "platform": "tiktok",
@@ -2233,7 +2233,7 @@
  },
  {
   "key": "m7_leprosos_instagram",
-  "done": null,
+  "done": "CANCELADO 15 dic: solo videos completos",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
