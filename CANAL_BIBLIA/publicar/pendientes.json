@@ -1619,7 +1619,7 @@
  },
  {
   "key": "m7_jose_facebook",
-  "done": null,
+  "done": "bb736a78",
   "post": {
    "accountId": "70152",
    "platform": "facebook",
@@ -1635,7 +1635,7 @@
  },
  {
   "key": "m7_jose_tiktok",
-  "done": null,
+  "done": "ea4f366f",
   "post": {
    "accountId": "74276",
    "platform": "tiktok",
@@ -1657,7 +1657,7 @@
  },
  {
   "key": "m7_jose_instagram",
-  "done": null,
+  "done": "d2b275fd",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
@@ -4300,7 +4300,7 @@
  },
  {
   "key": "frase_tormenta_facebook",
-  "done": null,
+  "done": "c4cf9eda",
   "post": {
    "accountId": "70152",
    "platform": "facebook",
@@ -4314,7 +4314,7 @@
  },
  {
   "key": "frase_tormenta_instagram",
-  "done": null,
+  "done": "bc4abc98",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
@@ -4328,7 +4328,7 @@
  },
  {
   "key": "frase_tormenta_tiktok",
-  "done": null,
+  "done": "2b04a564",
   "post": {
    "accountId": "74276",
    "platform": "tiktok",
