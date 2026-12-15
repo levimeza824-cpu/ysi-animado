@@ -1547,7 +1547,7 @@
  },
  {
   "key": "m7_anunciacion_facebook",
-  "done": null,
+  "done": "4b2ae179",
   "post": {
    "accountId": "70152",
    "platform": "facebook",
@@ -1563,7 +1563,7 @@
  },
  {
   "key": "m7_anunciacion_tiktok",
-  "done": null,
+  "done": "5b27d9bf",
   "post": {
    "accountId": "74276",
    "platform": "tiktok",
@@ -1585,7 +1585,7 @@
  },
  {
   "key": "m7_anunciacion_instagram",
-  "done": null,
+  "done": "9223ab7c",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
@@ -1601,7 +1601,7 @@
  },
  {
   "key": "m7_jose_youtube",
-  "done": null,
+  "done": "abe85d56",
   "post": {
    "accountId": "61878",
    "platform": "youtube",
