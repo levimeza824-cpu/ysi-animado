@@ -1745,7 +1745,7 @@
  },
  {
   "key": "m7_bartimeo_youtube",
-  "done": null,
+  "done": "0faef0cb",
   "post": {
    "accountId": "61878",
    "platform": "youtube",
@@ -1763,7 +1763,7 @@
  },
  {
   "key": "m7_bartimeo_facebook",
-  "done": null,
+  "done": "8ab5dc7a",
   "post": {
    "accountId": "70152",
    "platform": "facebook",
@@ -1779,7 +1779,7 @@
  },
  {
   "key": "m7_bartimeo_tiktok",
-  "done": null,
+  "done": "bbbda38f",
   "post": {
    "accountId": "74276",
    "platform": "tiktok",
@@ -1801,7 +1801,7 @@
  },
  {
   "key": "m7_bartimeo_instagram",
-  "done": null,
+  "done": "74ea00d8",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
@@ -4402,7 +4402,7 @@
  },
  {
   "key": "frase_soyyo_facebook",
-  "done": null,
+  "done": "9694371c",
   "post": {
    "accountId": "70152",
    "platform": "facebook",
@@ -4416,7 +4416,7 @@
  },
  {
   "key": "frase_soyyo_instagram",
-  "done": null,
+  "done": "0e76302f",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
@@ -4430,7 +4430,7 @@
  },
  {
   "key": "frase_soyyo_tiktok",
-  "done": null,
+  "done": "d02389bd",
   "post": {
    "accountId": "74276",
    "platform": "tiktok",
