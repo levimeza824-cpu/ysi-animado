@@ -1308,7 +1308,7 @@
  },
  {
   "key": "leprosos_youtube",
-  "done": null,
+  "done": "07ef93ce",
   "post": {
    "accountId": "61878",
    "platform": "youtube",
@@ -1327,7 +1327,7 @@
  },
  {
   "key": "leprosos_facebook",
-  "done": null,
+  "done": "577f34f9",
   "post": {
    "accountId": "70152",
    "platform": "facebook",
@@ -1343,7 +1343,7 @@
  },
  {
   "key": "leprosos_tiktok",
-  "done": null,
+  "done": "3732d571",
   "post": {
    "accountId": "74276",
    "platform": "tiktok",
@@ -1365,7 +1365,7 @@
  },
  {
   "key": "leprosos_instagram",
-  "done": null,
+  "done": "1dcfb380",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
@@ -1382,7 +1382,7 @@
  },
  {
   "key": "leprosos_datos_facebook",
-  "done": null,
+  "done": "8f6c2e09",
   "post": {
    "accountId": "70152",
    "platform": "facebook",
@@ -1398,7 +1398,7 @@
  },
  {
   "key": "leprosos_datos_tiktok",
-  "done": null,
+  "done": "63833abf",
   "post": {
    "accountId": "74276",
    "platform": "tiktok",
@@ -1423,7 +1423,7 @@
  },
  {
   "key": "leprosos_datos_instagram",
-  "done": null,
+  "done": "a1370c49",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
@@ -2872,7 +2872,7 @@
  },
  {
   "key": "din_billetera_foto_ig",
-  "done": null,
+  "done": "a1356c0b",
   "post": {
    "accountId": "91904",
    "platform": "instagram",
@@ -2885,7 +2885,7 @@
  },
  {
   "key": "din_billetera_foto_fb",
-  "done": null,
+  "done": "d84b9c81",
   "post": {
    "accountId": "70152",
    "pageId": "1171848346011744",
