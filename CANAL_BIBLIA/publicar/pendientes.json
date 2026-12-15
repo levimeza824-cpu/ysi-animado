@@ -1673,7 +1673,7 @@
  },
  {
   "key": "m7_nacimiento_youtube",
-  "done": null,
+  "done": "c5f905ce",
   "post": {
    "accountId": "61878",
    "platform": "youtube",
@@ -1691,7 +1691,7 @@
  },
  {
   "key": "m7_nacimiento_facebook",
-  "done": null,
+  "done": "7fb2e526",
   "post": {
    "accountId": "70152",
    "platform": "facebook",
@@ -1707,7 +1707,7 @@
  },
  {
   "key": "m7_nacimiento_tiktok",
-  "done": null,
+  "done": "d50027e5",
   "post": {
    "accountId": "74276",
    "platform": "tiktok",
@@ -1729,7 +1729,7 @@
  },
  {
   "key": "m7_nacimiento_instagram",
-  "done": null,
+  "done": "9fd471f4",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
@@ -4351,7 +4351,7 @@
  },
  {
   "key": "frase_lloro_facebook",
-  "done": null,
+  "done": "ccf8d38c",
   "post": {
    "accountId": "70152",
    "platform": "facebook",
@@ -4365,7 +4365,7 @@
  },
  {
   "key": "frase_lloro_instagram",
-  "done": null,
+  "done": "91d33b15",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
@@ -4379,7 +4379,7 @@
  },
  {
   "key": "frase_lloro_tiktok",
-  "done": null,
+  "done": "578ca153",
   "post": {
    "accountId": "74276",
    "platform": "tiktok",
