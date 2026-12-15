@@ -1098,7 +1098,7 @@
  },
  {
   "key": "prodigo_tiktok",
-  "done": null,
+  "done": "e5950cfb",
   "post": {
    "accountId": "74276",
    "platform": "tiktok",
@@ -1120,7 +1120,7 @@
  },
  {
   "key": "prodigo_datos_facebook",
-  "done": null,
+  "done": "0e32119e",
   "post": {
    "accountId": "70152",
    "platform": "facebook",
@@ -4569,7 +4569,7 @@
  },
  {
   "key": "frase_sed_instagram",
-  "done": null,
+  "done": "4e918509",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
@@ -4583,7 +4583,7 @@
  },
  {
   "key": "frase_sed_tiktok",
-  "done": null,
+  "done": "e412bd94",
   "post": {
    "accountId": "74276",
    "platform": "tiktok",
@@ -4606,7 +4606,7 @@
  },
  {
   "key": "frase_levantate_facebook",
-  "done": null,
+  "done": "2344932e",
   "post": {
    "accountId": "70152",
    "platform": "facebook",
@@ -4620,7 +4620,7 @@
  },
  {
   "key": "frase_levantate_instagram",
-  "done": null,
+  "done": "bc24c5b5",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
@@ -4634,7 +4634,7 @@
  },
  {
   "key": "frase_levantate_tiktok",
-  "done": null,
+  "done": "3bb46cac",
   "post": {
    "accountId": "74276",
    "platform": "tiktok",
