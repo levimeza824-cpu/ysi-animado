@@ -198,3 +198,11 @@ Las escenas viven en `canal/<nombre>.json`, con sus archivos en `canal/<nombre>/
 **Fe Animada: SOLO VIDEOS COMPLETOS (pedido del usuario, 15 dic 2026, tras el análisis de vidIQ):** las historias de ~2:30 dieron 44 de 45 suscriptores; los clips de 60 s ("momentos", m7) y los memes no rinden. NUNCA más publicar clips de 60 s ni memes en Fe Animada. Se borraron de Blotato los m7 del 15–18 dic (16 posts) y se cancelaron en la cola los del 19–24 dic. Siguen: el video completo de las 7 PM, sus 3 datos curiosos y las frases de las 12 PM (imágenes).
 
 **Fe Animada: 4 VIDEOS POR SEMANA (decidido por el usuario el 15 dic 2026; reemplaza "1 video por día"):** hasta el jue 24 dic sigue lo ya programado (1 diario, termina con Leprosos). Desde el vie 25 dic: lunes, miércoles, viernes y domingo a las 7 PM Lima (00:00Z del día siguiente), video completo en las 4 redes + 3 datos curiosos. Fechas: vie 25, dom 27, lun 28, mié 30 dic; vie 1, dom 3, lun 4, mié 6 ene (Reyes). Las frases de las 12 PM siguen diarias. Revisar con vidIQ a las 3 semanas (~15 ene 2027).
+
+**Dinero en 1 Minuto: plan vidIQ (pedido del usuario, 15 dic 2026; REEMPLAZA la frecuencia "1 short + 1 meme"):**
+- **1 solo formato:** short explicativo de 60–65 s con una "cuenta que duele" (cifra concreta que impacta, como "Rentas 30 años y le pagas al dueño MÁS de 5 MILLONES"). **Sin memes como videos aparte** (se borraron todos; si un meme sirve, va como gancho dentro del short).
+- **1 short al día, siempre a la 1 PM Lima (18:00Z)**; foto 11 AM (16:00Z) e historia 1:20 PM (18:20Z) del mismo día.
+- **Serie numerada "Cuenta que duele #N"**: en el título de YouTube (al final, " | Cuenta que duele #N") y como primera línea de los textos. Numeración: #1 casa (15 dic) … #23 colchón (6 ene). **El próximo short nuevo es el #24 y sale el jue 7 ene 2027.**
+- **Cada video cierra con una pregunta concreta** que se responde con un número o con A/B ("¿Cuánto pagas tú de renta? Coméntalo 👇"): la DICE LA VOZ al final y sale en pantalla, y es la línea 👇 de la descripción.
+- Calendario actual: 15–23 dic (#1–9, ya en Blotato), 24–30 dic los 7 nuevos (#10–16, en cola), 31 dic–3 ene (#17–20, en Blotato), 4–6 ene mbappe, vender, colchón (#21–23, en cola).
+- A futuro (vidIQ): un video largo horizontal para que aterrice quien se interesó; 100 % Shorts no monetiza rápido.
