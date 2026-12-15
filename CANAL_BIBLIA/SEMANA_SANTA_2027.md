@@ -32,5 +32,5 @@ Ese mismo día, la frase de las 12 PM va con el tema del capítulo.
 - Un capítulo de 14 min es como 6 videos de los actuales (~180 créditos cada uno).
 - **Opción A (todo animado):** ~150 imágenes + ~140 clips ≈ 1.000–1.100 créditos de Higgsfield por capítulo, ~9.500 por la serie.
 - **Opción B (mixta, recomendada):** clips solo en los momentos fuertes y el resto imágenes con movimiento de cámara ≈ 450–550 por capítulo, ~4.500 por la serie.
-- **Voz:** ~2.000 palabras por capítulo ≈ 12.000 créditos de ElevenLabs por capítulo (~110.000 la serie). Hace falta un plan de pago de ElevenLabs (además, el plan gratis no permite monetizar).
+- **Voz:** ~2.000 palabras por capítulo ≈ 12.000 créditos de ElevenLabs por capítulo (~110.000 la serie). El plan Pro actual (~675.000 créditos al mes) alcanza de sobra.
 - Preguntar siempre antes de gastar.
