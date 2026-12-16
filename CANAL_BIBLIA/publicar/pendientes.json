@@ -2810,7 +2810,7 @@
  },
  {
   "key": "din_billetera_instagram",
-  "done": null,
+  "done": "56bb2346",
   "post": {
    "accountId": "91904",
    "platform": "instagram",
@@ -2827,7 +2827,7 @@
  },
  {
   "key": "din_billetera_facebook",
-  "done": null,
+  "done": "1dedabc1",
   "post": {
    "accountId": "70152",
    "pageId": "1171848346011744",
@@ -2843,7 +2843,7 @@
  },
  {
   "key": "din_billetera_historia_ig",
-  "done": null,
+  "done": "8dcfdac7",
   "post": {
    "accountId": "91904",
    "platform": "instagram",
@@ -2857,7 +2857,7 @@
  },
  {
   "key": "din_billetera_historia_fb",
-  "done": null,
+  "done": "0a0dfe51",
   "post": {
    "accountId": "70152",
    "pageId": "1171848346011744",
