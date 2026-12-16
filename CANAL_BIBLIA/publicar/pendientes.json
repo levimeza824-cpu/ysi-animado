@@ -2769,7 +2769,7 @@
  },
  {
   "key": "din_billetera_youtube",
-  "done": null,
+  "done": "c24c8eaf",
   "post": {
    "accountId": "60949",
    "platform": "youtube",
@@ -2788,7 +2788,7 @@
  },
  {
   "key": "din_billetera_tiktok",
-  "done": null,
+  "done": "0c98deb6",
   "post": {
    "accountId": "73107",
    "platform": "tiktok",
@@ -4773,7 +4773,7 @@
  },
  {
   "key": "frase_pequeno_instagram",
-  "done": null,
+  "done": "d8ab6a67",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
@@ -4787,7 +4787,7 @@
  },
  {
   "key": "frase_pequeno_tiktok",
-  "done": null,
+  "done": "03e25e69",
   "post": {
    "accountId": "74276",
    "platform": "tiktok",
