@@ -7,7 +7,7 @@ from dsp import *  # noqa
 from instruments import pluck, pad, vibes, glock, timpani, cymbal, snare, brush, m2f
 from sfx_gen import clink
 
-TOTAL = 52.4
+TOTAL = 51.6
 r = rng(11)
 N = ns(TOTAL)
 voz, sr = read_wav(os.path.join(HERE, "voz", "voz48.wav")); assert sr == SR
@@ -41,15 +41,15 @@ put(M, pad([m2f(m) for m in [45, 52, 57, 60]], 5.6, vel=0.3, r=r, att=0.6, rel=1
 bass(25.1, 32.1, vel=0.5)               # Poisson sospecha / susurro
 put(M, pad([m2f(m) for m in [40, 47, 52, 56]], 3.0, vel=0.28, r=r, att=0.3, rel=0.8, warm=900), 29.6)  # susurro
 bass(32.1, 43.6, vel=0.6)               # el truco, paga, huye
-bass(43.6, 48.0, vel=0.45, quiet=True)  # vuelve
-vib(43.7, 48.0, [81, 79, 76, 75], 1.0, 0.3)
-put(M, pad([m2f(m) for m in [45, 52, 57, 64]], 4.4, vel=0.32, r=r, att=0.2, rel=1.5, warm=1500), 48.0)  # pregunta final
+bass(43.4, 47.55, vel=0.45, quiet=True)  # vuelve
+vib(43.5, 47.5, [81, 79, 76, 75], 1.0, 0.3)
+put(M, pad([m2f(m) for m in [45, 52, 57, 64]], 4.0, vel=0.32, r=r, att=0.2, rel=1.5, warm=1500), 47.55)  # pregunta final
 
 # golpes y efectos
 def whoosh(t, g=0.5, dur=0.45):
     n = ns(dur); x = colored(n, r, slope=-0.5); x = bp(x, 400, 4000)
     x = x * np.sin(np.linspace(0, np.pi, n)) ** 2; put(X, x / (np.abs(x).max() + 1e-9) * 0.5, t - dur * 0.6, g)
-for t in [4.04, 9.0, 12.8, 15.48, 19.68, 25.12, 27.92, 32.16, 38.96, 40.88, 43.68, 47.96]:
+for t in [4.04, 8.96, 12.88, 15.4, 19.68, 25.08, 27.84, 32.08, 38.84, 40.68, 43.39, 47.55]:
     whoosh(t, 0.35)
 put(X, timpani(m2f(33), vel=0.8, r=r, dur=2.0), 0.0, 0.8)          # golpe inicial
 put(X, cymbal(vel=0.35, r=r, dur=2.0), 2.4, 0.4)                    # "vendió la Torre Eiffel"
@@ -58,12 +58,12 @@ put(X, glock(m2f(88), vel=0.5, r=r, dur=1.0), 14.0, 0.5)           # placa falsa
 put(X, timpani(m2f(31), vel=0.7, r=r, dur=1.8), 22.4, 0.5)         # "desarmar"
 put(X, snare(vel=0.4, r=r, dur=0.3), 27.0, 0.5)                     # "sospechó"
 for k in range(5):                                                   # dinero: monedas
-    put(X, clink(r, f0=2600 + 300 * k, dur=0.15), 38.2 + k * 0.07, 0.35)
-put(X, glock(m2f(84), vel=0.5, r=r, dur=1.2), 38.24, 0.5); put(X, glock(m2f(91), vel=0.5, r=r, dur=1.2), 38.4, 0.5)
-n = ns(1.8); steam = bp(colored(n, r), 2000, 9000) * np.linspace(1, 0, n) ** 1.5; put(X, steam / np.abs(steam).max() * 0.3, 39.0, 0.6)  # vapor del tren
-put(X, timpani(m2f(29), vel=0.5, r=r, dur=2.0), 42.8, 0.5)         # vergüenza
-put(X, glock(m2f(93), vel=0.6, r=r, dur=1.4), 47.4, 0.6)           # guiño
-put(X, cymbal(vel=0.3, r=r, dur=2.5), 48.1, 0.35)
+    put(X, clink(r, f0=2600 + 300 * k, dur=0.15), 38.1 + k * 0.07, 0.35)
+put(X, glock(m2f(84), vel=0.5, r=r, dur=1.2), 38.16, 0.5); put(X, glock(m2f(91), vel=0.5, r=r, dur=1.2), 38.32, 0.5)
+n = ns(1.8); steam = bp(colored(n, r), 2000, 9000) * np.linspace(1, 0, n) ** 1.5; put(X, steam / np.abs(steam).max() * 0.3, 38.9, 0.6)  # vapor del tren
+put(X, timpani(m2f(29), vel=0.5, r=r, dur=2.0), 42.6, 0.5)         # vergüenza
+put(X, glock(m2f(93), vel=0.6, r=r, dur=1.4), 47.0, 0.6)           # guiño
+put(X, cymbal(vel=0.3, r=r, dur=2.5), 47.6, 0.35)
 
 M = norm_to(M, -27.0, mode="integrated") if False else M
 def lufs(x): return integrated(x)

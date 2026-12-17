@@ -2,23 +2,22 @@
 import os, subprocess, re
 H = os.path.dirname(os.path.abspath(__file__)); os.chdir(H)
 FONTDIR = os.path.join(H, "..", "_fuentes")
-TOTAL = 52.4; FPS = 30
+TOTAL = 51.6; FPS = 30
 # (inicio, fin, fuente, tipo, efecto)
-SEG = [
+SEG = [  # TODO animado (pedido del usuario 17 dic 2026): solo clips, nada de fotos
  (0.0, 4.04, "clips/c01.mp4", "clip", None),
- (4.04, 9.0, "img/e02.png", "img", "in"),
- (9.0, 12.8, "img/e03.png", "img", "in_fast"),
- (12.8, 15.48, "img/e04.png", "img", "in"),
- (15.48, 19.68, "img/e05.png", "img", "out"),
- (19.68, 25.12, "clips/c06.mp4", "clip", None),
- (25.12, 27.92, "img/e07.png", "img", "in_fast"),
- (27.92, 32.16, "clips/c08.mp4", "clip", None),
- (32.16, 35.6, "img/e04.png", "img", "face"),
- (35.6, 38.96, "clips/c09.mp4", "clip", "trim"),
- (38.96, 40.88, "clips/c10.mp4", "clip", "fast"),
- (40.88, 43.68, "img/e11.png", "img", "in"),
- (43.68, 47.96, "clips/c12.mp4", "clip", None),
- (47.96, TOTAL, "img/e01.png", "img", "in"),
+ (4.04, 8.96, "clips/c02.mp4", "clip", None),
+ (8.96, 12.88, "clips/c03.mp4", "clip", None),
+ (12.88, 15.4, "clips/c04.mp4", "clip", None),
+ (15.4, 19.68, "clips/c05.mp4", "clip", None),
+ (19.68, 25.08, "clips/c06.mp4", "clip", None),
+ (25.08, 27.84, "clips/c07.mp4", "clip", None),
+ (27.84, 32.08, "clips/c08.mp4", "clip", None),
+ (32.08, 38.84, "clips/c13.mp4", "clip", None),
+ (38.84, 40.68, "clips/c10.mp4", "clip", "fast"),
+ (40.68, 43.387, "clips/c11.mp4", "clip", None),
+ (43.387, 47.547, "clips/c12.mp4", "clip", None),
+ (47.547, TOTAL, "clips/c01.mp4", "clip", None),
 ]
 os.makedirs("tmp", exist_ok=True)
 def run(c): subprocess.run(c, check=True)
@@ -61,7 +60,7 @@ for k, (w, a, b) in enumerate(W):
     ev.append(f"Dialogue: 0,{ts(a)},{ts(end)},Pal,,0,0,0,,{{\\c{col}\\fscx70\\fscy70\\t(0,90,\\fscx108\\fscy108)\\t(90,160,\\fscx100\\fscy100)}}{txt}")
 # gancho arriba (primeros 3,2 s) y pregunta final
 ev.append(f"Dialogue: 1,{ts(0)},{ts(3.6)},Hook,,0,0,0,,{{\\fad(0,250)}}EL HOMBRE QUE\\N{{\\c&H0000E1FF&}}VENDIÓ LA TORRE EIFFEL")
-ev.append(f"Dialogue: 1,{ts(48.1)},{ts(TOTAL)},Hook,,0,0,0,,{{\\fad(150,0)}}COMENTA\\N{{\\c&H0000E1FF&}}SÍ o NO")
+ev.append(f"Dialogue: 1,{ts(47.6)},{ts(TOTAL)},Hook,,0,0,0,,{{\\fad(150,0)}}COMENTA\\N{{\\c&H0000E1FF&}}SÍ o NO")
 ass = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: 1080

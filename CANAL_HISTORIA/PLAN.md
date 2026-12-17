@@ -43,3 +43,9 @@ Las imágenes están en `ep01_torre_eiffel/prueba/`. IDs para usar como referenc
 - Imágenes: 12 escenas (gpt_image_2_6, 1 crédito c/u) en `img/`; 6 clips seedance_2_0_mini 4 s 720p en `clips/` (escenas 1, 6, 8, 9, 10, 12).
 - Gasto total: ~15 imágenes + ~24 de clips ≈ 39 créditos Higgsfield + 393 ElevenLabs.
 - Montaje: `make_sound.py` (pizzicato sigiloso + efectos) y `make_video.py` (fotos con zoom, clips, 1 palabra centrada Montserrat Black, palabras clave en amarillo, gancho arriba, cierre en loop con la escena 1).
+
+## Regla fija (pedido del usuario, 17 dic 2026): PURA ANIMACIÓN + narrador de siempre
+- Cada escena es un clip animado (seedance_2_0_mini 720p 9:16, 4–7 s). **Nada de fotos fijas con zoom.**
+- Narrador: **Orozco** (`MFczlrjgpEos5t8Rwlto`, eleven_v4), el de siempre. La voz Ernesto se descartó.
+- El ep01 se rehízo así (13 tramos, todos clips). Costo por episodio ≈ 12 imágenes + ~13 clips ≈ 70 créditos Higgsfield + ~380 ElevenLabs.
+- Aplica desde la parte 2 en adelante.
