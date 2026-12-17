@@ -36,3 +36,10 @@ Las imágenes están en `ep01_torre_eiffel/prueba/`. IDs para usar como referenc
 - París 1925, escenario: `3bbd8c46-43d3-4701-990e-43e5852670f6`
 - Escena 1 (Lustig y la torre): `02ede0b2-158a-45f9-9023-56f4213b297f`
 - Escena 2 (el susurro en el hotel): `c7cf7d7e-b7fd-4b4e-8cb8-eed27a68f39a`
+
+## Episodio 1 terminado (17 dic 2026)
+- Video: `ep01_torre_eiffel/historia_chueca_ep01_torre_eiffel.mp4` (52,4 s, 9:16, −16 LUFS, sin negros ni congelados).
+- Voz: ElevenLabs **Ernesto - Mischievous and Witty** (`MS8Qo3Hvu9TAfl6zv8lS`, latino, pícaro), eleven_v4, 1 toma, 393 créditos. Voz propuesta para todo el canal.
+- Imágenes: 12 escenas (gpt_image_2_6, 1 crédito c/u) en `img/`; 6 clips seedance_2_0_mini 4 s 720p en `clips/` (escenas 1, 6, 8, 9, 10, 12).
+- Gasto total: ~15 imágenes + ~24 de clips ≈ 39 créditos Higgsfield + 393 ElevenLabs.
+- Montaje: `make_sound.py` (pizzicato sigiloso + efectos) y `make_video.py` (fotos con zoom, clips, 1 palabra centrada Montserrat Black, palabras clave en amarillo, gancho arriba, cierre en loop con la escena 1).
