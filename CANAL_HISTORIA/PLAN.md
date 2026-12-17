@@ -28,3 +28,11 @@ Prompts: `oficina/ESTILO_25D_PROMPTS.md`.
 - Higgsfield: unos 25 a 35 créditos (12 imágenes y 10 clips seedance mini de 4–5 s).
 - ElevenLabs: la voz.
 - Hay que preguntar antes de cada gasto.
+
+## Prueba de estilo (17 dic 2026, 5 créditos de Higgsfield, gpt_image_2_6)
+Las imágenes están en `ep01_torre_eiffel/prueba/`. IDs para usar como referencia (image_references):
+- Lustig, hoja de personaje: `529b3ad3-d814-46d6-905f-eee63665acda`
+- Poisson, hoja de personaje: `ea9b8b7b-b732-44a5-8aaf-8966bb873fd7`
+- París 1925, escenario: `3bbd8c46-43d3-4701-990e-43e5852670f6`
+- Escena 1 (Lustig y la torre): `02ede0b2-158a-45f9-9023-56f4213b297f`
+- Escena 2 (el susurro en el hotel): `c7cf7d7e-b7fd-4b4e-8cb8-eed27a68f39a`
