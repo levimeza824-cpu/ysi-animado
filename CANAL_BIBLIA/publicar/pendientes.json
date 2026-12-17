@@ -2899,7 +2899,7 @@
  },
  {
   "key": "din_dosxuno_youtube",
-  "done": null,
+  "done": "9388c31e",
   "post": {
    "accountId": "60949",
    "platform": "youtube",
@@ -3015,7 +3015,7 @@
  },
  {
   "key": "din_dosxuno_foto_fb",
-  "done": null,
+  "done": "66ed8d9e",
   "post": {
    "accountId": "70152",
    "pageId": "1171848346011744",
@@ -4810,7 +4810,7 @@
  },
  {
   "key": "frase_descanso_facebook",
-  "done": null,
+  "done": "5f3c7c04",
   "post": {
    "accountId": "70152",
    "platform": "facebook",
@@ -4824,7 +4824,7 @@
  },
  {
   "key": "frase_descanso_instagram",
-  "done": null,
+  "done": "7f7a0e51",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
@@ -4838,7 +4838,7 @@
  },
  {
   "key": "frase_descanso_tiktok",
-  "done": null,
+  "done": "b4623bc4",
   "post": {
    "accountId": "74276",
    "platform": "tiktok",
