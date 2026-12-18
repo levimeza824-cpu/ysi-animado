@@ -1,0 +1,605 @@
+[
+ {
+  "index": 1,
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "medias": [
+    {
+     "value": "cc6f3180-8439-4341-903f-48ffce8afae2",
+     "role": "image_references"
+    }
+   ],
+   "prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. Setting: USA, November 1971, a Boeing 727 airliner flight from Portland to Seattle, rainy night. Suspenseful mystery movie tone, no blood, no violence, no explosions. No text, no letters, no logos, no numbers. Scene: Night airliner cabin, 1970s seats: in the very last row sits Dan Cooper (dark suit, black tie, sunglasses) with a brown briefcase on his lap, calm; passengers in front read magazines, unaware."
+  }
+ },
+ {
+  "index": 2,
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "medias": [
+    {
+     "value": "cc6f3180-8439-4341-903f-48ffce8afae2",
+     "role": "image_references"
+    }
+   ],
+   "prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. Setting: USA, November 1971, a Boeing 727 airliner flight from Portland to Seattle, rainy night. Suspenseful mystery movie tone, no blood, no violence, no explosions. No text, no letters, no logos, no numbers. Scene: The flight attendant smiles politely and slips a small folded note into her handbag without reading it, in the plane's rear galley."
+  }
+ },
+ {
+  "index": 3,
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "medias": [
+    {
+     "value": "cc6f3180-8439-4341-903f-48ffce8afae2",
+     "role": "image_references"
+    }
+   ],
+   "prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. Setting: USA, November 1971, a Boeing 727 airliner flight from Portland to Seattle, rainy night. Suspenseful mystery movie tone, no blood, no violence, no explosions. No text, no letters, no logos, no numbers. Scene: Close-up: a canvas bag stuffed with bundles of old green twenty-dollar bills on an airplane seat, dim cabin light."
+  }
+ },
+ {
+  "index": 4,
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "medias": [
+    {
+     "value": "cc521cab-20c3-4d7f-bb7f-3bb405ba1175",
+     "role": "image_references"
+    }
+   ],
+   "prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. Setting: USA, November 1971, a Boeing 727 airliner flight from Portland to Seattle, rainy night. Suspenseful mystery movie tone, no blood, no violence, no explosions. No text, no letters, no logos, no numbers. Scene: Exterior night: a 1970s jet airliner flying through rain clouds with its rear tail staircase lowered open, rain streaks, lightning far away."
+  }
+ },
+ {
+  "index": 5,
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "medias": [
+    {
+     "value": "cc6f3180-8439-4341-903f-48ffce8afae2",
+     "role": "image_references"
+    },
+    {
+     "value": "cc521cab-20c3-4d7f-bb7f-3bb405ba1175",
+     "role": "image_references"
+    }
+   ],
+   "prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. Setting: USA, November 1971, a Boeing 727 airliner flight from Portland to Seattle, rainy night. Suspenseful mystery movie tone, no blood, no violence, no explosions. No text, no letters, no logos, no numbers. Scene: Exterior night storm: Dan Cooper in his dark suit jumps from the lowered rear staircase of the jet into the dark rain, parachute pack on his back, money bag tied to his waist."
+  }
+ },
+ {
+  "index": 6,
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "medias": [
+    {
+     "value": "cc6f3180-8439-4341-903f-48ffce8afae2",
+     "role": "image_references"
+    }
+   ],
+   "prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. Setting: USA, November 1971, a Boeing 727 airliner flight from Portland to Seattle, rainy night. Suspenseful mystery movie tone, no blood, no violence, no explosions. No text, no letters, no logos, no numbers. Scene: Mysterious silhouette of Dan Cooper in a dark suit standing alone among tall pine trees in heavy rain at night, seen from behind; unknown fate."
+  }
+ },
+ {
+  "index": 7,
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "medias": [
+    {
+     "value": "341ce2f0-83ae-42f0-ad70-0efd2aa4be08",
+     "role": "image_references"
+    }
+   ],
+   "prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. Setting: USA, November 1971, a Boeing 727 airliner flight from Portland to Seattle, rainy night. Suspenseful mystery movie tone, no blood, no violence, no explosions. No text, no letters, no logos, no numbers. Scene: Sunny riverbank sand: small child's hands dig up old rotten bundles of twenty-dollar bills; river in the background."
+  }
+ },
+ {
+  "index": 8,
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "medias": [
+    {
+     "value": "cc6f3180-8439-4341-903f-48ffce8afae2",
+     "role": "image_references"
+    }
+   ],
+   "prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. Setting: USA, November 1971, a Boeing 727 airliner flight from Portland to Seattle, rainy night. Suspenseful mystery movie tone, no blood, no violence, no explosions. No text, no letters, no logos, no numbers. Scene: Portland airport terminal 1971 at night, rain on big windows, autumn Thanksgiving decorations, travelers with suitcases, a jet waiting outside."
+  }
+ },
+ {
+  "index": 9,
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "medias": [
+    {
+     "value": "cc6f3180-8439-4341-903f-48ffce8afae2",
+     "role": "image_references"
+    }
+   ],
+   "prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. Setting: USA, November 1971, a Boeing 727 airliner flight from Portland to Seattle, rainy night. Suspenseful mystery movie tone, no blood, no violence, no explosions. No text, no letters, no logos, no numbers. Scene: Dan Cooper at the airline ticket counter calmly paying for a ticket in cash, the clerk smiles, briefcase in his other hand."
+  }
+ },
+ {
+  "index": 10,
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "medias": [
+    {
+     "value": "cc6f3180-8439-4341-903f-48ffce8afae2",
+     "role": "image_references"
+    }
+   ],
+   "prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. Setting: USA, November 1971, a Boeing 727 airliner flight from Portland to Seattle, rainy night. Suspenseful mystery movie tone, no blood, no violence, no explosions. No text, no letters, no logos, no numbers. Scene: Inside the cabin, Dan Cooper in the last row orders a drink from the smiling flight attendant, a glass of whisky on his tray."
+  }
+ },
+ {
+  "index": 11,
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "medias": [
+    {
+     "value": "cc521cab-20c3-4d7f-bb7f-3bb405ba1175",
+     "role": "image_references"
+    }
+   ],
+   "prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. Setting: USA, November 1971, a Boeing 727 airliner flight from Portland to Seattle, rainy night. Suspenseful mystery movie tone, no blood, no violence, no explosions. No text, no letters, no logos, no numbers. Scene: Exterior: the 1970s jet airliner takes off from a wet runway at night, runway lights, spray of rain water, city lights behind."
+  }
+ },
+ {
+  "index": 12,
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "medias": [
+    {
+     "value": "cc6f3180-8439-4341-903f-48ffce8afae2",
+     "role": "image_references"
+    }
+   ],
+   "prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. Setting: USA, November 1971, a Boeing 727 airliner flight from Portland to Seattle, rainy night. Suspenseful mystery movie tone, no blood, no violence, no explosions. No text, no letters, no logos, no numbers. Scene: Close-up: Dan Cooper's hand calmly passes a small folded white note to the flight attendant sitting in the jump seat next to him."
+  }
+ },
+ {
+  "index": 13,
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "medias": [
+    {
+     "value": "cc6f3180-8439-4341-903f-48ffce8afae2",
+     "role": "image_references"
+    }
+   ],
+   "prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. Setting: USA, November 1971, a Boeing 727 airliner flight from Portland to Seattle, rainy night. Suspenseful mystery movie tone, no blood, no violence, no explosions. No text, no letters, no logos, no numbers. Scene: Dan Cooper leans toward the flight attendant and whispers; her eyes go wide in shock, she freezes; dramatic rim light."
+  }
+ },
+ {
+  "index": 14,
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "medias": [
+    {
+     "value": "cc6f3180-8439-4341-903f-48ffce8afae2",
+     "role": "image_references"
+    }
+   ],
+   "prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. Setting: USA, November 1971, a Boeing 727 airliner flight from Portland to Seattle, rainy night. Suspenseful mystery movie tone, no blood, no violence, no explosions. No text, no letters, no logos, no numbers. Scene: Close-up: Dan Cooper opens his brown briefcase slightly: inside, tangled colored wires and several red cylinders and a battery; the flight attendant gasps. No explosion."
+  }
+ },
+ {
+  "index": 15,
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "medias": [
+    {
+     "value": "cc521cab-20c3-4d7f-bb7f-3bb405ba1175",
+     "role": "image_references"
+    }
+   ],
+   "prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. Setting: USA, November 1971, a Boeing 727 airliner flight from Portland to Seattle, rainy night. Suspenseful mystery movie tone, no blood, no violence, no explosions. No text, no letters, no logos, no numbers. Scene: On a dark rainy airport tarmac: a canvas money bag and four parachute packs placed on a cart under floodlights, next to the jet's front stairs."
+  }
+ },
+ {
+  "index": 16,
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "medias": [
+    {
+     "value": "cc521cab-20c3-4d7f-bb7f-3bb405ba1175",
+     "role": "image_references"
+    }
+   ],
+   "prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. Setting: USA, November 1971, a Boeing 727 airliner flight from Portland to Seattle, rainy night. Suspenseful mystery movie tone, no blood, no violence, no explosions. No text, no letters, no logos, no numbers. Scene: Exterior night: the jet airliner circles slowly above the glittering lights of Seattle city in the rain, seen from above."
+  }
+ },
+ {
+  "index": 17,
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "medias": [
+    {
+     "value": "cc6f3180-8439-4341-903f-48ffce8afae2",
+     "role": "image_references"
+    }
+   ],
+   "prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. Setting: USA, November 1971, a Boeing 727 airliner flight from Portland to Seattle, rainy night. Suspenseful mystery movie tone, no blood, no violence, no explosions. No text, no letters, no logos, no numbers. Scene: Cabin: relaxed passengers read magazines and sleep, totally unaware; at the back, Dan Cooper sits calmly smoking with sunglasses on."
+  }
+ },
+ {
+  "index": 18,
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "medias": [
+    {
+     "value": "cc6f3180-8439-4341-903f-48ffce8afae2",
+     "role": "image_references"
+    },
+    {
+     "value": "cc521cab-20c3-4d7f-bb7f-3bb405ba1175",
+     "role": "image_references"
+    }
+   ],
+   "prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. Setting: USA, November 1971, a Boeing 727 airliner flight from Portland to Seattle, rainy night. Suspenseful mystery movie tone, no blood, no violence, no explosions. No text, no letters, no logos, no numbers. Scene: Rainy tarmac at night under floodlights: relieved passengers in 1970s coats walk down the jet's FRONT stairs and hurry away toward the terminal. NO parachutes, NO man in sunglasses, nobody in the sky."
+  }
+ },
+ {
+  "index": 19,
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "medias": [
+    {
+     "value": "341ce2f0-83ae-42f0-ad70-0efd2aa4be08",
+     "role": "image_references"
+    }
+   ],
+   "prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. Setting: USA, November 1971, a Boeing 727 airliner flight from Portland to Seattle, rainy night. Suspenseful mystery movie tone, no blood, no violence, no explosions. No text, no letters, no logos, no numbers. Scene: 1971 FBI office: agents photograph thousands of twenty-dollar bills one by one with a big old camera on a stand, piles of money on tables."
+  }
+ },
+ {
+  "index": 20,
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "medias": [
+    {
+     "value": "341ce2f0-83ae-42f0-ad70-0efd2aa4be08",
+     "role": "image_references"
+    }
+   ],
+   "prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. Setting: USA, November 1971, a Boeing 727 airliner flight from Portland to Seattle, rainy night. Suspenseful mystery movie tone, no blood, no violence, no explosions. No text, no letters, no logos, no numbers. Scene: Cockpit at night: the airline pilot listens to the intercom, worried, gripping the controls, glowing analog instruments."
+  }
+ },
+ {
+  "index": 21,
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "medias": [
+    {
+     "value": "cc521cab-20c3-4d7f-bb7f-3bb405ba1175",
+     "role": "image_references"
+    }
+   ],
+   "prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. Setting: USA, November 1971, a Boeing 727 airliner flight from Portland to Seattle, rainy night. Suspenseful mystery movie tone, no blood, no violence, no explosions. No text, no letters, no logos, no numbers. Scene: Exterior night: the jet flies low and slow over endless dark pine forests and mountains, landing gear down and rear staircase open, rain."
+  }
+ },
+ {
+  "index": 22,
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "medias": [
+    {
+     "value": "cc6f3180-8439-4341-903f-48ffce8afae2",
+     "role": "image_references"
+    }
+   ],
+   "prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. Setting: USA, November 1971, a Boeing 727 airliner flight from Portland to Seattle, rainy night. Suspenseful mystery movie tone, no blood, no violence, no explosions. No text, no letters, no logos, no numbers. Scene: Empty rear cabin at night: Dan Cooper alone, ties the money bag to his body and straps on a parachute; the cockpit door far away is closed; red light."
+  }
+ },
+ {
+  "index": 23,
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "medias": [
+    {
+     "value": "cc521cab-20c3-4d7f-bb7f-3bb405ba1175",
+     "role": "image_references"
+    }
+   ],
+   "prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. Setting: USA, November 1971, a Boeing 727 airliner flight from Portland to Seattle, rainy night. Suspenseful mystery movie tone, no blood, no violence, no explosions. No text, no letters, no logos, no numbers. Scene: Exterior: wild night storm over dark forested mountains and a river, rain and wind, lightning flash; nobody visible."
+  }
+ },
+ {
+  "index": 24,
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "medias": [
+    {
+     "value": "341ce2f0-83ae-42f0-ad70-0efd2aa4be08",
+     "role": "image_references"
+    }
+   ],
+   "prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. Setting: USA, November 1971, a Boeing 727 airliner flight from Portland to Seattle, rainy night. Suspenseful mystery movie tone, no blood, no violence, no explosions. No text, no letters, no logos, no numbers. Scene: Cockpit: the pilot and copilot look back over their shoulders, startled, as the plane's tail bumps; instruments flicker."
+  }
+ },
+ {
+  "index": 25,
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "medias": [
+    {
+     "value": "cc6f3180-8439-4341-903f-48ffce8afae2",
+     "role": "image_references"
+    }
+   ],
+   "prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. Setting: USA, November 1971, a Boeing 727 airliner flight from Portland to Seattle, rainy night. Suspenseful mystery movie tone, no blood, no violence, no explosions. No text, no letters, no logos, no numbers. Scene: After landing, the empty rear cabin under bright lights: a black clip-on tie lies on a seat next to two parachutes; nobody there; eerie."
+  }
+ },
+ {
+  "index": 26,
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "medias": [
+    {
+     "value": "341ce2f0-83ae-42f0-ad70-0efd2aa4be08",
+     "role": "image_references"
+    }
+   ],
+   "prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. Setting: USA, November 1971, a Boeing 727 airliner flight from Portland to Seattle, rainy night. Suspenseful mystery movie tone, no blood, no violence, no explosions. No text, no letters, no logos, no numbers. Scene: Daytime search in a misty pine forest: soldiers and FBI agents walk in a line with search dogs, a 1970s helicopter above."
+  }
+ },
+ {
+  "index": 27,
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "medias": [
+    {
+     "value": "cc521cab-20c3-4d7f-bb7f-3bb405ba1175",
+     "role": "image_references"
+    }
+   ],
+   "prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. Setting: USA, November 1971, a Boeing 727 airliner flight from Portland to Seattle, rainy night. Suspenseful mystery movie tone, no blood, no violence, no explosions. No text, no letters, no logos, no numbers. Scene: Rainy forest floor with ferns and moss, totally empty, a lone search flashlight beam; nothing found; mysterious."
+  }
+ },
+ {
+  "index": 28,
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "medias": [
+    {
+     "value": "341ce2f0-83ae-42f0-ad70-0efd2aa4be08",
+     "role": "image_references"
+    }
+   ],
+   "prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. Setting: USA, November 1971, a Boeing 727 airliner flight from Portland to Seattle, rainy night. Suspenseful mystery movie tone, no blood, no violence, no explosions. No text, no letters, no logos, no numbers. Scene: FBI office: the agent stares at a big cork board covered with many photos of different men and red strings, overwhelmed."
+  }
+ },
+ {
+  "index": 29,
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "medias": [
+    {
+     "value": "cc6f3180-8439-4341-903f-48ffce8afae2",
+     "role": "image_references"
+    }
+   ],
+   "prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. Setting: USA, November 1971, a Boeing 727 airliner flight from Portland to Seattle, rainy night. Suspenseful mystery movie tone, no blood, no violence, no explosions. No text, no letters, no logos, no numbers. Scene: Close-up of a 1970s newspaper printing press rolling out newspapers with a drawn sketch of a man in sunglasses on the front page (no readable text). Only one press worker in overalls. NO flight attendant, NO man in a suit, no other people."
+  }
+ },
+ {
+  "index": 30,
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "medias": [
+    {
+     "value": "341ce2f0-83ae-42f0-ad70-0efd2aa4be08",
+     "role": "image_references"
+    }
+   ],
+   "prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. Setting: USA, November 1971, a Boeing 727 airliner flight from Portland to Seattle, rainy night. Suspenseful mystery movie tone, no blood, no violence, no explosions. No text, no letters, no logos, no numbers. Scene: Sunny day 1980 on a sandy bank of the wide Columbia River: a family picnic, the boy Brian in a red jacket digs in the sand with a stick to make a campfire."
+  }
+ },
+ {
+  "index": 31,
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "medias": [
+    {
+     "value": "341ce2f0-83ae-42f0-ad70-0efd2aa4be08",
+     "role": "image_references"
+    }
+   ],
+   "prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors.  Suspenseful mystery movie tone, no blood, no violence, no explosions. No text, no letters, no logos, no numbers. Setting: USA, February 1980, sandy beach of the Columbia River on a sunny cold afternoon, bright daylight, NO rain, NO airplane. Scene: The 8-year-old boy Brian (red jacket) kneels in the sand and lifts rotten bundles of old twenty-dollar bills, amazed; only his family picnic in the background. NO agent, NO man in a suit."
+  }
+ },
+ {
+  "index": 32,
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "medias": [
+    {
+     "value": "341ce2f0-83ae-42f0-ad70-0efd2aa4be08",
+     "role": "image_references"
+    }
+   ],
+   "prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors.  Suspenseful mystery movie tone, no blood, no violence, no explosions. No text, no letters, no logos, no numbers. Setting: USA, 1980, FBI office with desks, filing cabinets and a window, daytime. Scene: The FBI agent at his office desk compares old rotten twenty-dollar bills with a long printed list using a magnifying glass, eyebrows raised in shock. Not inside an airplane."
+  }
+ },
+ {
+  "index": 33,
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "medias": [
+    {
+     "value": "cc521cab-20c3-4d7f-bb7f-3bb405ba1175",
+     "role": "image_references"
+    }
+   ],
+   "prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. Setting: USA, November 1971, a Boeing 727 airliner flight from Portland to Seattle, rainy night. Suspenseful mystery movie tone, no blood, no violence, no explosions. No text, no letters, no logos, no numbers. Scene: The wide Columbia River at dusk flowing past dark forests, mist on the water, mysterious and quiet; nobody."
+  }
+ },
+ {
+  "index": 34,
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "medias": [
+    {
+     "value": "341ce2f0-83ae-42f0-ad70-0efd2aa4be08",
+     "role": "image_references"
+    }
+   ],
+   "prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. Setting: USA, November 1971, a Boeing 727 airliner flight from Portland to Seattle, rainy night. Suspenseful mystery movie tone, no blood, no violence, no explosions. No text, no letters, no logos, no numbers. Scene: Modern FBI office 2016: the agent closes a thick old case folder and puts it on a shelf of archived boxes, sigh, lamp light."
+  }
+ },
+ {
+  "index": 35,
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "medias": [
+    {
+     "value": "cc521cab-20c3-4d7f-bb7f-3bb405ba1175",
+     "role": "image_references"
+    }
+   ],
+   "prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. Setting: USA, November 1971, a Boeing 727 airliner flight from Portland to Seattle, rainy night. Suspenseful mystery movie tone, no blood, no violence, no explosions. No text, no letters, no logos, no numbers. Scene: Teaser: dense Amazon rainforest of Colombia, giant trees and fog: four indigenous children seen from behind walk together, the oldest girl (13) carries a baby, mysterious and brave."
+  }
+ }
+]

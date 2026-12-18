@@ -114,3 +114,35 @@ fuga de alcatraz, escape de alcatraz, frank morris, hermanos anglin, john anglin
 **TikTok / Facebook (texto corto):**
 3 hombres escaparon de Alcatraz con cucharas… y nadie los volvió a ver 🌊 ¿Se ahogaron o escaparon? Comenta 1 o 2 👇 Sígueme para la historia del hombre del paracaídas 🔔
 #HistoriaChueca #Alcatraz #MisteriosSinResolver #HistoriasReales #DatosCuriosos
+
+---
+
+## Video 5: título y descripción
+
+**Título:** Secuestró un avión, cobró $200.000… y saltó en plena tormenta | Historia Chueca #5
+
+**Descripción:**
+¿Murió esa noche… o se salió con la suya? ✈️
+
+El 24 de noviembre de 1971, un hombre tranquilo de traje y lentes oscuros subió a un avión en Portland. En pleno vuelo le dijo a la azafata que tenía una bomba, pidió 200.000 dólares y 4 paracaídas… y saltó de noche, en medio de una tormenta. Nunca lo encontraron. Pero 9 años después, un niño de 8 años encontró algo en la orilla de un río…
+
+👇 ¿Tú qué crees? Comenta 1 o 2
+1️⃣ Murió esa noche
+2️⃣ Se salió con la suya
+
+⏭️ En el próximo video: 4 hermanitos quedaron solos 40 días en la selva de Colombia… y lo que gritaron al encontrarlos te va a romper el corazón.
+🔔 Suscríbete y activa la campanita para no perdértelo.
+
+Fuentes: FBI (caso D. B. Cooper / NORJAK), Smithsonian Magazine, Washington State Historical Society.
+
+#historia #dbcooper #historiasreales
+
+## Etiquetas del video #5 (D. B. Cooper)
+d b cooper, db cooper, secuestro aéreo, el hombre que saltó del avión, caso norjak, misterio sin resolver, fbi, 1971, boeing 727, portland seattle, dinero en el río columbia, brian ingram, historia real, historia animada, historia chueca, datos curiosos, true crime español, shorts historia, misterios de la historia
+
+## Hashtags del video #5
+#HistoriaChueca #HistoriasReales #DBCooper #MisteriosSinResolver #TrueCrime #FBI #DatosCuriosos #HistoriaAnimada #Shorts
+
+**TikTok / Facebook (texto corto):**
+Secuestró un avión, cobró $200.000… y saltó en plena tormenta ✈️ Nunca lo encontraron. ¿Murió o se salió con la suya? Comenta 1 o 2 👇 Sígueme para la historia de los 4 hermanitos de Colombia 🔔
+#HistoriaChueca #DBCooper #MisteriosSinResolver #HistoriasReales #DatosCuriosos
