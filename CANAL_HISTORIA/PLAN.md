@@ -67,6 +67,7 @@ Las imágenes están en `ep01_torre_eiffel/prueba/`. IDs para usar como referenc
   - ep04 Alcatraz: lun 22 dic 00:00Z = dom 21 dic 7 PM Lima (YT 06c764d0, FB d957c834, TT 68b04e01).
   - ep05 D. B. Cooper: mar 23 dic 00:00Z = lun 22 dic 7 PM Lima (YT ffdd8f89, FB 70941875, TT 79f0a073).
   - ep06 Los 4 hermanitos de Colombia: mié 24 dic 00:00Z = mar 23 dic 7 PM Lima (YT 837b1074, FB de0ea247, TT 0b82c455).
+- ep07 La cueva de Tailandia: sáb 27 dic 00:00Z = vie 26 dic 7 PM Lima (YT abc97850, FB 2364a9e8, TT c618249c).
 
 ## Nueva línea (pedido del usuario, 18 dic 2026)
 Seguir con Historia Chueca, pero con **historias de países** (EE. UU., Panamá, Brasil, Perú, Italia y otros): historias muy hermosas, llamativas e interesantes. Mismo formato (2:30–3:00, animado, voz de Erick, pregunta abierta con respuesta al final, llamados a la acción). Cada guion se aprueba antes de gastar.
