@@ -61,3 +61,6 @@ Las imágenes están en `ep01_torre_eiffel/prueba/`. IDs para usar como referenc
   - YouTube: https://www.youtube.com/watch?v=JDkX09dt7FM
   - Facebook: https://facebook.com/reel/2418364382327998/
   - TikTok: https://www.tiktok.com/@historiachuecaoficial/video/7720527504523513108
+- Programados en Blotato (18 dic 2026), 7 PM Lima, YouTube + Facebook + TikTok con portada como primer cuadro:
+  - ep02 Lustig y Capone: sáb 19 dic 00:00Z (YT a409549e, FB 47683988, TT 19e641e0).
+  - ep03 Yamaguchi: dom 20 dic 00:00Z (YT db3342d6, FB 59227cc7, TT 91a88add).

@@ -206,3 +206,5 @@ Las escenas viven en `canal/<nombre>.json`, con sus archivos en `canal/<nombre>/
 - **Cada video cierra con una pregunta concreta** que se responde con un número o con A/B ("¿Cuánto pagas tú de renta? Coméntalo 👇"): la DICE LA VOZ al final y sale en pantalla, y es la línea 👇 de la descripción.
 - Calendario actual: 15–23 dic (#1–9, ya en Blotato), 24–30 dic los 7 nuevos (#10–16, en cola), 31 dic–3 ene (#17–20, en Blotato), 4–6 ene mbappe, vender, colchón (#21–23, en cola).
 - A futuro (vidIQ): un video largo horizontal para que aterrice quien se interesó; 100 % Shorts no monetiza rápido.
+
+**Fe Animada: SOLO VIDEOS (pedido del usuario, 18 dic 2026; reemplaza "Frases de Jesús" y los 3 datos curiosos):** en Fe Animada se publican únicamente videos, en Facebook, YouTube, TikTok e Instagram. Nada de fotos: ni frases de las 12 PM ni carruseles "¿Sabías esto?". El 18 dic se borraron de Blotato las 54 fotos programadas (18–28 dic; respaldo en `CANAL_BIBLIA/publicar/fotos_borradas_18dic.json`).
