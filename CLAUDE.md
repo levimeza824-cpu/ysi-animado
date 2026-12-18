@@ -208,3 +208,5 @@ Las escenas viven en `canal/<nombre>.json`, con sus archivos en `canal/<nombre>/
 - A futuro (vidIQ): un video largo horizontal para que aterrice quien se interesó; 100 % Shorts no monetiza rápido.
 
 **Fe Animada: SOLO VIDEOS (pedido del usuario, 18 dic 2026; reemplaza "Frases de Jesús" y los 3 datos curiosos):** en Fe Animada se publican únicamente videos, en Facebook, YouTube, TikTok e Instagram. Nada de fotos: ni frases de las 12 PM ni carruseles "¿Sabías esto?". El 18 dic se borraron de Blotato las 54 fotos programadas (18–28 dic; respaldo en `CANAL_BIBLIA/publicar/fotos_borradas_18dic.json`).
+
+**Dinero en 1 Minuto: SOLO VIDEOS (pedido del usuario, 18 dic 2026; reemplaza la foto de las 11 AM y la historia de la 1:20 PM):** en todas las marcas se publican únicamente videos, sin fotos, historias ni carruseles. El 18 dic se borraron de Blotato las 58 fotos e historias programadas de Dinero en 1 Minuto (18 dic – 3 ene) y se cancelaron las que esperaban en `pendientes.json`. Copia de respaldo en `oficina/fotos_borradas_18dic.json`.
