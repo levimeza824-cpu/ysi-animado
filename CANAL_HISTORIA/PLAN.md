@@ -65,3 +65,7 @@ Las imágenes están en `ep01_torre_eiffel/prueba/`. IDs para usar como referenc
   - ep02 Lustig y Capone: sáb 19 dic 00:00Z (YT a409549e, FB 47683988, TT 19e641e0).
   - ep03 Yamaguchi: dom 20 dic 00:00Z (YT db3342d6, FB 59227cc7, TT 91a88add).
   - ep04 Alcatraz: lun 22 dic 00:00Z = dom 21 dic 7 PM Lima (YT 06c764d0, FB d957c834, TT 68b04e01).
+
+## Nueva línea (pedido del usuario, 18 dic 2026)
+Seguir con Historia Chueca, pero con **historias de países** (EE. UU., Panamá, Brasil, Perú, Italia y otros): historias muy hermosas, llamativas e interesantes. Mismo formato (2:30–3:00, animado, voz de Erick, pregunta abierta con respuesta al final, llamados a la acción). Cada guion se aprueba antes de gastar.
+Ideas propuestas (18 dic): Perú, el niño que guio al explorador a Machu Picchu · Perú, los chasquis que llevaban pescado fresco del mar al Inca · Brasil, el día que Río fue la capital de un imperio europeo (1808) · Brasil, los mensajes escondidos dentro del Cristo Redentor · Panamá, los barcos que suben una montaña de agua (el Canal) · Italia, Venecia construida sobre un bosque bajo el agua · EE. UU., la Estatua de la Libertad pagada con monedas de 120.000 personas · Colombia, la balsa de oro de El Dorado que encontraron unos campesinos · Chile, los 33 mineros · Bolivia y Perú, las islas flotantes de los Uros.
