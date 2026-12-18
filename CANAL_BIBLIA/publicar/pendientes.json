@@ -3159,7 +3159,7 @@
  },
  {
   "key": "din_tarjetacaja_youtube",
-  "done": null,
+  "done": "1f11c8f9",
   "post": {
    "accountId": "60949",
    "platform": "youtube",
@@ -3178,7 +3178,7 @@
  },
  {
   "key": "din_tarjetacaja_tiktok",
-  "done": null,
+  "done": "53a8f757",
   "post": {
    "accountId": "73107",
    "platform": "tiktok",
@@ -3200,7 +3200,7 @@
  },
  {
   "key": "din_tarjetacaja_instagram",
-  "done": null,
+  "done": "eab883e9",
   "post": {
    "accountId": "91904",
    "platform": "instagram",
@@ -3217,7 +3217,7 @@
  },
  {
   "key": "din_tarjetacaja_facebook",
-  "done": null,
+  "done": "f1e6b957",
   "post": {
    "accountId": "70152",
    "pageId": "1171848346011744",
@@ -3233,7 +3233,7 @@
  },
  {
   "key": "din_tarjetacaja_historia_ig",
-  "done": null,
+  "done": "c91aa196",
   "post": {
    "accountId": "91904",
    "platform": "instagram",
@@ -3247,7 +3247,7 @@
  },
  {
   "key": "din_tarjetacaja_historia_fb",
-  "done": null,
+  "done": "2a10f10f",
   "post": {
    "accountId": "70152",
    "pageId": "1171848346011744",
@@ -3392,7 +3392,7 @@
  },
  {
   "key": "din_vecino_foto_ig",
-  "done": null,
+  "done": "00dd275d",
   "post": {
    "accountId": "91904",
    "platform": "instagram",
@@ -3405,7 +3405,7 @@
  },
  {
   "key": "din_vecino_foto_fb",
-  "done": null,
+  "done": "42f5a002",
   "post": {
    "accountId": "70152",
    "pageId": "1171848346011744",
@@ -4926,7 +4926,7 @@
  },
  {
   "key": "frase_terminado_instagram",
-  "done": null,
+  "done": "555740f1",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
@@ -4940,7 +4940,7 @@
  },
  {
   "key": "frase_terminado_tiktok",
-  "done": null,
+  "done": "12fbf1c3",
   "post": {
    "accountId": "74276",
    "platform": "tiktok",
