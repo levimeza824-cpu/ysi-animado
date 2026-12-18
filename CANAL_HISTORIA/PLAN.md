@@ -49,3 +49,9 @@ Las imágenes están en `ep01_torre_eiffel/prueba/`. IDs para usar como referenc
 - Narrador: **Orozco** (`MFczlrjgpEos5t8Rwlto`, eleven_v4), el de siempre. La voz Ernesto se descartó.
 - El ep01 se rehízo así (13 tramos, todos clips). Costo por episodio ≈ 12 imágenes + ~13 clips ≈ 70 créditos Higgsfield + ~380 ElevenLabs.
 - Aplica desde la parte 2 en adelante.
+
+## Cuentas en Blotato (conectadas por el usuario el 17–18 dic 2026)
+- YouTube Historia Chueca: accountId **63287** (canal @HistoriaChuecaOficial)
+- Facebook página Historia Chueca: accountId **70152** + pageId **882925881580954** (facebook.com/HistoriaChuecaOficial)
+- TikTok @historiachuecaoficial: accountId **75922**
+- Instagram: todavía no tiene cuenta propia.
