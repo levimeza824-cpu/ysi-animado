@@ -45,3 +45,4 @@ if __name__ == "__main__":
     mini("ep04", "ep04_alcatraz", "e25.png", "e04.png", "LA FUGA DE", "ALCATRAZ", "¿SIGUEN VIVOS?", 280)
     mini("ep05", "ep05_cooper", "e05.png", "e04.png", "SALTÓ CON", "$200.000", "¿Y DESAPARECIÓ?", 280)
     mini("ep06", "ep06_hermanitos_colombia", "e26.png", "e21.png", "4 NIÑOS SOLOS", "40 DÍAS", "EN LA SELVA", 280)
+    mini("ep07", "ep07_cueva_tailandia", "e01.png", "e22.png", "12 NIÑOS", "EN UNA CUEVA", "¿CÓMO SALIERON?", 280)

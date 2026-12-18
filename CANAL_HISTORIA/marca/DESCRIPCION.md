@@ -177,3 +177,34 @@ niños perdidos en la selva, 4 niños amazonas colombia, lesly mucutuy, operaci�
 **TikTok / Facebook (texto corto):**
 4 niños solos 40 días en la selva de Colombia 🌿 La mayor tenía 13 años… y cuando los encontraron, la radio gritó una palabra 4 veces. ¿Qué te impresionó más? Comenta 1 o 2 👇 Y si te tocó el corazón, escribe MILAGRO 🙏
 #HistoriaChueca #Colombia #Milagro #HistoriasReales #DatosCuriosos
+
+## Video 7: título y descripción
+
+**Título:** 12 niños atrapados en una cueva que se llenaba de agua… y así los sacaron | Historia Chueca #7
+
+**Descripción:**
+12 niños de un equipo de fútbol y su entrenador. Una cueva enorme. Y afuera, la lluvia más fuerte del año. 🌊
+
+El 23 de junio de 2018, en el norte de Tailandia, el agua tapó la salida y los dejó a 4 kilómetros de la entrada, a oscuras y sin comida. Más de 10.000 personas llegaron a ayudar. Pero los niños no sabían bucear… y para sacarlos, un médico propuso un plan tan loco que nadie se atrevía a hacerlo.
+
+👇 ¿Quién fue el verdadero héroe? Comenta 1 o 2
+1️⃣ El entrenador que los mantuvo tranquilos
+2️⃣ Los buzos que arriesgaron todo
+Y si esta historia te puso la piel de gallina, escribe "13" 🙌
+
+⏭️ En el próximo video: 33 mineros quedaron atrapados a 700 metros bajo tierra… y nadie sabía si estaban vivos.
+🔔 Suscríbete y activa la campanita para no perdértelo.
+
+Fuentes: BBC Mundo, Reuters, AP, Marina Real de Tailandia, documental "The Rescue" (National Geographic).
+
+#historia #tailandia #historiasreales
+
+## Etiquetas del video #7 (cueva de Tailandia)
+niños atrapados en cueva, cueva tham luang, rescate tailandia 2018, 12 niños y su entrenador, equipo jabalíes salvajes, buzos británicos, rescate en cueva, historia real, historia animada, historia chueca, historias que inspiran, supervivencia, tailandia 2018, shorts historia
+
+## Hashtags del video #7
+#HistoriaChueca #HistoriasReales #Tailandia #Rescate #Supervivencia #DatosCuriosos #HistoriaAnimada #Shorts
+
+**TikTok / Facebook (texto corto):**
+12 niños atrapados en una cueva que se llenaba de agua 🌊 No sabían bucear… y para sacarlos usaron un plan que nadie se imaginaba. ¿Quién fue el verdadero héroe: el entrenador (1) o los buzos (2)? Comenta 👇 Y si te puso la piel de gallina, escribe 13 🙌
+#HistoriaChueca #Tailandia #Rescate #HistoriasReales #DatosCuriosos

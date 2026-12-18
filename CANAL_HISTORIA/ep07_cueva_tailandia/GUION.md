@@ -2,7 +2,7 @@
 
 **Título YouTube:** 12 niños atrapados en una cueva que se llenaba de agua… y así los sacaron | Historia Chueca #7
 **Duración objetivo:** 2:50–2:58 (unas 490 palabras; voz de Erick).
-**Estado:** ESPERA APROBACIÓN del usuario.
+**Estado:** APROBADO por el usuario el 18 dic 2026 (voz de Erick, con música de fondo bonita bajo el narrador). Video terminado el 18 dic 2026.
 
 ## Diseño para que se queden hasta el final y comenten
 - **0–3 s:** "Imagina tener once años y quedarte atrapado en una cueva, a oscuras, mientras el agua sube…" (segunda persona, peligro).
