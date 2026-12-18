@@ -3029,7 +3029,7 @@
  },
  {
   "key": "din_delivery_youtube",
-  "done": null,
+  "done": "dadc3893",
   "post": {
    "accountId": "60949",
    "platform": "youtube",
@@ -3048,7 +3048,7 @@
  },
  {
   "key": "din_delivery_tiktok",
-  "done": null,
+  "done": "f50d151f",
   "post": {
    "accountId": "73107",
    "platform": "tiktok",
@@ -3070,7 +3070,7 @@
  },
  {
   "key": "din_delivery_instagram",
-  "done": null,
+  "done": "4eca6418",
   "post": {
    "accountId": "91904",
    "platform": "instagram",
@@ -3087,7 +3087,7 @@
  },
  {
   "key": "din_delivery_facebook",
-  "done": null,
+  "done": "94353cc2",
   "post": {
    "accountId": "70152",
    "pageId": "1171848346011744",
@@ -3103,7 +3103,7 @@
  },
  {
   "key": "din_delivery_historia_ig",
-  "done": null,
+  "done": "47d64d0c",
   "post": {
    "accountId": "91904",
    "platform": "instagram",
@@ -3117,7 +3117,7 @@
  },
  {
   "key": "din_delivery_historia_fb",
-  "done": null,
+  "done": "a7fb47cc",
   "post": {
    "accountId": "70152",
    "pageId": "1171848346011744",
@@ -3132,7 +3132,7 @@
  },
  {
   "key": "din_delivery_foto_ig",
-  "done": null,
+  "done": "01f77b60",
   "post": {
    "accountId": "91904",
    "platform": "instagram",
@@ -3145,7 +3145,7 @@
  },
  {
   "key": "din_delivery_foto_fb",
-  "done": null,
+  "done": "5eddd81f",
   "post": {
    "accountId": "70152",
    "pageId": "1171848346011744",
@@ -3262,7 +3262,7 @@
  },
  {
   "key": "din_tarjetacaja_foto_ig",
-  "done": null,
+  "done": "f07a5175",
   "post": {
    "accountId": "91904",
    "platform": "instagram",
@@ -3275,7 +3275,7 @@
  },
  {
   "key": "din_tarjetacaja_foto_fb",
-  "done": null,
+  "done": "9ea0a122",
   "post": {
    "accountId": "70152",
    "pageId": "1171848346011744",
@@ -4861,7 +4861,7 @@
  },
  {
   "key": "frase_nosolto_facebook",
-  "done": null,
+  "done": "fcbd8d49",
   "post": {
    "accountId": "70152",
    "platform": "facebook",
@@ -4875,7 +4875,7 @@
  },
  {
   "key": "frase_nosolto_instagram",
-  "done": null,
+  "done": "88594f87",
   "post": {
    "accountId": "93795",
    "platform": "instagram",
@@ -4889,7 +4889,7 @@
  },
  {
   "key": "frase_nosolto_tiktok",
-  "done": null,
+  "done": "385abd13",
   "post": {
    "accountId": "74276",
    "platform": "tiktok",
@@ -4912,7 +4912,7 @@
  },
  {
   "key": "frase_terminado_facebook",
-  "done": null,
+  "done": "aaf00674",
   "post": {
    "accountId": "70152",
    "platform": "facebook",
