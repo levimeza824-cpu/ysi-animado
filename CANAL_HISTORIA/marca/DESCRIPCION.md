@@ -146,3 +146,34 @@ d b cooper, db cooper, secuestro aéreo, el hombre que saltó del avión, caso n
 **TikTok / Facebook (texto corto):**
 Secuestró un avión, cobró $200.000… y saltó en plena tormenta ✈️ Nunca lo encontraron. ¿Murió o se salió con la suya? Comenta 1 o 2 👇 Sígueme para la historia de los 4 hermanitos de Colombia 🔔
 #HistoriaChueca #DBCooper #MisteriosSinResolver #HistoriasReales #DatosCuriosos
+
+## Video 6: título y descripción
+
+**Título:** 4 niños solos 40 días en la selva… y esto gritaron al encontrarlos | Historia Chueca #6
+
+**Descripción:**
+Una niña de 13 años. Sus 3 hermanitos. Uno de ellos, un bebé. 40 días solos en la selva más peligrosa del mundo. 🌿
+
+El 1 de mayo de 2023, una avioneta pequeña cayó en la Amazonía de Colombia. Los soldados encontraron los restos… pero los niños no estaban. Más de 100 soldados y decenas de indígenas los buscaron día y noche. Y cuando por fin los encontraron, la radio gritó una palabra… 4 veces seguidas.
+
+👇 ¿Qué te impresionó más? Comenta 1 o 2
+1️⃣ La valentía de Lesly
+2️⃣ Los indígenas que nunca se rindieron
+Y si esta historia te tocó el corazón, escribe "MILAGRO" 🙏
+
+⏭️ En el próximo video: 12 niños quedaron atrapados en una cueva que se llenaba de agua… y el mundo entero se unió para sacarlos.
+🔔 Suscríbete y activa la campanita para no perdértelo.
+
+Fuentes: BBC Mundo, El Tiempo, Reuters, AP, Fuerzas Militares de Colombia (Operación Esperanza).
+
+#historia #colombia #historiasreales
+
+## Etiquetas del video #6 (niños de la selva de Colombia)
+niños perdidos en la selva, 4 niños amazonas colombia, lesly mucutuy, operación esperanza, milagro milagro, niños sobrevivieron 40 días, avioneta amazonas 2023, perro wilson, indígenas huitoto, historia real, historia animada, historia chueca, historias que inspiran, supervivencia, colombia 2023, shorts historia
+
+## Hashtags del video #6
+#HistoriaChueca #HistoriasReales #Colombia #Amazonas #Milagro #Supervivencia #DatosCuriosos #HistoriaAnimada #Shorts
+
+**TikTok / Facebook (texto corto):**
+4 niños solos 40 días en la selva de Colombia 🌿 La mayor tenía 13 años… y cuando los encontraron, la radio gritó una palabra 4 veces. ¿Qué te impresionó más? Comenta 1 o 2 👇 Y si te tocó el corazón, escribe MILAGRO 🙏
+#HistoriaChueca #Colombia #Milagro #HistoriasReales #DatosCuriosos

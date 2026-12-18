@@ -2,7 +2,7 @@
 
 **Título YouTube:** 4 niños solos 40 días en la selva… y esto gritaron al encontrarlos | Historia Chueca #6
 **Duración objetivo:** 2:50–2:58 (490 palabras; voz de Erick).
-**Estado:** guion escrito el 18 dic 2026, ESPERA APROBACIÓN del usuario.
+**Estado:** APROBADO por el usuario el 18 dic 2026 (voz de Erick).
 
 ## Diseño para que se queden hasta el final y comenten
 - **0–3 s:** "Imagina tener 13 años y quedarte sola en la selva…" (segunda persona, peligro).
