@@ -235,3 +235,30 @@ Fuentes: BBC Mundo, Reuters, AP, El Mercurio, La Tercera, Héctor Tobar "Deep Do
 
 ## Hashtags del video #8
 #HistoriaChueca #HistoriasReales #Chile #Rescate #Supervivencia #DatosCuriosos #HistoriaAnimada #Shorts
+
+## Video 9: título y descripción
+
+**Título:** Un avión se quedó sin motores sobre Nueva York… y el piloto eligió caer en un río helado | Historia Chueca #9
+
+**Descripción:**
+155 personas a bordo. Los 2 motores apagados. Y abajo, una de las ciudades más grandes del mundo. ✈️
+
+El 15 de enero de 2009, a 7 grados bajo cero, un avión despegó de Nueva York y chocó con una bandada de gansos. El capitán Sully tenía 208 segundos para decidir. La torre le ofreció volver al aeropuerto… pero él eligió algo que nadie había hecho: bajar en el río Hudson. Y al final, un simulador dijo quién tenía razón…
+
+👇 Si tú hubieras estado en ese avión, en esos 208 segundos, ¿qué habrías hecho? Comenta 1 o 2
+1️⃣ Rezar
+2️⃣ Escribirle a mi familia
+Y si esta historia te emocionó, escribe "SULLY" 🙌
+
+⏭️ En el próximo video: un pueblo pequeño recibió de golpe a 6.700 desconocidos… y nadie se quedó en la calle.
+🔔 Suscríbete y activa la campanita para no perdértelo.
+
+Fuentes: NTSB (informe AAR-10/03), BBC, AP, The New York Times, Chesley Sullenberger "Highest Duty", Sullenberger Aviation Museum (Charlotte).
+
+#historia #nuevayork #historiasreales
+
+## Etiquetas del video #9 (avión en el río Hudson)
+milagro del hudson, avión en el río hudson, capitán sully, sully sullenberger, vuelo 1549, aterrizaje en el agua, nueva york 2009, gansos motores avión, historia real, historia animada, historia chueca, historias que inspiran, supervivencia, aviación, shorts historia
+
+## Hashtags del video #9
+#HistoriaChueca #HistoriasReales #NuevaYork #Sully #Supervivencia #DatosCuriosos #HistoriaAnimada #Shorts

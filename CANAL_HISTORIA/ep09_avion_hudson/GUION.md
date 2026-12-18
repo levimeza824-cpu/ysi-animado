@@ -2,7 +2,7 @@
 
 **Título YouTube:** Un avión se quedó sin motores sobre Nueva York… y el piloto eligió caer en un río helado | Historia Chueca #9
 **Duración objetivo:** 2:50–2:58 (unas 500 palabras; voz de Erick, con música propia de este capítulo).
-**Estado:** ESPERANDO APROBACIÓN del usuario.
+**Estado:** APROBADO por el usuario el 18 dic 2026 (voz de Erick, con música propia del capítulo).
 
 ## Diseño para que se queden hasta el final y comenten
 - **0–3 s:** "Imagina que vas en un avión… y de pronto, los dos motores se apagan" (segunda persona, peligro).
