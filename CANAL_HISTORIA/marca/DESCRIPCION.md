@@ -208,3 +208,30 @@ niños atrapados en cueva, cueva tham luang, rescate tailandia 2018, 12 niños y
 **TikTok / Facebook (texto corto):**
 12 niños atrapados en una cueva que se llenaba de agua 🌊 No sabían bucear… y para sacarlos usaron un plan que nadie se imaginaba. ¿Quién fue el verdadero héroe: el entrenador (1) o los buzos (2)? Comenta 👇 Y si te puso la piel de gallina, escribe 13 🙌
 #HistoriaChueca #Tailandia #Rescate #HistoriasReales #DatosCuriosos
+
+## Video 8: título y descripción
+
+**Título:** 33 mineros atrapados a 700 metros bajo tierra… y el papelito que lo cambió todo | Historia Chueca #8
+
+**Descripción:**
+33 mineros. 700 metros bajo tierra. Y una roca gigante tapando la única salida. ⛏️
+
+El 5 de agosto de 2010, en el desierto de Atacama, en Chile, la mina San José se derrumbó. Durante 17 días nadie supo si estaban vivos. Abajo, comían 2 cucharadas de atún cada 2 días. Arriba, sus familias armaron un campamento y no se movieron. Hasta que un taladro subió con un papelito de 7 palabras…
+
+👇 Si tú hubieras sido uno de los 33, ¿qué te habría costado más? Comenta 1 o 2
+1️⃣ El hambre
+2️⃣ La oscuridad
+Y si esta historia te emocionó, escribe "33" 🙌
+
+⏭️ En el próximo video: un avión lleno de pasajeros terminó flotando en un río helado… en medio de una ciudad.
+🔔 Suscríbete y activa la campanita para no perdértelo.
+
+Fuentes: BBC Mundo, Reuters, AP, El Mercurio, La Tercera, Héctor Tobar "Deep Down Dark".
+
+#historia #chile #historiasreales
+
+## Etiquetas del video #8 (33 mineros de Chile)
+33 mineros, mineros de chile, mina san josé, rescate mineros 2010, estamos bien en el refugio los 33, cápsula fénix, atacama, derrumbe mina, historia real, historia animada, historia chueca, historias que inspiran, supervivencia, chile 2010, shorts historia
+
+## Hashtags del video #8
+#HistoriaChueca #HistoriasReales #Chile #Rescate #Supervivencia #DatosCuriosos #HistoriaAnimada #Shorts

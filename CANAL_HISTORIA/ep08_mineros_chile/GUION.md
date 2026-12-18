@@ -2,7 +2,7 @@
 
 **Título YouTube:** 33 mineros atrapados a 700 metros bajo tierra… y el papelito que lo cambió todo | Historia Chueca #8
 **Duración objetivo:** 2:50–2:58 (unas 490 palabras; voz de Erick, con música de fondo bonita bajo el narrador, como el ep07).
-**Estado:** ESPERA APROBACIÓN del usuario (escrito el 18 dic 2026).
+**Estado:** APROBADO por el usuario el 18 dic 2026 (voz de Erick, con música de fondo bonita bajo el narrador).
 
 ## Diseño para que se queden hasta el final y comenten
 - **0–3 s:** "Imagina estar a setecientos metros bajo tierra… con treinta y dos compañeros… y una sola caja de comida" (segunda persona, peligro).
