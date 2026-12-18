@@ -2,7 +2,7 @@
 
 **Título YouTube:** Secuestró un avión, cobró $200.000… y saltó en plena tormenta | Historia Chueca #5
 **Duración objetivo:** 2:50–2:58 (514 palabras; voz de Erick acelerada ~10 %).
-**Estado:** guion escrito el 18 dic 2026, ESPERA APROBACIÓN del usuario.
+**Estado:** guion escrito el 18 dic 2026, GUARDADO para más adelante (el usuario pidió historias recientes).
 
 ## Diseño para que se queden hasta el final
 - **0–4 s:** te pone a ti en el avión, al lado de una bomba que nadie conoce.
