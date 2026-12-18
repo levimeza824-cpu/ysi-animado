@@ -55,3 +55,9 @@ Las imágenes están en `ep01_torre_eiffel/prueba/`. IDs para usar como referenc
 - Facebook página Historia Chueca: accountId **70152** + pageId **882925881580954** (facebook.com/HistoriaChuecaOficial)
 - TikTok @historiachuecaoficial: accountId **75922**
 - Instagram: todavía no tiene cuenta propia.
+
+## Publicado
+- 18 dic 2026: ep01 Torre Eiffel, publicado al momento con portada como primer cuadro (`ep01_torre_eiffel/mini/`).
+  - YouTube: https://www.youtube.com/watch?v=JDkX09dt7FM
+  - Facebook: https://facebook.com/reel/2418364382327998/
+  - TikTok: https://www.tiktok.com/@historiachuecaoficial/video/7720527504523513108
