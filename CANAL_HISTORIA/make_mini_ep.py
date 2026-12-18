@@ -42,3 +42,4 @@ def mini(ep, carpeta, img_v, img_bg, l1, l2, roja, crop_fg=300):
 if __name__ == "__main__":
     mini("ep02", "ep02_lustig_capone", "e17.png", "e10.png", "ESTAFÓ A", "AL CAPONE", "¡Y VIVIÓ!", 250)
     mini("ep03", "ep03_yamaguchi", "e26.png", "e13.png", "2 BOMBAS", "ATÓMICAS", "¡Y SOBREVIVIÓ!", 280)
+    mini("ep04", "ep04_alcatraz", "e25.png", "e04.png", "LA FUGA DE", "ALCATRAZ", "¿SIGUEN VIVOS?", 280)

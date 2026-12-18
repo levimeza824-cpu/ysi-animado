@@ -82,3 +82,35 @@ tsutomu yamaguchi, sobrevivió a dos bombas atómicas, hiroshima y nagasaki, bom
 **TikTok / Facebook (texto corto):**
 Le cayeron 2 bombas atómicas en 3 días… y sobrevivió ☢️ ¿Qué fue más increíble: la 1.ª o la 2.ª? Comenta 1 o 2 👇 Sígueme para la parte de Alcatraz 🔔
 #HistoriaChueca #Hiroshima #Nagasaki #HistoriasReales #DatosCuriosos
+
+---
+
+## Video 4: título y descripción
+
+**Título:** 3 hombres escaparon de Alcatraz… y nadie los volvió a ver | Historia Chueca #4
+
+**Descripción:**
+¿Murieron ahogados… o siguen libres? 🌊
+
+En 1962, Frank Morris y los hermanos John y Clarence Anglin escaparon de la cárcel más segura del mundo con cucharas, cabezas falsas de jabón y una balsa hecha con impermeables. Nunca encontraron sus cuerpos. Y en 2013, la policía de San Francisco recibió una carta muy extraña…
+
+👇 ¿Tú qué crees? Comenta 1 o 2
+1️⃣ Se ahogaron
+2️⃣ Escaparon
+
+⏭️ En el próximo video: un hombre secuestró un avión, cobró 200.000 dólares… y saltó en paracaídas. Nunca lo encontraron.
+🔔 Suscríbete y activa la campanita para no perdértelo.
+
+Fuentes: FBI (caso Alcatraz Escape), U.S. Marshals Service, National Park Service, CBS/KPIX (2018).
+
+#historia #alcatraz #historiasreales
+
+## Etiquetas del video #4 (Alcatraz)
+fuga de alcatraz, escape de alcatraz, frank morris, hermanos anglin, john anglin, clarence anglin, alcatraz 1962, carta de john anglin, misterios sin resolver, cárcel más segura del mundo, historia real, historia animada, historia chueca, datos curiosos, true crime español, shorts historia, misterios de la historia
+
+## Hashtags del video #4
+#HistoriaChueca #HistoriasReales #Alcatraz #FugaDeAlcatraz #FrankMorris #MisteriosSinResolver #TrueCrime #DatosCuriosos #HistoriaAnimada #Shorts
+
+**TikTok / Facebook (texto corto):**
+3 hombres escaparon de Alcatraz con cucharas… y nadie los volvió a ver 🌊 ¿Se ahogaron o escaparon? Comenta 1 o 2 👇 Sígueme para la historia del hombre del paracaídas 🔔
+#HistoriaChueca #Alcatraz #MisteriosSinResolver #HistoriasReales #DatosCuriosos
