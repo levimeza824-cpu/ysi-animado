@@ -68,6 +68,7 @@ Las imágenes están en `ep01_torre_eiffel/prueba/`. IDs para usar como referenc
   - ep05 D. B. Cooper: mar 23 dic 00:00Z = lun 22 dic 7 PM Lima (YT ffdd8f89, FB 70941875, TT 79f0a073).
   - ep06 Los 4 hermanitos de Colombia: mié 24 dic 00:00Z = mar 23 dic 7 PM Lima (YT 837b1074, FB de0ea247, TT 0b82c455).
   - ep07 La cueva de Tailandia: sáb 27 dic 00:00Z = vie 26 dic 7 PM Lima (YT abc97850, FB 2364a9e8, TT c618249c).
+  - ep08 Los 33 mineros de Chile: dom 28 dic 00:00Z = sáb 27 dic 7 PM Lima (YT e74e98c1, FB 95d26c88, TT aa003b4a).
 
 ## Nueva línea (pedido del usuario, 18 dic 2026)
 Seguir con Historia Chueca, pero con **historias de países** (EE. UU., Panamá, Brasil, Perú, Italia y otros): historias muy hermosas, llamativas e interesantes. Mismo formato (2:30–3:00, animado, voz de Erick, pregunta abierta con respuesta al final, llamados a la acción). Cada guion se aprueba antes de gastar.
