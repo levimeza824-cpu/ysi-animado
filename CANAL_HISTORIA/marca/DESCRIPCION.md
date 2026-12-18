@@ -238,7 +238,7 @@ Fuentes: BBC Mundo, Reuters, AP, El Mercurio, La Tercera, Héctor Tobar "Deep Do
 
 ## Video 9: título y descripción
 
-**Título:** Un avión se quedó sin motores sobre Nueva York… y el piloto eligió caer en un río helado | Historia Chueca #9
+**Título:** Sin motores sobre Nueva York… y el piloto eligió caer en un río helado | Historia Chueca #9
 
 **Descripción:**
 155 personas a bordo. Los 2 motores apagados. Y abajo, una de las ciudades más grandes del mundo. ✈️
