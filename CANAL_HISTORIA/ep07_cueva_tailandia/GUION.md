@@ -39,7 +39,7 @@ Un médico australiano, que también era buzo, propuso algo que nadie se atreví
 Si despertaban con pánico… podían morir.
 Ocho de julio: salen cuatro. Nueve de julio: cuatro más. Diez de julio: los últimos cuatro… y el entrenador.
 Trece de trece. Todos vivos.
-Y minutos después de que salió el último buzo… la bomba que sacaba el agua se rompió. Y la cueva se volvió a inundar.
+Y cuando los últimos rescatistas todavía venían saliendo… la bomba principal que sacaba el agua se rompió. Y la cueva empezó a inundarse otra vez.
 ¿Quién fue el verdadero héroe: el entrenador que los mantuvo tranquilos… o los buzos que arriesgaron todo? Comenta uno o dos. Y si esta historia te puso la piel de gallina, escribe "trece".
 En el próximo video: treinta y tres mineros quedaron atrapados a setecientos metros bajo tierra… y nadie sabía si estaban vivos. Suscríbete y activa la campanita para no perdértelo.
 
