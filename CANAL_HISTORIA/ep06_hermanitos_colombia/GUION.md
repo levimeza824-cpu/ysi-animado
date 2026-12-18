@@ -1,6 +1,6 @@
-# Historia Chueca #5: Los 4 hermanitos que sobrevivieron 40 días en la selva (Colombia, 2023)
+# Historia Chueca #6: Los 4 hermanitos que sobrevivieron 40 días en la selva (Colombia, 2023)
 
-**Título YouTube:** 4 niños solos 40 días en la selva… y esto gritaron al encontrarlos | Historia Chueca #5
+**Título YouTube:** 4 niños solos 40 días en la selva… y esto gritaron al encontrarlos | Historia Chueca #6
 **Duración objetivo:** 2:50–2:58 (490 palabras; voz de Erick).
 **Estado:** guion escrito el 18 dic 2026, ESPERA APROBACIÓN del usuario.
 

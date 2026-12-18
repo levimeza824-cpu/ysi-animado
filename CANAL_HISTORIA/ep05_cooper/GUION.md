@@ -2,17 +2,17 @@
 
 **Título YouTube:** Secuestró un avión, cobró $200.000… y saltó en plena tormenta | Historia Chueca #5
 **Duración objetivo:** 2:50–2:58 (514 palabras; voz de Erick acelerada ~10 %).
-**Estado:** guion escrito el 18 dic 2026, GUARDADO para más adelante (el usuario pidió historias recientes).
+**Estado:** guion escrito el 18 dic 2026, APROBADO por el usuario el 18 dic 2026 ("primero haga el video del hombre en el avión").
 
 ## Diseño para que se queden hasta el final
 - **0–4 s:** te pone a ti en el avión, al lado de una bomba que nadie conoce.
 - **Pregunta abierta:** "¿Murió esa noche… o vivió rico para siempre?"
 - **Promesa con intriga concreta (sin revelarla):** "lo que encontró un niño de 8 años… 9 años después". Franja en pantalla: "EL NIÑO, AL FINAL".
 - **Mini suspensos cada 20–30 s:** la nota sin leer → "Tengo una bomba" → el truco del FBI con los billetes → "8:13, un salto en la cola" → el avión vacío → el niño y el dinero en la arena.
-- **Cierre:** pregunta de comentario 1 o 2 + adelanto del ep06 (Violet Jessop, "la insumergible") + Suscríbete.
+- **Cierre:** pregunta de comentario 1 o 2 + adelanto del ep06 (los 4 hermanitos de Colombia) + Suscríbete.
 
 ## Textos en pantalla (plan)
-"¿MURIÓ… / O SE HIZO RICO?" · franja "EL NIÑO, AL FINAL" · "24 NOV 1971 / PORTLAND" · "$200.000 / Y 4 PARACAÍDAS" · "8:13 P. M. / EL SALTO" · "1980: / EL NIÑO" · "CASO CERRADO / SIN RESOLVER" · "COMENTA / 1 o 2" · "PRÓXIMO VIDEO / LA INSUMERGIBLE" · botón SUSCRÍBETE a la mitad y al final.
+"¿MURIÓ… / O SE HIZO RICO?" · franja "EL NIÑO, AL FINAL" · "24 NOV 1971 / PORTLAND" · "$200.000 / Y 4 PARACAÍDAS" · "8:13 P. M. / EL SALTO" · "1980: / EL NIÑO" · "CASO CERRADO / SIN RESOLVER" · "COMENTA / 1 o 2" · "PRÓXIMO VIDEO / 40 DÍAS EN LA SELVA" · botón SUSCRÍBETE a la mitad y al final.
 
 ## Guion (lo que dice la voz)
 Imagina que el hombre sentado detrás de ti en el avión… tiene una bomba.
@@ -48,7 +48,7 @@ El FBI revisó los números… y eran del rescate de Cooper.
 Y eso lo hizo más raro: ¿cómo llegaron ahí? ¿Por qué solo una parte? ¿Y dónde está el resto?
 Nadie lo sabe. En dos mil dieciséis, el FBI cerró el caso… sin resolverlo. El único secuestro aéreo sin resolver de Estados Unidos.
 ¿Tú qué crees: murió esa noche… o se salió con la suya? Comenta uno o dos.
-En el próximo video: una mujer sobrevivió al Titanic… y a otros dos desastres en el mar. Le decían "la insumergible". Suscríbete y activa la campanita para no perdértelo.
+En el próximo video: cuatro hermanitos quedaron solos cuarenta días en la selva de Colombia… y lo que gritaron al encontrarlos te va a romper el corazón. Suscríbete y activa la campanita para no perdértelo.
 
 ## Fuentes
 - FBI, "D.B. Cooper Hijacking" (caso NORJAK; cerrado en julio de 2016).
