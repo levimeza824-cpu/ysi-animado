@@ -1,6 +1,6 @@
 # Historia Chueca #10: ¿Qué hay detrás del muro de hielo?
 
-**Estado:** VERSIÓN 3 (pedido del usuario, 20 dic 2026: centrada en "¿qué hay detrás del muro de hielo? ¿otras tierras, otros continentes?", con intriga y opiniones). ESPERA APROBACIÓN. No se gastan créditos hasta el "sí".
+**Estado:** VERSIÓN 4 (agrega lo de MrBeast, pedido el 20 dic 2026). Antes: VERSIÓN 3 (pedido del usuario, 20 dic 2026: centrada en "¿qué hay detrás del muro de hielo? ¿otras tierras, otros continentes?", con intriga y opiniones). ESPERA APROBACIÓN. No se gastan créditos hasta el "sí".
 
 **Título (YouTube):** ¿Qué hay detrás del muro de hielo de la Antártida? Esto es lo que pasó | Historia Chueca #10
 **Franja (seg. 10–15):** LO MÁS ESCALOFRIANTE, AL FINAL
@@ -9,8 +9,12 @@
 
 ## Preguntas para comentar (3)
 1. Inicio: "¿Tú qué crees que hay más allá del muro?"
-2. Mitad: "¿Qué vieron? ¿Por qué se fueron tan rápido? Comenta qué crees tú."
+2. Mitad: "¿Qué quiso decir MrBeast? ¿Qué vio? Déjamelo en los comentarios."
 3. Final: "1 = detrás del hielo hay algo que no nos cuentan · 2 = es solo hielo y océano, pero lo de abajo da miedo."
+
+## MrBeast (cómo se cuenta)
+Su video real "I Survived 50 Hours In Antarctica" (dic 2022). En un podcast, otro streamer dijo "yo vi el muro de hielo… él también lo vio"; MrBeast no dio detalles y solo dijo "digamos que en la Antártida siempre necesitas a alguien contigo" (fuentes de fans y prensa de esports; no hay declaración oficial). El guion lo cuenta así, como rumor, y luego da la explicación comprobada: en su video se ven grietas mortales ("si caemos ahí, morimos"). Imagen: youtuber genérico de espaldas con parka, NUNCA su cara.
+Fuentes: essentiallysports.com ("If we fall down there we die…"), sportskeeda.com, fandomwire.com ("I can't say it: what did MrBeast see in Antarctica").
 
 ## Próximo video (relacionado)
 Shackleton y el Endurance (1915, 28 hombres, hallado en 2022 a 3.008 m).
@@ -37,17 +41,19 @@ Mapa antiguo con un anillo de hielo alrededor (presentado como "lo que dicen"); 
 ## Guion (voz)
 Hay millones de personas que creen esto: que la Antártida no es un continente al fondo del mapa… sino un muro de hielo gigante que rodea todo el mundo. Y que detrás de ese muro hay otras tierras. Otros continentes. Ciudades que nadie te ha mostrado. Y que por eso, nadie puede pasar. Dime en los comentarios: ¿tú qué crees que hay más allá del muro? Hoy te cuento lo que dicen ellos… y lo que pasó de verdad. Y lo más escalofriante va al final.
 
-Primero: el muro existe. Cuando llegas en barco, te recibe una pared blanca de hasta cincuenta metros de alto, que se pierde en el horizonte. La más grande es del tamaño de Francia. Y para llegar hay que cruzar el Pasaje de Drake, con olas de más de diez metros.
+Primero: el muro existe. Cuando llegas en barco, te recibe una pared blanca de hasta cincuenta metros de alto, que se pierde en el horizonte.
 
 Segundo: no puedes pasar así nomás. En mil novecientos cincuenta y nueve, doce países firmaron el Tratado Antártico. Prohibido llevar armas. Prohibido hacer pruebas nucleares. Para entrar necesitas permiso, y hay inspectores. Y aquí empiezan las preguntas: ¿por qué tantos países se pusieron de acuerdo para cuidar un lugar donde "no hay nada"?
 
-Tercero: la operación misteriosa. En mil novecientos cuarenta y seis, Estados Unidos mandó a la Antártida casi cinco mil hombres, trece barcos y decenas de aviones. Se llamó Operación Highjump. Llegaron en diciembre… y a finales de febrero ya se habían ido. Y al almirante que la dirigía, Richard Byrd, se le atribuye una frase que hasta hoy da vueltas por internet: "la tierra más allá del polo". ¿Qué vieron? ¿Por qué se fueron tan rápido? Comenta qué crees tú.
+Tercero: la operación misteriosa. En mil novecientos cuarenta y seis, Estados Unidos mandó a la Antártida casi cinco mil hombres, trece barcos y decenas de aviones. Se llamó Operación Highjump. Llegaron en diciembre… y a finales de febrero ya se habían ido. Y al almirante que la dirigía, Richard Byrd, se le atribuye una frase que hasta hoy da vueltas por internet: "la tierra más allá del polo". ¿Qué vieron? ¿Por qué se fueron tan rápido?
 
-Ahora, lo que pasó de verdad. Ese mismo almirante Byrd ya había volado sobre el Polo Sur en mil novecientos veintinueve. Amundsen llegó con trineos de perros en mil novecientos once. Hay gente que vive en el mismo Polo Sur, todo el año, en una base científica. Barcos le han dado la vuelta completa: casi dieciocho mil kilómetros de costa. Y si la cruzas de lado a lado… sales otra vez al océano. ¿Y la operación? Se fue porque llegaba el invierno, y el hielo podía atrapar los barcos.
+Y hay algo más reciente. MrBeast, el youtuber más grande del mundo, pasó cincuenta horas en la Antártida. Tiempo después, en un podcast, otro streamer soltó: "Yo vi el muro de hielo… y él también lo vio." Le preguntaron a MrBeast qué había visto. Y no quiso dar detalles. Solo dijo: "Digamos que en la Antártida… siempre necesitas a alguien contigo." ¿Qué quiso decir? ¿Qué vio? Déjamelo en los comentarios.
+
+Ahora, lo que pasó de verdad. Ese mismo almirante Byrd ya había volado sobre el Polo Sur en mil novecientos veintinueve. Hay gente que vive en el mismo Polo Sur, todo el año, en una base científica. Y si la cruzas de lado a lado… sales otra vez al océano. ¿Y la operación? Se fue porque llegaba el invierno, y el hielo podía atrapar los barcos. ¿Y MrBeast? En su propio video se ve: grietas en el hielo tan profundas que, si caes, no sales. Por eso ahí nadie camina solo.
 
 Entonces, ¿no hay nada escalofriante? Sí lo hay. Pero no está detrás del muro. Está debajo.
 
-En el Polo Sur, el sol se esconde y no vuelve en seis meses. Hay una cascada que sale roja del hielo, con agua atrapada hace más de un millón de años. Y debajo de casi cuatro kilómetros de hielo, hay un lago escondido, más grande que el Titicaca. Se llama Vostok. Lleva unos quince millones de años sellado, en total oscuridad. En dos mil doce, unos científicos perforaron hasta él… y en las muestras encontraron rastros de vida que todavía se estudian. Y hay cientos de lagos así, que nadie ha abierto.
+Debajo de casi cuatro kilómetros de hielo, hay un lago escondido, más grande que el Titicaca. Se llama Vostok. Lleva unos quince millones de años sellado, en total oscuridad. En dos mil doce, unos científicos perforaron hasta él… y en las muestras encontraron rastros de vida que todavía se estudian. Y hay cientos de lagos así, que nadie ha abierto.
 
 Ahora sí, quiero tu opinión. Comenta uno o dos. Uno: detrás del hielo hay algo que no nos cuentan. Dos: es solo hielo y océano… pero lo de abajo da miedo.
 
