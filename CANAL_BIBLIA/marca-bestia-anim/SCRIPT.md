@@ -2,7 +2,7 @@
 
 Pedido del usuario (20 dic 2026): video aterrador de ~3:30 sobre los falsos profetas que engañarán (también al pueblo de Israel) y la marca sin la cual no se podrá comprar ni vender, contado como profecía bíblica.
 
-- **Duración estimada:** 565 palabras ≈ 3:30–3:35.
+- **Versión 2 (20 dic 2026):** empieza con pregunta abierta, cada personaje con su propia voz (narrador, Jesús, Daniel, Pablo, anticristo, Juan, falso profeta, ángel), 2 preguntas a mitad del video y datos reales de hoy. 553 palabras ≈ 3:30. La versión 1 quedó en `guion_v1.txt`.
 - **Franja de retención (seg. 10–15):** "EL SECRETO DEL 666, AL FINAL".
 - **Sorpresa real del final:** el Papiro 115 (Oxirrinco, Egipto, siglo III, ~1.700 años) da el número 616 en lugar de 666.
 - **Tono:** aterrador pero respetuoso. Sin sangre. Se cuenta "lo que dice la Biblia"; no se señala a ninguna persona, país, empresa ni tecnología real como "la bestia", y no se ponen fechas.
@@ -17,6 +17,10 @@ Pedido del usuario (20 dic 2026): video aterrador de ~3:30 sobre los falsos prof
 
 ## Fuente del dato sorpresa
 - Papiro Oxirrinco 4499 (P115), Ashmolean Museum / Universidad de Oxford, publicado en 2005: lee 616 en Apocalipsis 13:18.
+
+## Datos reales de hoy
+- Instituto del Templo (Jerusalén): ha preparado vestiduras sacerdotales y utensilios para un futuro templo (sitio oficial del instituto; reportajes de BBC y Times of Israel).
+- Chips de pago bajo la piel: en Suecia miles de personas usan implantes en la mano (BBC, 2018) y hay empresas que los venden para pagar con contacto. Se dice expresamente que NO se afirma que eso sea la marca.
 
 ## Guion
 Ver `guion.txt`.
