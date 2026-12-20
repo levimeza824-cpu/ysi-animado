@@ -1,58 +1,58 @@
-# Historia Chueca #10: ¿Por qué no puedes ir a la Antártida así nomás?
+# Historia Chueca #10: ¿Qué hay detrás de la Antártida?
 
-**Estado:** ESPERA APROBACIÓN del usuario (pedido el 20 dic 2026). No se gastan créditos hasta el "sí".
+**Estado:** VERSIÓN 2 (más escalofriante, pedida por el usuario el 20 dic 2026). ESPERA APROBACIÓN. No se gastan créditos hasta el "sí".
 
-**Título (YouTube, máx. 100):** ¿Por qué no puedes ir a la Antártida? El papel de 1959 que la protege | Historia Chueca #10
-**Franja (seg. 10–15):** LA 3.ª RAZÓN, AL FINAL
-**Duración objetivo:** 2:50–2:55 (514 palabras, voz de Erick).
+**Título (YouTube):** ¿Qué hay detrás de la Antártida? Lo que esconde bajo el hielo da más miedo | Historia Chueca #10
+**Franja (seg. 10–15):** LO MÁS ESCALOFRIANTE, AL FINAL
+**Duración objetivo:** ~3:00 (546 palabras, voz de Erick).
+**Enfoque:** abre con la teoría del "muro de hielo" como intriga, pero NO la afirma: la respuesta real (sales al océano; lo que asusta está debajo) llega al final. Todo lo demás son datos reales.
+
+## Preguntas para comentar (3)
+1. Al inicio: "¿Tú qué crees que hay detrás de la Antártida?"
+2. A la mitad: "¿Aguantarías seis meses en la oscuridad? Comenta sí o no."
+3. Al final: "¿Qué te dio más miedo? 1 noche de 6 meses · 2 cascada roja · 3 lago sellado."
+
+## Próximo video (relacionado)
+Shackleton y el Endurance: barco atrapado en el hielo (1915), 28 hombres, hallado en 2022 a 3.008 m de profundidad. (Gander pasa para después.)
 
 ## Textos en pantalla
-- "-89 °C" · "PASAJE DE DRAKE / OLAS DE +10 m"
-- "1 DE DICIEMBRE / 1959" · "12 PAÍSES" · grande "TRATADO ANTÁRTICO"
-- "SIN ARMAS / SIN BOMBAS" · "BASE PERUANA: / MACHU PICCHU" (pop)
-- grande "SÍ SE PUEDE IR" · "+100.000 TURISTAS AL AÑO" · "5 METROS" · "100 PERSONAS A LA VEZ" · "≈ US$ 7.000"
-- grande "90 % DEL HIELO" · "+60 m"
-- "COMENTA 1 o 2 / O ESCRIBE PINGÜINO" · "PRÓXIMO VIDEO / 6.700 DESCONOCIDOS" · suscríbete (mitad y final)
+"¿QUÉ HAY DETRÁS?" · "PASAJE DE DRAKE / OLAS DE +10 m" · "MURO DE 50 m" · "1959 / 12 PAÍSES" · "6 MESES / DE NOCHE" · "-89 °C" · "SANGRE / TRANSPARENTE" · "CASCADA ROJA" · grande "LAGO VOSTOK" · "15 MILLONES / DE AÑOS SELLADO" · "COMENTA 1, 2 o 3" · "PRÓXIMO VIDEO / 28 HOMBRES EN EL HIELO" · suscríbete (mitad y final)
 
-## Música propia del capítulo
-Documental polar: drones graves "de hielo" + campanitas de cristal y viento helado al inicio; tormenta (truenos sordos, olas) en el Pasaje de Drake; tambores y metales tensos en la Guerra Fría; acorde solemne y esperanzador en la firma del tratado; un toque andino (quena) cuando aparece la base peruana Machu Picchu; pizzicato juguetón con los pingüinos y las reglas; final grande y emotivo en "cuidarlo entre todos"; grave y serio en el hielo que se derrite.
+## Música propia del capítulo (terror polar)
+Drones graves que crujen como hielo, viento que aúlla, campanitas de cristal desafinadas, latidos; golpes secos en cada revelación; silencio total antes de "lo más escalofriante"; bajo profundo y eco de cueva para el lago Vostok; al final, tensión que queda abierta hacia el barco atrapado.
 
-## Imágenes (2.5D, mismo estilo del canal, sin caras reales ni logos)
-Turista con mochila frente a un muro de hielo; mapa de la Antártida vs Europa; termómetro a -89; ventisca; barco entre olas gigantes; mesa de 1959 con 12 delegados genéricos y banderas sin escudos; soldados que se van y científicos que llegan; base peruana (módulos rojos/blancos, bandera del Perú); turistas con parkas rojas pasando aspiradora a la ropa; pingüinos acercándose y turista retrocediendo; playa con 100 personas; glaciar enorme que se derrite; ciudades costeras con agua (sin destrucción ni víctimas).
-
-## Pregunta final
-¿Irías a la Antártida si te regalaran el viaje? 1 = sí, mañana mismo · 2 = no, prefiero el calor · escribe "PINGÜINO".
+## Imágenes (2.5D, mismo estilo; miedo por atmósfera, sin sangre, sin muertos, sin caras reales)
+Muro de hielo infinito en la niebla; barco pequeño entre olas gigantes; barrera de hielo enorme; mesa de 1959 con delegados genéricos; base científica de noche bajo auroras; científico mirando por la ventana a la oscuridad; termómetro congelado; pez de hielo transparente; cascada roja-naranja saliendo del glaciar (sin aspecto de sangre); perforación de noche; lago negro bajo kilómetros de hielo con brillo tenue; vista de satélite; barco atrapado en el hielo (teaser).
 
 ## Datos y fuentes
-- Temperatura más baja medida: −89,2 °C, estación Vostok, 21 jul 1983 (OMM).
-- Vientos catabáticos: ráfagas cercanas a 300 km/h (Commonwealth Bay; Australian Antarctic Division).
-- Pasaje de Drake: ~1.000 km entre Ushuaia/cabo de Hornos y la península; olas de más de 10 m.
-- Tratado Antártico: firmado en Washington el 1 dic 1959 por 12 países, vigente desde 1961; prohíbe medidas militares, explosiones nucleares y desechos radiactivos; congela los reclamos territoriales (Argentina, Chile y Reino Unido se superponen). Hoy más de 55 partes (Secretaría del Tratado Antártico).
-- Perú: adhiere en 1981, parte consultiva desde 1989; Estación Científica Antártica Machu Picchu (isla Rey Jorge).
-- Protocolo de Madrid (1991, vigente 1998): prohíbe toda actividad minera.
-- Turismo: más de 100.000 visitantes por temporada (IAATO, temporada 2023-24 ≈ 120.000); máx. 100 personas en tierra a la vez por sitio; barcos de +500 pasajeros no desembarcan; 5 m de distancia de la fauna; limpieza con aspiradora y desinfección de botas (bioseguridad IAATO).
-- Precio: cruceros más baratos desde ~US$ 7.000.
-- La Antártida guarda ~90 % del hielo del mundo; si se derritiera, el mar subiría ~58 m (NSIDC / USGS).
+- Pasaje de Drake ~1.000 km, olas de +10 m; cientos de naufragios en la zona del cabo de Hornos.
+- Barrera de hielo de Ross: frente de 15–50 m de alto, tamaño similar a Francia (NSIDC).
+- Tratado Antártico, Washington, 1 dic 1959, 12 países; prohíbe medidas militares y explosiones nucleares; inspecciones (art. VII); permisos de cada país.
+- Polo Sur: ~6 meses de noche; invierno de −60 °C o menos; evacuaciones de invierno casi imposibles (USAP).
+- −89,2 °C, Vostok, 21 jul 1983 (OMM).
+- Pez de hielo (Channichthyidae): sangre sin hemoglobina, transparente; proteínas anticongelantes (nototenioideos).
+- Cataratas de Sangre (Blood Falls): vistas en 1911, explicadas en 2017; salmuera con hierro atrapada ~1,5–2 millones de años, se oxida al aire (Univ. de Alaska Fairbanks).
+- Lago Vostok: bajo ~4 km de hielo, ~12.500 km² (Titicaca ~8.400 km²), aislado ~15 millones de años; alcanzado por perforación rusa en feb 2012; hallazgos de posibles microbios aún en estudio. Más de 400 lagos subglaciales conocidos.
+- Primera travesía a pie: expedición de Fuchs y Hillary, 1957–58.
+- Endurance: atrapado en 1915, 28 hombres, hallado en marzo 2022 a 3.008 m (Falklands Maritime Heritage Trust).
 
 ## Guion (voz)
-Imagina que juntas tu dinero y llegas al fin del mundo… y en la puerta de un continente entero te dicen: "Aquí no manda nadie. Y tú no pasas sin permiso." Ese lugar existe. Es la Antártida. Más grande que Europa, sin ciudades, sin un solo país dueño… y no puedes ir así nomás.
+En internet hay gente que jura esto: que la Antártida no es un continente… sino un muro de hielo gigante que rodea el mundo. Y que detrás hay algo que no quieren que veas. Que por eso nadie puede pasar. Dime en los comentarios: ¿tú qué crees que hay detrás de la Antártida? Porque lo que de verdad hay ahí… da más miedo que cualquier teoría. Y lo más escalofriante te lo cuento al final.
 
-¿Por qué? Hay tres razones. Y la tercera es la que casi nadie sabe. Te la cuento al final.
+Para llegar hay que cruzar el Pasaje de Drake: casi mil kilómetros de mar, con olas de más de diez metros. Cientos de barcos se hundieron cerca de ahí. Al llegar, te recibe una pared blanca. Barreras de hielo de hasta cincuenta metros de alto. La más grande es del tamaño de Francia. Sí… hay un muro. Pero es solo el borde.
 
-Primera razón: el lugar te quiere matar. En la Antártida se midió la temperatura más baja de la historia: ochenta y nueve grados bajo cero. Con ese frío, la piel se congela en minutos. El viento baja de las montañas a casi trescientos kilómetros por hora. Y para llegar, desde la punta de Argentina hay que cruzar el Pasaje de Drake: casi mil kilómetros de mar, con olas de más de diez metros.
+¿Y por qué no puedes pasar así nomás? Porque en mil novecientos cincuenta y nueve, doce países firmaron un pacto: el Tratado Antártico. Prohibido llevar armas. Prohibido hacer pruebas nucleares. Para entrar necesitas permiso, y hay inspectores vigilando. No es para esconder algo… es para proteger lo que hay adentro. ¿Y qué hay adentro?
 
-Segunda razón: un papel firmado hace más de sesenta años. En los años cincuenta, varios países querían quedarse con pedazos de la Antártida. Argentina, Chile e Inglaterra peleaban por la misma parte. Y en plena Guerra Fría, llegaron también Estados Unidos y la Unión Soviética. Eso podía terminar en guerra. Pero el uno de diciembre de mil novecientos cincuenta y nueve, doce países se sentaron en Washington y firmaron algo nunca visto: el Tratado Antártico. Prohibido llevar armas. Prohibido hacer pruebas nucleares. Ahí solo se permite la ciencia y la paz. Hoy son más de cincuenta países los que lo respetan. Y uno de ellos es el Perú, que tiene su propia base allá. ¿Sabes cómo se llama? Machu Picchu.
+Primero: la oscuridad. En el Polo Sur, el sol se esconde… y no vuelve en seis meses. Seis meses de noche, a más de sesenta grados bajo cero. En las bases científicas, la gente pasa el invierno encerrada. Si alguien se enferma, casi ningún avión puede llegar. ¿Tú aguantarías seis meses en la oscuridad? Comenta sí o no.
 
-Y en mil novecientos noventa y uno, otra regla más dura: está prohibido sacar petróleo, oro o cualquier mineral de la Antártida.
+Segundo: el frío. Ahí se midió la temperatura más baja de la historia: ochenta y nueve grados bajo cero. Si respiras rápido ese aire, te puede quemar los pulmones.
 
-Entonces, ¿se puede ir o no? Aquí viene lo que casi nadie sabe. Sí se puede. Cada año llegan más de cien mil turistas. Pero con reglas que parecen de otro planeta.
+Tercero: cosas que parecen de otro planeta. En esas aguas vive un pez que no tiene sangre roja. Su sangre es transparente, y lleva anticongelante natural para no congelarse vivo. Y en medio del hielo blanco, hay una cascada que sale roja… como si el glaciar estuviera herido. Los científicos tardaron más de cien años en entenderla: es agua salada con hierro, atrapada bajo el hielo desde hace más de un millón de años. Al tocar el aire, se oxida.
 
-Antes de bajar del barco, te pasan una aspiradora por la ropa, buscando semillas. Una sola semilla de afuera podría invadir el continente. No puedes llevarte ni una piedra. Si un pingüino se te acerca, el que retrocede eres tú: cinco metros de distancia. En cada playa solo pueden bajar cien personas a la vez. Y el viaje más barato cuesta unos siete mil dólares.
+Y ahora sí, lo más escalofriante. Debajo de casi cuatro kilómetros de hielo, hay un lago escondido. Se llama Vostok, y es más grande que el lago Titicaca. Lleva unos quince millones de años sellado, en total oscuridad, sin tocar el aire. En dos mil doce, unos científicos llegaron hasta él después de años perforando. Y en las muestras encontraron rastros de vida que todavía se estudian. Y hay cientos de lagos así, que nadie ha abierto.
 
-O sea: la Antártida no está cerrada. Está protegida. Es el único lugar del mundo donde los países se pusieron de acuerdo para no pelearse… y cuidarlo entre todos.
+Entonces, ¿qué hay detrás de la Antártida? Si la cruzas, sales otra vez al océano. Ya la cruzaron a pie, y los satélites la miran todos los días. Lo que da miedo no es lo que hay detrás… es lo que hay debajo.
 
-¿Y por qué tanto cuidado? Porque ahí está el noventa por ciento del hielo del planeta. Si todo ese hielo se derritiera, el mar subiría casi sesenta metros. Buenos Aires, Nueva York, Venecia… quedarían bajo el agua.
+Ahora dime tú: ¿qué te dio más miedo? Comenta uno, dos o tres. Uno: los seis meses de noche. Dos: la cascada roja. Tres: el lago sellado bajo el hielo.
 
-Ahora dime tú: si te regalaran el viaje, ¿irías a la Antártida? Comenta uno o dos. Uno: sí, mañana mismo. Dos: no, gracias, prefiero el calor. Y si aprendiste algo nuevo, escribe "pingüino".
-
-En el próximo video: un pueblo pequeño recibió de golpe a seis mil setecientos desconocidos… y nadie se quedó en la calle. Suscríbete y activa la campanita para no perdértelo.
+En el próximo video: un barco quedó atrapado en el hielo de la Antártida, con veintiocho hombres adentro… y lo encontraron ciento siete años después, a tres mil metros de profundidad. Suscríbete y activa la campanita para no perdértelo.
