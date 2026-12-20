@@ -262,3 +262,29 @@ milagro del hudson, avión en el río hudson, capitán sully, sully sullenberger
 
 ## Hashtags del video #9
 #HistoriaChueca #HistoriasReales #NuevaYork #Sully #Supervivencia #DatosCuriosos #HistoriaAnimada #Shorts
+
+## Video 10: título y descripción
+
+**Título:** ¿Qué hay detrás del muro de hielo de la Antártida? Esto es lo que pasó | Historia Chueca #10
+
+**Descripción:**
+Millones de personas creen que la Antártida es un muro de hielo que rodea el mundo… y que detrás hay otras tierras. 🧊
+
+Un tratado firmado por 12 países. Una operación militar de 1946 que se fue en 2 meses. Una frase del almirante Byrd que sigue dando vueltas. Y MrBeast, que pasó 50 horas allá y no quiso contar qué vio. Hoy te cuento lo que dicen ellos… y lo que pasó de verdad. Y lo más escalofriante no está detrás del muro.
+
+👇 ¿Tú qué crees? Comenta 1 o 2
+1️⃣ Detrás del hielo hay algo que no nos cuentan
+2️⃣ Es solo hielo y océano… pero lo de abajo da miedo
+
+✍️ Y escribe en los comentarios qué historia quieres ver en el próximo video. Las más pedidas, las hago.
+🔔 Suscríbete y activa la campanita para no perdértelo.
+
+Fuentes: Secretaría del Tratado Antártico, US Navy NHHC (Operación Highjump), NSIDC, Amundsen-Scott South Pole Station (NSF), estudios del lago Vostok (perforación de 2012).
+
+#historia #antartida #misterio
+
+## Etiquetas del video #10 (Antártida)
+antártida, muro de hielo, qué hay detrás de la antártida, operación highjump, almirante byrd, mrbeast antártida, lago vostok, tratado antártico, misterios del mundo, historia animada, historia chueca, historias reales, misterio, teorías, shorts historia
+
+## Hashtags del video #10
+#HistoriaChueca #Antartida #Misterio #MuroDeHielo #LagoVostok #DatosCuriosos #HistoriaAnimada #Shorts

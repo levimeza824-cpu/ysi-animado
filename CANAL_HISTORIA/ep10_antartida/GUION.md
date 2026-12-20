@@ -1,6 +1,6 @@
 # Historia Chueca #10: ¿Qué hay detrás del muro de hielo?
 
-**Estado:** VERSIÓN 4 (agrega lo de MrBeast, pedido el 20 dic 2026). Antes: VERSIÓN 3 (pedido del usuario, 20 dic 2026: centrada en "¿qué hay detrás del muro de hielo? ¿otras tierras, otros continentes?", con intriga y opiniones). ESPERA APROBACIÓN. No se gastan créditos hasta el "sí".
+**Estado:** APROBADO por el usuario el 20 dic 2026 (voz de Erick, personajes con cara propia, música estilo tráiler).
 
 **Título (YouTube):** ¿Qué hay detrás del muro de hielo de la Antártida? Esto es lo que pasó | Historia Chueca #10
 **Franja (seg. 10–15):** LO MÁS ESCALOFRIANTE, AL FINAL
