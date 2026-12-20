@@ -192,3 +192,11 @@ Blotato en 200: hoy solo cupo el YouTube de agua (21f5ba4a); FB/TT/IG de hoy se 
 - Hoy lun 14, 7 AM: **Zaqueo** (YouTube schedule 8550813, el que era agua; Facebook/TikTok/Instagram se publican al momento a las 7:01 AM con la tarea trig_01THqYYaDfaWawinQsJnC14X porque Blotato está en 200).
 - Cada mañana adelanta el video de esa noche: 15 Anunciación, 16 José, 17 Nacimiento, 18 Bartimeo, 19 Lázaro, 20 Magos, 21 Tormenta, 22 Pródigo, 23 Samaritana, 24 Leprosos (7 AM = 12:00Z).
 - Los videos completos siguen a las 7 PM (hoy Zaqueo, 15T00Z).
+
+## La marca de la bestia (dom 20 dic 2026, 7 PM Lima = 2026-12-21T00:00Z; misma hora que "Los magos", pedido del usuario)
+| post | hora | id |
+|---|---|---|
+| marca_youtube (portada) | 2026-12-21T00:00:00Z | 5513f480-efc2-484f-b9cf-3d73ba7767ed |
+| marca_facebook (portada) | 2026-12-21T00:00:00Z | 28855979-0c72-4abd-b9e1-f8b9dc1c784f |
+| marca_tiktok (portada) | 2026-12-21T00:00:00Z | a78018bb-1c53-460f-8941-67c87ca8a318 |
+| marca_instagram | 2026-12-21T00:00:00Z | a7c32e74-77c5-48a6-b839-39a01cc5b2a7 |
