@@ -1,58 +1,54 @@
-# Historia Chueca #10: ¿Qué hay detrás de la Antártida?
+# Historia Chueca #10: ¿Qué hay detrás del muro de hielo?
 
-**Estado:** VERSIÓN 2 (más escalofriante, pedida por el usuario el 20 dic 2026). ESPERA APROBACIÓN. No se gastan créditos hasta el "sí".
+**Estado:** VERSIÓN 3 (pedido del usuario, 20 dic 2026: centrada en "¿qué hay detrás del muro de hielo? ¿otras tierras, otros continentes?", con intriga y opiniones). ESPERA APROBACIÓN. No se gastan créditos hasta el "sí".
 
-**Título (YouTube):** ¿Qué hay detrás de la Antártida? Lo que esconde bajo el hielo da más miedo | Historia Chueca #10
+**Título (YouTube):** ¿Qué hay detrás del muro de hielo de la Antártida? Esto es lo que pasó | Historia Chueca #10
 **Franja (seg. 10–15):** LO MÁS ESCALOFRIANTE, AL FINAL
-**Duración objetivo:** ~3:00 (546 palabras, voz de Erick).
-**Enfoque:** abre con la teoría del "muro de hielo" como intriga, pero NO la afirma: la respuesta real (sales al océano; lo que asusta está debajo) llega al final. Todo lo demás son datos reales.
+**Duración objetivo:** ~3:00 (541 palabras, voz de Erick).
+**Enfoque:** cuenta la teoría del muro y de "otras tierras" como lo que CREEN algunas personas, con su intriga (tratado, permisos, Operación Highjump, la frase atribuida a Byrd), y después lo comprobado (vuelos y viajes al polo, base habitada, vuelta completa en barco, por qué terminó Highjump). Lo que asusta de verdad está debajo del hielo. Nunca se afirma la teoría como verdad.
 
 ## Preguntas para comentar (3)
-1. Al inicio: "¿Tú qué crees que hay detrás de la Antártida?"
-2. A la mitad: "¿Aguantarías seis meses en la oscuridad? Comenta sí o no."
-3. Al final: "¿Qué te dio más miedo? 1 noche de 6 meses · 2 cascada roja · 3 lago sellado."
+1. Inicio: "¿Tú qué crees que hay más allá del muro?"
+2. Mitad: "¿Qué vieron? ¿Por qué se fueron tan rápido? Comenta qué crees tú."
+3. Final: "1 = detrás del hielo hay algo que no nos cuentan · 2 = es solo hielo y océano, pero lo de abajo da miedo."
 
 ## Próximo video (relacionado)
-Shackleton y el Endurance: barco atrapado en el hielo (1915), 28 hombres, hallado en 2022 a 3.008 m de profundidad. (Gander pasa para después.)
+Shackleton y el Endurance (1915, 28 hombres, hallado en 2022 a 3.008 m).
 
 ## Textos en pantalla
-"¿QUÉ HAY DETRÁS?" · "PASAJE DE DRAKE / OLAS DE +10 m" · "MURO DE 50 m" · "1959 / 12 PAÍSES" · "6 MESES / DE NOCHE" · "-89 °C" · "SANGRE / TRANSPARENTE" · "CASCADA ROJA" · grande "LAGO VOSTOK" · "15 MILLONES / DE AÑOS SELLADO" · "COMENTA 1, 2 o 3" · "PRÓXIMO VIDEO / 28 HOMBRES EN EL HIELO" · suscríbete (mitad y final)
+"¿QUÉ HAY DETRÁS?" · "MURO DE 50 m" · "1959 / 12 PAÍSES" · "OPERACIÓN HIGHJUMP / 1946" · "4.700 HOMBRES / 13 BARCOS" · "«LA TIERRA MÁS ALLÁ DEL POLO»" · grande "LO QUE PASÓ DE VERDAD" · "1911 AMUNDSEN" · "18.000 km DE COSTA" · grande "ESTÁ DEBAJO" · "6 MESES DE NOCHE" · "CASCADA ROJA" · grande "LAGO VOSTOK" · "15 MILLONES DE AÑOS" · "COMENTA 1 o 2" · "PRÓXIMO VIDEO / 28 HOMBRES EN EL HIELO"
 
-## Música propia del capítulo (terror polar)
-Drones graves que crujen como hielo, viento que aúlla, campanitas de cristal desafinadas, latidos; golpes secos en cada revelación; silencio total antes de "lo más escalofriante"; bajo profundo y eco de cueva para el lago Vostok; al final, tensión que queda abierta hacia el barco atrapado.
+## Música propia del capítulo (misterio y terror polar)
+Drones graves que crujen como hielo, viento que aúlla, campanitas de cristal desafinadas; tambores militares sordos y radio con estática en Highjump; silencio y un golpe en "lo que pasó de verdad"; bajo profundo con eco para el lago Vostok; final abierto y tenso hacia el barco atrapado.
 
-## Imágenes (2.5D, mismo estilo; miedo por atmósfera, sin sangre, sin muertos, sin caras reales)
-Muro de hielo infinito en la niebla; barco pequeño entre olas gigantes; barrera de hielo enorme; mesa de 1959 con delegados genéricos; base científica de noche bajo auroras; científico mirando por la ventana a la oscuridad; termómetro congelado; pez de hielo transparente; cascada roja-naranja saliendo del glaciar (sin aspecto de sangre); perforación de noche; lago negro bajo kilómetros de hielo con brillo tenue; vista de satélite; barco atrapado en el hielo (teaser).
+## Imágenes (2.5D; miedo por atmósfera, sin sangre, sin muertos, sin caras reales)
+Mapa antiguo con un anillo de hielo alrededor (presentado como "lo que dicen"); muro de hielo infinito en la niebla; siluetas de ciudades misteriosas detrás de la niebla (claramente imaginadas); barco ante la barrera de hielo; mesa de 1959; flota de 1946 con aviones de hélice (sin insignias); almirante genérico mirando por la ventana de un avión; trineo de perros llegando al polo; base científica en el polo bajo auroras; globo terráqueo visto desde un satélite; cascada roja-naranja del glaciar; perforación de noche; lago negro bajo kilómetros de hielo; barco atrapado en el hielo (teaser).
 
 ## Datos y fuentes
-- Pasaje de Drake ~1.000 km, olas de +10 m; cientos de naufragios en la zona del cabo de Hornos.
-- Barrera de hielo de Ross: frente de 15–50 m de alto, tamaño similar a Francia (NSIDC).
-- Tratado Antártico, Washington, 1 dic 1959, 12 países; prohíbe medidas militares y explosiones nucleares; inspecciones (art. VII); permisos de cada país.
-- Polo Sur: ~6 meses de noche; invierno de −60 °C o menos; evacuaciones de invierno casi imposibles (USAP).
-- −89,2 °C, Vostok, 21 jul 1983 (OMM).
-- Pez de hielo (Channichthyidae): sangre sin hemoglobina, transparente; proteínas anticongelantes (nototenioideos).
-- Cataratas de Sangre (Blood Falls): vistas en 1911, explicadas en 2017; salmuera con hierro atrapada ~1,5–2 millones de años, se oxida al aire (Univ. de Alaska Fairbanks).
-- Lago Vostok: bajo ~4 km de hielo, ~12.500 km² (Titicaca ~8.400 km²), aislado ~15 millones de años; alcanzado por perforación rusa en feb 2012; hallazgos de posibles microbios aún en estudio. Más de 400 lagos subglaciales conocidos.
-- Primera travesía a pie: expedición de Fuchs y Hillary, 1957–58.
-- Endurance: atrapado en 1915, 28 hombres, hallado en marzo 2022 a 3.008 m (Falklands Maritime Heritage Trust).
+- Barrera de hielo de Ross: frente de 15–50 m, tamaño similar a Francia (NSIDC). Pasaje de Drake: olas de +10 m.
+- Tratado Antártico (Washington, 1 dic 1959, 12 países): sin medidas militares ni explosiones nucleares; inspecciones (art. VII).
+- Operación Highjump (Marina de EE. UU., 1946–47): ~4.700 hombres, 13 barcos, 33 aviones; en la Antártida de diciembre de 1946 a finales de febrero de 1947; se retiró por la llegada del invierno austral (US Navy History and Heritage Command). La frase "la tierra más allá del polo" se le atribuye a Byrd y circula sin contexto en internet.
+- Byrd sobrevoló el Polo Sur el 29 nov 1929. Amundsen llegó el 14 dic 1911. Estación Amundsen-Scott habitada todo el año desde 1956–57.
+- Costa antártica ~18.000 km; varios barcos la han circunnavegado.
+- Polo Sur: ~6 meses de noche. Cataratas de Sangre: salmuera con hierro atrapada ~1,5–2 millones de años (UAF, 2017).
+- Lago Vostok: bajo ~4 km de hielo, ~12.500 km² (Titicaca ~8.400 km²), aislado ~15 millones de años; alcanzado en feb 2012; posibles microbios en estudio. Más de 400 lagos subglaciales.
+- Endurance: atrapado en 1915, 28 hombres, hallado en marzo 2022 a 3.008 m.
 
 ## Guion (voz)
-En internet hay gente que jura esto: que la Antártida no es un continente… sino un muro de hielo gigante que rodea el mundo. Y que detrás hay algo que no quieren que veas. Que por eso nadie puede pasar. Dime en los comentarios: ¿tú qué crees que hay detrás de la Antártida? Porque lo que de verdad hay ahí… da más miedo que cualquier teoría. Y lo más escalofriante te lo cuento al final.
+Hay millones de personas que creen esto: que la Antártida no es un continente al fondo del mapa… sino un muro de hielo gigante que rodea todo el mundo. Y que detrás de ese muro hay otras tierras. Otros continentes. Ciudades que nadie te ha mostrado. Y que por eso, nadie puede pasar. Dime en los comentarios: ¿tú qué crees que hay más allá del muro? Hoy te cuento lo que dicen ellos… y lo que pasó de verdad. Y lo más escalofriante va al final.
 
-Para llegar hay que cruzar el Pasaje de Drake: casi mil kilómetros de mar, con olas de más de diez metros. Cientos de barcos se hundieron cerca de ahí. Al llegar, te recibe una pared blanca. Barreras de hielo de hasta cincuenta metros de alto. La más grande es del tamaño de Francia. Sí… hay un muro. Pero es solo el borde.
+Primero: el muro existe. Cuando llegas en barco, te recibe una pared blanca de hasta cincuenta metros de alto, que se pierde en el horizonte. La más grande es del tamaño de Francia. Y para llegar hay que cruzar el Pasaje de Drake, con olas de más de diez metros.
 
-¿Y por qué no puedes pasar así nomás? Porque en mil novecientos cincuenta y nueve, doce países firmaron un pacto: el Tratado Antártico. Prohibido llevar armas. Prohibido hacer pruebas nucleares. Para entrar necesitas permiso, y hay inspectores vigilando. No es para esconder algo… es para proteger lo que hay adentro. ¿Y qué hay adentro?
+Segundo: no puedes pasar así nomás. En mil novecientos cincuenta y nueve, doce países firmaron el Tratado Antártico. Prohibido llevar armas. Prohibido hacer pruebas nucleares. Para entrar necesitas permiso, y hay inspectores. Y aquí empiezan las preguntas: ¿por qué tantos países se pusieron de acuerdo para cuidar un lugar donde "no hay nada"?
 
-Primero: la oscuridad. En el Polo Sur, el sol se esconde… y no vuelve en seis meses. Seis meses de noche, a más de sesenta grados bajo cero. En las bases científicas, la gente pasa el invierno encerrada. Si alguien se enferma, casi ningún avión puede llegar. ¿Tú aguantarías seis meses en la oscuridad? Comenta sí o no.
+Tercero: la operación misteriosa. En mil novecientos cuarenta y seis, Estados Unidos mandó a la Antártida casi cinco mil hombres, trece barcos y decenas de aviones. Se llamó Operación Highjump. Llegaron en diciembre… y a finales de febrero ya se habían ido. Y al almirante que la dirigía, Richard Byrd, se le atribuye una frase que hasta hoy da vueltas por internet: "la tierra más allá del polo". ¿Qué vieron? ¿Por qué se fueron tan rápido? Comenta qué crees tú.
 
-Segundo: el frío. Ahí se midió la temperatura más baja de la historia: ochenta y nueve grados bajo cero. Si respiras rápido ese aire, te puede quemar los pulmones.
+Ahora, lo que pasó de verdad. Ese mismo almirante Byrd ya había volado sobre el Polo Sur en mil novecientos veintinueve. Amundsen llegó con trineos de perros en mil novecientos once. Hay gente que vive en el mismo Polo Sur, todo el año, en una base científica. Barcos le han dado la vuelta completa: casi dieciocho mil kilómetros de costa. Y si la cruzas de lado a lado… sales otra vez al océano. ¿Y la operación? Se fue porque llegaba el invierno, y el hielo podía atrapar los barcos.
 
-Tercero: cosas que parecen de otro planeta. En esas aguas vive un pez que no tiene sangre roja. Su sangre es transparente, y lleva anticongelante natural para no congelarse vivo. Y en medio del hielo blanco, hay una cascada que sale roja… como si el glaciar estuviera herido. Los científicos tardaron más de cien años en entenderla: es agua salada con hierro, atrapada bajo el hielo desde hace más de un millón de años. Al tocar el aire, se oxida.
+Entonces, ¿no hay nada escalofriante? Sí lo hay. Pero no está detrás del muro. Está debajo.
 
-Y ahora sí, lo más escalofriante. Debajo de casi cuatro kilómetros de hielo, hay un lago escondido. Se llama Vostok, y es más grande que el lago Titicaca. Lleva unos quince millones de años sellado, en total oscuridad, sin tocar el aire. En dos mil doce, unos científicos llegaron hasta él después de años perforando. Y en las muestras encontraron rastros de vida que todavía se estudian. Y hay cientos de lagos así, que nadie ha abierto.
+En el Polo Sur, el sol se esconde y no vuelve en seis meses. Hay una cascada que sale roja del hielo, con agua atrapada hace más de un millón de años. Y debajo de casi cuatro kilómetros de hielo, hay un lago escondido, más grande que el Titicaca. Se llama Vostok. Lleva unos quince millones de años sellado, en total oscuridad. En dos mil doce, unos científicos perforaron hasta él… y en las muestras encontraron rastros de vida que todavía se estudian. Y hay cientos de lagos así, que nadie ha abierto.
 
-Entonces, ¿qué hay detrás de la Antártida? Si la cruzas, sales otra vez al océano. Ya la cruzaron a pie, y los satélites la miran todos los días. Lo que da miedo no es lo que hay detrás… es lo que hay debajo.
-
-Ahora dime tú: ¿qué te dio más miedo? Comenta uno, dos o tres. Uno: los seis meses de noche. Dos: la cascada roja. Tres: el lago sellado bajo el hielo.
+Ahora sí, quiero tu opinión. Comenta uno o dos. Uno: detrás del hielo hay algo que no nos cuentan. Dos: es solo hielo y océano… pero lo de abajo da miedo.
 
 En el próximo video: un barco quedó atrapado en el hielo de la Antártida, con veintiocho hombres adentro… y lo encontraron ciento siete años después, a tres mil metros de profundidad. Suscríbete y activa la campanita para no perdértelo.
