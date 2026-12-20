@@ -20,3 +20,14 @@ Pedido del usuario (20 dic 2026): video aterrador de ~3:30 sobre los falsos prof
 
 ## Guion
 Ver `guion.txt`.
+
+## Personajes (pedido del usuario, 20 dic 2026: cada uno con identidad propia y reconocible, siempre igual)
+Se harán láminas de personajes antes de las escenas, y todas las escenas usan esas láminas como referencia.
+- **Jesús:** el mismo de Fe Animada (lámina `6048388b-…`): túnica blanca, manto, barba castaña.
+- **El anticristo (la Biblia no describe su cara):** líder mundial carismático inventado, siempre igual: traje negro elegante, pelo negro peinado hacia atrás, sonrisa amable que se vuelve fría, ojos con un brillo rojo tenue, anillo con sello. No se parece a ninguna persona real.
+- **La bestia del mar (Apoc. 13:1-2, tal como la describe Juan):** 7 cabezas y 10 cuernos con 10 coronas, cuerpo de leopardo, patas de oso, boca de león. Oscura, simbólica, sin sangre.
+- **El falso profeta (Apoc. 13:11):** figura con túnica blanca de sacerdote, 2 cuernos pequeños de cordero, y una sombra de dragón detrás cuando habla.
+- **Juan:** anciano de barba blanca larga, túnica marrón, en la isla de Patmos, escribiendo en un rollo.
+- **Daniel:** hombre de barba oscura con túnica azul y turbante, leyendo rollos con luz de lámpara.
+- **Pablo:** hombre calvo de barba corta, túnica roja oscura, escribiendo una carta.
+- **La gente:** familias comunes de dibujo animado (sin rostros reales ni banderas).
