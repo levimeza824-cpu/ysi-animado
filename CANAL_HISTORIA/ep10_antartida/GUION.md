@@ -22,8 +22,23 @@ Ya no se anuncia ni se revela el próximo video: se pide escribir en los comenta
 ## Textos en pantalla
 "¿QUÉ HAY DETRÁS?" · "MURO DE 50 m" · "1959 / 12 PAÍSES" · "OPERACIÓN HIGHJUMP / 1946" · "4.700 HOMBRES / 13 BARCOS" · "«LA TIERRA MÁS ALLÁ DEL POLO»" · grande "LO QUE PASÓ DE VERDAD" · "1911 AMUNDSEN" · "18.000 km DE COSTA" · grande "ESTÁ DEBAJO" · "6 MESES DE NOCHE" · "CASCADA ROJA" · grande "LAGO VOSTOK" · "15 MILLONES DE AÑOS" · "COMENTA 1 o 2" · "¿QUÉ HISTORIA QUIERES VER? / ESCRÍBELA AQUÍ 👇"
 
-## Música propia del capítulo (misterio y terror polar)
-Drones graves que crujen como hielo, viento que aúlla, campanitas de cristal desafinadas; tambores militares sordos y radio con estática en Highjump; silencio y un golpe en "lo que pasó de verdad"; bajo profundo con eco para el lago Vostok; final abierto.
+## Personajes (pedido del usuario, 20 dic 2026)
+Cada personaje que se nombra tiene su propia cara de muñeco 2.5D, con lámina de referencia, y cambia según de quién se habla:
+- **Narrador/explorador**: el guía del canal con parka roja.
+- **MrBeast**: caricatura de dibujo animado reconocible por sus rasgos (hombre joven, pelo castaño corto, barba corta, sonrisa grande, polerón azul), sin foto ni cara real y SIN su logo ni marca.
+- **Streamer del podcast**: caricatura genérica con audífonos grandes y micrófono, sin logos.
+- **Almirante Byrd (1946)**: señor mayor de pelo blanco, uniforme naval antiguo sin insignias reales.
+- **Científicos de Vostok**: equipo con trajes polares naranjas.
+- **Creyentes del muro**: personas genéricas mirando mapas antiguos.
+
+## Música propia del capítulo (más dramática, estilo tráiler)
+- Inicio: viento helado + "braam" grave de metales en "muro de hielo"; latido que acelera hasta la primera pregunta.
+- Tratado y Highjump: tambores militares, radio con estática, notas de metales que suben.
+- MrBeast: pulso tenso de cuerdas; silencio total justo antes de "siempre necesitas a alguien contigo" y golpe fuerte después.
+- "Lo que pasó de verdad": acorde grande que se abre (momento "wow").
+- "Está debajo": caída a un bajo profundísimo, eco de cueva, gotas, crujidos de hielo; subida lenta tipo Shepard hasta "rastros de vida" y golpe final.
+- Pregunta final: tema épico y emotivo, suave bajo la voz.
+- Golpes y whoosh en cada corte y en cada texto grande; voz siempre clara, -15 LUFS.
 
 ## Imágenes (2.5D; miedo por atmósfera, sin sangre, sin muertos, sin caras reales)
 Mapa antiguo con un anillo de hielo alrededor (presentado como "lo que dicen"); muro de hielo infinito en la niebla; siluetas de ciudades misteriosas detrás de la niebla (claramente imaginadas); barco ante la barrera de hielo; mesa de 1959; flota de 1946 con aviones de hélice (sin insignias); almirante genérico mirando por la ventana de un avión; trineo de perros llegando al polo; base científica en el polo bajo auroras; globo terráqueo visto desde un satélite; cascada roja-naranja del glaciar; perforación de noche; lago negro bajo kilómetros de hielo.
