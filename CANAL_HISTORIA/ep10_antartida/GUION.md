@@ -16,17 +16,17 @@
 Su video real "I Survived 50 Hours In Antarctica" (dic 2022). En un podcast, otro streamer dijo "yo vi el muro de hielo… él también lo vio"; MrBeast no dio detalles y solo dijo "digamos que en la Antártida siempre necesitas a alguien contigo" (fuentes de fans y prensa de esports; no hay declaración oficial). El guion lo cuenta así, como rumor, y luego da la explicación comprobada: en su video se ven grietas mortales ("si caemos ahí, morimos"). Imagen: youtuber genérico de espaldas con parka, NUNCA su cara.
 Fuentes: essentiallysports.com ("If we fall down there we die…"), sportskeeda.com, fandomwire.com ("I can't say it: what did MrBeast see in Antarctica").
 
-## Próximo video (relacionado)
-Shackleton y el Endurance (1915, 28 hombres, hallado en 2022 a 3.008 m).
+## Cierre (pedido del usuario, 20 dic 2026)
+Ya no se anuncia ni se revela el próximo video: se pide escribir en los comentarios qué historia quieren ver.
 
 ## Textos en pantalla
-"¿QUÉ HAY DETRÁS?" · "MURO DE 50 m" · "1959 / 12 PAÍSES" · "OPERACIÓN HIGHJUMP / 1946" · "4.700 HOMBRES / 13 BARCOS" · "«LA TIERRA MÁS ALLÁ DEL POLO»" · grande "LO QUE PASÓ DE VERDAD" · "1911 AMUNDSEN" · "18.000 km DE COSTA" · grande "ESTÁ DEBAJO" · "6 MESES DE NOCHE" · "CASCADA ROJA" · grande "LAGO VOSTOK" · "15 MILLONES DE AÑOS" · "COMENTA 1 o 2" · "PRÓXIMO VIDEO / 28 HOMBRES EN EL HIELO"
+"¿QUÉ HAY DETRÁS?" · "MURO DE 50 m" · "1959 / 12 PAÍSES" · "OPERACIÓN HIGHJUMP / 1946" · "4.700 HOMBRES / 13 BARCOS" · "«LA TIERRA MÁS ALLÁ DEL POLO»" · grande "LO QUE PASÓ DE VERDAD" · "1911 AMUNDSEN" · "18.000 km DE COSTA" · grande "ESTÁ DEBAJO" · "6 MESES DE NOCHE" · "CASCADA ROJA" · grande "LAGO VOSTOK" · "15 MILLONES DE AÑOS" · "COMENTA 1 o 2" · "¿QUÉ HISTORIA QUIERES VER? / ESCRÍBELA AQUÍ 👇"
 
 ## Música propia del capítulo (misterio y terror polar)
-Drones graves que crujen como hielo, viento que aúlla, campanitas de cristal desafinadas; tambores militares sordos y radio con estática en Highjump; silencio y un golpe en "lo que pasó de verdad"; bajo profundo con eco para el lago Vostok; final abierto y tenso hacia el barco atrapado.
+Drones graves que crujen como hielo, viento que aúlla, campanitas de cristal desafinadas; tambores militares sordos y radio con estática en Highjump; silencio y un golpe en "lo que pasó de verdad"; bajo profundo con eco para el lago Vostok; final abierto.
 
 ## Imágenes (2.5D; miedo por atmósfera, sin sangre, sin muertos, sin caras reales)
-Mapa antiguo con un anillo de hielo alrededor (presentado como "lo que dicen"); muro de hielo infinito en la niebla; siluetas de ciudades misteriosas detrás de la niebla (claramente imaginadas); barco ante la barrera de hielo; mesa de 1959; flota de 1946 con aviones de hélice (sin insignias); almirante genérico mirando por la ventana de un avión; trineo de perros llegando al polo; base científica en el polo bajo auroras; globo terráqueo visto desde un satélite; cascada roja-naranja del glaciar; perforación de noche; lago negro bajo kilómetros de hielo; barco atrapado en el hielo (teaser).
+Mapa antiguo con un anillo de hielo alrededor (presentado como "lo que dicen"); muro de hielo infinito en la niebla; siluetas de ciudades misteriosas detrás de la niebla (claramente imaginadas); barco ante la barrera de hielo; mesa de 1959; flota de 1946 con aviones de hélice (sin insignias); almirante genérico mirando por la ventana de un avión; trineo de perros llegando al polo; base científica en el polo bajo auroras; globo terráqueo visto desde un satélite; cascada roja-naranja del glaciar; perforación de noche; lago negro bajo kilómetros de hielo.
 
 ## Datos y fuentes
 - Barrera de hielo de Ross: frente de 15–50 m, tamaño similar a Francia (NSIDC). Pasaje de Drake: olas de +10 m.
@@ -57,4 +57,4 @@ Debajo de casi cuatro kilómetros de hielo, hay un lago escondido, más grande q
 
 Ahora sí, quiero tu opinión. Comenta uno o dos. Uno: detrás del hielo hay algo que no nos cuentan. Dos: es solo hielo y océano… pero lo de abajo da miedo.
 
-En el próximo video: un barco quedó atrapado en el hielo de la Antártida, con veintiocho hombres adentro… y lo encontraron ciento siete años después, a tres mil metros de profundidad. Suscríbete y activa la campanita para no perdértelo.
+Y escribe en los comentarios qué historia te gustaría ver en el próximo video. Las más pedidas, las hago. Suscríbete y activa la campanita para no perdértelo.
