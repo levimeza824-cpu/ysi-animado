@@ -200,3 +200,5 @@ Blotato en 200: hoy solo cupo el YouTube de agua (21f5ba4a); FB/TT/IG de hoy se 
 | marca_facebook (portada) | 2026-12-21T00:00:00Z | 28855979-0c72-4abd-b9e1-f8b9dc1c784f |
 | marca_tiktok (portada) | 2026-12-21T00:00:00Z | a78018bb-1c53-460f-8941-67c87ca8a318 |
 | marca_instagram | 2026-12-21T00:00:00Z | a7c32e74-77c5-48a6-b839-39a01cc5b2a7 |
+
+**Los magos movido (20 dic 2026, pedido del usuario):** YouTube 8537457, Facebook 8537460 y TikTok 8537464 pasan a vie 25 dic 7 PM (2026-12-26T00:00Z). Instagram 8537468: el cambio fue rechazado, sigue en dom 20 dic 7 PM (2026-12-21T00:00Z) hasta que el usuario decida.
