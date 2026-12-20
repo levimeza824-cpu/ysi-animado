@@ -12,7 +12,12 @@ GAP=0.4
 out=[];words=[];segs=[];t=0.4
 out.append(np.zeros(int(0.4*SR)))
 for i,(l,g) in enumerate(zip(L,ids),1):
-    ws=[w for w in W[g] if w.get('type','word')=='word' and not re.fullmatch(r'\[.*\]',w['text'])]
+    ws=[];tag=False
+    for w in W[g]:
+        if w.get('type','word')!='word': continue
+        if w['text'].startswith('['): tag=True
+        if not tag: ws.append(w)
+        if w['text'].endswith(']'): tag=False
     a=max(0,ws[0]['start']-0.06); b=ws[-1]['end']+0.12
     af=f'atrim={a}:{b},asetpts=PTS-STARTPTS'
     if l['sp'] in FX: af+=','+FX[l['sp']]
