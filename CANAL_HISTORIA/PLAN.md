@@ -70,7 +70,7 @@ Las imágenes están en `ep01_torre_eiffel/prueba/`. IDs para usar como referenc
   - ep07 La cueva de Tailandia: sáb 27 dic 00:00Z = vie 26 dic 7 PM Lima (YT abc97850, FB 2364a9e8, TT c618249c).
   - ep08 Los 33 mineros de Chile: dom 28 dic 00:00Z = sáb 27 dic 7 PM Lima (YT e74e98c1, FB 95d26c88, TT aa003b4a).
   - ep09 El avión en el río Hudson: lun 29 dic 00:00Z = dom 28 dic 7 PM Lima (YT 7dc0ff6e, FB 8cedcfed, TT 49654d84).
-  - ep10 Antártida (muro de hielo): lun 21 dic 00:00Z = dom 20 dic 7 PM Lima (YT 527f38d5, TT 9ec86c0d). Facebook NO: Blotato dijo "conexión vencida, reconectar" (20 dic 2026); pendiente subirlo cuando se reconecte.
+  - ep10 Antártida (muro de hielo): lun 21 dic 00:00Z = dom 20 dic 7 PM Lima (YT 527f38d5, TT 9ec86c0d, FB 7502521e; FB se programó después de que el usuario reconectó Facebook el 20 dic 2026; esta vez no se borró ninguna publicación de Facebook).
 
 ## Nueva línea (pedido del usuario, 18 dic 2026)
 Seguir con Historia Chueca, pero con **historias de países** (EE. UU., Panamá, Brasil, Perú, Italia y otros): historias muy hermosas, llamativas e interesantes. Mismo formato (2:30–3:00, animado, voz de Erick, pregunta abierta con respuesta al final, llamados a la acción). Cada guion se aprueba antes de gastar.
