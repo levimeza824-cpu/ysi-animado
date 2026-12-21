@@ -1,0 +1,9 @@
+{"rostro":"8 (344f6bc7-7144-45dd-a9e7-fc5bc54ed023)",
+ "tomas":{"original":"344f6bc7-7144-45dd-a9e7-fc5bc54ed023","campo":"8a038432-02df-44f8-9935-3141117fbd1d","lampara":"7c1680a1-8265-4f1d-a01f-2f74357545f3","manos":"60c6da19-45ea-48eb-9449-471829921f29"},
+ "cortes_voz":[2.0,15.0,31.2,49.8,66.8,81.17],
+ "clips":[{"parte":1,"audio":"45bd599d-91f9-418c-8074-d3a7627e16d4","imagen":"original"},
+          {"parte":2,"audio":"14e49f5b-4324-4f9b-82e1-fced013222a7","imagen":"lampara"},
+          {"parte":3,"audio":"bd48afa7-fdc8-4372-b36d-501d2b41ae5c","imagen":"campo"},
+          {"parte":4,"audio":"f790172f-b2a1-4cab-a3b9-99099d06cca3","imagen":"original"},
+          {"parte":5,"audio":"80241a51-28f0-4c25-9fc8-ecc6784bf45d","imagen":"manos"}],
+ "precio_estimado":{"480p":280,"720p":660,"1080p":1500}}
