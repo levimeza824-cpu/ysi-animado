@@ -205,3 +205,14 @@ Blotato en 200: hoy solo cupo el YouTube de agua (21f5ba4a); FB/TT/IG de hoy se 
 
 ## PENDIENTE: Jesús te habla #1 v2 (21 dic 2026)
 Video listo (`CANAL_BIBLIA/jesus-te-habla/01-tu-nombre/v2/`, textos en `TEXTOS.md`, YouTube con `_portada.mp4`). El usuario pidió dejarlo pendiente: se programa más adelante, cuando el usuario diga fecha y hora (hueco libre sugerido: sáb 26 dic 7 PM Lima = 2026-12-27T00:00Z, 4 redes de Fe Animada). NO programar sin su "sí".
+
+## José, parte 2 (video largo horizontal 9:55), lun 21 dic 2026 7 PM Lima (2026-12-22T00:00Z)
+Pedido del usuario el 21 dic. Miniatura nueva `jose2-anim/salida/mini_youtube2.jpg` (Herodes furioso + flecha al bebé, "¡HUYE ESTA NOCHE!").
+| red | id |
+|---|---|
+| YouTube (61878, _portada) | 03cef850 |
+| Facebook (70152) | f9e6f54f |
+| TikTok (74276) | 3367c8b1 |
+| Instagram (93795) | cb3d2d8d |
+
+Corrimiento (elegido por el usuario): los videos de Fe Animada se corrieron UN día: Tormenta mar 22, Pródigo mié 23, Samaritana jue 24, Leprosos vie 25, Magos sáb 26 (todos 7 PM Lima).

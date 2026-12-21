@@ -3,7 +3,7 @@
 **Video (YouTube):** `salida/Jose_parte2_portada.mp4` (9:55, horizontal 1920x1080)
 **Video (Facebook):** `salida/Jose_parte2.mp4`
 **Miniatura YouTube:** `salida/mini_youtube.jpg`
-**Fecha sugerida:** dom 27 dic 2026, 7 PM Lima (2026-12-28T00:00Z). Se programa solo cuando el usuario diga "sí".
+**Publicado:** programado lun 21 dic 2026 7 PM Lima en las 4 redes (ver publicar/PUBLICACIONES.md).
 
 ## Título de YouTube
 Despertó a medianoche… y tuvo que huir con el bebé 😮 | José, parte 2
