@@ -22,26 +22,26 @@
 - BILLETERA: [furiosa] ¡Renuncio! Llevo tres días vacía, y tú sigues pidiendo delivery.
 - TOÑO: Pero amor… era una hamburguesa nomás.
 - NARRADOR: Quédate hasta el final, porque el chanchito tiene algo que decir.
-- NARRADOR: Toño pide delivery de quince dólares, cuatro veces por semana. Al año, son tres mil ciento veinte dólares.
+- NARRADOR: Toño pide delivery de veinte soles, cuatro veces por semana. Al año, son cuatro mil ciento sesenta soles.
 - BILLETERA: Con eso te ibas de viaje… y preferiste doscientas ocho hamburguesas tibias.
 - TARJETA: [coqueta] Tranquila, amiga… yo pago.
 - BILLETERA: ¡Tú no pagas nada! ¡Tú PRESTAS! Y cobras como si fueras de oro.
-- NARRADOR: Con cinco por ciento de interés al mes, cien dólares en la tarjeta se vuelven ciento ochenta en un año.
+- NARRADOR: Con cinco por ciento de interés al mes, cien soles en la tarjeta se vuelven ciento ochenta en un año.
 - TOÑO: Pero es que yo me lo merezco.
 - BILLETERA: Tú te mereces una terapia.
 - CHANCHITO: [triste] Toño… hace un año que no me das de comer.
-- NARRADOR: El truco: el día de pago, primero le das diez dólares al chanchito, y después gastas. Lo que no ves, no lo gastas.
+- NARRADOR: El truco: el día de pago, primero le das diez soles al chanchito, y después gastas. Lo que no ves, no lo gastas.
 - CHANCHITO: [feliz] ¡Ñam!
 - BILLETERA: Y tu billetera, ¿ya renunció… o sigue aguantando? Comenta.
 
 **Cuentas verificadas:** 15 × 4 × 52 = 3.120, y 3.120 / 15 = 208 hamburguesas. 100 × 1,05¹² = 179,6, o sea unos 180. Los números son un ejemplo ilustrativo y así se indica en pantalla.
 **Franja (10–15 s):** "EL CHANCHITO HABLA AL FINAL"
-**Textos en pantalla:** "$15 × 4 POR SEMANA" · "$3.120 AL AÑO" · "208 HAMBURGUESAS 🍔" · "$100 → $180" · "PRIMERO EL CHANCHITO" · "¿YA RENUNCIÓ? 👇"
+**Textos en pantalla:** "S/ 20 × 4 POR SEMANA" · "S/ 4.160 AL AÑO" · "208 HAMBURGUESAS 🍔" · "S/ 100 → S/ 180" · "PRIMERO EL CHANCHITO" · "¿YA RENUNCIÓ? 👇"
 **Portada:** "¡RENUNCIO!" en rojo gigante, con la billetera tirando una cartita de renuncia a Toño.
 **Pregunta (voz, pantalla y 👇 de la descripción):** "¿Tu billetera ya renunció o sigue aguantando? Comenta A o B."
 
 ## Escenas (16 clips de 5 s)
-1. Toño, en su cuarto de noche, abre la billetera y ella le grita con los ojos en llamas (cómico). 2. La billetera tira una cartita "RENUNCIA" sobre la mesa. 3. Toño con una bolsa de delivery, poniendo cara de inocente. 4. Toño mira la cámara mientras el chanchito, en la repisa, espía de reojo. 5. Un repartidor genérico llega en moto bajo la lluvia, tocando la puerta (4 veces, en cortes). 6. Una montaña de bolsas de delivery crece en la cocina. 7. La billetera sueña con una playa con avión y maletas (globo de sueño). 8. Una torre de 208 hamburguesas tibias se tambalea. 9. La tarjeta dorada entra deslizándose con lentes de sol y le guiña el ojo a la billetera. 10. La billetera, furiosa, le apunta con el dedo a la tarjeta. 11. Una flecha de $100 que crece hasta $180 en un gráfico de juguete, y la tarjeta silba. 12. Toño en el sofá con antifaz y bata, diciendo "me lo merezco". 13. La billetera le pasa una tarjetita de "TERAPIA". 14. El chanchito solo y empolvado en la repisa, con telarañas, mirando con ojos de cachorro. 15. Día de pago: Toño mete una moneda grande en el chanchito, que brilla y se pone feliz ("¡Ñam!"). 16. Los 4 personajes juntos miran a la cámara; la billetera pregunta y se cruza de brazos.
+1. Toño, en su cuarto de noche, abre la billetera y ella le grita con los ojos en llamas (cómico). 2. La billetera tira una cartita "RENUNCIA" sobre la mesa. 3. Toño con una bolsa de delivery, poniendo cara de inocente. 4. Toño mira la cámara mientras el chanchito, en la repisa, espía de reojo. 5. Un repartidor genérico llega en moto bajo la lluvia, tocando la puerta (4 veces, en cortes). 6. Una montaña de bolsas de delivery crece en la cocina. 7. La billetera sueña con una playa con avión y maletas (globo de sueño). 8. Una torre de 208 hamburguesas tibias se tambalea. 9. La tarjeta dorada entra deslizándose con lentes de sol y le guiña el ojo a la billetera. 10. La billetera, furiosa, le apunta con el dedo a la tarjeta. 11. Una flecha de S/ 100 que crece hasta S/ 180 en un gráfico de juguete, y la tarjeta silba. 12. Toño en el sofá con antifaz y bata, diciendo "me lo merezco". 13. La billetera le pasa una tarjetita de "TERAPIA". 14. El chanchito solo y empolvado en la repisa, con telarañas, mirando con ojos de cachorro. 15. Día de pago: Toño mete una moneda grande en el chanchito, que brilla y se pone feliz ("¡Ñam!"). 16. Los 4 personajes juntos miran a la cámara; la billetera pregunta y se cruza de brazos.
 
 Mundo 3D: un departamento pequeño y colorido (cuarto, cocina y sala) con luz cálida, más una calle de noche con lluvia. Es un mundo nuevo, sin el fondo morado de antes.
 
@@ -50,3 +50,5 @@ Mundo 3D: un departamento pequeño y colorido (cuarto, cocina y sala) con luz c�
 - 16 clips seedance mini de 5 s, a 5 cada uno: 80 créditos.
 - **Total Higgsfield: unos 103 créditos** (saldo: 6.718).
 - Voces de ElevenLabs: unos 15 tramos de 5 voces, alrededor de 600 créditos (estimado).
+
+**Cambio a soles (21 dic 2026, pedido del usuario):** las líneas 04, 05, 09 y 13 se regrabaron en soles (S/ 20 × 4 por semana = S/ 4.160 al año; S/ 100 → S/ 180; S/ 10 al chanchito). ~250 créditos ElevenLabs.

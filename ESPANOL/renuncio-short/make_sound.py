@@ -37,7 +37,7 @@ def slide(r, f0, f1, dur, k=0.5):
 def tick(r, k=0.25):
     return modal(0.05, [(3200, 1.0, 0.006), (5100, 0.5, 0.004)], r) * k
 
-TOTAL = 65.67
+TOTAL = 65.52
 r = rng(24)
 N = ns(TOTAL)
 voz, sr = read_wav(os.path.join(HERE, "voice", "voice_full48.wav")); assert sr == SR
@@ -67,36 +67,36 @@ def mel(a, notes, step=BEAT * 2, vel=0.35, inst=glock):
             put(M, inst(m2f(m), vel=vel, r=r, dur=0.9), a + k * step, 0.6)
 
 # --- secciones
-bass(0.0, 11.3)
+bass(0.0, 11.22)
 mel(0.4, [72, 76, 79, None, 77, 76, 74, None])
 mel(4.0, [79, 77, 76, 74, 72, None, 67, None])
-put(M, cymbal(vel=0.25, r=r, dur=1.5), 3.86, 0.4)
-bass(11.3, 19.5, prog=("Am", "F", "G", "C"), vel=0.5)
-mel(15.9, [76, 79, 84, None, 83, 81, 79, None], vel=0.3)
+put(M, cymbal(vel=0.25, r=r, dur=1.5), 3.78, 0.4)
+bass(11.22, 19.6, prog=("Am", "F", "G", "C"), vel=0.5)
+mel(16.0, [76, 79, 84, None, 83, 81, 79, None], vel=0.3)
 # cuenta regresiva: solo tic-tac y redoble que crece
-for k in range(int((23.95 - 19.6) / 0.5) + 1):
-    put(X, tick(r, k=0.5), 19.6 + k * 0.5, 0.9)
-for ts, v in snare_roll(21.9, 23.9, 0.1, 0.6, r):
+for k in range(int((23.85 - 19.66) / 0.5) + 1):
+    put(X, tick(r, k=0.5), 19.66 + k * 0.5, 0.9)
+for ts, v in snare_roll(21.8, 23.8, 0.1, 0.6, r):
     put(X, snare(vel=v, r=r, dur=0.12), ts, 0.5)
-put(X, timpani(m2f(36), vel=0.9, r=r, dur=1.8), 23.97, 0.8)
-put(X, cymbal(vel=0.5, r=r, dur=2.2), 23.97, 0.6)
-bass(24.0, 31.7, vel=0.55)
+put(X, timpani(m2f(36), vel=0.9, r=r, dur=1.8), 23.88, 0.8)
+put(X, cymbal(vel=0.5, r=r, dur=2.2), 23.88, 0.6)
+bass(23.9, 31.6, vel=0.55)
 mel(26.8, [72, None, 72, 74, 76, None, 79, None])
 # la tarjeta: vibráfono "galán"
 for k, ch in enumerate([[62, 65, 69, 72], [60, 64, 67, 71]]):
     for m in ch:
-        put(M, vibes(m2f(m), vel=0.28, r=r, dur=1.6), 31.75 + k * 1.2, 0.5)
-bass(34.2, 48.0, prog=("C", "Am", "F", "G"), vel=0.55)
+        put(M, vibes(m2f(m), vel=0.28, r=r, dur=1.6), 31.68 + k * 1.2, 0.5)
+bass(34.1, 47.9, prog=("C", "Am", "F", "G"), vel=0.55)
 mel(38.7, [72, 74, 76, 77, 79, 81, 83, 84], vel=0.3)   # sube como el interés
 # chanchito triste: pad menor, sin bajo
-put(M, pad([m2f(m) for m in [45, 52, 57, 60]], 3.5, vel=0.32, r=r, att=0.3, rel=1.0, warm=1100), 48.1)
-mel(48.3, [69, None, 67, None, 64, None, None, None], vel=0.25, inst=vibes)
+put(M, pad([m2f(m) for m in [45, 52, 57, 60]], 3.5, vel=0.32, r=r, att=0.3, rel=1.0, warm=1100), 47.94)
+mel(48.1, [69, None, 67, None, 64, None, None, None], vel=0.25, inst=vibes)
 # el truco: esperanza que crece
-bass(51.5, 60.4, vel=0.6)
-mel(51.6, [67, 72, 76, 79, 76, 72, 67, None], vel=0.28)
-mel(55.2, [72, 76, 79, 84, None, None, None, None], vel=0.3)
-bass(60.4, 65.0, vel=0.45, quiet=True)
-put(M, glock(m2f(84), vel=0.4, r=r, dur=1.4), 64.9, 0.6)
+bass(51.3, 60.29, vel=0.6)
+mel(51.4, [67, 72, 76, 79, 76, 72, 67, None], vel=0.28)
+mel(55.0, [72, 76, 79, 84, None, None, None, None], vel=0.3)
+bass(60.29, 64.9, vel=0.45, quiet=True)
+put(M, glock(m2f(84), vel=0.4, r=r, dur=1.4), 64.8, 0.6)
 
 # --- efectos cómicos
 T = json.load(open(os.path.join(HERE, "times.json")))
@@ -106,26 +106,26 @@ def whoosh_(t, g=0.3, dur=0.4):
 for _, t in T[1:-1]:
     whoosh_(t, 0.28)
 put(X, boing(r, f0=260, k=0.6), 1.2, 0.7)                       # la billetera abre los ojos
-put(X, thud(r, f=80, k=1.0), 3.86, 0.9)                          # ¡Renuncio! (golpe en la mesa)
-put(X, slide(r, 900, 300, 0.6, k=0.4), 8.42, 0.6)                # "Pero amor…"
-put(X, snare(vel=0.6, r=r, dur=0.3), 11.3, 0.6)                  # franja
-for t in [15.9, 24.0, 29.6, 40.5, 53.2]:                          # stickers
+put(X, thud(r, f=80, k=1.0), 3.78, 0.9)                          # ¡Renuncio! (golpe en la mesa)
+put(X, slide(r, 900, 300, 0.6, k=0.4), 8.34, 0.6)                # "Pero amor…"
+put(X, snare(vel=0.6, r=r, dur=0.3), 11.22, 0.6)                  # franja
+for t in [16.0, 23.9, 29.6, 40.4, 53.0]:                          # stickers
     put(X, pop(r, f=1100, k=0.5), t, 0.7)
 for k in range(6):                                                # caja registradora
-    put(X, clink(r, f0=2400 + 250 * k, dur=0.15), 24.05 + k * 0.05, 0.4)
-put(X, glock(m2f(96), vel=0.6, r=r, dur=1.2), 24.3, 0.5)
-put(X, slide(r, 300, 1400, 0.7, k=0.35), 29.0, 0.6)              # 208 hamburguesas (silbato)
-put(X, glock(m2f(91), vel=0.5, r=r, dur=1.2), 31.8, 0.5)         # brillo de la tarjeta
+    put(X, clink(r, f0=2400 + 250 * k, dur=0.15), 23.93 + k * 0.05, 0.4)
+put(X, glock(m2f(96), vel=0.6, r=r, dur=1.2), 24.2, 0.5)
+put(X, slide(r, 300, 1400, 0.7, k=0.35), 28.99, 0.6)              # 208 hamburguesas (silbato)
+put(X, glock(m2f(91), vel=0.5, r=r, dur=1.2), 31.7, 0.5)         # brillo de la tarjeta
 for k in range(5):
-    put(X, clink(r, f0=2600 + 300 * k, dur=0.15), 40.6 + k * 0.12, 0.35)  # monedas que suben
-put(X, slide(r, 700, 250, 0.9, k=0.35), 48.1, 0.5)               # chanchito triste
-put(X, clink(r, f0=3000, dur=0.2), 53.4, 0.6)                    # moneda a la ranura
-put(X, glock(m2f(88), vel=0.5, r=r, dur=1.2), 53.5, 0.5)
-put(X, boing(r, f0=320, k=0.5), 57.95, 0.6)                      # ¡Ñam!
+    put(X, clink(r, f0=2600 + 300 * k, dur=0.15), 40.5 + k * 0.12, 0.35)  # monedas que suben
+put(X, slide(r, 700, 250, 0.9, k=0.35), 47.94, 0.5)               # chanchito triste
+put(X, clink(r, f0=3000, dur=0.2), 53.2, 0.6)                    # moneda a la ranura
+put(X, glock(m2f(88), vel=0.5, r=r, dur=1.2), 53.3, 0.5)
+put(X, boing(r, f0=320, k=0.5), 57.86, 0.6)                      # ¡Ñam!
 for k, m in enumerate([84, 88, 91, 96]):
-    put(X, glock(m2f(m), vel=0.4, r=r, dur=1.0), 58.2 + k * 0.08, 0.45)
-put(X, pop(r, f=900, k=0.5), 61.6, 0.7)                          # pregunta final
-put(X, cymbal(vel=0.25, r=r, dur=2.0), 64.2, 0.35)
+    put(X, glock(m2f(m), vel=0.4, r=r, dur=1.0), 58.1 + k * 0.08, 0.45)
+put(X, pop(r, f=900, k=0.5), 61.4, 0.7)                          # pregunta final
+put(X, cymbal(vel=0.25, r=r, dur=2.0), 64.07, 0.35)
 
 m_db = integrated(M); x_db = integrated(X); v_db = integrated(V)
 M *= dbg((v_db - 12.0) - m_db)

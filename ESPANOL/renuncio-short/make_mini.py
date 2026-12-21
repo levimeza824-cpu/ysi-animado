@@ -29,7 +29,7 @@ def vertical():
         f = fit(d, t, s, 940); w = d.textlength(t, font=f)
         outlined(d, ((1080 - w) / 2, y), t, f, col, 12)
     # caja amarilla abajo
-    t = "$3.120 AL AÑO EN DELIVERY"
+    t = "S/ 4.160 AL AÑO EN DELIVERY"
     f = fit(d, t, 64, 880); w = d.textlength(t, font=f)
     d.rounded_rectangle((60, 1430, 1020, 1560), 28, fill=(255, 205, 40), outline=(20, 15, 25), width=8)
     d.text(((1080 - w) / 2, 1458), t, font=f, fill=(20, 15, 25))
@@ -46,7 +46,7 @@ def youtube():
     for t, y, col, s in [("MI BILLETERA", 150, (255, 255, 255), 96), ("¡RENUNCIÓ!", 270, (235, 35, 45), 128)]:
         f = fit(d, t, s, 820)
         outlined(d, (50, y), t, f, col, 10)
-    t = "$3.120 AL AÑO"
+    t = "S/ 4.160 AL AÑO"
     f = fit(d, t, 64, 600)
     d.rounded_rectangle((50, 470, 70 + d.textlength(t, font=f) + 40, 580), 24, fill=(255, 205, 40), outline=(20, 15, 25), width=7)
     d.text((80, 488), t, font=f, fill=(20, 15, 25))

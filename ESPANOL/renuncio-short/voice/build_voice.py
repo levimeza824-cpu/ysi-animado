@@ -3,8 +3,8 @@ import json,subprocess,numpy as np,wave
 ST='/tmp/claude-0/-home-user/69083c37-1bd4-5faf-a7c0-2c8652ec59e2/scratchpad/ren_status.json'
 d=json.load(open(ST)); W={m['generation_id']:m['words'] for m in d['media']}
 gen=json.load(open('voice/gen_ids.json'))
-SP={'NARRADOR':1.18}; DEF=1.17
-GAP=0.13; EXTRA={'04':1.3,'05':0.3,'11':0.25,'12':0.3,'14':0.3}
+SP={'NARRADOR':1.2}; DEF=1.17
+GAP=0.11; EXTRA={'04':1.1,'05':0.3,'11':0.25,'12':0.3,'14':0.3}
 ses=[l.split() for l in open('voice/sessions.txt')]
 SR=48000; out=[np.zeros(int(0.25*SR))]; t=0.25; words=[]; segs=[]
 for n,sp,_ in ses:

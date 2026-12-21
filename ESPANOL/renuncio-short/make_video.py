@@ -6,15 +6,15 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "..", "CANAL_BIBLIA", "_motor"))
 from motion import render, W, H, FONT_B
 
-TOTAL = 65.67
+TOTAL = 65.52
 OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "Mi_billetera_renuncio.mp4")
 
 # ---------- palabras (con números en cifras para el subtítulo)
 raw = json.load(open(os.path.join(HERE, "voice", "words.json")))
-NUM = [(["tres", "días,"], "3 días,"), (["quince", "dólares,"], "$15,"), (["cuatro", "veces"], "4 veces"),
-       (["tres", "mil", "ciento", "veinte", "dólares."], "$3.120."), (["doscientas", "ocho"], "208"),
-       (["cinco", "por", "ciento"], "5 %"), (["cien", "dólares"], "$100"), (["ciento", "ochenta"], "$180"),
-       (["un", "año."], "1 año."), (["diez", "dólares,"], "$10,")]
+NUM = [(["tres", "días,"], "3 días,"), (["veinte", "soles,"], "S/ 20,"), (["cuatro", "veces"], "4 veces"),
+       (["cuatro", "mil", "ciento", "sesenta", "soles."], "S/ 4.160."), (["doscientas", "ocho"], "208"),
+       (["cinco", "por", "ciento"], "5 %"), (["cien", "soles"], "S/ 100"), (["ciento", "ochenta"], "S/ 180"),
+       (["un", "año."], "1 año."), (["diez", "soles"], "S/ 10")]
 def norm(w): return w.lower().strip("¡!¿?…\"")
 words, i = [], 0
 while i < len(raw):
@@ -84,11 +84,11 @@ HOOK = card([("¿Y SI TU BILLETERA", 70), ("PUDIERA HABLAR?", 70)], RED)
 FRANJA = card([("EL CHANCHITO HABLA AL FINAL", 54)], RED, w=980)
 GUESS = card([("¿CUÁNTO GASTA AL AÑO?", 64), ("COMENTA TU NÚMERO", 50)], DARK, fg=(255, 255, 255, 255))
 STK = [
-    (15.9, 19.4, card([("$15 × 4 POR SEMANA", 66)], (255, 255, 255, 250), fg=(30, 28, 40, 255), outline=RED, small=EJ)),
-    (24.0, 26.8, card([("$3.120", 120), ("AL AÑO", 60)], RED, small=EJ)),
-    (29.4, 31.7, card([("208 HAMBURGUESAS", 70)], YEL, fg=(30, 28, 40, 255), outline=RED)),
-    (40.5, 43.6, card([("$100 → $180", 96), ("EN 1 AÑO · 5 % AL MES", 46)], (255, 255, 255, 250), fg=(30, 28, 40, 255), outline=RED, small=EJ)),
-    (53.2, 56.2, card([("1° EL CHANCHITO", 72), ("DESPUÉS, GASTAS", 50)], (40, 170, 90, 255))),
+    (16.0, 19.4, card([("S/ 20 × 4 POR SEMANA", 66)], (255, 255, 255, 250), fg=(30, 28, 40, 255), outline=RED, small=EJ)),
+    (23.9, 26.75, card([("S/ 4.160", 120), ("AL AÑO", 60)], RED, small=EJ)),
+    (29.6, 31.6, card([("208 HAMBURGUESAS", 70)], YEL, fg=(30, 28, 40, 255), outline=RED)),
+    (40.4, 43.5, card([("S/ 100 → S/ 180", 86), ("EN 1 AÑO · 5 % AL MES", 46)], (255, 255, 255, 250), fg=(30, 28, 40, 255), outline=RED, small=EJ)),
+    (53.0, 56.1, card([("1° EL CHANCHITO", 72), ("DESPUÉS, GASTAS", 50)], (40, 170, 90, 255))),
 ]
 FINAL = card([("¿TU BILLETERA YA RENUNCIÓ?", 60), ("A) RENUNCIÓ    B) AGUANTA", 56), ("COMENTA A o B", 46)], DARK, fg=(255, 255, 255, 255), outline=YEL, w=1000)
 # nombre de quien habla
@@ -104,7 +104,7 @@ for w in words:
 
 def countdown(frame, t):
     # 3-2-1 en círculo durante la adivinanza
-    for k, (a, b) in enumerate([(21.9, 22.6), (22.6, 23.3), (23.3, 23.97)]):
+    for k, (a, b) in enumerate([(21.8, 22.5), (22.5, 23.2), (23.2, 23.85)]):
         if a <= t < b:
             n = 3 - k; s = pop((t - a) / 0.25)
             c = Image.new("RGBA", (300, 300), (0, 0, 0, 0)); d = ImageDraw.Draw(c)
@@ -116,12 +116,12 @@ def countdown(frame, t):
 def overlay(fr, t):
     fr = fr.convert("RGBA")
     show(fr, HOOK, t, 0.0, 3.7, W / 2, 1420)
-    show(fr, FRANJA, t, 11.3, 15.0, W / 2, 1500)
-    show(fr, GUESS, t, 19.6, 23.97, W / 2, 1450, wobble=True)
+    show(fr, FRANJA, t, 11.22, 14.85, W / 2, 1500)
+    show(fr, GUESS, t, 19.66, 23.85, W / 2, 1450, wobble=True)
     countdown(fr, t)
     for a, b, im in STK:
         show(fr, im, t, a, b, W / 2, 1430)
-    show(fr, FINAL, t, 61.6, TOTAL + 1, W / 2, 1430, wobble=True)
+    show(fr, FINAL, t, 61.4, TOTAL + 1, W / 2, 1430, wobble=True)
     for a, b, sp in SEG:
         if sp in PILL and a - 0.05 <= t <= b + 0.3:
             place(fr, PILL[sp], W / 2, 160, pop((t - a + 0.05) / 0.25))
