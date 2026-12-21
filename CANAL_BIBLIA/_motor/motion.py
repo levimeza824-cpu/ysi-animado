@@ -5,7 +5,7 @@ import os, re, json, math, subprocess
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
-W, H, FPS = 1080, 1920, 30
+W, H, FPS = (1920, 1080, 30) if os.environ.get("HORIZ") else (1080, 1920, 30)
 FONT_B = "/usr/share/fonts/opentype/inter/Inter-Bold.otf"
 FONT_M = "/usr/share/fonts/opentype/inter/Inter-SemiBold.otf"
 
@@ -51,7 +51,7 @@ def glow_sprite(r, color):
 
 def bright_spots(img, k=2, min_dist=0.12):
     """Busca las k fuentes de luz más brillantes (llamas, sol) para ponerles brillo animado."""
-    g = np.asarray(img.convert("L").resize((108, 192)), np.float32)
+    g = np.asarray(img.convert("L").resize((W // 10, H // 10)), np.float32)
     g = np.asarray(Image.fromarray(g.astype(np.uint8)).filter(ImageFilter.GaussianBlur(2)), np.float32)
     pts = []
     for _ in range(k):
