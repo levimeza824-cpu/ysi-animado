@@ -1,0 +1,4 @@
+voice/*.wav
+voice/j/*.wav
+out/
+tramo*
