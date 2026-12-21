@@ -139,7 +139,7 @@ def render_shot(sh, t, dur):
         if "_src" not in sh:
             sh["_src"] = VideoSrc(sh["video"], sh.get("start", 0.0), sh.get("speed", 1.0))
         fr = sh["_src"].get(t)
-        z = lerp(1.0, sh.get("zoom", 1.06), t / dur)
+        z = lerp(sh.get("z0", 1.0), sh.get("zoom", 1.06), t / dur)
         if z > 1.0:
             fr, _, _ = view(fr, z, 0.5, sh.get("cy", 0.5))
         frame = fr.convert("RGBA")
