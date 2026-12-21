@@ -79,3 +79,6 @@ Ideas propuestas (18 dic): Perú, el niño que guio al explorador a Machu Picchu
 
 ## Cierre de los videos (pedido del usuario, 20 dic 2026)
 Ya NO se anuncia ni se revela el tema del próximo video. Al final la voz pide: "Escribe en los comentarios qué historia te gustaría ver en el próximo video" + suscríbete. Empieza en el ep10 (Antártida).
+
+## Pausa para medir (pedido del usuario, 21 dic 2026)
+No se hacen episodios nuevos por ahora. El domingo 27 dic 2026 se revisan las vistas y resultados de los episodios publicados y, según eso, se decide el siguiente video.
