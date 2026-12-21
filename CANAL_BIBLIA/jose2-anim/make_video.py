@@ -206,6 +206,11 @@ def overlay(fr, t):
 def frame(t):
     j = max([k for k, (a, b, _) in enumerate(SH) if a <= t + 1e-6] or [0])
     a, b, sh = SH[j]
+    for k in range(max(0, j - 3), j):
+        src = SH[k][2].pop("_src", None)
+        if src is not None:
+            try: src.p.kill(); src.p.wait()
+            except Exception: pass
     fr = render_shot(sh, t - a, b - a)
     XF = 0.3
     if j + 1 < len(SH) and t > b - XF:
