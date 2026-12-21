@@ -3,8 +3,9 @@ import os
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 HERE = os.path.dirname(os.path.abspath(__file__))
 FB = "/usr/share/fonts/opentype/inter/Inter-Bold.otf"
-OUT = os.path.join(HERE, "mini"); os.makedirs(OUT, exist_ok=True)
-FACE = Image.open(os.path.join(HERE, "img", "opcion_8.png")).convert("RGB")
+V2 = os.environ.get("V2") == "1"   # V2=1: versión 2 (rostro con lágrimas que señala)
+OUT = os.path.join(HERE, "v2" if V2 else "", "mini"); os.makedirs(OUT, exist_ok=True)
+FACE = Image.open(os.path.join(HERE, "v2/img/intro.png" if V2 else "img/opcion_8.png")).convert("RGB")
 RED, YEL, WHITE = (225, 30, 40), (255, 214, 0), (255, 255, 255)
 
 
