@@ -202,3 +202,6 @@ Blotato en 200: hoy solo cupo el YouTube de agua (21f5ba4a); FB/TT/IG de hoy se 
 | marca_instagram | 2026-12-21T00:00:00Z | a7c32e74-77c5-48a6-b839-39a01cc5b2a7 |
 
 **Los magos movido (20 dic 2026, pedido del usuario):** YouTube 8537457, Facebook 8537460 y TikTok 8537464 pasan a vie 25 dic 7 PM (2026-12-26T00:00Z). Instagram 8537468 también movido al 25 dic 7 PM (confirmado por el usuario).
+
+## PENDIENTE: Jesús te habla #1 v2 (21 dic 2026)
+Video listo (`CANAL_BIBLIA/jesus-te-habla/01-tu-nombre/v2/`, textos en `TEXTOS.md`, YouTube con `_portada.mp4`). El usuario pidió dejarlo pendiente: se programa más adelante, cuando el usuario diga fecha y hora (hueco libre sugerido: sáb 26 dic 7 PM Lima = 2026-12-27T00:00Z, 4 redes de Fe Animada). NO programar sin su "sí".
