@@ -153,3 +153,37 @@ Canal: **10 suscriptores**, 26 shorts, unas **11,800 vistas** en total.
 ## Decisión del usuario (14 dic 2026)
 - Esta semana no se escriben guiones nuevos: solo se mira cómo van los videos publicados.
 - La semana que viene (desde el lun 21 dic) se empiezan los guiones nuevos, usando lo que funcionó (número grande en el primer cuadro, gancho de 2 personas o paradoja, soles).
+
+### Lunes 21 dic 2026 (semana 2: 14–20 dic)
+Datos de Blotato (Facebook e Instagram; YouTube y TikTok no dan cifras por Blotato). Las fotos y memes ya no se publican desde el 18 dic.
+
+| Short | Facebook | Instagram | Total |
+|---|---|---|---|
+| ¿Nunca más tuvieras que trabajar? (#4, 18 dic) | **5,611** | 1,180 | **6,791** |
+| Te suben el sueldo… y eres MÁS pobre (#3, 17 dic) | **4,701** | 299 | **5,000** |
+| No pagas una deuda en 5 años (14 dic, 8 PM) | **2,116** | sin dato | 2,116+ |
+| Rentas 30 años (13 dic, 8 PM) | 510 | 1,178 | 1,688 |
+| Un millón en billetes de $20 (#2, 16 dic) | 393 | 1,265 | 1,658 |
+| Dos deudas y solo $3.000 (#5, 19 dic) | sin dato | 1,167 | 1,167+ |
+| Casa a crédito (#1, 15 dic) | sin dato | 1,143 | 1,143+ |
+| $100 cada día (#6, 20 dic) | **falló** (Facebook vencido; reconectado el 20 dic) | 1,119 | 1,119 |
+| Si mañana te despiden (14 dic, 1 PM) | 416 | 298 | 714 |
+
+- Total de la semana fuera de YouTube: unas **21,400 vistas** (≈ 3,050 al día), un poco menos que la semana 1 (≈ 4,200 al día). Hubo 1 short diario en vez de 2, así que **por short rinde más** (≈ 2,400 contra ≈ 2,100).
+- Meta 1 (3 M en 90 días ≈ 33,000 al día en YouTube): sin captura de Studio no se puede medir YouTube. Con el último dato (≈ 2,700 al día), **la meta 1 no llega en 90 días**; a este ritmo serían más de 2 años. Hay que multiplicar las vistas de YouTube por 10.
+- **3 mejores:** "¿cuánto necesitas para no trabajar nunca más?" (sueño + número), la paradoja "te suben el sueldo y eres más pobre" (inflación) y "qué pasa si no pagas una deuda" (miedo). Ganchos: sueño con un número exacto, paradoja, miedo concreto.
+- **3 peores:** si mañana te despiden, el millón en billetes de $20 (solo en Facebook) y casa a crédito (sin empuje en Facebook). Ganchos: escenario triste sin salida y curiosidad sin dinero propio en juego.
+- Facebook sigue siendo la red que más empuja: 2 videos pasaron de 4,500. Instagram da un piso fijo de ~1,150.
+
+**Temas de los próximos videos (desde el #24, vie 8 ene 2027, 7 PM Lima, todo en soles)**
+1. "¿Cuánto necesitas para no trabajar NUNCA más… si tienes 25, 35 o 45 años?" (parte 2 de #4).
+2. "Te subieron el sueldo 5 %… pero el menú, el pasaje y el arroz subieron más: ¿ganaste o perdiste?" (parte 2 de #3).
+3. "¿Qué pasa si dejas de pagar tu tarjeta? Día 1, mes 3, año 5 (Infocorp, cobranza, embargo)" (parte 2 de la deuda).
+4. "Dos amigos ganan S/ 2,500: uno quiere retirarse a los 45 y otro a los 65" (cruce de ganadores: 2 personas + no trabajar).
+
+**Cambios desde esta semana**
+- [x] Horario nuevo: todos los shorts a las **7 PM Lima** (pedido del usuario, 21 dic). Ya movidos los 17 programados.
+- [x] Facebook reconectado (20 dic); el short #6 de Facebook falló ese día.
+- [ ] Gancho: un sueño o una paradoja con número exacto en el primer cuadro; nada de escenarios tristes sin salida.
+- [ ] Los shorts #7–#20 ya programados siguen con pesos/dólares ("$"); los nuevos (#24 en adelante) van en soles.
+- [ ] Captura de YouTube Studio → Análisis (últimos 7 días: vistas, suscriptores, vistos vs. deslizados, % medio visto): **pendiente del usuario**.
