@@ -2,3 +2,4 @@ voice/*.wav
 voice/j/*.wav
 out/
 tramo*
+sound/*.wav

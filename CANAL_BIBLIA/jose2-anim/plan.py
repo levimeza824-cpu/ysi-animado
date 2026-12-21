@@ -32,8 +32,6 @@ S = [
      "the door creaks open slowly, Joseph looks left and right, a cat runs across the street, slow push-in.", "M"),
  (5, "Y quédate", "an ancient open scroll on a wooden table next to a burning candle, mysterious golden glow rising from the scroll, dark warm room. " + NOP,
      "the candle flame flickers, golden dust rises slowly from the scroll, slow push-in.", None),
- (103, "Y después", "a glowing warm golden silhouette of Jesus with open welcoming arms standing on a hill against a bright sunrise, seen from far away, face not visible, heavenly light rays. " + NOG + NOM,
-     "golden light rays pulse softly around the figure, the wind moves the grass, slow push-in.", None),
  (6, "Antes de empezar", "a beautiful flat vector globe of planet Earth glowing in space with little golden lights shining on the Americas and Europe, soft stars. " + NOP,
      "the globe slowly rotates, little golden lights twinkle one by one across the continents.", None),
  # ---- 1: recuerdo de la parte 1
@@ -238,8 +236,6 @@ S = [
      "the two women walk forward, the young woman holds the older woman's arm, wheat moves in the wind.", None),
  (104, "Suscríbete", "the young woman with braided brown hair in a rust-red dress hugging the older widow in a dark gray mantle tightly at a crossroads, emotional, sunset, wheat fields. " + NOG + NOM,
      "the young woman hugs the older woman tightly, the older woman cries and holds her, wheat sways.", None),
- (100, "Y antes de irte", "a beautiful warm sunrise over hills and wheat fields with golden light rays from the sky, peaceful heavenly glow. " + NOP,
-     "golden light rays slowly spread from the sky, wheat sways softly.", None),
 ]
 # planos con foto fija + movimiento de cámara (sin clip, ahorra créditos)
 STILL = {5, 6, 12, 17, 18, 20, 41, 49, 53, 56, 63, 91, 93, 95, 98, 100}

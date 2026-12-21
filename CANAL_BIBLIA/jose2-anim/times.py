@@ -2,7 +2,7 @@
 import json, math, os, re
 from plan import S
 HERE = os.path.dirname(os.path.abspath(__file__))
-W = json.load(open(os.path.join(HERE, "voice", "words.json")))
+W = json.load(open(os.path.join(HERE, "voice", "words_final.json")))
 TOTAL = W[-1]["e"] + 0.6
 norm = lambda w: re.sub(r"[^\wáéíóúñü]", "", w.lower())
 ws = [norm(x["w"]) for x in W]
