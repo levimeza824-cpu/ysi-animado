@@ -19,6 +19,7 @@ M = lambda f: os.path.join(HERE, "..", "manto-anim", "vid", f)
 raw = json.load(open(os.path.join(HERE, "voice", "words_scribe.json")))["words"]
 Q = '"\u201c\u201d'
 words = [{"w": "".join(c for c in x["text"] if c not in Q), "s": x["start"], "e": x["end"]} for x in raw if x["type"] == "word"]
+words = [w for w in words if w["s"] >= max([b for _, b, _ in CFG.get("ganchos", [])], default=-1)]   # el gancho grande ya dice esas palabras
 
 T = json.load(open(os.path.join(HERE, "times.json")))   # [(id, inicio)...,("end", fin)]
 T[-1][1] = TOTAL
