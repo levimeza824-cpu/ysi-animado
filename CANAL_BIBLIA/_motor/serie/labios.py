@@ -19,6 +19,9 @@ def morph(A, B, w):
     ab, ba = (cv2.GaussianBlur(f, (0, 0), 6) for f in (d.calc(a, b, None), d.calc(b, a, None))); h, wd = a.shape; y, x = np.mgrid[0:h, 0:wd].astype(np.float32)
     R = lambda im, f, k: cv2.remap(im, x+f[..., 0]*k, y+f[..., 1]*k, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE).astype(np.float32)
     return np.clip(R(A, ab, -w)*(1-w)+R(B, ba, -(1-w))*w, 0, 255).astype(np.uint8)
+def cuadro(fr, u):
+    i = int(u); w = float(u)-i
+    return fr[i] if w < .06 or i+1 >= len(fr) else fr[i+1] if w > .94 else morph(fr[i], fr[i+1], w)
 SOLO = [int(x) for x in sys.argv[2:]]
 for ln in open(H+"/clip_w.txt"):
     if SOLO and int(ln.split(".")[0]) not in SOLO: continue
@@ -42,12 +45,12 @@ for ln in open(H+"/clip_w.txt"):
         X, Y = np.concatenate([[xa[a]-9], xa[a:b], [xa[b-1]+9]]), np.concatenate([[ya[a]-9], ya[a:b], [ya[b-1]+9]])
         m = np.convolve(np.interp(np.arange(-6, len(t)+6)/FPS, X, Y), g, "valid") if LEAD else np.interp(t, xa, ya)
         if LEAD: m = np.abs(m); m = np.where(m > L-.08, 2*(L-.08)-m, m)
-        return np.clip(np.round(m*24).astype(int), 0, len(fr)-1)
-    I = [mapa(a, b) for a, b in zip(lim, lim[1:])]; sal = fr[I[0]].copy()
+        return np.clip(m*24, 0, len(fr)-1)
+    I = [mapa(a, b) for a, b in zip(lim, lim[1:])]; sal = np.stack([cuadro(fr, u) for u in I[0]])   # entre dos cuadros se interpola: nada repetido ni a tirones
     for q, k in enumerate(cor):
         c0 = (xa[k]+xa[k+1])/2; wt = np.clip((t-c0)/.30+.5, 0, 1)
         for n_ in np.where(wt > 0)[0]:
-            B = fr[I[q+1][n_]]; sal[n_] = B if wt[n_] >= 1 else morph(fr[I[q][n_]], B, float(wt[n_]))
+            B = cuadro(fr, I[q+1][n_]); sal[n_] = B if wt[n_] >= 1 else morph(cuadro(fr, I[q][n_]), B, float(wt[n_]))
     p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{w}x{h}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-crf", "14", "-preset", "veryfast", "-pix_fmt", "yuv420p", v], stdin=subprocess.PIPE)
     p.stdin.write(sal.tobytes()); p.stdin.close(); p.wait(); open(hecho, "w").write(job)
     print(i, "clip %.2f -> %.2f s" % (L, end), "inicio", round(ys[0], 2), "vel", np.round(np.diff(ys)/np.diff(xs), 1).tolist())
