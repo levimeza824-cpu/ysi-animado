@@ -1,5 +1,5 @@
 # La vida de Jesús, capítulo 2: los doce elegidos
-Estado: BORRADOR, espera la aprobación del usuario (24 dic 2026). NO gastar créditos antes.
+Estado: TERMINADO y aprobado ("quedó bonito"). SIN programar: el usuario quiere hacer antes los capítulos 3 a 8.
 Fecha propuesta: lun 28 dic 2026, 7 PM Lima (2026-12-29T00:00Z).
 Texto bíblico: Lucas 5:1-11 (la pesca); Mateo 9:9-13 (Mateo y la cena); Lucas 6:12-16 (noche de oración y lista de los doce); Juan 6:70-71 (Jesús sabía); Juan 12:6 (Judas cuidaba la bolsa). Contado con palabras propias; el diálogo de Judas es dramatización.
 Sorpresa (verificable): Judas era quien cuidaba el dinero del grupo (Juan 12:6). Dato extra: en el mismo grupo estaban Mateo, cobrador de impuestos, y Simón, llamado el Zelote (Lucas 6:15).
