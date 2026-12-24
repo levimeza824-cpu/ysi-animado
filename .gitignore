@@ -78,3 +78,16 @@ CANAL_BIBLIA/*-anim/sound/mix.wav
 CANAL_BIBLIA/*-anim/out/*_portada.mp4
 CANAL_BIBLIA/*-anim/*/.*.job
 CANAL_BIBLIA/*-anim/*/.*.hecho
+
+# La vida de Jesús: audios de voz, imágenes, clips y renders (se generan, no se suben)
+CANAL_BIBLIA/*-anim/voice/*.mp3
+CANAL_BIBLIA/*-anim/voice/*.wav
+CANAL_BIBLIA/*-anim/voice/*_w.txt
+CANAL_BIBLIA/*-anim/voice/linea_*.json
+CANAL_BIBLIA/*-anim/voice/words_scribe.json
+CANAL_BIBLIA/*-anim/img/
+CANAL_BIBLIA/*-anim/out/
+CANAL_BIBLIA/*-anim/vid/
+CANAL_BIBLIA/*-anim/sound/
+CANAL_BIBLIA/*-anim/clip_w.txt
+CANAL_BIBLIA/*-anim/aud.json
