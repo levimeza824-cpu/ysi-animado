@@ -1,0 +1,512 @@
+{
+"d": [
+{
+"index": 9,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": true,
+"prompt": "2.5D animated film shot. Keep exactly the same drawn character, clothes, art style and place as the reference image. Medium close-up, face and mouth large and clearly visible. Jesus, gentle and calm, smiling softly, speaks to someone just beside the camera. He says in Spanish exactly the voice line of the reference audio: \"Hazlo, Juan. Así debe ser.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. Nobody else speaks. Slow camera push-in with strong depth parallax, wind in the clothes. One continuous shot, no cuts, no text, no music.",
+"medias": [
+{
+"role": "image_references",
+"value": "db272f7b-711d-43f9-8fc0-8bb955e86c25"
+},
+{
+"role": "audio_references",
+"value": "04378cc0-aa41-466c-b457-ce6419167cbe"
+}
+]
+}
+},
+{
+"index": 20,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 7,
+"generate_audio": true,
+"prompt": "2.5D animated film shot. Keep exactly the same drawn character, clothes, art style and place as the reference image. Medium close-up, face and mouth large and clearly visible. The hooded Tempter, falsely kind, offering the stone in his palm, speaks to someone just beside the camera. He says in Spanish exactly the voice line of the reference audio: \"Tienes hambre. Si de verdad eres el Hijo de Dios, convierte estas piedras en pan.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. The upper half of the face stays in deep shadow under the hood, but the pale lips and chin stay lit and clearly visible. Nobody else speaks. Slow camera push-in with strong depth parallax, wind in the clothes. One continuous shot, no cuts, no text, no music.",
+"medias": [
+{
+"role": "image_references",
+"value": "6500e687-5315-4563-a22c-8880a93cf731"
+},
+{
+"role": "audio_references",
+"value": "29316c80-51e0-48fe-ad07-464033ba6a1b"
+}
+]
+}
+},
+{
+"index": 21,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 5,
+"generate_audio": true,
+"prompt": "2.5D animated film shot. Keep exactly the same drawn character, clothes, art style and place as the reference image. Medium close-up, face and mouth large and clearly visible. Jesus, exhausted but firm, sitting against the rock, speaks to someone just beside the camera. He says in Spanish exactly the voice line of the reference audio: \"No solo de pan vive el hombre, sino de lo que Dios dice.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. Nobody else speaks. Slow camera push-in with strong depth parallax, wind in the clothes. One continuous shot, no cuts, no text, no music.",
+"medias": [
+{
+"role": "image_references",
+"value": "d16d9970-f085-4f92-8d25-4c915198e22f"
+},
+{
+"role": "audio_references",
+"value": "9414239f-8708-433c-a688-8d981ff03aa4"
+}
+]
+}
+},
+{
+"index": 23,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 5,
+"generate_audio": true,
+"prompt": "2.5D animated film shot. Keep exactly the same drawn character, clothes, art style and place as the reference image. Medium close-up, face and mouth large and clearly visible. The hooded Tempter, daring, pointing down to the void, speaks to someone just beside the camera. He says in Spanish exactly the voice line of the reference audio: \"Salta. Está escrito que los ángeles te van a sostener.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. The upper half of the face stays in deep shadow under the hood, but the pale lips and chin stay lit and clearly visible. Nobody else speaks. Slow camera push-in with strong depth parallax, wind in the clothes. One continuous shot, no cuts, no text, no music.",
+"medias": [
+{
+"role": "image_references",
+"value": "df6ec7d7-4a20-4736-8aea-37dbfde37446"
+},
+{
+"role": "audio_references",
+"value": "68358295-76f4-4687-9524-31ff9ac779ad"
+}
+]
+}
+},
+{
+"index": 25,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 5,
+"generate_audio": true,
+"prompt": "2.5D animated film shot. Keep exactly the same drawn character, clothes, art style and place as the reference image. Medium close-up, face and mouth large and clearly visible. Jesus, serene and firm, on the temple tower, speaks to someone just beside the camera. He says in Spanish exactly the voice line of the reference audio: \"También está escrito: no pongas a prueba a Dios.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. Nobody else speaks. Slow camera push-in with strong depth parallax, wind in the clothes. One continuous shot, no cuts, no text, no music.",
+"medias": [
+{
+"role": "image_references",
+"value": "d8b528d2-67b3-4a7a-929d-1685e8e81cd3"
+},
+{
+"role": "audio_references",
+"value": "74749643-7f7e-418c-813d-bcd9307879fa"
+}
+]
+}
+},
+{
+"index": 27,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 6,
+"generate_audio": true,
+"prompt": "2.5D animated film shot. Keep exactly the same drawn character, clothes, art style and place as the reference image. Medium close-up, face and mouth large and clearly visible. The hooded Tempter, seductive, offering the golden crown, speaks to someone just beside the camera. He says in Spanish exactly the voice line of the reference audio: \"Todo esto es tuyo. Sin dolor. Sin cruz. Solo arrodíllate ante mí.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. The upper half of the face stays in deep shadow under the hood, but the pale lips and chin stay lit and clearly visible. Nobody else speaks. Slow camera push-in with strong depth parallax, wind in the clothes. One continuous shot, no cuts, no text, no music.",
+"medias": [
+{
+"role": "image_references",
+"value": "1f247e11-7196-4839-b17b-fdaa0ceab350"
+},
+{
+"role": "audio_references",
+"value": "a0a0f1cd-cee3-4057-bcee-6bb6102dff7e"
+}
+]
+}
+},
+{
+"index": 29,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": true,
+"prompt": "2.5D animated film shot. Keep exactly the same drawn character, clothes, art style and place as the reference image. Medium close-up, face and mouth large and clearly visible. Jesus, with powerful authority, arm raised pointing away, speaks to someone just beside the camera. He says in Spanish exactly the voice line of the reference audio: \"¡Vete de aquí! Solo a Dios se adora.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. Nobody else speaks. Slow camera push-in with strong depth parallax, wind in the clothes. One continuous shot, no cuts, no text, no music.",
+"medias": [
+{
+"role": "image_references",
+"value": "ce665a55-885c-4083-9bd3-5dfd2eb2c151"
+},
+{
+"role": "audio_references",
+"value": "daa8bb9d-96f4-492c-9a27-5ecb685abeb1"
+}
+]
+}
+}
+],
+"a1": [
+{
+"index": 1,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 5,
+"generate_audio": false,
+"prompt": "2.5D animated film with strong depth parallax. Keep the exact characters, faces and art style. The pale hand slowly offers the steaming bread closer, Jesus lifts his tired eyes to it and breathes hard, wind moves his hair, camera pushes in. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "4b6b2c6e-ccf1-4230-b8f7-a688943fdbc9"
+}
+]
+}
+},
+{
+"index": 2,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D animated film with strong depth parallax. Keep the exact characters, faces and art style. Jesus closes his eyes, shakes his head slowly and pushes the offer away with his open hand, camera slowly orbits. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "e1c49e0f-faed-4006-a173-37722e064d51"
+}
+]
+}
+},
+{
+"index": 3,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D animated film with strong depth parallax. Keep the exact characters, faces and art style. The three glowing visions rise and orbit around his hands, the golden one grows brighter and lights the smoke, camera pushes toward it. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "5b057fb5-a32a-4f6e-a686-d35eb0104058"
+}
+]
+}
+},
+{
+"index": 4,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D animated film with strong depth parallax. Keep the exact characters, faces and art style. The old book slowly opens by itself, golden light pours out of its pages with floating dust, the lamp flickers, camera pushes in. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "60e06e04-1a22-4fa3-badd-ce6f9f5d8a77"
+}
+]
+}
+},
+{
+"index": 5,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D animated film with strong depth parallax. Keep the exact characters, faces and art style. John lowers a man into the water and raises him up, people wait and pray, water sparkles, camera glides over the reeds. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "1d596982-1f6f-4c90-a87d-ce3fde40d837"
+}
+]
+}
+},
+{
+"index": 6,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D animated film with strong depth parallax. Keep the exact characters, faces and art style. The people in line step aside a little and Jesus lifts his calm eyes toward John, camera pushes in between them. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "207ed2c2-ef06-4858-a9eb-48d986e79727"
+}
+]
+}
+},
+{
+"index": 10,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 5,
+"generate_audio": false,
+"prompt": "2.5D animated film with strong depth parallax. Keep the exact characters, faces and art style. Jesus rises out of the water with drops flying in the sun and looks up, the clouds open and golden light floods down on him, camera rises. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "9cf7a204-5189-4aed-ade3-e92bffccea3e"
+}
+]
+}
+},
+{
+"index": 12,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 5,
+"generate_audio": false,
+"prompt": "2.5D animated film with strong depth parallax. Keep the exact characters, faces and art style. The white dove glides down slowly through the golden rays toward Jesus, light grows, the water glitters, camera slowly rises. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "22ac6945-9ac3-4c9b-a510-b060aa3b9e02"
+}
+]
+}
+},
+{
+"index": 14,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D animated film with strong depth parallax. Keep the exact characters, faces and art style. Jesus walks away alone into the desert, the wind moves his red mantle and blows sand across the near foreground, camera follows low. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "0f368047-1b89-41ea-9ce9-3803fdd4c8d1"
+}
+]
+}
+},
+{
+"index": 15,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D animated film with strong depth parallax. Keep the exact characters, faces and art style. The big lion walks calmly past Jesus and lies down near him, Jesus looks at it with peace, the ibex turns its head, wind moves the branches, camera glides sideways. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "41456097-d923-4e9e-8c27-60be9b0c62b9"
+}
+]
+}
+},
+{
+"index": 19,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D animated film with strong depth parallax. Keep the exact characters, faces and art style. Jesus breathes hard on his knees, the long hooded shadow slides over the sand until it covers him, he slowly raises his head, camera pushes in low. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "4f62fae2-fee8-4101-b9d0-7526198748de"
+}
+]
+}
+},
+{
+"index": 22,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D animated film with strong depth parallax. Keep the exact characters, faces and art style. The camera flies up around the tower edge revealing the enormous height, clouds pass, the cloaks move in the wind. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "2eb61a81-b33b-419a-85f2-8f79a24004ea"
+}
+]
+}
+}
+],
+"a2": [
+{
+"index": 24,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 5,
+"generate_audio": false,
+"prompt": "2.5D animated film with strong depth parallax. Keep the exact characters, faces and art style. The Tempter slowly turns the old scroll toward the camera with a sly smile, its edge dissolves into violet smoke, lightning glows softly inside the clouds, camera pushes in. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "d5345628-80c7-4f3f-bf55-266788e3021a"
+}
+]
+}
+},
+{
+"index": 26,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 5,
+"generate_audio": false,
+"prompt": "2.5D animated film with strong depth parallax. Keep the exact characters, faces and art style. The Tempter sweeps his arm and the golden kingdoms light up one after another to the horizon, the camera flies forward between the two figures. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "31bd10f8-4b94-4c81-b9b8-27386d8eea13"
+}
+]
+}
+},
+{
+"index": 28,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 5,
+"generate_audio": false,
+"prompt": "2.5D animated film with strong depth parallax. Keep the exact characters, faces and art style. Very slow push-in to his eyes, the golden reflections shimmer and then go out, his gaze becomes firm, dust floats. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "2a49b5b9-5a4e-45f3-ad7e-33d70c4e20e5"
+}
+]
+}
+},
+{
+"index": 30,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D animated film with strong depth parallax. Keep the exact characters, faces and art style. The black cloak breaks apart into violet smoke and is blown away completely by the wind, the crown falls and bounces on the rocks, sunrise light fills the scene. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "2fe61215-6026-4b07-b165-37c4d999055e"
+}
+]
+}
+},
+{
+"index": 31,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D animated film with strong depth parallax. Keep the exact characters, faces and art style. The angels put a cloth over his shoulders and give him bread and water, Jesus smiles relieved, light feathers float, camera glides closer. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "0ab7bfb5-8b08-4e64-a7b3-f4a7fc235793"
+}
+]
+}
+},
+{
+"index": 33,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D animated film with strong depth parallax. Keep the exact characters, faces and art style. The scroll unrolls slowly, three lines light up in gold one after another, dust floats in the light beam, camera glides along the parchment. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "0c66873b-9130-491a-8ab0-dc472fa34ce0"
+}
+]
+}
+},
+{
+"index": 35,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D animated film with strong depth parallax. Keep the exact characters, faces and art style. Jesus looks into the camera and slowly extends his hand to the viewer, soft smile, wind in his hair, camera pushes in. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "29ddfaee-4be6-4b55-9d94-ee9461b87495"
+}
+]
+}
+},
+{
+"index": 40,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D animated film with strong depth parallax. Keep the exact characters, faces and art style. Jesus walks toward the camera along the shore and the twelve men start to follow him, water glitters, camera moves back. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "7b4d3510-d27d-4f6c-a15a-0019da6b623d"
+}
+]
+}
+},
+{
+"index": 41,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 5,
+"generate_audio": false,
+"prompt": "2.5D animated film with strong depth parallax. Keep the exact characters, faces and art style. The hand behind his back slowly squeezes the bag of coins, a silver coin shines, the fire flickers, camera pushes in to the bag. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "ec5be140-954e-4a06-a8af-63d1474cd1c7"
+}
+]
+}
+}
+]
+}
