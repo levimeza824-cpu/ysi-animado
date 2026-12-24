@@ -70,3 +70,9 @@ CANAL_BIBLIA/doce-anim/sound/mix.wav
 CANAL_BIBLIA/doce-anim/vid/[0-9]*_orig.mp4
 CANAL_BIBLIA/doce-anim/__pycache__/
 CANAL_BIBLIA/doce-anim/out/*_portada.mp4
+CANAL_BIBLIA/*-anim/p[0-9]*.*
+CANAL_BIBLIA/*-anim/__pycache__/
+CANAL_BIBLIA/_motor/serie/__pycache__/
+CANAL_BIBLIA/*-anim/vid/*_orig.mp4
+CANAL_BIBLIA/*-anim/sound/mix.wav
+CANAL_BIBLIA/*-anim/out/*_portada.mp4
