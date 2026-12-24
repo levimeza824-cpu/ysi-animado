@@ -6,199 +6,199 @@
    "N",
    "mark",
    "Imagina que te quedan pocas horas de libertad, y el que te vendió está sentado a tu mesa. ¿Qué le harías? Jesús hizo algo que nadie esperaba. Y esa misma noche ayudó a uno de sus enemigos. Al final te digo cómo.",
-   0.16
+   0.05
   ],
   [
    "N",
    "mark",
    "Jesús se levanta de la mesa. Toma agua y una toalla. Y se arrodilla, como un sirviente, para lavar los pies de sus amigos.",
-   0.16
+   0.05
   ],
   [
    "P1",
    "pedro",
    "No, Señor. ¡Tú no me vas a lavar los pies a mí!",
-   0.2
+   0.08
   ],
   [
    "S6",
    "jesus2",
    "Si no te lavo, no puedes ser parte de los míos.",
-   0.2
+   0.08
   ],
   [
    "P2",
    "pedro2",
    "Entonces, Señor, ¡no solo los pies! ¡También las manos y la cabeza!",
-   0.2
+   0.08
   ],
   [
    "S1",
    "jesus",
    "Lo que yo hago por ustedes, háganlo por los demás.",
-   0.2
+   0.08
   ],
   [
    "N",
    "mark",
    "Uno por uno. Y también le toca a Judas. Después, Jesús parte el pan. Y su voz tiembla.",
-   0.16
+   0.05
   ],
   [
    "S2",
    "jesus",
    "Uno de ustedes me va a traicionar.",
-   0.2
+   0.08
   ],
   [
    "N",
    "mark",
    "Todos se miran.",
-   0.16
+   0.05
   ],
   [
    "N",
    "mark2",
    "Uno por uno preguntan: ¿soy yo? Y Judas también pregunta, con las monedas escondidas.",
-   0.16
+   0.05
   ],
   [
    "J1",
    "judas",
    "¿Soy yo, Maestro?",
-   0.2
+   0.08
   ],
   [
    "S7",
    "jesus2",
    "Tú lo dijiste. Lo que vas a hacer, hazlo pronto.",
-   0.2
+   0.08
   ],
   [
    "N",
    "mark",
    "Judas se levanta, abre la puerta, y desaparece en la noche.",
-   0.16
+   0.05
   ],
   [
    "N",
    "mark",
    "Más tarde, Jesús ora en un jardín de olivos. Tiene miedo. Sus amigos se quedaron dormidos.",
-   0.16
+   0.05
   ],
   [
    "S3",
    "jesus",
    "Padre, si se puede, aparta esto de mí. Pero que se haga lo que tú quieres.",
-   0.2
+   0.08
   ],
   [
    "N",
    "mark",
    "Entonces aparecen las antorchas. Y al frente viene Judas. Se acerca, y le da un beso.",
-   0.16
+   0.05
   ],
   [
    "S4",
    "jesus",
    "Judas, ¿con un beso me entregas?",
-   0.2
+   0.08
   ],
   [
    "N",
    "mark2",
    "Jesús da un paso al frente.",
-   0.16
+   0.05
   ],
   [
    "S8",
    "jesus2",
    "¿A quién buscan?",
-   0.2
+   0.08
   ],
   [
    "R1",
    "soldado",
    "¡A Jesús de Nazaret!",
-   0.2
+   0.08
   ],
   [
    "S9",
    "jesus2",
    "¡Soy yo!",
-   0.2
+   0.08
   ],
   [
    "N",
    "mark2",
    "Y al oírlo, todos retroceden, y caen al suelo.",
-   0.16
+   0.05
   ],
   [
    "N",
    "mark",
    "Pedro saca su espada, y hiere en la oreja a un sirviente que venía a arrestarlo.",
-   0.16
+   0.05
   ],
   [
    "S5",
    "jesus",
    "¡Basta! Guarda la espada.",
-   0.2
+   0.08
   ],
   [
    "S10",
    "jesus2",
    "Yo podría llamar a miles de ángeles.",
-   0.2
+   0.08
   ],
   [
    "N",
    "mark",
    "¿Y a quién ayudó Jesús? A ese mismo sirviente. Le tocó la oreja, y lo sanó.",
-   0.16
+   0.05
   ],
   [
    "N",
    "mark2",
    "Se llamaba Malco. Y su nombre quedó escrito en la Biblia.",
-   0.16
+   0.05
   ],
   [
    "N",
    "mark",
    "Con esas manos sanó a su enemigo. Y esas mismas manos fueron las que ataron.",
-   0.16
+   0.05
   ],
   [
    "N",
    "mark2",
    "¿Y sus amigos? Todos salieron corriendo. Jesús se quedó solo.",
-   0.16
+   0.05
   ],
   [
    "N",
    "mark",
    "Ahora dime tú. Si alguien te hace daño, y después necesita ayuda, ¿lo ayudas? Comenta sí o no.",
-   0.16
+   0.05
   ],
   [
    "N",
    "mark",
    "En el próximo capítulo, Pedro jura que no lo conoce. Tres veces.",
-   1.45
+   1.35
   ],
   [
    "E1",
    "criada",
    "Yo te conozco. Tú andabas con él.",
-   0.2
+   0.08
   ],
   [
    "P3",
    "pedro3",
    "No sé de qué hablas.",
-   0.2
+   0.08
   ],
   [
    "N",

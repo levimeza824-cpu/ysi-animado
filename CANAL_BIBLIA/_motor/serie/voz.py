@@ -25,20 +25,35 @@ def align(txt, wh):
     for i, o in enumerate(out):
         if o is None: p = out[i-1][1] if i else 0.0; out[i] = (p, p+.05)
     return out
-A, T, pos = {}, {}, {}
+A, T, pos, RAW = {}, {}, {}, {}
 for k in dict.fromkeys(l[1] for l in G["lineas"]):
     x = load(k+".mp3"); A[k] = x*10**((-16-integrated(st(x)))/20)
     wh = [(m[0], float(m[1]), float(m[2])) for m in re.findall(r"(\S+)@([\d.]+)-([\d.]+)", open(V(k+"_w.txt")).read())]
-    tx = " ".join(l[2] for l in G["lineas"] if l[1] == k).split(); print(k, round(len(x)/SR, 2), "s"); T[k] = align(tx, wh); pos[k] = 0
+    tx = " ".join(l[2] for l in G["lineas"] if l[1] == k).split(); print(k, round(len(x)/SR, 2), "s"); T[k] = align(tx, wh); RAW[k] = [w[1:] for w in wh]; pos[k] = 0
 def env(x): n = 480; return np.sqrt(np.mean(x[:len(x)//n*n].reshape(-1, n)**2, 1)+1e-12)
+def corte(k, i, fin):
+    """segundo donde empieza la palabra i de una toma (fin=False) o donde termina la i-1 (fin=True): centro del silencio más largo entre ella y su vecina REAL
+    en el audio (también si la vecina es una sobra que no está en el guion). Los tiempos de whisper no son exactos."""
+    R = RAW[k]
+    if fin: p = T[k][i-1]; sig = [w for w in R if w[0] >= p[1]-.06 and w[0] > p[0]+.03]; n = sig[0] if sig else None
+    else: n = T[k][i]; ant = [w for w in R if w[1] <= n[0]+.06 and w[0] < n[0]-.03]; p = ant[-1] if ant else None
+    if p is None: return 0.0
+    if n is None: return len(A[k])/SR
+    a, b = p[0]+.08, max(n[0]+.3, p[1]+.1); b = min(b, n[1]+.15); e = env(A[k][int(a*SR):int(b*SR)]); q = e < .012; m = (0, 0); i0 = None
+    for n_, z in enumerate(list(q)+[False]):
+        if z and i0 is None: i0 = n_
+        if not z and i0 is not None:
+            if n_-i0 > m[1]-m[0]: m = (i0, n_)
+            i0 = None
+    if m[1]-m[0] < 5: print("  OJO: sin silencio entre", k, p, n); m = (int(np.argmin(e)),)*2
+    return a+(m[0]+m[1])*.005
 words, lines, parts, LW, t = [], [], [], {}, 0.0
 for who, k, txt, gap in G["lineas"]:
     W = txt.split(); i = pos[k]; pos[k] += len(W); tt = T[k][i:i+len(W)]
-    lo = T[k][i-1][1] if i else 0.0; hi = T[k][i+len(W)][0] if i+len(W) < len(T[k]) else len(A[k])/SR
-    a0, b0 = max(lo-.05, 0), min(hi+.05, len(A[k])/SR); x = A[k][int(a0*SR):int(b0*SR)]; e = env(x); on = np.where(e > .012)[0]
-    # solo la voz de esta línea: quita silencios de las puntas (y restos cortos de la línea vecina)
-    s0 = max(0, on[0]*.01-.05, tt[0][0]-a0-.18); s1 = min(len(x)/SR, on[-1]*.01+.12, tt[-1][1]-a0+.5); x = x[int(s0*SR):int(s1*SR)].copy(); a = a0+s0
-    f = int(.012*SR); x[:f] *= np.linspace(0, 1, f); x[-f:] *= np.linspace(1, 0, f)
+    a0, b0 = corte(k, i, False), corte(k, i+len(W), True); x = A[k][int(a0*SR):int(b0*SR)]; e = env(x); on = np.where(e > .006)[0]
+    # solo la voz de esta línea, con la última palabra entera hasta que se apaga
+    s0 = max(0, on[0]*.01-.05); s1 = min(len(x)/SR, on[-1]*.01+.14); x = x[int(s0*SR):int(s1*SR)].copy(); a = a0+s0
+    f = int(.012*SR); x[:f] *= np.linspace(0, 1, f); f = min(int(.06*SR), len(x)); x[-f:] *= np.linspace(1, 0, f)
     rel = [(max(0, p-a), min(len(x)/SR, max(q-a, p-a+.05))) for p, q in tt]
     if who != "N":
         wavfile.write(V("tmp.wav"), SR, (np.clip(x, -.98, .98)*32767).astype(np.int16)); d = max(2.6, len(x)/SR+.3)
@@ -46,16 +61,16 @@ for who, k, txt, gap in G["lineas"]:
         LW[who] = [[w, round(p, 3), round(q, 3)] for w, (p, q) in zip(W, rel)]
     mp = G.get("max_pausa") if who == "N" else G.get("max_pausa_dialogo")
     if mp:   # acorta los silencios largos del narrador (guion.json "max_pausa": segundos)
-        e = env(x); q = e < .012; cut = []; i0 = None
+        e = env(x); q = e < .008; cut = []; i0 = None
         for n_, z in enumerate(list(q)+[False]):
             if z and i0 is None: i0 = n_
             if not z and i0 is not None:
                 if (n_-i0)*.01 > mp and i0 > 0 and n_ < len(q): c0 = i0*.01+mp/2; cut.append((c0, c0+(n_-i0)*.01-mp))
                 i0 = None
-        z_ = np.where(e > .009)[0]; h0, h1 = max(0, z_[0]*.01-.04), min(len(x)/SR, z_[-1]*.01+.11)   # puntas sin silencio
+        z_ = np.where(e > .006)[0]; h0, h1 = max(0, z_[0]*.01-.04), min(len(x)/SR, z_[-1]*.01+.13)   # puntas sin silencio
         cut = [(0, h0)]+cut+[(h1, len(x)/SR)]
         g = lambda u: u-sum(max(0, min(u, d)-c) for c, d in cut)
-        f2 = int(.006*SR); seg = []; p0 = 0
+        f2 = int(.02*SR); seg = []; p0 = 0
         for c, d in cut+[(len(x)/SR, 0)]:
             y_ = x[int(p0*SR):int(c*SR)].copy()
             if len(y_) < 2*f2: p0 = d; continue

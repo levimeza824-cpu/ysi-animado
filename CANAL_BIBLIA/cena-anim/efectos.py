@@ -19,7 +19,7 @@ M.alas(124.5,2.0,.12)
 for t,g in ((8,.05),(13.2,.05),(45,.05),(109.2,.07),(111.1,.08),(125,.07),(130.9,.08),(131.9,.08),(134.2,.06),(136,.06),(153.5,.04)): M.brillo(t,g)
 M.latidos(2.7,2,.9,.36); M.latidos(51.9,2,.9,.3); M.latidos(61.2,2,.8,.34); M.latidos(64.6,1,.8,.3); M.latidos(79.6,3,.9,.32); M.latidos(96.8,2,.8,.36); M.latidos(100.8,1,.8,.3); M.latidos(105.9,1,.6,.34)
 # canto de gallo REAL + aleteo a la vez (pedido del usuario); la música baja un poco pero no se corta
-T = dict(map(tuple, json.load(open(H+"/times.json")))); L = json.load(open(H+"/voice/lineas.json")); g0 = next(l[1] for l in L if l[0] == "E1")-1.6
+T = dict(map(tuple, json.load(open(H+"/times.json")))); L = json.load(open(H+"/voice/lineas.json")); g0 = next(l[1] for l in L if l[0] == "E1")-1.45
 b = curve(M.N, [(0, 1), (g0-.3, 1), (g0+.1, .5), (g0+1.4, .5), (g0+1.9, 1), (M.T, 1)]); M.x = M.x*1.0; M.F = M.F*b
 g_, _ = read_wav(H+"/sound/gallo.wav"); g_ = st(g_); g_ = g_/np.abs(g_).max(); place(M.F, g_, g0, .85)
 w_, _ = read_wav(H+"/sound/alas.wav"); w_ = st(w_)
