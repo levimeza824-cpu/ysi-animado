@@ -1,5 +1,5 @@
 # La vida de Jesús, capítulo 1: 40 días en el desierto
-Estado: BORRADOR, espera la aprobación del usuario (24 dic 2026). No gastar créditos todavía.
+Estado: APROBADO por el usuario (24 dic 2026), con ~180 créditos Higgsfield y ~2.000 ElevenLabs. Falta elegir 3 voces.
 Fecha propuesta: dom 27 dic 2026, 7 PM Lima (2026-12-28T00:00Z).
 Texto bíblico: Mateo 3:13-17 y 4:1-11; Marcos 1:12-13 (animales salvajes). Contado con palabras propias.
 Sorpresa (verificable): las 3 respuestas de Jesús vienen de Deuteronomio (8:3, 6:16, 6:13); el tentador cita el Salmo 91:11-12.
@@ -34,3 +34,8 @@ NARRADOR: Y el tentador se fue. Entonces llegaron ángeles a cuidarlo.
 NARRADOR: ¿Y el arma? No usó rayos ni milagros. Las tres veces respondió con frases de un mismo libro de la Biblia: Deuteronomio. Se las sabía de memoria.
 NARRADOR: Ahora dime la verdad. ¿Cuál te habría vencido a ti? Uno, el pan. Dos, la fama. Tres, el poder. Comenta tu número.
 NARRADOR: En el próximo capítulo, Jesús elige a doce hombres. Y uno de ellos lo va a traicionar. Suscríbete para no perdértelo.
+
+## Muestras de voz (24 dic 2026, eleven_v4)
+- Juan: 1 = Rafa N `y4o1CguECnmbT8YSuREN`; 2 = Arturo Silva `W1Sc98JxIenVY9Gb8zSG`
+- Voz del cielo (con eco): 1 = Salvatore `t3eeeqhBjrUqcrPvDqUn`; 2 = Ivan `oqO5cdAzjE5Ik5xWIZRL`
+- Tentador: 1 = Fabo `pEmpsQLW3HeOpC1qCbzH`; 2 = Murdock `OLmSqlYzB06EIKJRy5b0`
