@@ -1,17 +1,235 @@
-{"cola": 1.9, "lineas": [
-["N", "mark", "Tu mejor amigo está en problemas. Te preguntan si lo conoces. ¿Qué dices? Pedro dijo que no. Y esa mañana, el juez recibió un aviso muy extraño. Alguien había soñado con Jesús. Al final te digo quién.", 0.5],
-["N", "mark", "Se llevaron a Jesús a la casa del jefe de los sacerdotes. Pedro lo siguió de lejos. Hacía frío, y se acercó a una fogata.", 0.4],
-["E1", "criada", "Yo te conozco. Tú andabas con él.", 0.5],
-["P1", "pedro", "No sé de qué hablas.", 0.6],
-["N", "mark", "Una vez. Al rato, otra persona lo señala. Y Pedro lo niega de nuevo. Dos veces.", 0.4],
-["E2", "criada", "¡Claro que sí! ¡Hablas igual que ellos!", 0.4],
-["P2", "pedro", "¡Ya les dije que no lo conozco!", 0.8],
-["N", "mark", "Tres veces. Y en ese momento, canta un gallo.", 2.0],
-["N", "mark", "Al otro lado del patio, Jesús se da la vuelta, y lo mira. No hay odio en sus ojos. Pedro sale corriendo, y llora como un niño.", 0.8],
-["N", "mark", "Al amanecer, llevan a Jesús ante Pilato, el gobernador romano.", 0.4],
-["L1", "pilato", "¿Tú eres rey?", 0.7],
-["S1", "jesus", "Mi reino no es de este mundo.", 0.8],
-["N", "mark", "Pilato no encuentra ningún delito. Entonces ofrece soltar a un preso. A Jesús, o a Barrabás, un hombre acusado de matar. Y la multitud elige a Barrabás.", 0.8],
-["N", "mark", "¿Y quién había soñado con Jesús? La esposa de Pilato. Le mandó a decir: \"No te metas con ese hombre justo\". Pilato lo sabía. Pero tuvo miedo, y se lavó las manos.", 0.7],
-["N", "mark", "Ahora dime tú. ¿Quién falló más? Uno, Judas, que lo vendió. Dos, Pedro, que lo negó. Tres, Pilato, que se calló. Comenta tu número.", 0.6],
-["N", "mark", "En el próximo capítulo, el cielo se queda oscuro en pleno día. Suscríbete para no perdértelo.", 0]]}
+{
+ "cola": 0.7,
+ "max_pausa": 0.15,
+ "max_pausa_dialogo": 0.24,
+ "lineas": [
+  [
+   "N",
+   "mark",
+   "Tu mejor amigo está en problemas. Te preguntan si lo conoces. ¿Qué dices? Pedro dijo que no. Y esa mañana, el juez recibió un aviso muy extraño. Alguien había soñado con Jesús. Al final te digo quién.",
+   0.03
+  ],
+  [
+   "N",
+   "mark2",
+   "Unas horas antes, Pedro le hizo una promesa.",
+   0.03
+  ],
+  [
+   "P1",
+   "pedro2",
+   "Aunque todos te abandonen, ¡yo nunca te voy a dejar!",
+   0.02
+  ],
+  [
+   "S1",
+   "jesus2",
+   "Pedro, antes de que cante el gallo, vas a decir tres veces que no me conoces.",
+   0.02
+  ],
+  [
+   "N",
+   "mark",
+   "Se llevaron a Jesús a la casa del jefe de los sacerdotes. Pedro lo siguió de lejos. Hacía frío, y se acercó a una fogata.",
+   0.03
+  ],
+  [
+   "E1",
+   "criada",
+   "Yo te conozco. Tú andabas con él.",
+   0.02
+  ],
+  [
+   "P2",
+   "pedro",
+   "No sé de qué hablas.",
+   0.02
+  ],
+  [
+   "N",
+   "mark",
+   "Una vez. Al rato, otra persona lo señala. Y Pedro lo niega de nuevo. Dos veces.",
+   0.03
+  ],
+  [
+   "N",
+   "mark2",
+   "Adentro, a Jesús lo acusan con mentiras. Y él no se defiende.",
+   0.03
+  ],
+  [
+   "C1",
+   "caifas",
+   "Dinos la verdad. ¿Tú eres el Hijo de Dios?",
+   0.02
+  ],
+  [
+   "S2",
+   "jesus2",
+   "Sí. Yo soy.",
+   0.02
+  ],
+  [
+   "N",
+   "mark2",
+   "Adentro, Jesús dice la verdad, aunque le cueste la vida. Afuera, Pedro miente para salvar la suya.",
+   0.03
+  ],
+  [
+   "N",
+   "mark2",
+   "Entonces se acerca un hombre. Es pariente de Malco, el de la oreja.",
+   0.03
+  ],
+  [
+   "M1",
+   "pariente",
+   "Oye, ¿no te vi con él en el jardín?",
+   0.02
+  ],
+  [
+   "E2",
+   "criada",
+   "¡Claro que sí! ¡Hablas igual que ellos!",
+   0.02
+  ],
+  [
+   "P3",
+   "pedro",
+   "¡Ya les dije que no lo conozco!",
+   0.02
+  ],
+  [
+   "N",
+   "mark",
+   "Tres veces. Y en ese momento, canta un gallo.",
+   2.2
+  ],
+  [
+   "N",
+   "mark",
+   "Al otro lado del patio, Jesús se da la vuelta, y lo mira. No hay odio en sus ojos. Pedro sale corriendo, y llora como un niño.",
+   0.03
+  ],
+  [
+   "N",
+   "mark2",
+   "Pero Jesús ya había orado por él. La historia de Pedro no termina aquí.",
+   0.03
+  ],
+  [
+   "N",
+   "mark",
+   "Al amanecer, llevan a Jesús ante Pilato, el gobernador romano.",
+   0.03
+  ],
+  [
+   "L1",
+   "pilato",
+   "¿Tú eres rey?",
+   0.02
+  ],
+  [
+   "S3",
+   "jesus",
+   "Mi reino no es de este mundo.",
+   0.02
+  ],
+  [
+   "S4",
+   "jesus2",
+   "Yo vine a decir la verdad.",
+   0.02
+  ],
+  [
+   "L2",
+   "pilato2",
+   "¿Y qué es la verdad?",
+   0.02
+  ],
+  [
+   "N",
+   "mark",
+   "Pilato no encuentra ningún delito. Entonces ofrece soltar a un preso. A Jesús, o a Barrabás, un hombre acusado de matar.",
+   0.03
+  ],
+  [
+   "L3",
+   "pilato2",
+   "¿A quién quieren que suelte?",
+   0.02
+  ],
+  [
+   "B1",
+   "plaza",
+   "¡A Barrabás! ¡Suelta a Barrabás!",
+   0.02
+  ],
+  [
+   "N",
+   "mark",
+   "Y la multitud elige a Barrabás.",
+   0.03
+  ],
+  [
+   "N",
+   "mark2",
+   "El culpable sale libre. Y el inocente ocupa su lugar.",
+   0.03
+  ],
+  [
+   "N",
+   "mark",
+   "¿Y quién había soñado con Jesús? La esposa de Pilato.",
+   0.03
+  ],
+  [
+   "W1",
+   "esposa",
+   "No te metas con ese hombre justo. Anoche soñé con él, y sufrí mucho.",
+   0.02
+  ],
+  [
+   "N",
+   "mark",
+   "Pilato lo sabía. Pero tuvo miedo, y se lavó las manos.",
+   0.03
+  ],
+  [
+   "L4",
+   "pilato2",
+   "Yo no tengo la culpa de esto.",
+   0.02
+  ],
+  [
+   "N",
+   "mark",
+   "Ahora dime tú. ¿Quién falló más? Uno, Judas, que lo vendió. Dos, Pedro, que lo negó. Tres, Pilato, que se calló. Comenta tu número.",
+   0.03
+  ],
+  [
+   "N",
+   "mark2",
+   "En el próximo capítulo, la cruz. El cielo se queda oscuro en pleno día.",
+   0.03
+  ],
+  [
+   "K1",
+   "ladron",
+   "Jesús, acuérdate de mí.",
+   0.02
+  ],
+  [
+   "S5",
+   "jesus3",
+   "Hoy vas a estar conmigo en el paraíso.",
+   0.02
+  ],
+  [
+   "N",
+   "mark3",
+   "Suscríbete y sígueme para que no te pierdas más videos.",
+   0
+  ]
+ ]
+}

@@ -1,4 +1,4 @@
-# Capítulo 6, "Pedro lo niega": guion ampliado. ESPERA LA APROBACIÓN del usuario (no se ha gastado nada)
+# Capítulo 6, "Pedro lo niega": guion ampliado. APROBADO por el usuario el 24 dic 2026 (hasta 350 créditos de Higgsfield y 600 de ElevenLabs)
 ★ = línea nueva por grabar. ♻ = voz que ya existe (capítulo 5 o 7). Lo demás ya está grabado.
 
 **Título:** Su mejor amigo dijo: "No lo conozco" 💔 | La vida de Jesús, cap. 6

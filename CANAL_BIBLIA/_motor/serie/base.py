@@ -25,7 +25,8 @@ END = (" World with true three-dimensional depth: strong separated layers, somet
        "scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. "
        "Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.")
 MOV = "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. "
-MEND = " Smooth natural motion, one continuous shot, no cuts, no text."
+MEND = " The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text."
+EXTRA = .7   # segundos de sobra de cada clip, para no tener que recortarlo justo
 def img_prompt(s): return STYLE + "".join(WHO[r] for r in s[4] if not (r == "S" and NOJ in s[2])) + ("(Use the reference sheet only for the art style.) " if NOJ in s[2] and s[4] == "S" else "") + s[2] + END
 def imagenes(H, S, solo=None):
     R = [{"index": s[0], "params": {"model": "gpt_image_2_6", "aspect_ratio": "9:16", "quality": "high", "resolution": "1k", "use_case": "film_story", "prompt": img_prompt(s),
@@ -63,15 +64,15 @@ def clips(H, S, TALK, AUD):
     base = {"model": "seedance_2_0_mini", "resolution": "720p", "aspect_ratio": "9:16"}
     for s in S:
         i, k = s[0], s[5]
-        if k in TALK:
-            d = max(4, math.ceil(LW[k][-1][2]+.7)); fem = TALK[k].startswith("*"); who = TALK[k].lstrip("*"); He, his = ("She", "her") if fem else ("He", "his")
+        if k in TALK and str(i) in J:
+            d = max(4, math.ceil(max(LW[k][-1][2]+.7, DUR[i]+EXTRA))); fem = TALK[k].startswith("*"); who = TALK[k].lstrip("*"); He, his = ("She", "her") if fem else ("He", "his")
             D.append({"index": i, "params": {**base, "duration": d, "generate_audio": True, "prompt":
               f"2.5D animated film shot. Keep exactly the same drawn character, clothes, art style and place as the reference image. Medium close-up, face and mouth large and clearly visible. {who}, speaks to someone just beside the camera. "
               f"{He} says in Spanish exactly the voice line of the reference audio: \"{G[k]}\" Precise lip sync: {his} mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. "
-              f"Nobody else speaks. {getattr(sys.modules.get('__main__'), 'HABLA', {}).get(k, 'Slow camera push-in with strong depth parallax, wind in the clothes.')} One continuous shot, no cuts, no text, no music.",
+              f"Nobody else speaks. {getattr(sys.modules.get('__main__'), 'HABLA', {}).get(k, 'Slow camera push-in with strong depth parallax, wind in the clothes.')} The body, hands and hair move gently from the first to the last frame, never frozen. One continuous shot, no cuts, no text, no music.",
               "medias": [{"role": "image_references", "value": J[str(i)]}, {"role": "audio_references", "value": AUD[k]}]}})
         elif isinstance(s[2], str) and k == "clip":
-            A.append({"index": i, "params": {**base, "duration": min(6, max(4, math.ceil(DUR[i]+.1))), "generate_audio": False, "prompt": MOV + s[3] + " Nobody speaks, mouths closed." + MEND,
+            A.append({"index": i, "params": {**base, "duration": min(6, max(4, math.ceil(DUR[i]+EXTRA))), "generate_audio": False, "prompt": MOV + s[3] + ("" if "shout" in s[3] else " Nobody speaks, mouths closed.") + MEND,
               "medias": [{"role": "start_image", "value": J[str(i)]}]}})
-    json.dump({"d": D, "a1": A[:11], "a2": A[11:]}, open(H+"/clip_req.json", "w"), ensure_ascii=False, indent=0)
+    Z = D+A; json.dump({f"c{k//12+1}": Z[k:k+12] for k in range(0, len(Z), 12)}, open(H+"/clip_req.json", "w"), ensure_ascii=False, indent=0)
     print("diálogos", [x["index"] for x in D], "acción", [x["index"] for x in A], "créditos", sum(x["params"]["duration"] for x in D+A), "largos sin cubrir", [i for i, d in DUR.items() if d > 6.1])

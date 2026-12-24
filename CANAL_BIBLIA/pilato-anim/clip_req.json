@@ -1,0 +1,1032 @@
+{
+"c1": [
+{
+"index": 8,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 5,
+"generate_audio": true,
+"prompt": "2.5D animated film shot. Keep exactly the same drawn character, clothes, art style and place as the reference image. Medium close-up, face and mouth large and clearly visible. Peter, proud, brave and emotional, speaks to someone just beside the camera. He says in Spanish exactly the voice line of the reference audio: \"Aunque todos te abandonen, ¡yo nunca te voy a dejar!\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. Nobody else speaks. He hits his chest with his fist; lively camera arcs around him, candles slide in the foreground, his face stays visible. The body, hands and hair move gently from the first to the last frame, never frozen. One continuous shot, no cuts, no text, no music.",
+"medias": [
+{
+"role": "image_references",
+"value": "aaf31fff-f15d-4555-acb9-de9294176f3b"
+},
+{
+"role": "audio_references",
+"value": "564ed60b-26f6-4615-9263-4848814542fb"
+}
+]
+}
+},
+{
+"index": 9,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 6,
+"generate_audio": true,
+"prompt": "2.5D animated film shot. Keep exactly the same drawn character, clothes, art style and place as the reference image. Medium close-up, face and mouth large and clearly visible. Jesus, sad and tender, speaks to someone just beside the camera. He says in Spanish exactly the voice line of the reference audio: \"Pedro, antes de que cante el gallo, vas a decir tres veces que no me conoces.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. Nobody else speaks. He slowly tilts his head; very slow half circle around him, candles pass out of focus, his face stays visible. The body, hands and hair move gently from the first to the last frame, never frozen. One continuous shot, no cuts, no text, no music.",
+"medias": [
+{
+"role": "image_references",
+"value": "95c517dc-5299-41ae-b36b-725eb2462f1a"
+},
+{
+"role": "audio_references",
+"value": "2dfb8e97-6f2c-4de0-9889-8fa8014f4f0a"
+}
+]
+}
+},
+{
+"index": 20,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 5,
+"generate_audio": true,
+"prompt": "2.5D animated film shot. Keep exactly the same drawn character, clothes, art style and place as the reference image. Medium close-up, face and mouth large and clearly visible. The high priest Caiaphas, cold and threatening, speaks to someone just beside the camera. He says in Spanish exactly the voice line of the reference audio: \"Dinos la verdad. ¿Tú eres el Hijo de Dios?\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. Nobody else speaks. He leans forward and raises a finger; low angle, slow menacing push-in, lamps slide behind, his face stays visible. The body, hands and hair move gently from the first to the last frame, never frozen. One continuous shot, no cuts, no text, no music.",
+"medias": [
+{
+"role": "image_references",
+"value": "df9e9bb9-7510-4597-9bc7-e0b4a8bb397d"
+},
+{
+"role": "audio_references",
+"value": "fa0cf289-808d-4fda-88a7-690c0e4316db"
+}
+]
+}
+},
+{
+"index": 21,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": true,
+"prompt": "2.5D animated film shot. Keep exactly the same drawn character, clothes, art style and place as the reference image. Medium close-up, face and mouth large and clearly visible. Jesus, serene and majestic, speaks to someone just beside the camera. He says in Spanish exactly the voice line of the reference audio: \"Sí. Yo soy.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. Nobody else speaks. Heroic low angle, slow push-in, golden light grows on him, his face stays visible. The body, hands and hair move gently from the first to the last frame, never frozen. One continuous shot, no cuts, no text, no music.",
+"medias": [
+{
+"role": "image_references",
+"value": "87d5b4a4-87c7-461f-b7a7-ab7d564d4d63"
+},
+{
+"role": "audio_references",
+"value": "a6f3101d-ca08-4ff2-940f-c8952feccd69"
+}
+]
+}
+},
+{
+"index": 26,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": true,
+"prompt": "2.5D animated film shot. Keep exactly the same drawn character, clothes, art style and place as the reference image. Medium close-up, face and mouth large and clearly visible. The bearded servant, suspicious and menacing, speaks to someone just beside the camera. He says in Spanish exactly the voice line of the reference audio: \"Oye, ¿no te vi con él en el jardín?\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. Nobody else speaks. He brings the torch closer and leans in; the camera arcs around, sparks near the lens, his face stays visible. The body, hands and hair move gently from the first to the last frame, never frozen. One continuous shot, no cuts, no text, no music.",
+"medias": [
+{
+"role": "image_references",
+"value": "f86053cf-06bb-4554-ad9c-f5b7a8c1e22b"
+},
+{
+"role": "audio_references",
+"value": "eb09042f-50a8-4894-a46b-6a6771e06940"
+}
+]
+}
+},
+{
+"index": 27,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": true,
+"prompt": "2.5D animated film shot. Keep exactly the same drawn character, clothes, art style and place as the reference image. Medium close-up, face and mouth large and clearly visible. The servant woman, sure and loud, speaks to someone just beside the camera. She says in Spanish exactly the voice line of the reference audio: \"¡Claro que sí! ¡Hablas igual que ellos!\" Precise lip sync: her mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. Nobody else speaks. She points with energy and nods; quick push-in with fire sparks in front, her face stays visible. The body, hands and hair move gently from the first to the last frame, never frozen. One continuous shot, no cuts, no text, no music.",
+"medias": [
+{
+"role": "image_references",
+"value": "b8c2609c-79a0-487d-931c-cf433d19f88f"
+},
+{
+"role": "audio_references",
+"value": "ae4a50ba-d175-4e4c-b6ee-8f700c44b11f"
+}
+]
+}
+},
+{
+"index": 28,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": true,
+"prompt": "2.5D animated film shot. Keep exactly the same drawn character, clothes, art style and place as the reference image. Medium close-up, face and mouth large and clearly visible. Peter, desperate and shouting, speaks to someone just beside the camera. He says in Spanish exactly the voice line of the reference audio: \"¡Ya les dije que no lo conozco!\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. Nobody else speaks. He opens his arms and shakes his head; handheld camera swings around him, people turn behind, his face stays visible. The body, hands and hair move gently from the first to the last frame, never frozen. One continuous shot, no cuts, no text, no music.",
+"medias": [
+{
+"role": "image_references",
+"value": "b484c9fd-e093-432d-a246-7cdeb199c729"
+},
+{
+"role": "audio_references",
+"value": "b7c2f491-bbfa-4aa9-b25d-28056d774d3e"
+}
+]
+}
+},
+{
+"index": 39,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": true,
+"prompt": "2.5D animated film shot. Keep exactly the same drawn character, clothes, art style and place as the reference image. Medium close-up, face and mouth large and clearly visible. Pilate, intrigued, speaks to someone just beside the camera. He says in Spanish exactly the voice line of the reference audio: \"¿Tú eres rey?\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. Nobody else speaks. He leans forward; the camera arcs from the side to the front, columns slide behind, his face stays visible. The body, hands and hair move gently from the first to the last frame, never frozen. One continuous shot, no cuts, no text, no music.",
+"medias": [
+{
+"role": "image_references",
+"value": "8bffc420-dde1-4083-aa5a-0e74629f3121"
+},
+{
+"role": "audio_references",
+"value": "b6607047-bb79-42ca-96da-39d0bbf7ed66"
+}
+]
+}
+},
+{
+"index": 40,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": true,
+"prompt": "2.5D animated film shot. Keep exactly the same drawn character, clothes, art style and place as the reference image. Medium close-up, face and mouth large and clearly visible. Jesus, calm and firm, speaks to someone just beside the camera. He says in Spanish exactly the voice line of the reference audio: \"Mi reino no es de este mundo.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. Nobody else speaks. The camera slides from behind the blurred shoulder in the foreground toward him, his face stays visible. The body, hands and hair move gently from the first to the last frame, never frozen. One continuous shot, no cuts, no text, no music.",
+"medias": [
+{
+"role": "image_references",
+"value": "ccaf4750-c615-4ef7-ba8c-b0649d2ef481"
+},
+{
+"role": "audio_references",
+"value": "f925bd21-5dfa-4a81-98fb-6665be6fc69f"
+}
+]
+}
+},
+{
+"index": 41,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": true,
+"prompt": "2.5D animated film shot. Keep exactly the same drawn character, clothes, art style and place as the reference image. Medium close-up, face and mouth large and clearly visible. Jesus, serene and firm, speaks to someone just beside the camera. He says in Spanish exactly the voice line of the reference audio: \"Yo vine a decir la verdad.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. Nobody else speaks. Slow rising camera, sun rays move behind his head, his face stays visible. The body, hands and hair move gently from the first to the last frame, never frozen. One continuous shot, no cuts, no text, no music.",
+"medias": [
+{
+"role": "image_references",
+"value": "449f1e35-2ae2-4843-8687-9f2c31cab9f4"
+},
+{
+"role": "audio_references",
+"value": "49567571-1b9f-4ef3-890a-f878fb6e3136"
+}
+]
+}
+},
+{
+"index": 42,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": true,
+"prompt": "2.5D animated film shot. Keep exactly the same drawn character, clothes, art style and place as the reference image. Medium close-up, face and mouth large and clearly visible. Pilate, tired and ironic, speaks to someone just beside the camera. He says in Spanish exactly the voice line of the reference audio: \"¿Y qué es la verdad?\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. Nobody else speaks. He turns and opens one hand; the camera orbits with him, banners move behind, his face stays visible. The body, hands and hair move gently from the first to the last frame, never frozen. One continuous shot, no cuts, no text, no music.",
+"medias": [
+{
+"role": "image_references",
+"value": "679b56de-f074-45b9-abe3-5cba85a5c3b9"
+},
+{
+"role": "audio_references",
+"value": "1d7569b7-5021-4f00-9539-ac18326f892b"
+}
+]
+}
+},
+{
+"index": 47,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": true,
+"prompt": "2.5D animated film shot. Keep exactly the same drawn character, clothes, art style and place as the reference image. Medium close-up, face and mouth large and clearly visible. Pilate, loud, speaking to a crowd, speaks to someone just beside the camera. He says in Spanish exactly the voice line of the reference audio: \"¿A quién quieren que suelte?\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. Nobody else speaks. He stretches his arm to the crowd; the camera rises from below in front of him, his face stays visible. The body, hands and hair move gently from the first to the last frame, never frozen. One continuous shot, no cuts, no text, no music.",
+"medias": [
+{
+"role": "image_references",
+"value": "4d9d3daf-b427-40b3-a71d-16db0aa6aa33"
+},
+{
+"role": "audio_references",
+"value": "d2b81bb3-bb1b-40d2-8ebf-eb42f6c94450"
+}
+]
+}
+}
+],
+"c2": [
+{
+"index": 48,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": true,
+"prompt": "2.5D animated film shot. Keep exactly the same drawn character, clothes, art style and place as the reference image. Medium close-up, face and mouth large and clearly visible. The angry man of the crowd, furious, shouting, speaks to someone just beside the camera. He says in Spanish exactly the voice line of the reference audio: \"¡A Barrabás! ¡Suelta a Barrabás!\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. Nobody else speaks. He shakes his fist; handheld camera pushes through the crowd toward him, his face stays visible. The body, hands and hair move gently from the first to the last frame, never frozen. One continuous shot, no cuts, no text, no music.",
+"medias": [
+{
+"role": "image_references",
+"value": "e0e11555-8171-4e90-aace-0626906769d5"
+},
+{
+"role": "audio_references",
+"value": "60c1408c-863b-4c63-8a8e-464ac3e1d958"
+}
+]
+}
+},
+{
+"index": 54,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 6,
+"generate_audio": true,
+"prompt": "2.5D animated film shot. Keep exactly the same drawn character, clothes, art style and place as the reference image. Medium close-up, face and mouth large and clearly visible. The Roman lady, anguished, pleading, speaks to someone just beside the camera. She says in Spanish exactly the voice line of the reference audio: \"No te metas con ese hombre justo. Anoche soñé con él, y sufrí mucho.\" Precise lip sync: her mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. Nobody else speaks. She joins her hands and steps closer; the camera arcs softly around her, curtains move in the wind, her face stays visible. The body, hands and hair move gently from the first to the last frame, never frozen. One continuous shot, no cuts, no text, no music.",
+"medias": [
+{
+"role": "image_references",
+"value": "ad13aecf-7ea2-404d-a5b4-f22cc3c16439"
+},
+{
+"role": "audio_references",
+"value": "14869055-2151-49d0-bffe-02a6fc70ee07"
+}
+]
+}
+},
+{
+"index": 57,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": true,
+"prompt": "2.5D animated film shot. Keep exactly the same drawn character, clothes, art style and place as the reference image. Medium close-up, face and mouth large and clearly visible. Pilate, evasive and cold, speaks to someone just beside the camera. He says in Spanish exactly the voice line of the reference audio: \"Yo no tengo la culpa de esto.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. Nobody else speaks. He dries his hands without stopping; the camera slides sideways, columns pass in front, his face stays visible. The body, hands and hair move gently from the first to the last frame, never frozen. One continuous shot, no cuts, no text, no music.",
+"medias": [
+{
+"role": "image_references",
+"value": "1863eab1-bf9e-4a87-99b8-93f2c2b39977"
+},
+{
+"role": "audio_references",
+"value": "25b5ed48-84af-494b-b685-35b8926ad7fa"
+}
+]
+}
+},
+{
+"index": 65,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": true,
+"prompt": "2.5D animated film shot. Keep exactly the same drawn character, clothes, art style and place as the reference image. Medium close-up, face and mouth large and clearly visible. The repentant thief, humble and pleading, speaks to someone just beside the camera. He says in Spanish exactly the voice line of the reference audio: \"Jesús, acuérdate de mí.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. Nobody else speaks. The clouds move fast behind; slow push-in, his face stays visible. The body, hands and hair move gently from the first to the last frame, never frozen. One continuous shot, no cuts, no text, no music.",
+"medias": [
+{
+"role": "image_references",
+"value": "839cfd6a-7fad-4f94-9254-8db835304b95"
+},
+{
+"role": "audio_references",
+"value": "6aa42bd4-2a8e-4aa1-8cf7-564021e4cf8d"
+}
+]
+}
+},
+{
+"index": 66,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": true,
+"prompt": "2.5D animated film shot. Keep exactly the same drawn character, clothes, art style and place as the reference image. Medium close-up, face and mouth large and clearly visible. Jesus, tired and very tender, speaks to someone just beside the camera. He says in Spanish exactly the voice line of the reference audio: \"Hoy vas a estar conmigo en el paraíso.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. Nobody else speaks. The clouds move fast behind, the golden ray grows; slow arc around him, his face stays visible. The body, hands and hair move gently from the first to the last frame, never frozen. One continuous shot, no cuts, no text, no music.",
+"medias": [
+{
+"role": "image_references",
+"value": "1a98a6dc-02a7-4552-8a3b-09f6ae742839"
+},
+{
+"role": "audio_references",
+"value": "ca582222-7a0e-45cc-b9aa-83851501419b"
+}
+]
+}
+},
+{
+"index": 1,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Pointing fingers come closer from every side, Peter turns his head from one to the other terrified and steps back, sparks fly up. The camera spins around Peter while flames cross the foreground. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "ffa33072-b028-4cd2-8294-3d781e98bbf7"
+}
+]
+}
+},
+{
+"index": 2,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 5,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Peter shakes his head saying no with his hands, looks to both sides, swallows, a drop of sweat falls. The camera arcs slowly from his side to the front with flames in the foreground. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "65779384-0bda-4724-8350-c79e692d7f37"
+}
+]
+}
+},
+{
+"index": 4,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 5,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. The messenger runs in, kneels and holds out the sealed tablet, Pilate takes it surprised and frowns. The camera glides low over the marble floor and rises toward the tablet. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "6320e904-e5fb-4712-bc3f-a12a2fe71c33"
+}
+]
+}
+},
+{
+"index": 5,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 5,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. The golden dream smoke swirls and the shining figure of Jesus turns his head slowly, the sleeping silhouette moves restlessly, curtains wave in the wind. The camera descends from the golden smoke in a slow spiral. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "8196cbf4-fd29-492b-950d-c0d2f44b338d"
+}
+]
+}
+},
+{
+"index": 7,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Peter leans in and puts his hand on the shoulder of Jesus with a proud smile, Jesus looks at him with tenderness and sadness, candles flicker. The camera travels along the table between the candles. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "1bc8ec31-f692-43a1-9d3f-a91d820ebf66"
+}
+]
+}
+},
+{
+"index": 10,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 5,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. The guards walk up the stairs with Jesus, torches flicker, sparks fly, his mantle moves with each step. The camera walks backward up the stairs in front of them. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "811027c6-1821-4e62-a72b-f308f15cd3f9"
+}
+]
+}
+},
+{
+"index": 11,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Peter runs from one column to the next, crouches and peeks out with fear, far torches move away. Side tracking camera, columns cross the foreground. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "8a7287d2-f249-4dbf-bfe5-6f5a713c323d"
+}
+]
+}
+}
+],
+"c3": [
+{
+"index": 12,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Peter walks to the fire shivering, stretches his hands to the flames, the strangers slowly turn to look at him. The camera orbits low around the bonfire. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "37c85977-9608-41d8-b76d-de45e2db8445"
+}
+]
+}
+},
+{
+"index": 16,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. The old doorkeeper raises the lantern, steps forward and points his finger, Peter in the foreground flinches. Fast push-in over the shoulder of Peter toward the pointing finger. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "fd14cbe9-8728-4852-b1e3-ccd9fb4fe4c5"
+}
+]
+}
+},
+{
+"index": 17,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Peter waves both hands in denial and shakes his head, steps backward almost tripping, people surround him, his giant shadow moves on the wall. Low tilted camera arcs around him. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "cadaf9ac-e84b-4af8-a997-d368658aa9ba"
+}
+]
+}
+},
+{
+"index": 18,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. The two witnesses point and argue with big gestures, contradicting each other, elders murmur, Jesus stays calm and breathes slowly, lamps flicker. High camera that descends in a wide arc to Jesus. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "25d7cc19-10aa-4bc1-bbb9-abe3106a04c9"
+}
+]
+}
+},
+{
+"index": 19,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Blurred hands point and move around him, Jesus slowly raises his peaceful eyes, his hair moves softly. Slow orbit around his face. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "f0cef554-3769-430c-bc8c-0c017055ecdd"
+}
+]
+}
+},
+{
+"index": 22,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 5,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Caiaphas throws his arms open furious, the elders stand up and argue, dust shines in the beam of light, Jesus stays firm. The camera circles all around Jesus. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "fad973da-08a5-4203-aaba-d88a35b68bb9"
+}
+]
+}
+},
+{
+"index": 23,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Peter hugs himself and hides his face, looks up at the lit window with guilt and looks down again, flames move. Crane camera descends from the lit window to Peter. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "84fe2980-d27b-4c2c-8bbd-5dfae777d84a"
+}
+]
+}
+},
+{
+"index": 24,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. The bearded servant walks out of the shadow raising the torch to see better, suspicious, Peter turns his face away. The camera moves backward in front of the servant, sparks near the lens. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "9c061184-af27-4697-ac04-023d34170e20"
+}
+]
+}
+},
+{
+"index": 29,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Peter breathes fast holding his head, turns around desperate looking at the people, then slowly lowers his hands with his eyes wide open, people around step back, smoke rises. The camera falls from high above to his eyes. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "3d8b99d2-94b5-4ba4-9ab1-44ee3835e3da"
+}
+]
+}
+},
+{
+"index": 30,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. From the very first frame the rooster crows loudly at the sky with its beak wide open, and at the same time it beats both wings hard, many fast full flaps without stopping, small feathers and dust fly. Low camera rises and orbits around the rooster. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "2819359f-aabf-44e3-8b85-a8ceb7f4b327"
+}
+]
+}
+},
+{
+"index": 31,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Jesus slowly turns his head toward Peter and looks at him with sadness, the guards stop, Peter in the foreground steps back, smoke and sparks drift. The camera glides past the shoulder of Peter toward Jesus. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "d37ada35-d805-4f7d-bc4e-dfde0c2b9f9f"
+}
+]
+}
+},
+{
+"index": 32,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Jesus turns his face a little toward us, looks with love, blinks slowly, a tear shines, his hair moves in the wind. Very slow push-in toward his eyes. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "39f7609b-0da1-4f3d-bb09-ef14f65ed250"
+}
+]
+}
+}
+],
+"c4": [
+{
+"index": 33,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Peter runs out through the gate toward the lens crying, covers his eyes with his arm, his cloth flies. The camera runs backward in front of him, walls rush past. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "9fba8c30-5fa3-4875-82dd-74b528206943"
+}
+]
+}
+},
+{
+"index": 34,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Peter cries, his shoulders shake, he hits the ground softly with his fist and lowers his head, mist moves. The camera descends and circles close around him. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "04418539-c6b1-410c-9203-f3cd08557929"
+}
+]
+}
+},
+{
+"index": 35,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Jesus prays with emotion, his lips closed, he looks at Peter sleeping with love and raises his eyes again, golden dust floats. The camera orbits from Peter to the face of Jesus. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "6c4da25f-b7c8-43d0-bf9b-4081cc0bf5f6"
+}
+]
+}
+},
+{
+"index": 36,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Peter slowly raises his face, the sun rises and lights his tears, he takes a deep breath and puts a hand on his heart. The camera rises behind him revealing the huge sunrise. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "25e2ba82-b869-4be8-a6c6-bc044a562905"
+}
+]
+}
+},
+{
+"index": 37,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 5,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. The soldiers and Jesus climb the huge steps, banners wave, long shadows move. Drone camera flies around them and up to the palace. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "d36d797b-0b18-461c-9b88-4741d4641ae0"
+}
+]
+}
+},
+{
+"index": 43,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Pilate walks slowly around Jesus, looks at him from head to toe and shakes his head confused, his toga moves. The camera circles in the opposite direction, columns pass in front. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "3cc7a221-db7d-4e39-a643-3f23f6505f98"
+}
+]
+}
+},
+{
+"index": 44,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Pilate raises his arm, the huge crowd below moves and looks up, banners wave, dust floats. The camera flies over his shoulder toward the crowd. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "ed90f869-0812-4f41-bda1-bf76d9b97760"
+}
+]
+}
+},
+{
+"index": 45,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Jesus stands calm while Barabbas pulls his chains and grunts, the soldier holds him, the wind moves the clothes. The camera slides from Jesus to Barabbas. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "c564980d-1d94-4269-9a18-0a8e7c5f3b6b"
+}
+]
+}
+},
+{
+"index": 46,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Barabbas raises his chained fists, shows his teeth and looks to both sides, chains swing. Low camera pushes in fast with the chains near the lens. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "627e333c-3533-4088-b03d-3c44b13d2483"
+}
+]
+}
+},
+{
+"index": 49,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. The whole crowd raises and shakes their fists and shouts, dust rises, cloaks move. The camera travels through the crowd between the raised arms toward the balcony. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "b705cd71-68c1-4c15-94ee-0ae7477d7329"
+}
+]
+}
+},
+{
+"index": 50,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. The chains open and fall to the marble floor, Barabbas rubs his wrists, laughs surprised and looks at his free hands. The camera follows the falling chain and rises to his face. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "c252f99c-bfd2-4223-b742-9b0a34b4811d"
+}
+]
+}
+},
+{
+"index": 51,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Jesus walks calmly with the chains toward the lens, Barabbas behind stops one instant and looks back at him, then walks away into the light. The camera moves backward in front of Jesus and arcs. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "1990e46e-6a39-479f-baf1-ceba40c0a7e1"
+}
+]
+}
+}
+],
+"c5": [
+{
+"index": 52,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 5,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. The lady sits up suddenly breathing fast, the golden smoke dissolves above her, she takes a small wax tablet from the table and stands up worried, the curtains fly. The camera orbits from behind her toward her worried face. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "b80f61d1-f691-422c-8f9f-3dba37fafa66"
+}
+]
+}
+},
+{
+"index": 55,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Pilate reads the small tablet, his eyes move, his hands tremble, he looks at the crowd outside and closes the tablet fast. The camera arcs over the tablet to his worried face. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "1fc39c64-e4c5-4b94-a357-ba6dabe587ae"
+}
+]
+}
+},
+{
+"index": 56,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Water falls from a jug over his hands, he rubs them again and again nervously, drops fly shining, ripples of light move. The camera circles the golden basin at water level. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "aacc3bfa-f0e8-493e-ac75-41ad87e8a62c"
+}
+]
+}
+},
+{
+"index": 58,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. The three men breathe and slowly raise their eyes one after another, dust floats in the three beams of light. The camera glides sideways in an arc in front of the three. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "c0b4175c-d719-4ebe-a725-8b0862ba4076"
+}
+]
+}
+},
+{
+"index": 61,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Pilate rubs his wet hands again and again, water drops fall, he looks over his shoulder with guilt and slowly turns away, the curtains move. The camera pushes in and orbits to his eyes. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "64dfafa1-2dc7-4b31-a5ce-a42f0ce83a68"
+}
+]
+}
+},
+{
+"index": 63,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Jesus walks step by step uphill with the cross on his shoulder, dust rises, his mantle moves in the wind. Low side camera travels with him and turns toward his face. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "2c29ba58-3a9e-46c0-8144-16fe5ed33dcf"
+}
+]
+}
+},
+{
+"index": 64,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. The dark clouds close fast like a gate, the sun goes dark, lightning far away, tiny people step back scared. Drone camera flies low toward the hill. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "92ea3e47-a896-481e-9e1c-b85cc4c3eed6"
+}
+]
+}
+},
+{
+"index": 67,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 6,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. The ray of golden light grows, Jesus stretches his open hand toward us with a peaceful look, his mantle waves, clouds open behind him. The camera arcs around him and comes closer. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "3fb4ea6c-d24b-4c14-844e-7e0e15ecbed7"
+}
+]
+}
+}
+]
+}

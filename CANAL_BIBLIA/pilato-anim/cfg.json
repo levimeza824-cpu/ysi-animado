@@ -1,0 +1,118 @@
+{
+ "total": 154.14,
+ "cta": 149.75,
+ "q_at": 11.4,
+ "q_end": 14.9,
+ "franja": "¿QUIÉN SOÑÓ CON JESÚS?",
+ "out": "Pedro.mp4",
+ "ganchos": [
+  [
+   0,
+   2.55,
+   "SU MEJOR AMIGO|LO NEGÓ"
+  ],
+  [
+   3.5,
+   5.45,
+   "¿TÚ QUÉ|DIRÍAS?"
+  ],
+  [
+   9.2,
+   11.3,
+   "ALGUIEN SOÑÓ|CON JESÚS"
+  ]
+ ],
+ "intrigas": [
+  [
+   20.0,
+   24.6,
+   "¿CUMPLIRÁ SU PROMESA?"
+  ],
+  [
+   28.1,
+   32.2,
+   "¿LO VAN A DESCUBRIR?"
+  ],
+  [
+   46.9,
+   50.2,
+   "¿QUÉ VA A RESPONDER?"
+  ],
+  [
+   58.6,
+   62.4,
+   "¿QUIÉN ES ESTE HOMBRE?"
+  ],
+  [
+   78.3,
+   81.8,
+   "¿QUÉ VIO EN SUS OJOS?"
+  ],
+  [
+   101.2,
+   106.7,
+   "¿A QUIÉN VAN A SOLTAR?"
+  ],
+  [
+   116.9,
+   118.9,
+   "¿QUIÉN SOÑÓ CON ÉL?"
+  ],
+  [
+   132.1,
+   139.95,
+   "COMENTA 1, 2 O 3"
+  ],
+  [
+   140.2,
+   149.7,
+   "PRÓXIMO CAPÍTULO: LA CRUZ"
+  ]
+ ],
+ "carteles": [],
+ "bub": "SÍGUEME",
+ "suave": 0.34,
+ "sin_transformar": [
+  8,
+  9,
+  13,
+  14,
+  20,
+  21,
+  26,
+  27,
+  28,
+  39,
+  40,
+  41,
+  42,
+  47,
+  48,
+  54,
+  57,
+  65,
+  66
+ ],
+ "mini": {
+  "l1": "Su mejor amigo dijo",
+  "l2": "NO LO CONOZCO",
+  "box": "La vida de Jesús · Cap. 6",
+  "img": "1.png",
+  "cara": 0.42,
+  "y": 0.45,
+  "yt": [
+   [
+    "SU MEJOR",
+    "c"
+   ],
+   [
+    "AMIGO",
+    "c"
+   ],
+   [
+    "LO NEGÓ",
+    "r"
+   ]
+  ]
+ }
+}
