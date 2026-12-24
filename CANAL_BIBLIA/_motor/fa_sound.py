@@ -69,7 +69,7 @@ crowd_env = curve(N, [tuple(p) for p in C_["crowd"]] + [(TOTAL, 0.0)])
 CROWD = widen(mur * crowd_env, r, 13, 0.9)
 env_v = np.abs(V).max(0)
 k = ns(0.25)
-env_v = np.convolve(env_v, np.ones(k) / k, "same")
+env_v = np.maximum(0, __import__("scipy.signal", fromlist=["x"]).oaconvolve(env_v, np.ones(k) / k, "same"))   # rápido
 duck = 1 - 0.4 * np.clip(env_v / (env_v.max() * 0.25), 0, 1)
 M = norm_to(M, C_.get("music_lufs", -27), "integrated")
 CROWD = norm_to(CROWD, -36, "integrated")
