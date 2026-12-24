@@ -1,0 +1,664 @@
+{
+"b1": [
+{
+"index": 1,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Jesus as in the reference sheet: same face, long wavy brown hair, short beard, white tunic, deep red mantle (the woman of the sheet is NOT in this scene). Keep exactly the same Judas as in his reference portrait: auburn hair tied back, short beard, olive green tunic, grey cloak, small leather money bag on the belt; an ordinary man, not a villain. Very dramatic: Jesus on his knees with a towel and a clay basin raises his eyes with love and sadness to Judas, who sits in front of him and cannot look at him, a large stone upper room at night with a long low table, bread, candles and oil lamps. World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "6048388b-3148-482f-b4d3-9c5fa1f4eab7"
+},
+{
+"role": "image_references",
+"value": "ff3bd5a0-16ae-45f7-89a3-91e3343c6949"
+}
+]
+}
+},
+{
+"index": 2,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Judas as in his reference portrait: auburn hair tied back, short beard, olive green tunic, grey cloak, small leather money bag on the belt; an ordinary man, not a villain. Close shot of Judas at the table hiding a leather bag of coins under his cloak, guilty sweating face, a large stone upper room at night with a long low table, bread, candles and oil lamps. Jesus is NOT in this scene.  World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "ff3bd5a0-16ae-45f7-89a3-91e3343c6949"
+}
+]
+}
+},
+{
+"index": 3,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Jesus as in the reference sheet: same face, long wavy brown hair, short beard, white tunic, deep red mantle (the woman of the sheet is NOT in this scene). Keep exactly the same Peter as in his reference portrait: short curly grey-dark hair, thick beard, ochre brown tunic, rope belt, dark green cloth on the shoulder. Keep exactly the same Matthew as in his reference portrait: slim, short black hair, thin moustache and small goatee, teal cap, mustard and teal striped robe. Jesus standing up at the table in a large stone upper room at night with a long low table, bread, candles and oil lamps, wrapping a white towel around his waist, disciples Peter and Matthew surprised. World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "6048388b-3148-482f-b4d3-9c5fa1f4eab7"
+},
+{
+"role": "image_references",
+"value": "37ba4f87-c462-457a-b491-2eee54c6fab3"
+},
+{
+"role": "image_references",
+"value": "d1c43107-458d-47e2-bf0a-951c405b3dd3"
+}
+]
+}
+},
+{
+"index": 4,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Roman centurion as in his reference portrait: silver helmet with red crest, bronze and leather armor, red tunic and cape. Mysterious wide shot: a line of many burning torches approaching far away through a garden of old olive trees at night with moonlight and mist, dark silhouettes of soldiers. Jesus is NOT in this scene.  World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "f36ed9fd-4051-4b0f-b4c8-beb750613f7a"
+}
+]
+}
+},
+{
+"index": 5,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Jesus as in the reference sheet: same face, long wavy brown hair, short beard, white tunic, deep red mantle (the woman of the sheet is NOT in this scene). Mysterious close-up: the open hand of Jesus glowing with soft golden light reaching forward in the dark, dust sparkling, dark red sleeve. World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "6048388b-3148-482f-b4d3-9c5fa1f4eab7"
+}
+]
+}
+},
+{
+"index": 6,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Jesus as in the reference sheet: same face, long wavy brown hair, short beard, white tunic, deep red mantle (the woman of the sheet is NOT in this scene). Keep exactly the same Peter as in his reference portrait: short curly grey-dark hair, thick beard, ochre brown tunic, rope belt, dark green cloth on the shoulder. Keep exactly the same Matthew as in his reference portrait: slim, short black hair, thin moustache and small goatee, teal cap, mustard and teal striped robe. Wide shot of the last supper: Jesus in the center of a long low table with several disciples, bread and candles, a large stone upper room at night with a long low table, bread, candles and oil lamps. World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "6048388b-3148-482f-b4d3-9c5fa1f4eab7"
+},
+{
+"role": "image_references",
+"value": "37ba4f87-c462-457a-b491-2eee54c6fab3"
+},
+{
+"role": "image_references",
+"value": "d1c43107-458d-47e2-bf0a-951c405b3dd3"
+}
+]
+}
+},
+{
+"index": 7,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Jesus as in the reference sheet: same face, long wavy brown hair, short beard, white tunic, deep red mantle (the woman of the sheet is NOT in this scene). Close shot of the hands of Jesus pouring clear water from a clay jug into a clay basin, white towel on his arm, candle light sparkling in the water. World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "6048388b-3148-482f-b4d3-9c5fa1f4eab7"
+}
+]
+}
+},
+{
+"index": 8,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Jesus as in the reference sheet: same face, long wavy brown hair, short beard, white tunic, deep red mantle (the woman of the sheet is NOT in this scene). Keep exactly the same Matthew as in his reference portrait: slim, short black hair, thin moustache and small goatee, teal cap, mustard and teal striped robe. Jesus on his knees washing the feet of a disciple in a clay basin, humble and gentle, the other disciples watch amazed, a large stone upper room at night with a long low table, bread, candles and oil lamps. World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "6048388b-3148-482f-b4d3-9c5fa1f4eab7"
+},
+{
+"role": "image_references",
+"value": "d1c43107-458d-47e2-bf0a-951c405b3dd3"
+}
+]
+}
+},
+{
+"index": 9,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Peter as in his reference portrait: short curly grey-dark hair, thick beard, ochre brown tunic, rope belt, dark green cloth on the shoulder. Medium close shot, looking at someone just beside the camera, face and mouth clearly visible: Peter sitting in a large stone upper room at night with a long low table, bread, candles and oil lamps, shocked and embarrassed, hands open in front of him to stop it. Jesus is NOT in this scene.  World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "37ba4f87-c462-457a-b491-2eee54c6fab3"
+}
+]
+}
+},
+{
+"index": 10,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Jesus as in the reference sheet: same face, long wavy brown hair, short beard, white tunic, deep red mantle (the woman of the sheet is NOT in this scene). Medium close shot, looking at someone just beside the camera, face and mouth clearly visible: Jesus on his knees with a towel on his shoulder in a large stone upper room at night with a long low table, bread, candles and oil lamps, warm and tender smile, seen from the front. World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "6048388b-3148-482f-b4d3-9c5fa1f4eab7"
+}
+]
+}
+},
+{
+"index": 11,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Peter as in his reference portrait: short curly grey-dark hair, thick beard, ochre brown tunic, rope belt, dark green cloth on the shoulder. Keep exactly the same Matthew as in his reference portrait: slim, short black hair, thin moustache and small goatee, teal cap, mustard and teal striped robe. Row of disciples sitting barefoot with a clay basin in front, Peter wiping a tear, a large stone upper room at night with a long low table, bread, candles and oil lamps. Jesus is NOT in this scene.  World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "37ba4f87-c462-457a-b491-2eee54c6fab3"
+},
+{
+"role": "image_references",
+"value": "d1c43107-458d-47e2-bf0a-951c405b3dd3"
+}
+]
+}
+},
+{
+"index": 12,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Jesus as in the reference sheet: same face, long wavy brown hair, short beard, white tunic, deep red mantle (the woman of the sheet is NOT in this scene). Keep exactly the same Judas as in his reference portrait: auburn hair tied back, short beard, olive green tunic, grey cloak, small leather money bag on the belt; an ordinary man, not a villain. Close emotional shot: Jesus on his knees drying the feet of Judas with a white towel, Judas looks at the ceiling with wet guilty eyes, a large stone upper room at night with a long low table, bread, candles and oil lamps. World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "6048388b-3148-482f-b4d3-9c5fa1f4eab7"
+},
+{
+"role": "image_references",
+"value": "ff3bd5a0-16ae-45f7-89a3-91e3343c6949"
+}
+]
+}
+}
+],
+"b2": [
+{
+"index": 13,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Jesus as in the reference sheet: same face, long wavy brown hair, short beard, white tunic, deep red mantle (the woman of the sheet is NOT in this scene). Close shot of Jesus at the table breaking a round loaf of bread with both hands, sad eyes, crumbs and steam in the candle light, disciples blurred. World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "6048388b-3148-482f-b4d3-9c5fa1f4eab7"
+}
+]
+}
+},
+{
+"index": 14,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Jesus as in the reference sheet: same face, long wavy brown hair, short beard, white tunic, deep red mantle (the woman of the sheet is NOT in this scene). Medium close shot, looking at someone just beside the camera, face and mouth clearly visible: Jesus at the table in a large stone upper room at night with a long low table, bread, candles and oil lamps, very sad serious face, a piece of bread in his hand. World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "6048388b-3148-482f-b4d3-9c5fa1f4eab7"
+}
+]
+}
+},
+{
+"index": 15,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Peter as in his reference portrait: short curly grey-dark hair, thick beard, ochre brown tunic, rope belt, dark green cloth on the shoulder. Keep exactly the same Matthew as in his reference portrait: slim, short black hair, thin moustache and small goatee, teal cap, mustard and teal striped robe. The disciples Peter and Matthew and others around the table shocked, looking at each other with fear, a large stone upper room at night with a long low table, bread, candles and oil lamps. Jesus is NOT in this scene.  World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "37ba4f87-c462-457a-b491-2eee54c6fab3"
+},
+{
+"role": "image_references",
+"value": "d1c43107-458d-47e2-bf0a-951c405b3dd3"
+}
+]
+}
+},
+{
+"index": 16,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Judas as in his reference portrait: auburn hair tied back, short beard, olive green tunic, grey cloak, small leather money bag on the belt; an ordinary man, not a villain. Judas opening the door of a large stone upper room at night with a long low table, bread, candles and oil lamps, dark blue night outside, warm room behind him, his long shadow. Jesus is NOT in this scene.  World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "ff3bd5a0-16ae-45f7-89a3-91e3343c6949"
+}
+]
+}
+},
+{
+"index": 17,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Jesus as in the reference sheet: same face, long wavy brown hair, short beard, white tunic, deep red mantle (the woman of the sheet is NOT in this scene). Jesus praying on his knees beside a big rock in a garden of old olive trees at night with moonlight and mist, a beam of moonlight on him, wide shot. World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "6048388b-3148-482f-b4d3-9c5fa1f4eab7"
+}
+]
+}
+},
+{
+"index": 18,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Jesus as in the reference sheet: same face, long wavy brown hair, short beard, white tunic, deep red mantle (the woman of the sheet is NOT in this scene). Very close shot of the face of Jesus with anguish and sweat, wet eyes, moonlight, a garden of old olive trees at night with moonlight and mist. World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "6048388b-3148-482f-b4d3-9c5fa1f4eab7"
+}
+]
+}
+},
+{
+"index": 19,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Peter as in his reference portrait: short curly grey-dark hair, thick beard, ochre brown tunic, rope belt, dark green cloth on the shoulder. Keep exactly the same Matthew as in his reference portrait: slim, short black hair, thin moustache and small goatee, teal cap, mustard and teal striped robe. Peter and Matthew sleeping deeply against the trunk of an old olive tree, a small lamp almost out, a garden of old olive trees at night with moonlight and mist. Jesus is NOT in this scene.  World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "37ba4f87-c462-457a-b491-2eee54c6fab3"
+},
+{
+"role": "image_references",
+"value": "d1c43107-458d-47e2-bf0a-951c405b3dd3"
+}
+]
+}
+},
+{
+"index": 20,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Jesus as in the reference sheet: same face, long wavy brown hair, short beard, white tunic, deep red mantle (the woman of the sheet is NOT in this scene). Medium close shot: Jesus praying in a garden of old olive trees at night with moonlight and mist, hands together, face raised a little to the light, three-quarter view, face and mouth clearly visible, anguish and trust. World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "6048388b-3148-482f-b4d3-9c5fa1f4eab7"
+}
+]
+}
+},
+{
+"index": 21,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Roman centurion as in his reference portrait: silver helmet with red crest, bronze and leather armor, red tunic and cape. Many burning torches and temple guards with spears appear between the trees in a garden of old olive trees at night with moonlight and mist, orange light, tense. Jesus is NOT in this scene.  World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "f36ed9fd-4051-4b0f-b4c8-beb750613f7a"
+}
+]
+}
+},
+{
+"index": 22,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Judas as in his reference portrait: auburn hair tied back, short beard, olive green tunic, grey cloak, small leather money bag on the belt; an ordinary man, not a villain. Judas walking in front of the guards, holding a torch, half of his face in shadow, a garden of old olive trees at night with moonlight and mist. Jesus is NOT in this scene.  World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "ff3bd5a0-16ae-45f7-89a3-91e3343c6949"
+}
+]
+}
+},
+{
+"index": 23,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Jesus as in the reference sheet: same face, long wavy brown hair, short beard, white tunic, deep red mantle (the woman of the sheet is NOT in this scene). Keep exactly the same Judas as in his reference portrait: auburn hair tied back, short beard, olive green tunic, grey cloak, small leather money bag on the belt; an ordinary man, not a villain. Side view: Judas greets Jesus with a kiss on the cheek, the ancient greeting between friends, one hand on his shoulder, torches behind, a garden of old olive trees at night with moonlight and mist, very sad mood. World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "6048388b-3148-482f-b4d3-9c5fa1f4eab7"
+},
+{
+"role": "image_references",
+"value": "ff3bd5a0-16ae-45f7-89a3-91e3343c6949"
+}
+]
+}
+},
+{
+"index": 24,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Jesus as in the reference sheet: same face, long wavy brown hair, short beard, white tunic, deep red mantle (the woman of the sheet is NOT in this scene). Medium close shot, looking at someone just beside the camera, face and mouth clearly visible: Jesus in a garden of old olive trees at night with moonlight and mist with torches behind, hurt and sad, looking at Judas out of frame. World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "6048388b-3148-482f-b4d3-9c5fa1f4eab7"
+}
+]
+}
+}
+],
+"b3": [
+{
+"index": 25,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Peter as in his reference portrait: short curly grey-dark hair, thick beard, ochre brown tunic, rope belt, dark green cloth on the shoulder. Peter furious drawing a short sword, seen from far away as a silhouette against the torches, guards step back, a garden of old olive trees at night with moonlight and mist. Jesus is NOT in this scene.  World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "37ba4f87-c462-457a-b491-2eee54c6fab3"
+}
+]
+}
+},
+{
+"index": 26,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same dove seller as in his reference portrait: chubby, black moustache and short beard, brown and orange striped turban, rust orange tunic, wide brown sash. Malchus, an adult servant with a shaved head, thin grey tunic and blue sash, on his knees covering his ear with his hand, scared face, torch light, a garden of old olive trees at night with moonlight and mist; nothing else visible, clean. Jesus is NOT in this scene.  World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "064a285a-a714-4b3d-908a-be8d74863272"
+}
+]
+}
+},
+{
+"index": 27,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Jesus as in the reference sheet: same face, long wavy brown hair, short beard, white tunic, deep red mantle (the woman of the sheet is NOT in this scene). Medium close shot, looking at someone just beside the camera, face and mouth clearly visible: Jesus in a garden of old olive trees at night with moonlight and mist with torches behind, firm, one open palm raised to say stop. World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "6048388b-3148-482f-b4d3-9c5fa1f4eab7"
+}
+]
+}
+},
+{
+"index": 28,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same dove seller as in his reference portrait: chubby, black moustache and short beard, brown and orange striped turban, rust orange tunic, wide brown sash. Malchus, an adult servant with a shaved head, thin grey tunic and blue sash, sitting on the ground covering his ear, looking up surprised at someone, torch light, a garden of old olive trees at night with moonlight and mist. Jesus is NOT in this scene.  World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "064a285a-a714-4b3d-908a-be8d74863272"
+}
+]
+}
+},
+{
+"index": 29,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Jesus as in the reference sheet: same face, long wavy brown hair, short beard, white tunic, deep red mantle (the woman of the sheet is NOT in this scene). Jesus kneeling in front of Malchus, an adult servant with a shaved head, thin grey tunic and blue sash, gently touching his ear with a hand full of soft golden light, torches and amazed guards around, a garden of old olive trees at night with moonlight and mist. World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "6048388b-3148-482f-b4d3-9c5fa1f4eab7"
+}
+]
+}
+},
+{
+"index": 30,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same dove seller as in his reference portrait: chubby, black moustache and short beard, brown and orange striped turban, rust orange tunic, wide brown sash. Malchus, an adult servant with a shaved head, thin grey tunic and blue sash, amazed, touching his own healthy ear and smiling with tears, golden sparkles. Jesus is NOT in this scene.  World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "064a285a-a714-4b3d-908a-be8d74863272"
+}
+]
+}
+},
+{
+"index": 31,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Jesus as in the reference sheet: same face, long wavy brown hair, short beard, white tunic, deep red mantle (the woman of the sheet is NOT in this scene). Close shot of the two hands of Jesus tied together with a rough rope, calm open hands, torch light, dark red mantle. World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "6048388b-3148-482f-b4d3-9c5fa1f4eab7"
+}
+]
+}
+},
+{
+"index": 32,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Jesus as in the reference sheet: same face, long wavy brown hair, short beard, white tunic, deep red mantle (the woman of the sheet is NOT in this scene). Jesus looking straight into the camera with a warm deep questioning gaze, close shot, a garden of old olive trees at night with moonlight and mist, warm lamp light. World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "6048388b-3148-482f-b4d3-9c5fa1f4eab7"
+}
+]
+}
+},
+{
+"index": 33,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same dove seller as in his reference portrait: chubby, black moustache and short beard, brown and orange striped turban, rust orange tunic, wide brown sash. An angry man in a red turban pushes a potter in an ancient street, a clay pot breaks on the floor. Jesus is NOT in this scene.  World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "064a285a-a714-4b3d-908a-be8d74863272"
+}
+]
+}
+},
+{
+"index": 34,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same dove seller as in his reference portrait: chubby, black moustache and short beard, brown and orange striped turban, rust orange tunic, wide brown sash. On a lonely road the same angry man with a red turban has fallen with his broken cart, and the potter he hurt offers him his hand to stand up, golden light. Jesus is NOT in this scene.  World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "064a285a-a714-4b3d-908a-be8d74863272"
+}
+]
+}
+},
+{
+"index": 35,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Peter as in his reference portrait: short curly grey-dark hair, thick beard, ochre brown tunic, rope belt, dark green cloth on the shoulder. Peter by a bonfire at night in a stone courtyard, frightened, several fingers pointing at him from the shadows. Jesus is NOT in this scene.  World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "37ba4f87-c462-457a-b491-2eee54c6fab3"
+}
+]
+}
+},
+{
+"index": 36,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Jesus as in the reference sheet: same face, long wavy brown hair, short beard, white tunic, deep red mantle (the woman of the sheet is NOT in this scene). Jesus with tied hands walking calmly among guards with torches, looking back at us with peace and love, a garden of old olive trees at night with moonlight and mist. World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "6048388b-3148-482f-b4d3-9c5fa1f4eab7"
+}
+]
+}
+}
+]
+}

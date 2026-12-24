@@ -11,6 +11,8 @@
       "mcp__Higgsfield__show_generation_by_ids",
       "mcp__Higgsfield__media_upload",
       "mcp__Higgsfield__media_confirm",
+      "mcp__Higgsfield__media_import_url",
+      "mcp__Higgsfield__sandbox_exec",
       "mcp__ElevenLabs__creative_generate_speech",
       "mcp__ElevenLabs__creative_transcribe_audio",
       "mcp__ElevenLabs__creative_get_flow_run_status",

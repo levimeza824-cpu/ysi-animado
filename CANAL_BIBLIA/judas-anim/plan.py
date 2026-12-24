@@ -1,0 +1,48 @@
+# Planos de "Judas y las 30 monedas" (La vida de Jesús, cap. 4)
+import os, sys
+H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H+"/../_motor/serie")
+from base import *  # noqa
+C = "clip"; F = "foto"; TK = "Medium close shot, looking at someone just beside the camera, face and mouth clearly visible: "
+CASA = "a warm stone dining room in the village of Bethany at night with oil lamps"
+MB = "Mary of Bethany, an adult woman with long straight black hair and a lilac veil, modest long lilac dress"
+S = [
+ (1, "¿Por", "A big shiny ancient silver coin spinning in the air very close to the camera, sharp and huge; behind it, slightly blurred, the tense face of Judas looking at the coin with fear and greed, dark night room with one lamp. " + NOJ, "The silver coin spins slowly in the air in front of the lens, flashes of light, then falls; behind it Judas follows it with his eyes and swallows, focus shifts to his face, camera pushes in.", "U", C),
+ (2, "Judas", "Judas alone in shadow weighing a small leather money bag in his hand, doubtful guilty face, half lit by a lamp. " + NOJ, "Judas weighs the little bag in his hand, closes his fist around it and looks nervously to the side, lamp flickers, camera pushes in.", "U", C),
+ (3, "Treinta", "Extreme close-up of many ancient silver coins pouring onto a dark wooden table, sparkling, dust in a beam of light, no people. " + NOJ, "Silver coins pour and bounce on the dark wooden table, roll toward the lens and shine, slow motion.", "S", C),
+ (4, "En", "A very old parchment scroll open on a stone table in a dark library, blurred unreadable lines, a mysterious golden glow coming out of it, one silver coin on top, no people. " + NOJ, "", "S", F),
+ (5, "Al", "Judas at night in a narrow street looking back over his shoulder with frightened eyes, long shadow on the wall, moonlight. " + NOJ, "", "U", F),
+ (6, "Faltan", "Beautiful small stone village on a hill at sunset, warm windows, pilgrims with donkeys arriving, Jerusalem far away. " + NOJ, "The camera glides toward the village at sunset, lamps light up in the windows, pilgrims and donkeys walk up the road.", "S", C),
+ (7, "Jesús", f"Jesus having dinner with his friends Peter, Matthew and Judas around a low wooden table with bread and fruit in {CASA}, smiles, warm light, Judas at the edge a little apart.", "The friends share bread and laugh, Jesus smiles and passes the bread, Judas at the edge looks down, lamps flicker, camera circles the table.", "SPMU", C),
+ (8, "De", f"{MB}, enters through the door of {CASA} carrying a precious white alabaster jar with both hands, emotional face, people turn to look. " + NOJ, "", "S", F),
+ (9, "Lo", f"{MB}, kneeling, pours golden perfume from a white alabaster jar on the feet of Jesus, who sits and looks at her kindly, in {CASA}, golden sparkles.", "The woman gently pours the golden perfume on the feet of Jesus, golden scented mist rises, Jesus looks at her with tenderness, camera pushes in.", "S", C),
+ (10, "La", f"Golden scented mist with flower petals floating through {CASA}, surprised people smelling the sweet air, magical light. " + NOJ, "", "M", F),
+ (11, "Pero", "Close dramatic shot: Judas in the dark corner of the room clenching both fists on the table, jaw tight, angry eyes. " + NOJ, "", "U", F),
+ (12, "J1", TK+f"Judas in {CASA}, indignant, one open hand pointing down at the perfume jar. " + NOJ, "", "U", "J1"),
+ (13, "Suena", "Humble poor family with an old man at a door at night receiving bread from a kind hand, warm light. " + NOJ, "", "W", F),
+ (14, "Pensaba", "Close shot of the hands of Judas secretly opening the small leather money bag under the table, silver coins shining inside, his face half visible above with sneaky eyes. " + NOJ, "Judas secretly slides his fingers into the bag under the table, takes out one coin, looks to both sides and hides it in his sleeve.", "U", C),
+ (15, "S1", TK+f"Jesus in {CASA}, calm, firm and tender, one hand gently protecting the woman with the lilac veil who kneels blurred behind.", "", "S", "S1"),
+ (16, "Judas", f"Judas in {CASA} lowering his eyes, ashamed and resentful, the others blurred behind him in warm light. " + NOJ, "Judas lowers his eyes, his jaw tightens, he slowly steps back into the shadow, the warm light leaves his face, camera pushes in.", "U", C),
+ (17, "Y", "Wide night shot: Judas walking alone with his grey cloak through a dark narrow stone street of Jerusalem, moonlight, mist, long shadow, oil lamp far away. " + NOJ, "Judas walks quickly through the dark misty street, looks back once, his long shadow slides over the walls, camera follows him.", "U", C),
+ (18, "Se", "Judas standing still in front of a huge heavy wooden door with iron nails at night, seen from behind, tiny against the door, one lamp above. " + NOJ, "", "U", F),
+ (19, "Todavía", "Close shot of the face of Judas at night, sweating and doubting, looking back toward a warm lit window far away. " + NOJ, "Judas breathes fast, looks back at the warm window, his eyes get wet, he closes them, mist moves, very slow push-in.", "U", C),
+ (20, "Pero", "Extreme close-up of the fist of Judas knocking on the heavy wooden door with iron nails, dust, light under the door. " + NOJ, "The fist knocks strongly on the door three times, dust falls, then a strip of light opens as the door starts to open.", "U", C),
+ (21, "C1", TK+"the high priest Caiaphas in the half open door of a dark stone hall, cold and suspicious, lamp light from below. " + NOJ, "", "C", "C1"),
+ (22, "J2", TK+"Judas in a dark stone hall at night, nervous, whispering, sweating, lamp light on his face. " + NOJ, "", "U", "J2"),
+ (23, "Las", "Caiaphas dropping silver coins one by one from his hand onto a stone table, a growing pile, Judas watching across the table, dark hall with one lamp. " + NOJ, "Coins fall one by one from the hand of Caiaphas onto the pile, each one flashes, Judas follows them with his eyes and swallows, camera pushes in to the coins.", "CU", C),
+ (24, "Judas", "Judas hiding a full leather bag under his grey cloak, looking to the side with fear, dark hall behind. " + NOJ, "", "U", F),
+ (25, "y", "Judas walking back at night toward his friends, who sit happily around a small campfire under olive trees; he forces a fake smile. " + NOJ, "Judas walks toward the campfire hiding the bag under his cloak and forces a smile, his friends wave at him, fire sparks rise.", "UP", C),
+ (26, "Jesús", "Jesus sitting by the campfire at night smiling warmly at Judas and pointing with his hand to the empty place beside him.", "Jesus looks up, smiles warmly and pats the empty place next to him, fire light dances on his face, Judas stands in front of him, camera pushes in.", "SU", C),
+ (27, "Y", "Close shot: Judas sitting by the campfire next to Jesus, turning his face away with guilty wet eyes, Jesus looks at him with sad kindness behind.", "Judas turns his face away and cannot look at him, Jesus looks at him with sad kindness, sparks float, slow push-in.", "SU", C),
+ (28, "¿Y", "Thirty ancient silver coins lined up in rows on an old parchment scroll with blurred unreadable lines, mysterious golden light, dark background, no people. " + NOJ, "The camera flies low over the rows of silver coins on the old scroll, golden light sweeps over them, dust floats.", "S", C),
+ (29, "En", "Sad symbolic scene: old rusty open chains and a pair of worn empty sandals on a stone floor, one beam of light, no people. " + NOJ, "", "S", F),
+ (30, "Ese", "Powerful symbolic image: the serene sad face of Jesus looking to the horizon, silver coins falling like rain around him in slow motion, dark background, warm rim light.", "Silver coins fall slowly around Jesus like rain, he raises his eyes with serene sadness, wind in his hair, slow push-in.", "S", C),
+ (31, "Después", "Judas crying, throwing silver coins on the marble floor of the temple, two priests turn their backs on him, cold light. " + NOJ, "Judas throws the coins on the marble floor, they roll everywhere, he falls to his knees crying, the priests walk away.", "UC", C),
+ (32, "Pero", "Judas sitting alone on a stone step at grey dawn, head in his hands, silver coins scattered around him, very sad. " + NOJ, "", "U", F),
+ (33, "Dime", "Jesus by the campfire at night looking straight into the camera with a deep warm questioning gaze, close shot.", "Jesus looks into the camera with a warm deep gaze and tilts his head slightly, without speaking, fire light moves on his face, camera pushes in.", "S", C),
+ (34, "A", "A masked thief with a dark cloth on his face runs away in an ancient market with a stolen purse, a surprised man reaches out his hand. " + NOJ, "", "V", F),
+ (35, "B", "Two men hugging like friends in an ancient street; the one facing us has a cold guilty look and hides a bag of coins behind the other's back. " + NOJ, "", "M", F),
+ (36, "En", "Upper room at night: Jesus on his knees with a clay basin of water and a white towel in front of Judas, who sits and looks away with shame, candle light.", "Jesus on his knees slowly raises his eyes to Judas, water drops shine in the basin, Judas looks away with shame, candles flicker, camera pushes in.", "SU", C),
+ (37, "Suscríbete", "Jesus opening his arms in welcome at a long table with bread, his disciples Peter and Matthew beside him, warm golden candle light, hopeful.", "Jesus smiles and opens his arms in welcome, his friends smile, candles shine, camera moves back slowly.", "SPM", C),
+]
+TALK = {"J1": "Judas, indignant and loud, pointing at the perfume", "S1": "Jesus, calm, firm and tender", "C1": "The high priest Caiaphas, cold and suspicious", "J2": "Judas, nervous, whispering"}
+if __name__ == "__main__": main(H, S, TALK)

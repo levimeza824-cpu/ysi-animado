@@ -1,0 +1,15 @@
+{"cola": 1.9, "lineas": [
+["N", "mark", "Era mediodía. Y de pronto, el cielo se quedó negro. ¿Qué estaba pasando? Ese día tembló la tierra. Y en el templo se rompió algo que nadie podía tocar. Al final te digo qué era.", 0.6],
+["N", "mark", "Jesús camina con una cruz sobre los hombros. Está agotado. Los soldados obligan a un hombre a ayudarlo. Se llama Simón, y solo pasaba por ahí. Llegan a una colina. Hay tres cruces. A cada lado de Jesús, un ladrón. Abajo, algunos se burlan de él.", 0.7],
+["S1", "jesus", "Padre, perdónalos. No saben lo que hacen.", 0.9],
+["N", "mark", "Los está perdonando. A ellos. Uno de los ladrones lo escucha, y algo se le quiebra por dentro.", 0.5],
+["L1", "ladron", "Jesús, acuérdate de mí.", 0.6],
+["S2", "jesus", "Hoy vas a estar conmigo en el paraíso.", 0.9],
+["N", "mark", "Entonces llega la oscuridad. Tres horas sin sol. Al pie de la cruz está María, su mamá. No se ha ido.", 0.7],
+["S3", "jesus", "Padre, en tus manos dejo mi espíritu.", 1.3],
+["N", "mark", "Silencio.", 1.8],
+["N", "mark", "Y la tierra tiembla. Las rocas se parten. Un soldado romano cae de rodillas.", 0.6],
+["R1", "soldado", "De verdad, este hombre era el Hijo de Dios.", 0.9],
+["N", "mark", "¿Y qué se rompió en el templo? Una cortina enorme. Separaba a la gente del lugar más sagrado. Casi nadie podía pasar. Y se rasgó de arriba hacia abajo. Como si Dios dijera: ahora pueden entrar todos.", 0.8],
+["N", "mark", "Dime tú. ¿Qué te cuesta más perdonar? Uno, una mentira. Dos, una traición. Tres, un abandono. Comenta tu número.", 0.6],
+["N", "mark", "Todos creyeron que ahí terminaba la historia. Pero faltaba el tercer día. Suscríbete para ver el final.", 0]]}

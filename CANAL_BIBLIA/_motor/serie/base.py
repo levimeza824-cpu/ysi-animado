@@ -2,7 +2,9 @@
 import json, os
 REF = {"S": "6048388b-3148-482f-b4d3-9c5fa1f4eab7", "P": "37ba4f87-c462-457a-b491-2eee54c6fab3", "M": "d1c43107-458d-47e2-bf0a-951c405b3dd3",
        "F": "0b85463c-d051-495e-97c9-71e8d318c196", "U": "ff3bd5a0-16ae-45f7-89a3-91e3343c6949",
-       "V": "064a285a-a714-4b3d-908a-be8d74863272", "C": "b9d56684-68ad-436b-b74c-71a1d20b5b19", "W": "4357751a-ffd9-4fb5-b775-25391f4211ad"}
+       "V": "064a285a-a714-4b3d-908a-be8d74863272", "C": "b9d56684-68ad-436b-b74c-71a1d20b5b19", "W": "4357751a-ffd9-4fb5-b775-25391f4211ad",
+       "L": "ce480f3a-4fc1-49ca-855d-464194bfe48f", "E": "c17e6614-a139-4894-824a-642ae6c17984", "R": "f36ed9fd-4051-4b0f-b4c8-beb750613f7a",
+       "T": "42f996e7-9e7c-43ea-a8ba-f248ceef6ab2", "G": "7cb26a07-ca25-4175-b26b-35b49dabf0cb", "A": "2e2ea0b3-f60d-4482-8bf8-8c4474e5d4a6"}
 WHO = {"S": "Keep exactly the same Jesus as in the reference sheet: same face, long wavy brown hair, short beard, white tunic, deep red mantle (the woman of the sheet is NOT in this scene). ",
        "P": "Keep exactly the same Peter as in his reference portrait: short curly grey-dark hair, thick beard, ochre brown tunic, rope belt, dark green cloth on the shoulder. ",
        "M": "Keep exactly the same Matthew as in his reference portrait: slim, short black hair, thin moustache and small goatee, teal cap, mustard and teal striped robe. ",
@@ -10,7 +12,13 @@ WHO = {"S": "Keep exactly the same Jesus as in the reference sheet: same face, l
        "U": "Keep exactly the same Judas as in his reference portrait: auburn hair tied back, short beard, olive green tunic, grey cloak, small leather money bag on the belt; an ordinary man, not a villain. ",
        "V": "Keep exactly the same dove seller as in his reference portrait: chubby, black moustache and short beard, brown and orange striped turban, rust orange tunic, wide brown sash. ",
        "C": "Keep exactly the same high priest Caiaphas as in his reference portrait: tall and thin, short grey pointed beard, white turban with a golden band, white robe, deep blue vest with gold embroidery; dignified, not a caricature. ",
-       "W": "Keep exactly the same elderly poor widow as in her reference portrait: small, kind wrinkled face, dark patched shawl, faded blue-grey dress. "}
+       "W": "Keep exactly the same elderly poor widow as in her reference portrait: small, kind wrinkled face, dark patched shawl, faded blue-grey dress. ",
+       "L": "Keep exactly the same Roman governor Pilate as in his reference portrait: short grey hair combed forward, clean-shaven, white toga with a wide purple and gold border. ",
+       "E": "Keep exactly the same servant woman as in her reference portrait: adult, dark brown braid, light blue head scarf, beige tunic, blue apron. ",
+       "R": "Keep exactly the same Roman centurion as in his reference portrait: silver helmet with red crest, bronze and leather armor, red tunic and cape. ",
+       "T": "Keep exactly the same repentant man as in his reference portrait: very short black hair, black short beard, thin tanned face, worn brown tunic. ",
+       "G": "Keep exactly the same Mary Magdalene as in her reference portrait: adult woman, long wavy dark auburn hair, deep emerald green veil and mantle, cream tunic. ",
+       "A": "Keep exactly the same Mary the mother of Jesus as in her reference portrait: mature woman, sky blue veil and mantle, white tunic. "}
 NOJ = "Jesus is NOT in this scene. "
 STYLE = "2.5D animated film frame, same clean cartoon drawing design as the reference images. "
 END = (" World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, "
@@ -24,6 +32,13 @@ def imagenes(H, S, solo=None):
           "medias": [{"role": "image_references", "value": REF[r]} for r in s[4]]}} for s in S if isinstance(s[2], str) and (not solo or s[0] in solo)]
     out = {f"b{k//12+1}": R[k:k+12] for k in range(0, len(R), 12)}
     json.dump(out, open(H+"/img_req.json", "w"), ensure_ascii=False, indent=0); print(len(R), "imágenes", {k: [x["index"] for x in v] for k, v in out.items()})
+def main(H, S, TALK):
+    """plan.py tiempos | img [ids] | clips"""
+    import sys
+    a = sys.argv[1]
+    if a == "tiempos": tiempos(H, S)
+    if a == "img": imagenes(H, S, [int(x) for x in sys.argv[2:]] or None)
+    if a == "clips": clips(H, S, TALK, json.load(open(H+"/aud.json")))
 def tiempos(H, S):
     ws = json.load(open(H+"/voice/words_scribe.json"))["words"]; lin = json.load(open(H+"/voice/lineas.json")); G = json.load(open(H+"/guion.json"))
     tot = lin[-1][2] + G["cola"]; k = 0; T = []; L = {l[0]: l for l in lin}

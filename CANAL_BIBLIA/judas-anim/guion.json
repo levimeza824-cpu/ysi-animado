@@ -1,0 +1,13 @@
+{"cola": 1.9, "lineas": [
+["N", "mark", "¿Por cuánto dinero venderías a tu mejor amigo? Judas puso un precio. Treinta monedas de plata. Pero ese número esconde algo terrible. En la ley antigua, ya tenía un significado. Al final te digo cuál.", 0.5],
+["N", "mark", "Faltan pocos días para la fiesta. Jesús cena con sus amigos. De pronto, entra María, con un frasco muy caro. Lo abre, y derrama el perfume a los pies de Jesús. La casa entera huele a flores. Pero alguien aprieta los puños.", 0.4],
+["J1", "judas", "¡Qué desperdicio! Eso se podía vender, y dar el dinero a los pobres.", 0.6],
+["N", "mark", "Suena bonito. Pero Judas no pensaba en los pobres. Pensaba en la bolsa.", 0.5],
+["S1", "jesus", "Déjala tranquila. Ella hizo algo hermoso por mí.", 0.9],
+["N", "mark", "Judas baja la mirada. Y esa noche sale solo por las calles oscuras. Se detiene frente a una puerta. Todavía puede regresar. Pero toca.", 1.5],
+["C1", "caifas", "¿Qué quieres?", 0.7],
+["J2", "judas", "¿Cuánto me dan si les entrego a Jesús?", 1.0],
+["N", "mark", "Las monedas caen una por una. Treinta. Judas las guarda, y vuelve con sus amigos como si nada. Jesús le sonríe. Le guarda un lugar a su lado. Y Judas no puede mirarlo a los ojos.", 0.7],
+["N", "mark", "¿Y qué significaban treinta monedas? En la ley antigua, era lo que se pagaba por un esclavo muerto. Ese fue el precio que le pusieron a Jesús. Después, Judas se arrepintió y quiso devolver el dinero. Pero ya era tarde.", 0.6],
+["N", "mark", "Dime la verdad. ¿Qué duele más? A, que te robe un extraño. B, que te traicione un amigo. Comenta tu letra.", 0.6],
+["N", "mark", "En el próximo capítulo, la última cena. Jesús se arrodilla frente a Judas. Suscríbete para no perdértelo.", 0]]}
