@@ -167,7 +167,25 @@ def cartel(txt, _c={}):
     return _c[txt]
 
 
+def gancho(txt, _c={}):
+    """texto grande de los primeros segundos (cfg "gancho": [inicio, fin, "LINEA1|LINEA2"]); la última línea va en amarillo"""
+    if txt not in _c:
+        L = txt.split("|"); sz = 118
+        while max(ImageFont.truetype(FONT_B, sz).getlength(x) for x in L) > 960: sz -= 2
+        f = ImageFont.truetype(FONT_B, sz); lh = int(sz * 1.16)
+        im = Image.new("RGBA", (1060, lh * len(L) + 60), (0, 0, 0, 0)); sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        for d, dy, k in ((ImageDraw.Draw(sh), 10, 0), (None, 0, 1)):
+            if k: im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(9))); d = ImageDraw.Draw(im)
+            for n, x in enumerate(L):
+                d.text(((1060 - f.getlength(x)) / 2, 20 + dy + n * lh), x, font=f, fill=((255, 205, 40, 255) if n == len(L) - 1 else (255, 255, 255, 255)) if k else (0, 0, 0, 200), stroke_width=12, stroke_fill=(24, 16, 10, 255))
+        _c[txt] = im
+    return _c[txt]
+
+
 def overlay(frame, t):
+    for a, b, txt in CFG.get("ganchos", []):
+        if a <= t < b:   # desde el primer cuadro ya se ve; golpe de tamaño y salida rápida
+            place_scaled(frame, gancho(txt), W / 2, 400, (1 + 0.16 * max(0, 1 - (t - a) / 0.22)) * min(1, (b - t) / 0.18))
     for a, b, txt in CFG.get("carteles", []):
         if a <= t < b:
             place_scaled(frame, cartel(txt), W / 2, 1480, pop((t - a) / 0.3))
@@ -213,6 +231,7 @@ if __name__ == "__main__":
         CTA_AT -= a
         Q_AT -= a; Q_END -= a
         CFG["carteles"] = [[x - a, y - a, z] for x, y, z in CFG.get("carteles", [])]
+        CFG["ganchos"] = [[x - a, y - a, z] for x, y, z in CFG.get("ganchos", [])]
         os.system(f"ffmpeg -v error -y -ss {a} -t {b - a} -i {audio} {os.path.join(HERE, TR + '.wav')}")
         print(render(sh, ws, os.path.join(HERE, TR + ".wav"), os.path.join(HERE, TR + ".mp4"), b - a, overlay=overlay))
     else:
