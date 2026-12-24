@@ -76,3 +76,5 @@ CANAL_BIBLIA/_motor/serie/__pycache__/
 CANAL_BIBLIA/*-anim/vid/*_orig.mp4
 CANAL_BIBLIA/*-anim/sound/mix.wav
 CANAL_BIBLIA/*-anim/out/*_portada.mp4
+CANAL_BIBLIA/*-anim/*/.*.job
+CANAL_BIBLIA/*-anim/*/.*.hecho
