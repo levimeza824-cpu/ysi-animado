@@ -1,0 +1,33 @@
+# La vida de Jesús, capítulo 2: los doce elegidos
+Estado: BORRADOR, espera la aprobación del usuario (24 dic 2026). NO gastar créditos antes.
+Fecha propuesta: lun 28 dic 2026, 7 PM Lima (2026-12-29T00:00Z).
+Texto bíblico: Lucas 5:1-11 (la pesca); Mateo 9:9-13 (Mateo y la cena); Lucas 6:12-16 (noche de oración y lista de los doce); Juan 6:70-71 (Jesús sabía); Juan 12:6 (Judas cuidaba la bolsa). Contado con palabras propias; el diálogo de Judas es dramatización.
+Sorpresa (verificable): Judas era quien cuidaba el dinero del grupo (Juan 12:6). Dato extra: en el mismo grupo estaban Mateo, cobrador de impuestos, y Simón, llamado el Zelote (Lucas 6:15).
+Voces: Narrador = Mark; Jesús = Manuel; Pedro, Mateo, Fariseo y Judas = 4 voces nuevas y distintas (biblioteca de ElevenLabs).
+Bocas: todos los que hablan mueven los labios (método de desierto-anim). Música: misterio (gancho), lago y aventura (pesca), tensión (Mateo), noche serena (oración), intriga (Judas).
+Franja en pantalla (seg 10–15): "¿QUÉ LE CONFIÓ AL TRAIDOR?"
+Título: Sabía que lo iba a traicionar… y aun así lo eligió 😳 | La vida de Jesús, cap. 2
+
+## Guion
+NARRADOR: ¿Qué harías si sabes que tu amigo te va a traicionar? ¿Lo sentarías a tu mesa?
+NARRADOR: Jesús lo hizo. Eligió a doce hombres, y uno era el traidor.
+NARRADOR: Pero hay algo peor. Ese hombre cuidaba algo muy importante del grupo. Al final te digo qué era.
+NARRADOR: Todo empieza en un lago. Pedro pescó toda la noche, y no sacó nada. Entonces Jesús sube a su barca.
+JESÚS: Vuelve a lo hondo, y echa las redes.
+PEDRO: Maestro, no hay nada. Pero si tú lo dices, lo haré.
+NARRADOR: Las redes se llenan tanto que se rompen. La barca casi se hunde. Y Pedro cae de rodillas.
+PEDRO: Aléjate de mí, Señor. Soy un hombre malo.
+JESÚS: No tengas miedo. Desde hoy, vas a pescar personas.
+NARRADOR: Pedro lo dejó todo. Después, Jesús se detuvo frente al hombre más odiado del pueblo. Mateo, el que cobraba los impuestos para el enemigo.
+JESÚS: Sígueme.
+MATEO: ¿Yo? ¿Estás seguro?
+NARRADOR: Esa noche, Jesús cenó en su casa. Y los religiosos se enfurecieron.
+FARISEO: ¿Por qué come con esa gente?
+JESÚS: Los sanos no necesitan médico. Los enfermos sí.
+NARRADOR: Más tarde, Jesús subió solo a una montaña, y oró toda la noche. Al amanecer, dijo doce nombres.
+NARRADOR: Pescadores. Un cobrador de impuestos. Y el último nombre fue Judas.
+JUDAS: Maestro, yo nunca te voy a fallar.
+NARRADOR: Jesús lo miró en silencio. Él ya lo sabía.
+NARRADOR: ¿Y qué cuidaba Judas? El dinero. La bolsa de todo el grupo estaba en sus manos. Y la Biblia dice que robaba de ahí.
+NARRADOR: Ahora dime la verdad. Si supieras que un amigo te va a traicionar, ¿qué harías? A, lo alejas. B, le das una oportunidad. Comenta tu letra.
+NARRADOR: En el próximo capítulo, Jesús entra al templo, y vuelca las mesas. Suscríbete para no perdértelo.
