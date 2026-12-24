@@ -1,5 +1,5 @@
 # La vida de Jesús, capítulo 1: Jesús se pierde a los 12 años
-Estado: BORRADOR, espera la aprobación del usuario (24 dic 2026). No gastar créditos todavía.
+Estado: DESCARTADO como capítulo (24 dic 2026): la historia ya salió en "José, parte 2". Las imágenes de prueba/ sirven de muestra del estilo 2.5D.
 Texto bíblico: Lucas 2:41-52 (contado con palabras propias).
 Formato: vertical 9:16, 2:00–2:50, 2.5D (propuesto), una voz por personaje.
 Diálogos imaginados: los de la vecina y el de José. Los de María y Jesús siguen la idea de Lucas 2:48-49.
