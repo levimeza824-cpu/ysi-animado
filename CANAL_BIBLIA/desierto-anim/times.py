@@ -2,7 +2,7 @@
 import json, os
 from plan import S
 H = os.path.dirname(os.path.abspath(__file__)); ws = json.load(open(H+"/voice/words_scribe.json"))["words"]; lin = json.load(open(H+"/voice/lineas.json"))
-tot = lin[-1][2] + .9; k = 0; T = []
+tot = lin[-1][2] + 1.9; k = 0; T = []
 L = {l[0]: l for l in lin}
 for s in S:
     if s[5] in L: a = L[s[5]][1]; k = next(i for i, w in enumerate(ws) if w["start"] >= a)

@@ -32,6 +32,11 @@ SH = []
 for (i, a), (_, b) in zip(T, T[1:]):
     img = [s for s in S if s[0] == i][0][2]
     src = os.path.join(HERE, img[1]) if isinstance(img, tuple) else V(i)
+    if not os.path.exists(src):   # plano sin clip: la imagen fija con cámara que se acerca (desde "La vida de Jesús")
+        n = len(SH) % 2
+        SH.append((a, b, {"img": os.path.join(HERE, "img", f"{i}.png"), "ease": False, "dust": 0.7,
+                          "cam": [(1.03, 0.5, 0.5), (1.16, 0.5 + (0.02 if n else -0.02), 0.47)]}))
+        continue
     need = b - a + 0.3
     sp = max(0.7, min(1.6, dur(src) / need)) if dur(src) < need else 1.0
     if i == S[-1][0]:
@@ -149,7 +154,23 @@ def hand(frame, x, y, press):
         d.ellipse((x - rr, y - rr, x + rr, y + rr), outline=(255, 255, 255, int(200 * (1 - press))), width=6)
 
 
+def cartel(txt, _c={}):
+    """cartel grande "1 EL PAN" (cfg "carteles": [[inicio, fin, texto]])"""
+    if txt not in _c:
+        n, r = txt.split(" ", 1); f = ImageFont.truetype(FONT_B, 92)
+        w, h = int(f.getlength(r)) + 270, 170
+        im = Image.new("RGBA", (w + 40, h + 40), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        d.rounded_rectangle((20, 20, 20 + w, 20 + h), 85, fill=(24, 16, 10, 225), outline=(255, 205, 40, 255), width=7)
+        d.ellipse((36, 36, 174, 174), fill=(255, 205, 40, 255))
+        d.text((105 - f.getlength(n) / 2, 45), n, font=f, fill=(24, 16, 10, 255))
+        d.text((208, 45), r, font=f, fill=(255, 255, 255, 255)); _c[txt] = im
+    return _c[txt]
+
+
 def overlay(frame, t):
+    for a, b, txt in CFG.get("carteles", []):
+        if a <= t < b:
+            place_scaled(frame, cartel(txt), W / 2, 1480, pop((t - a) / 0.3))
     q = t - Q_AT
     if -0.05 < q < Q_END - Q_AT:
         s = pop(q / 0.4)
@@ -184,13 +205,15 @@ if __name__ == "__main__":
     out = os.path.join(HERE, "out", "master.mp4")
     os.makedirs(os.path.dirname(out), exist_ok=True)
     audio = os.path.join(HERE, "sound", "mix.wav")
+    TR = os.environ.get('TRAMO', 'tramo')   # nombre del tramo (permite varios a la vez)
     if len(sys.argv) == 3:   # tramo de prueba
         a, b = float(sys.argv[1]), float(sys.argv[2])
         sh = [(max(0, x - a), y - a, dict(d)) for x, y, d in SH if y > a and x < b]
         ws = [{"w": w["w"], "s": w["s"] - a, "e": w["e"] - a} for w in words if a <= w["s"] < b]
         CTA_AT -= a
         Q_AT -= a; Q_END -= a
-        os.system(f"ffmpeg -v error -y -ss {a} -t {b - a} -i {audio} {os.path.join(HERE, 'tramo.wav')}")
-        print(render(sh, ws, os.path.join(HERE, "tramo.wav"), os.path.join(HERE, "tramo.mp4"), b - a, overlay=overlay))
+        CFG["carteles"] = [[x - a, y - a, z] for x, y, z in CFG.get("carteles", [])]
+        os.system(f"ffmpeg -v error -y -ss {a} -t {b - a} -i {audio} {os.path.join(HERE, TR + '.wav')}")
+        print(render(sh, ws, os.path.join(HERE, TR + ".wav"), os.path.join(HERE, TR + ".mp4"), b - a, overlay=overlay))
     else:
         print(render(SH, words, audio, out, TOTAL, overlay=overlay, crf=21))

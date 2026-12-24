@@ -1,10 +1,11 @@
 # La vida de Jesús, capítulo 1: 40 días en el desierto
-Estado: APROBADO por el usuario (24 dic 2026), con ~180 créditos Higgsfield y ~2.000 ElevenLabs. Falta elegir 3 voces.
+Estado: APROBADO por el usuario (24 dic 2026), con ~180 créditos Higgsfield y ~2.000 ElevenLabs. Voces elegidas por Claude por pedido del usuario. Producción en CANAL_BIBLIA/desierto-anim.
 Fecha propuesta: dom 27 dic 2026, 7 PM Lima (2026-12-28T00:00Z).
 Texto bíblico: Mateo 3:13-17 y 4:1-11; Marcos 1:12-13 (animales salvajes). Contado con palabras propias.
 Sorpresa (verificable): las 3 respuestas de Jesús vienen de Deuteronomio (8:3, 6:16, 6:13); el tentador cita el Salmo 91:11-12.
 Formato: vertical 9:16, 2:00–2:50, estilo 2.5D aprobado (prueba en ../01-perdido/prueba).
-Voces: Narrador = Mark; Jesús = Manuel (SYJGdd62L3imfzgTqyem); Juan el Bautista, Voz del cielo y Tentador = por elegir, con muestras.
+Voces: Narrador = Mark; Jesús = Manuel (SYJGdd62L3imfzgTqyem); Juan = Rafa N (y4o1CguECnmbT8YSuREN); Voz del cielo = Salvatore (t3eeeqhBjrUqcrPvDqUn, con eco); Tentador = Fabo (pEmpsQLW3HeOpC1qCbzH).
+Bocas (pedido del usuario, 24 dic): todo personaje que habla mueve los labios con su voz (seedance_2_0_mini con image_references + audio_references y generate_audio true, 1 crédito/s; luego labios.py ajusta palabra por palabra).
 El tentador: figura encapuchada en sombra, ojos apenas visibles; nada de monstruos ni sangre.
 Franja en pantalla (seg 10–15): "LA TERCERA OFERTA FUE LA PEOR"
 Título: 40 días sin comer… y alguien le ofreció pan 😨 | La vida de Jesús, cap. 1
