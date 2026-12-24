@@ -31,3 +31,7 @@ NARRADOR: Jesús lo miró en silencio. Él ya lo sabía.
 NARRADOR: ¿Y qué cuidaba Judas? El dinero. La bolsa de todo el grupo estaba en sus manos. Y la Biblia dice que robaba de ahí.
 NARRADOR: Ahora dime la verdad. Si supieras que un amigo te va a traicionar, ¿qué harías? A, lo alejas. B, le das una oportunidad. Comenta tu letra.
 NARRADOR: En el próximo capítulo, Jesús entra al templo, y vuelca las mesas. Suscríbete para no perdértelo.
+
+## Muestras de narrador (24 dic 2026, eleven_v4, 156 créditos en total)
+0 = actual (Mark) `5IVIDaJ9euE4sYMwKwGA`; 1 = grave, JC/Francis `7UB6WMKyZDj19XRGC8Sb`; 2 = abuelo, El Faraón 2 `9TcPbUAhHnAV8mzFDAWU`; 3 = mujer, Tatiana Martin `2rigMbVWLdqtBSCahJFX`. Falta que el usuario elija.
+También se ofreció una versión SIN narrador (Pedro habla a cámara); el usuario aún no decide.
