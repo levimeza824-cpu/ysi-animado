@@ -216,3 +216,12 @@ Pedido del usuario el 21 dic. Miniatura nueva `jose2-anim/salida/mini_youtube2.j
 | Instagram (93795) | cb3d2d8d |
 
 Corrimiento (elegido por el usuario): los videos de Fe Animada se corrieron UN día: Tormenta mar 22, Pródigo mié 23, Samaritana jue 24, Leprosos vie 25, Magos sáb 26 (todos 7 PM Lima).
+
+## La vida de Jesús, cap. 1 "40 días en el desierto", dom 27 dic 2026 7 PM Lima (2026-12-28T00:00Z)
+Aprobado por el usuario el 24 dic ("Sí, prográmalo para el 27"). Música actual (sintetizada); la de orquesta (2.121 créditos ElevenLabs) quedó ofrecida, sin respuesta.
+| red | id |
+|---|---|
+| YouTube (61878, _portada) | 8bfe9a26-8a62-43d7-9535-72a237c7eb17 |
+| Facebook (70152, _portada) | 26084060-65c4-4d23-b4d3-ffa2771b2e19 |
+| TikTok (74276, _portada) | 46ecceb9-ef21-4eb6-bc04-8bafcf37c738 |
+| Instagram (93795) | afe087a1-252c-4072-9712-a4649fc3cf3b |
