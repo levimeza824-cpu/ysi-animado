@@ -3,19 +3,19 @@
 **Título:** El día que el sol se apagó 🌑 | La vida de Jesús, cap. 7
 
 ## 1. Gancho
-**NARRADOR:** Era mediodía, y el cielo se quedó negro. La tierra tembló. Y en el templo se rompió algo que casi nadie podía tocar. Al final te digo qué era, y por qué te importa a ti.
+**NARRADOR:** Era mediodía, y el cielo se quedó negro. La tierra tembló. Y en el templo se rompió algo que casi nadie podía tocar. Al final te digo qué era. Y también cuánto pesaba la cruz.
 
 ## 2. El castigo
 **NARRADOR:** Horas antes, Pilato entrega a Jesús a sus soldados. Lo atan a una columna, y lo azotan.
 *(Latigazo real, tres golpes. El soldado levanta el látigo; se ve la cara de Jesús con dolor; luego su espalda con marcas rosadas.)*
 **NARRADOR:** Después le ponen un manto, y una corona de espinas.
 **SOLDADO** (burlándose): ¡Miren! ¡El rey!
-**NARRADOR:** Él podía defenderse. Y no dijo nada.
+**NARRADOR:** Se arrodillan frente a él, y se ríen. Él podía defenderse. Y no dijo nada.
 
 ## 3. El camino
-**NARRADOR:** Entonces le cargan la cruz en los hombros. Es pesada. Detrás van los soldados, con el látigo en la mano. Jesús ya no puede más.
+**NARRADOR:** Entonces le cargan la cruz en los hombros. Adivina cuánto pesaba. Escríbelo ahora en los comentarios, y al final vemos si acertaste. Detrás van los soldados, con el látigo en la mano. Jesús ya no puede más.
 **SOLDADO:** ¡Camina!
-**NARRADOR:** Los soldados agarran a un hombre que solo pasaba por ahí. Se llama Simón. Y él lo ayuda a cargarla.
+**NARRADOR:** Los soldados agarran a un hombre que solo pasaba por ahí. Se llama Simón. Venía del campo, y no sabía nada. Y termina cargando la cruz de Jesús.
 
 ## 4. María
 **NARRADOR:** Llegan a una colina. Y ahí está María, su mamá.
@@ -26,7 +26,7 @@
 **NARRADOR:** Los está perdonando. A ellos.
 
 ## 5. Los dos ladrones
-**NARRADOR:** A su lado hay dos ladrones. Uno se burla. El otro lo mira.
+**NARRADOR:** A su lado hay dos ladrones. Uno se burla de él. El otro le dice que se calle. Nosotros sí lo merecemos, le dice. Pero él no hizo nada malo.
 **LADRÓN:** Jesús, acuérdate de mí.
 **JESÚS:** Hoy vas a estar conmigo en el paraíso.
 
@@ -41,10 +41,13 @@
 **NARRADOR:** Muchos creen que lo mató una lanza. Pero no. Jesús ya había muerto. Un soldado le abrió el costado, y salió sangre y agua.
 **NARRADOR:** ¿Y qué se rompió en el templo? Una cortina enorme. Separaba a la gente del lugar más sagrado. Y se rasgó sola, de arriba hacia abajo. Como si Dios dijera: ahora pueden entrar todos.
 
-## 8. Pregunta para comentar
+## 8. La sorpresa final: ¿cuánto pesaba la cruz?
+**NARRADOR:** ¿Y cuánto pesaba la cruz? La Biblia no lo dice. Pero los estudiosos calculan que entera pesaba más de ciento treinta kilos. Solo el madero de arriba, unos cincuenta. Como cargar un saco de cemento, sin dormir y recién azotado. ¿Acertaste?
+
+## 9. Pregunta para comentar
 **NARRADOR:** Ahora dime tú. ¿Qué te cuesta más perdonar? Uno, una mentira. Dos, una traición. Tres, un abandono. Comenta tu número.
 
-## 9. Avance del capítulo 8 (letrero "PRÓXIMO CAPÍTULO: LA TUMBA VACÍA")
+## 10. Avance del capítulo 8 (letrero "PRÓXIMO CAPÍTULO: LA TUMBA VACÍA")
 **NARRADOR:** En el próximo capítulo, la tumba vacía. Alguien movió la piedra. Suscríbete y sígueme para que no te pierdas más videos.
 
 ## Cómo se ve el dolor (pedido del usuario, 24 dic 2026)
@@ -56,8 +59,12 @@
 
 ## En pantalla
 - Gancho: "EL SOL SE APAGÓ | A MEDIODÍA" · "Y TEMBLÓ | LA TIERRA". Franja (10–15 s): "¿QUÉ SE ROMPIÓ EN EL TEMPLO?"
-- Intrigas: "¿POR QUÉ NO SE DEFIENDE?" · "¿QUIÉN LO VA A AYUDAR?" · "¿A QUIÉN PERDONA?" · "¿LO MATÓ LA LANZA?" · "COMENTA 1, 2 O 3"
+- Intrigas: "¿POR QUÉ NO SE DEFIENDE?" · "¿CUÁNTO PESABA? ADIVINA 👇" · "¿QUIÉN LO VA A AYUDAR?" · "¿A QUIÉN PERDONA?" · "¿LO MATÓ LA LANZA?" · "ENTERA: MÁS DE 130 KILOS" · "EL MADERO: UNOS 50 KILOS" · "COMENTA 1, 2 O 3"
 
 ## Fuentes
 Azotes, manto y corona: Mateo 27:26-31, Juan 19:1-3. Simón: Lucas 23:26. María y Juan al pie de la cruz: Juan 19:25-27. Perdón: Lucas 23:34. Ladrones: Lucas 23:39-43. Oscuridad y últimas palabras: Lucas 23:44-46. Terremoto, cortina y soldado: Mateo 27:51-54. Lanza, sangre y agua: Juan 19:33-34.
+Peso de la cruz: estimación, no dato bíblico. Edwards, Gabel y Hosmer, "On the Physical Death of Jesus Christ", JAMA 1986: madero horizontal 34–57 kg; cruz entera, más de 136 kg. Muchos estudiosos creen que los condenados cargaban solo el madero. Volver a comprobar la fuente antes de grabar.
 "Hijo mío" (María), "¡Camina!" y el momento exacto en que María llega son recreación: la Biblia no los cuenta. Palabras propias. No se culpa a ningún pueblo.
+
+## Duración (pedido del usuario, 24 dic 2026)
+Menos de 3:00 siempre, para que YouTube lo tome como Short. Meta: 2:35–2:50; tope 2:55. Medir la voz antes de pedir imágenes.
