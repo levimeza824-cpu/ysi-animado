@@ -1,4 +1,4 @@
-# Capítulo 5, "La última cena y el arresto": guion ampliado (de 1:53 a unos 2:40–2:45). PENDIENTE de aprobación
+# Capítulo 5, "La última cena y el arresto": guion ampliado (de 1:53 a unos 2:40–2:45). APROBADO por el usuario el 24 dic 2026 (hasta 300 créditos de Higgsfield y 400 de ElevenLabs)
 ★ = línea nueva por grabar. ♻ = voz que ya existe del capítulo 6. Lo demás ya está grabado.
 
 **NARRADOR:** Imagina que te quedan pocas horas de libertad, y el que te vendió está sentado a tu mesa. ¿Qué le harías? Jesús hizo algo que nadie esperaba. Y esa misma noche ayudó a uno de sus enemigos. Al final te digo cómo.

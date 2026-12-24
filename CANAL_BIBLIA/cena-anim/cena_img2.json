@@ -1,0 +1,76 @@
+{
+"b1": [
+{
+"index": 39,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same servant Malchus as in his reference image: adult man, shaved head, thin grey tunic, blue sash, clean face. Malchus, an adult servant with a shaved head, thin grey tunic and blue sash, falls on his knees covering his right ear with both hands, scared pain face, his torch falls beside him, guards blurred behind, a garden of old twisted olive trees at night with cold blue moonlight and mist, orange torch fire against cold blue night, dramatic high contrast; clean, nothing else visible. Jesus is NOT in this scene.  World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "529f8827-c673-4771-81f5-9e15962426e1"
+}
+]
+}
+},
+{
+"index": 45,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Jesus as in the reference sheet: same face, long wavy brown hair, short beard, white tunic, deep red mantle (the woman of the sheet is NOT in this scene). Keep exactly the same servant Malchus as in his reference image: adult man, shaved head, thin grey tunic, blue sash, clean face. Jesus kneeling in front of Malchus, an adult servant with a shaved head, thin grey tunic and blue sash, gently touching his ear with a hand full of soft golden light, amazed guards with torches around, a garden of old twisted olive trees at night with cold blue moonlight and mist, emotional. World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "6048388b-3148-482f-b4d3-9c5fa1f4eab7"
+},
+{
+"role": "image_references",
+"value": "529f8827-c673-4771-81f5-9e15962426e1"
+}
+]
+}
+},
+{
+"index": 46,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same servant Malchus as in his reference image: adult man, shaved head, thin grey tunic, blue sash, clean face. Close shot: Malchus, an adult servant with a shaved head, thin grey tunic and blue sash, amazed, touching his own healthy ear with his fingers, tears and a trembling smile, golden sparkles, a garden of old twisted olive trees at night with cold blue moonlight and mist. Jesus is NOT in this scene.  World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "529f8827-c673-4771-81f5-9e15962426e1"
+}
+]
+}
+},
+{
+"index": 54,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same two men as in the reference image: the angry man with a red turban, and the young potter with a brown apron. On a lonely road at sunset the angry man with the red turban has fallen beside his broken cart, defeated, and the young potter with the brown apron offers him his hand to help him stand up, golden light. Jesus is NOT in this scene.  World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "986535bc-a31a-45f5-8bc5-96893267e4dd"
+}
+]
+}
+}
+]
+}

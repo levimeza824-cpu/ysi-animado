@@ -93,3 +93,8 @@ CANAL_BIBLIA/*-anim/sound/
 CANAL_BIBLIA/*-anim/clip_w.txt
 CANAL_BIBLIA/*-anim/aud.json
 CANAL_BIBLIA/*-anim/img_mej/
+
+# Sonidos con licencia (Epidemic Sound): no se suben al repositorio
+CANAL_BIBLIA/*-anim/sound/gallo.*
+CANAL_BIBLIA/*-anim/sound/alas.*
+CANAL_BIBLIA/*-anim/p[0-9].*
