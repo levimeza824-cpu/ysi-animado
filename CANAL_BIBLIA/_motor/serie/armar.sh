@@ -1,6 +1,6 @@
 #!/bin/bash
 # uso: armar.sh <carpeta> <nombre> corte1 corte2 corte3 total   -> out/<nombre>.mp4 y out/<nombre>_portada.mp4 (4 tramos a la vez)
-M="$(cd "$(dirname "$0")/.." && pwd)"; cd "$1"; N=$2; PY=/root/shorts-env/bin/python
+M="$(cd "$(dirname "$0")/.." && pwd)"; cd "$1"; N=$2; PY=/root/shorts-env/bin/python; [ -x $PY ] || PY=python3
 r(){ TRAMO=$1 $PY $M/fa_video.py . $2 $3 >$1.log 2>&1; }
 r p1 0 $3 & r p2 $3 $4 & r p3 $4 $5 & r p4 $5 $6 & wait
 printf "file '%s'\n" p1.mp4 p2.mp4 p3.mp4 p4.mp4 > p0.txt
