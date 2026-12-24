@@ -1,0 +1,63 @@
+# Capítulo 7, "La cruz": guion ampliado (24 dic 2026). PENDIENTE de aprobación del usuario; no gastar créditos todavía
+
+**Título:** El día que el sol se apagó 🌑 | La vida de Jesús, cap. 7
+
+## 1. Gancho
+**NARRADOR:** Era mediodía, y el cielo se quedó negro. La tierra tembló. Y en el templo se rompió algo que casi nadie podía tocar. Al final te digo qué era, y por qué te importa a ti.
+
+## 2. El castigo
+**NARRADOR:** Horas antes, Pilato entrega a Jesús a sus soldados. Lo atan a una columna, y lo azotan.
+*(Latigazo real, tres golpes. El soldado levanta el látigo; se ve la cara de Jesús con dolor; luego su espalda con marcas rosadas.)*
+**NARRADOR:** Después le ponen un manto, y una corona de espinas.
+**SOLDADO** (burlándose): ¡Miren! ¡El rey!
+**NARRADOR:** Él podía defenderse. Y no dijo nada.
+
+## 3. El camino
+**NARRADOR:** Entonces le cargan la cruz en los hombros. Es pesada. Detrás van los soldados, con el látigo en la mano. Jesús ya no puede más.
+**SOLDADO:** ¡Camina!
+**NARRADOR:** Los soldados agarran a un hombre que solo pasaba por ahí. Se llama Simón. Y él lo ayuda a cargarla.
+
+## 4. María
+**NARRADOR:** Llegan a una colina. Y ahí está María, su mamá.
+*(Martillo real, tres golpes. No se ve entrar el clavo: se ve el martillo en alto y, con cada golpe, el rostro de María con lágrimas.)*
+**MARÍA** (llorando): Hijo mío…
+**NARRADOR:** Lo tuvo en sus brazos cuando era un bebé. Y ahora no puede hacer nada.
+**JESÚS** (con esfuerzo): Padre, perdónalos. No saben lo que hacen.
+**NARRADOR:** Los está perdonando. A ellos.
+
+## 5. Los dos ladrones
+**NARRADOR:** A su lado hay dos ladrones. Uno se burla. El otro lo mira.
+**LADRÓN:** Jesús, acuérdate de mí.
+**JESÚS:** Hoy vas a estar conmigo en el paraíso.
+
+## 6. La oscuridad
+**NARRADOR:** Entonces el sol se apaga. Tres horas de oscuridad. Y Jesús todavía piensa en su mamá. Le pide a su amigo Juan que la cuide.
+**JESÚS:** Juan, ahí tienes a tu madre.
+**JESÚS** (sereno): Padre, en tus manos dejo mi espíritu.
+**NARRADOR:** Y la tierra tiembla. Las rocas se parten.
+**SOLDADO** (de rodillas): De verdad, este hombre era el Hijo de Dios.
+
+## 7. La lanza y la sorpresa
+**NARRADOR:** Muchos creen que lo mató una lanza. Pero no. Jesús ya había muerto. Un soldado le abrió el costado, y salió sangre y agua.
+**NARRADOR:** ¿Y qué se rompió en el templo? Una cortina enorme. Separaba a la gente del lugar más sagrado. Y se rasgó sola, de arriba hacia abajo. Como si Dios dijera: ahora pueden entrar todos.
+
+## 8. Pregunta para comentar
+**NARRADOR:** Ahora dime tú. ¿Qué te cuesta más perdonar? Uno, una mentira. Dos, una traición. Tres, un abandono. Comenta tu número.
+
+## 9. Avance del capítulo 8 (letrero "PRÓXIMO CAPÍTULO: LA TUMBA VACÍA")
+**NARRADOR:** En el próximo capítulo, la tumba vacía. Alguien movió la piedra. Suscríbete y sígueme para que no te pierdas más videos.
+
+## Cómo se ve el dolor (pedido del usuario, 24 dic 2026)
+- Se ven los azotes, la corona de espinas, la cruz pesada con los soldados detrás, y a María llorando con lágrimas.
+- En lugar de sangre roja: **marcas de color rosado suave** en la espalda, la frente y las manos, y manchas rosadas en la túnica. Nada que gotee, nada abierto. El mismo tono en todas las escenas.
+- No se ve el látigo tocando la piel, ni el clavo ni la lanza entrando: se ve justo antes y justo después, con su sonido.
+- Los personajes romanos son soldados; Pilato es el gobernador que da la orden y no va en el camino.
+- De la lanza sale luz con un hilo de agua clara y otro rosado, de lejos y a contraluz.
+
+## En pantalla
+- Gancho: "EL SOL SE APAGÓ | A MEDIODÍA" · "Y TEMBLÓ | LA TIERRA". Franja (10–15 s): "¿QUÉ SE ROMPIÓ EN EL TEMPLO?"
+- Intrigas: "¿POR QUÉ NO SE DEFIENDE?" · "¿QUIÉN LO VA A AYUDAR?" · "¿A QUIÉN PERDONA?" · "¿LO MATÓ LA LANZA?" · "COMENTA 1, 2 O 3"
+
+## Fuentes
+Azotes, manto y corona: Mateo 27:26-31, Juan 19:1-3. Simón: Lucas 23:26. María y Juan al pie de la cruz: Juan 19:25-27. Perdón: Lucas 23:34. Ladrones: Lucas 23:39-43. Oscuridad y últimas palabras: Lucas 23:44-46. Terremoto, cortina y soldado: Mateo 27:51-54. Lanza, sangre y agua: Juan 19:33-34.
+"Hijo mío" (María), "¡Camina!" y el momento exacto en que María llega son recreación: la Biblia no los cuenta. Palabras propias. No se culpa a ningún pueblo.
