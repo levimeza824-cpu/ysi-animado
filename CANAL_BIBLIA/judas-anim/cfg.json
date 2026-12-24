@@ -1,4 +1,5 @@
 {"total": 111.66, "cta": 107.8, "q_at": 10.35, "q_end": 14.9, "franja": "¿QUÉ SE PAGABA CON 30 MONEDAS?", "out": "Judas.mp4",
  "ganchos": [[0.0, 3.0, "¿CUÁNTO|VALE UN|AMIGO?"], [3.1, 5.2, "ÉL PUSO|UN PRECIO"]],
+ "intrigas": [[29.1, 31.7, "¿QUIÉN SE ENOJÓ?"], [55.4, 58.6, "¿SE ARREPENTIRÁ?"], [71.9, 74.5, "¿JESÚS YA LO SABÍA?"], [78.8, 81.0, "AQUÍ ESTÁ EL SECRETO"], [100.2, 101.9, "COMENTA A o B"], [102.3, 105.4, "¿QUÉ HARÁ JESÚS?"]],
  "carteles": [[96.1, 98.05, "A UN EXTRAÑO"], [98.15, 100.1, "B UN AMIGO"]],
  "mini": {"l1": "¿Cuánto vale", "l2": "UN AMIGO?", "box": "La vida de Jesús · Cap. 4", "img": "1.png", "cara": 0.42, "y": 0.35, "yt": [["¿CUÁNTO", "c"], ["VALE UN", "c"], ["AMIGO?", "r"]]}}

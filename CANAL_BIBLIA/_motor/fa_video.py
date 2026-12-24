@@ -100,8 +100,8 @@ Q_AT, Q_END = CFG["q_at"], CFG["q_end"]
 F_Q = ImageFont.truetype(FONT_B, 60)
 
 
-def qbanner():
-    t = CFG.get("franja", "QUÉDATE HASTA EL FINAL")
+def qbanner(t=None):
+    t = t or CFG.get("franja", "QUÉDATE HASTA EL FINAL")
     f = ImageFont.truetype(FONT_B, 64)
     w = 940
     tmp = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
@@ -134,6 +134,7 @@ def qbanner():
 
 
 QB = qbanner()
+INTR = [(a, b, qbanner(x)) for a, b, x in CFG.get("intrigas", [])]   # preguntas de intriga durante la historia (pedido del usuario, 24 dic 2026)
 
 
 
@@ -190,6 +191,9 @@ def overlay(frame, t):
     for a, b, txt in CFG.get("carteles", []):
         if a <= t < b:
             place_scaled(frame, cartel(txt), W / 2, 1480, pop((t - a) / 0.3))
+    for a, b, im in INTR:
+        if a <= t < b:
+            place_scaled(frame, im, W / 2, 1500, pop((t - a) / 0.35) * min(1, (b - t) / 0.25))
     q = t - Q_AT
     if -0.05 < q < Q_END - Q_AT:
         s = pop(q / 0.4)

@@ -45,4 +45,8 @@ S = [
  (37, "Suscríbete", "Jesus opening his arms in welcome at a long table with bread, his disciples Peter and Matthew beside him, warm golden candle light, hopeful.", "Jesus smiles and opens his arms in welcome, his friends smile, candles shine, camera moves back slowly.", "SPM", C),
 ]
 TALK = {"J1": "Judas, indignant and loud, pointing at the perfume", "S1": "Jesus, calm, firm and tender", "C1": "The high priest Caiaphas, cold and suspicious", "J2": "Judas, nervous, whispering"}
+import re
+from cams import CAM, HABLA
+def _sin_cam(t): return re.sub(r",? ?(very )?(the )?(slow |camera |focus )[^,.]*(push|pushes|circles|follows|glides|moves|flies|orbits|shifts)[^,.]*(?=[,.])", "", t, flags=re.I)
+S = [(*s[:3], _sin_cam(s[3])+" "+CAM[s[0]], *s[4:]) if s[0] in CAM else s for s in S]
 if __name__ == "__main__": main(H, S, TALK)

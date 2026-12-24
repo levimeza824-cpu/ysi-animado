@@ -228,3 +228,9 @@ Las escenas viven en `canal/<nombre>.json`, con sus archivos en `canal/<nombre>/
 **Serie "La vida de Jesús" en 2.5D (aprobada por el usuario, 24 dic 2026):** mismos personajes dibujados, en un mundo con profundidad 3D (capas, luces, sombras, cámara que se mueve). Una voz distinta por personaje (Mark narra, Manuel es Jesús adulto). Gancho en los primeros 3 s y pregunta dramática al final. Capítulos verticales de 2:00–2:50. Guiones en `CANAL_BIBLIA/vida-jesus/`.
 
 **Bocas que hablan y música según el tema (pedido del usuario, 24 dic 2026), serie "La vida de Jesús":** todo personaje que habla tiene que mover la boca con su propia voz, y la música de fondo cambia con cada momento de la historia (río, desierto, tensión, victoria). Método en `CANAL_BIBLIA/desierto-anim/` (clips.py, labios.py, efectos.py).
+
+**Ganchos e intriga (pedido del usuario, 24 dic 2026), en TODOS los videos y capítulos:** los primeros segundos llevan el mejor gancho del video (imagen fuerte + pregunta grande en pantalla). Durante la historia se siembra curiosidad cada 15–25 s con preguntas cortas en pantalla (`cfg.json` → "intrigas": [[inicio, fin, texto]]) y la respuesta llega al final, con una pregunta A/B para comentar.
+
+**Movimiento 3D (pedido del usuario, 24 dic 2026), serie "La vida de Jesús":** personajes 2.5D en un mundo 3D, con cámaras de ángulos distintos y movimiento real en cada plano (órbita, dron, ángulo bajo, seguimiento; `cams.py`). No quiere "puras fotos": no mandarle borradores con imágenes fijas como si fueran el video, y calcular desde el inicio el costo de animar TODOS los planos.
+
+**Duración (pedido del usuario, 24 dic 2026), Fe Animada / "La vida de Jesús":** nunca menos de 2:00. Variar de un capítulo a otro entre 2:00 y 2:55 (por ejemplo 2:50, 2:55, 2:30). Medir la voz antes de pedir imágenes; si queda corta, alargar el guion con datos bíblicos reales, no con pausas.

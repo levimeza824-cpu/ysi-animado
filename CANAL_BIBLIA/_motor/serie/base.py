@@ -1,5 +1,5 @@
 """Piezas comunes de "La vida de Jesús" (estilo 2.5D): personajes, prompts, tiempos y pedidos de imágenes y clips."""
-import json, os
+import json, os, sys
 REF = {"S": "6048388b-3148-482f-b4d3-9c5fa1f4eab7", "P": "37ba4f87-c462-457a-b491-2eee54c6fab3", "M": "d1c43107-458d-47e2-bf0a-951c405b3dd3",
        "F": "0b85463c-d051-495e-97c9-71e8d318c196", "U": "5830bf24-8fec-4710-8866-f7cef6696b93",
        "V": "064a285a-a714-4b3d-908a-be8d74863272", "C": "b9d56684-68ad-436b-b74c-71a1d20b5b19", "W": "4357751a-ffd9-4fb5-b775-25391f4211ad",
@@ -24,7 +24,7 @@ STYLE = "2.5D animated film frame, same clean cartoon drawing design as the refe
 END = (" World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, "
        "scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. "
        "Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.")
-MOV = "2.5D animated film with strong depth parallax. Keep the exact characters, faces and art style. "
+MOV = "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. "
 MEND = " Smooth natural motion, one continuous shot, no cuts, no text."
 def img_prompt(s): return STYLE + "".join(WHO[r] for r in s[4] if not (r == "S" and NOJ in s[2])) + ("(Use the reference sheet only for the art style.) " if NOJ in s[2] and s[4] == "S" else "") + s[2] + END
 def imagenes(H, S, solo=None):
@@ -68,7 +68,7 @@ def clips(H, S, TALK, AUD):
             D.append({"index": i, "params": {**base, "duration": d, "generate_audio": True, "prompt":
               f"2.5D animated film shot. Keep exactly the same drawn character, clothes, art style and place as the reference image. Medium close-up, face and mouth large and clearly visible. {who}, speaks to someone just beside the camera. "
               f"{He} says in Spanish exactly the voice line of the reference audio: \"{G[k]}\" Precise lip sync: {his} mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. "
-              f"Nobody else speaks. Slow camera push-in with strong depth parallax, wind in the clothes. One continuous shot, no cuts, no text, no music.",
+              f"Nobody else speaks. {getattr(sys.modules.get('__main__'), 'HABLA', {}).get(k, 'Slow camera push-in with strong depth parallax, wind in the clothes.')} One continuous shot, no cuts, no text, no music.",
               "medias": [{"role": "image_references", "value": J[str(i)]}, {"role": "audio_references", "value": AUD[k]}]}})
         elif isinstance(s[2], str) and k == "clip":
             A.append({"index": i, "params": {**base, "duration": min(6, max(4, math.ceil(DUR[i]+.1))), "generate_audio": False, "prompt": MOV + s[3] + " Nobody speaks, mouths closed." + MEND,
