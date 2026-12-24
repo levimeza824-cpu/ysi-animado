@@ -236,6 +236,7 @@ if __name__ == "__main__":
         CTA_AT -= a
         Q_AT -= a; Q_END -= a
         CFG["carteles"] = [[x - a, y - a, z] for x, y, z in CFG.get("carteles", [])]
+        INTR = [(x - a, y - a, im) for x, y, im in INTR]
         CFG["ganchos"] = [[x - a, y - a, z] for x, y, z in CFG.get("ganchos", [])]
         os.system(f"ffmpeg -v error -y -ss {a} -t {b - a} -i {audio} {os.path.join(HERE, TR + '.wav')}")
         print(render(sh, ws, os.path.join(HERE, TR + ".wav"), os.path.join(HERE, TR + ".mp4"), b - a, overlay=overlay))
