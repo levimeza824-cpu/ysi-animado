@@ -234,3 +234,7 @@ Las escenas viven en `canal/<nombre>.json`, con sus archivos en `canal/<nombre>/
 **Movimiento 3D (pedido del usuario, 24 dic 2026), serie "La vida de Jesús":** personajes 2.5D en un mundo 3D, con cámaras de ángulos distintos y movimiento real en cada plano (órbita, dron, ángulo bajo, seguimiento; `cams.py`). No quiere "puras fotos": no mandarle borradores con imágenes fijas como si fueran el video, y calcular desde el inicio el costo de animar TODOS los planos.
 
 **Duración (pedido del usuario, 24 dic 2026), Fe Animada / "La vida de Jesús":** nunca menos de 2:00. Variar de un capítulo a otro entre 2:00 y 2:55 (por ejemplo 2:50, 2:55, 2:30). Medir la voz antes de pedir imágenes; si queda corta, alargar el guion con datos bíblicos reales, no con pausas.
+
+**Avance del siguiente capítulo (pedido del usuario, 24 dic 2026), en TODOS los videos:** al terminar se muestran partes del capítulo que sigue (2–4 escenas en movimiento, con el letrero "PRÓXIMO CAPÍTULO"), la voz lo anuncia por su nombre y cierra con "Suscríbete y sígueme para que no te pierdas más videos". Reemplaza a "Suscríbete para no perdértelo".
+
+**Cada personaje habla (pedido del usuario, 24 dic 2026), en TODOS los capítulos:** los personajes importantes dicen sus propias frases, cada uno con su voz y según su personalidad (Judas nervioso, Caifás frío, Jesús sereno), con la boca en movimiento. El narrador solo une las escenas. Las frases salen de lo que la Biblia cuenta, con palabras propias.

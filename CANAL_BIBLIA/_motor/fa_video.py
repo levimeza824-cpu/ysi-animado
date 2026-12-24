@@ -89,7 +89,7 @@ def bubble():
     # tres puntitos + texto
     for k in range(3):
         d.ellipse((60 + k * 34, 20 + h // 2 - 11, 82 + k * 34, 20 + h // 2 + 11), fill=(225, 30, 40, 255))
-    d.text((190, 20 + h // 2 - 33), "COMENTA", font=F_SM, fill=(30, 30, 36, 255))
+    d.text((190, 20 + h // 2 - 33), CFG.get("bub", "COMENTA"), font=F_SM, fill=(30, 30, 36, 255))
     return im
 
 

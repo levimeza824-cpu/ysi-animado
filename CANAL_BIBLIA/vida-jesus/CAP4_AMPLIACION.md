@@ -1,4 +1,4 @@
-# Capítulo 4, ampliación (de 1:52 a unos 2:35). PENDIENTE de aprobación
+# Capítulo 4, ampliación (de 1:52 a unos 2:35). APROBADO por el usuario el 24 dic 2026
 Voz: Mark (narrador). Las voces ya hechas se conservan; solo se graban estas líneas nuevas.
 
 1. **Después de "Pensaba en la bolsa."** (Juan 12:6)
@@ -11,3 +11,10 @@ Voz: Mark (narrador). Las voces ya hechas se conservan; solo se graban estas lí
    Y hay algo todavía más extraño. Siglos antes, un profeta ya había escrito esa misma cifra. Treinta monedas de plata.
 5. **Después de "Pero ya era tarde."** (Mateo 27:6-8)
    Con ese dinero compraron un terreno para enterrar extranjeros. La gente le puso un nombre: Campo de Sangre.
+
+
+## Frases nuevas de los personajes (aprobadas el 24 dic 2026)
+- PROFETA: «Treinta monedas de plata. Ese fue mi precio.»
+- JUDAS: «He pecado. Entregué a un inocente.»
+- CAIFÁS: «¿Y a nosotros qué? Eso es asunto tuyo.»
+- JESÚS (avance del cap. 5): «Uno de ustedes me va a traicionar.»

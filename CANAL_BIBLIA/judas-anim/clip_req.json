@@ -83,6 +83,90 @@
 }
 ]
 }
+},
+{
+"index": 46,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 5,
+"generate_audio": true,
+"prompt": "2.5D animated film shot. Keep exactly the same drawn character, clothes, art style and place as the reference image. Medium close-up, face and mouth large and clearly visible. The ancient prophet, a very old man with a long white beard, solemn and moved, lifting his eyes from the scroll, speaks to someone just beside the camera. He says in Spanish exactly the voice line of the reference audio: \"Treinta monedas de plata. Ese fue mi precio.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. Nobody else speaks. The camera travels around him from the lamp to his face, golden dust and the oil flame pass near the lens, his face stays visible. One continuous shot, no cuts, no text, no music.",
+"medias": [
+{
+"role": "image_references",
+"value": "36e249b4-7cb1-4b28-9f60-637d214bfaba"
+},
+{
+"role": "audio_references",
+"value": "7947c40a-9e46-4668-b6e7-eb34ce4535b7"
+}
+]
+}
+},
+{
+"index": 52,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": true,
+"prompt": "2.5D animated film shot. Keep exactly the same drawn character, clothes, art style and place as the reference image. Medium close-up, face and mouth large and clearly visible. Judas, crying, desperate and full of regret, in the bright marble temple, tears on his face, holding the leather bag of coins, speaks to someone just beside the camera. He says in Spanish exactly the voice line of the reference audio: \"He pecado. Entregué a un inocente.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. Nobody else speaks. The camera starts low near the marble floor and rises toward him, tall columns move behind with deep parallax, his face stays visible. One continuous shot, no cuts, no text, no music.",
+"medias": [
+{
+"role": "image_references",
+"value": "8630a1ef-1318-4701-bdeb-76520b5c426b"
+},
+{
+"role": "audio_references",
+"value": "57004633-9a80-41d1-a306-05c47a1d7191"
+}
+]
+}
+},
+{
+"index": 53,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 5,
+"generate_audio": true,
+"prompt": "2.5D animated film shot. Keep exactly the same drawn character, clothes, art style and place as the reference image. Medium close-up, face and mouth large and clearly visible. The high priest Caiaphas, cold and contemptuous, turning his face away, speaks to someone just beside the camera. He says in Spanish exactly the voice line of the reference audio: \"¿Y a nosotros qué? Eso es asunto tuyo.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. Nobody else speaks. Low angle: the camera orbits slowly around him, columns and light beams slide behind with deep parallax, his face stays visible. One continuous shot, no cuts, no text, no music.",
+"medias": [
+{
+"role": "image_references",
+"value": "8630a1ef-1318-4701-bdeb-76520b5c426b"
+},
+{
+"role": "audio_references",
+"value": "81f08c53-e87f-4b58-b97f-d8bafb1d0c77"
+}
+]
+}
+},
+{
+"index": 54,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": true,
+"prompt": "2.5D animated film shot. Keep exactly the same drawn character, clothes, art style and place as the reference image. Medium close-up, face and mouth large and clearly visible. Jesus, sad and calm, voice trembling, sitting at the long table with candles at night, speaks to someone just beside the camera. He says in Spanish exactly the voice line of the reference audio: \"Uno de ustedes me va a traicionar.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. Nobody else speaks. The camera glides over the candles of the table toward him, the friends at both sides pass out of focus, his face stays visible. One continuous shot, no cuts, no text, no music.",
+"medias": [
+{
+"role": "image_references",
+"value": "fe9828d2-a152-4231-9abb-a644a1271707"
+},
+{
+"role": "audio_references",
+"value": "90bc13bb-06be-405c-881f-dfd84c19115a"
+}
+]
+}
 }
 ],
 "a1": [
@@ -126,13 +210,47 @@
 "model": "seedance_2_0_mini",
 "resolution": "720p",
 "aspect_ratio": "9:16",
-"duration": 6,
+"duration": 5,
 "generate_audio": false,
 "prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Silver coins pour and bounce on the dark wooden table, roll toward the lens and shine, slow motion. Low camera at table level flies through the falling coins, coins pass very close to the lens. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
 "medias": [
 {
 "role": "start_image",
 "value": "6e5f2a30-c37b-4fc8-b6fe-5bea5331065f"
+}
+]
+}
+},
+{
+"index": 4,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Golden smoke rises from the old scroll, the silver coin on it spins once and falls, dust floats. Camera glides in a spiral around the round stone table and descends toward the glowing scroll. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "41f9dfe1-e1c7-455e-9066-6972737a99e2"
+}
+]
+}
+},
+{
+"index": 5,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Judas looks back over his shoulder with frightened eyes, breathes fast and hurries away, his long shadow slides over the wall. Camera follows him from behind along the wall, then he turns and the camera arcs around to his face. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "66ddeee6-4697-4140-98b1-4a4655ce8920"
 }
 ]
 }
@@ -172,6 +290,23 @@
 }
 },
 {
+"index": 8,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. The woman walks in through the door holding the white jar carefully, the guests stop eating and turn their heads to look at her, lamps flicker. Camera starts behind the guests at table level and travels forward between their shoulders toward the woman. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "f069dcfc-8917-4058-84c2-f139ff2e45ec"
+}
+]
+}
+},
+{
 "index": 9,
 "params": {
 "model": "seedance_2_0_mini",
@@ -189,6 +324,59 @@
 }
 },
 {
+"index": 10,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Golden perfume mist and petals swirl through the room, the guests close their eyes, breathe in and smile amazed. Camera flies through the golden mist around the table, passing from one amazed face to another. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "1167b946-93a2-434c-97f9-2233c7e86336"
+}
+]
+}
+},
+{
+"index": 11,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Judas clenches both fists on the table, his jaw tightens, his eyes narrow with anger, he hits the table once. Low angle from table level: the camera pushes in and arcs around his fists up to his angry eyes. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "32c78df4-c3cc-4da1-86fb-211ded242823"
+}
+]
+}
+}
+],
+"a2": [
+{
+"index": 13,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. The kind hand gives the bread to the old man, the children jump with joy, the old woman smiles moved. Camera descends from the night sky over the wall and orbits around the family at the door. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "0ff74b26-cc82-4d38-a4d2-27696374f816"
+}
+]
+}
+},
+{
 "index": 14,
 "params": {
 "model": "seedance_2_0_mini",
@@ -201,6 +389,108 @@
 {
 "role": "start_image",
 "value": "d923163d-1c8a-4b9b-b214-085d745bd589"
+}
+]
+}
+},
+{
+"index": 38,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Judas counts silver coins and drops them one by one in the wooden box, smiles politely to the friends behind him, then his smile disappears. Camera arcs around the table from the coins to his face, the friends move in the deep background. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "f1b5e7fd-cb36-4427-8d1e-a2a321f9e4fb"
+}
+]
+}
+},
+{
+"index": 39,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 6,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Judas slowly opens the wooden box, takes a handful of silver coins, slides them under his cloak and freezes looking around, the others sleep and breathe. Camera creeps low between the sleeping men, passes over the embers and rises to Judas. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "7dd36dc2-64ab-444e-bf8c-9183daf27a53"
+}
+]
+}
+},
+{
+"index": 40,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Jesus and Judas walk together on the road, Jesus puts his hand on his shoulder and they laugh, wheat moves in the wind, disciples follow. Crane shot: the camera travels beside them through the wheat, wheat crosses the foreground, then rises to show the lake. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "03fe7fcf-2a12-4399-9ead-81501e73edef"
+}
+]
+}
+},
+{
+"index": 41,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. The man stands up, takes his first steps and laughs with joy, Jesus holds his hands, Judas in the crowd opens his eyes wide in wonder, people cheer. Camera spins around Jesus and the healed man and ends on the amazed face of Judas. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "6f5df7ac-8062-4a84-ad19-0d03df251aac"
+}
+]
+}
+},
+{
+"index": 42,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Jesus raises his open hand, the big waves fall flat and the sea becomes a mirror, clouds open, moonlight shines, Judas looks at the water and at Jesus in amazement. Camera at water level rides over the last wave, then rises around the boat. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "4e70c2e5-6633-4f50-852b-7c1f4001d786"
+}
+]
+}
+},
+{
+"index": 43,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Judas looks at his own reflection, a drop falls and ripples break his face in the water, he closes his fist on the coin. Camera looks down at the reflection in the water, then tilts and rises to his real face. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "fa1b819a-945c-474e-9b12-34fc645899c0"
 }
 ]
 }
@@ -240,6 +530,23 @@
 }
 },
 {
+"index": 18,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Judas stands in front of the giant door, his cloak moves in the wind, he takes one step back, then one step forward. Camera starts high above the giant door and cranes down behind Judas until he looks tiny, very low angle. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "92bcf6a7-b0da-4ba2-a1d9-d9b8f15d241f"
+}
+]
+}
+},
+{
 "index": 19,
 "params": {
 "model": "seedance_2_0_mini",
@@ -272,9 +579,7 @@
 }
 ]
 }
-}
-],
-"a2": [
+},
 {
 "index": 23,
 "params": {
@@ -293,6 +598,23 @@
 }
 },
 {
+"index": 24,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Judas hides the heavy leather bag under his cloak, looks to both sides with fear and walks away fast along the wall. Tracking shot: the camera travels sideways between the columns, columns cross the foreground. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "eebdcf9e-e82e-4a72-b576-a0918660f539"
+}
+]
+}
+},
+{
 "index": 25,
 "params": {
 "model": "seedance_2_0_mini",
@@ -305,6 +627,23 @@
 {
 "role": "start_image",
 "value": "df2d6e98-8a50-45af-82dd-bf9f6f698438"
+}
+]
+}
+},
+{
+"index": 44,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 6,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Judas hidden behind the column watches Jesus and the crowd, looks to both sides, waits, the people walk away little by little, the light becomes sunset and then night. Camera slides around the column from the cold shadow to the golden courtyard and back to his eyes. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "621c761c-4419-46f7-9719-0a4592208191"
 }
 ]
 }
@@ -332,7 +671,7 @@
 "model": "seedance_2_0_mini",
 "resolution": "720p",
 "aspect_ratio": "9:16",
-"duration": 5,
+"duration": 4,
 "generate_audio": false,
 "prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Judas keeps his face turned down and cannot look, his eyes get wet, Jesus keeps his hand on his shoulder and looks at him with sad kindness, sparks float. Camera arcs slowly from the side of Jesus to the front of Judas, fire sparks pass near the lens. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
 "medias": [
@@ -361,6 +700,23 @@
 }
 },
 {
+"index": 29,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. A beam of light moves over the open rusty chains and the empty sandals, dust floats, one chain link falls and rolls. Camera glides at floor level along the chains to the empty sandals, then rises into the beam of light. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "3f2b3215-2ee1-41bd-bf2c-87a51a6b35d6"
+}
+]
+}
+},
+{
 "index": 30,
 "params": {
 "model": "seedance_2_0_mini",
@@ -378,18 +734,86 @@
 }
 },
 {
-"index": 31,
+"index": 47,
 "params": {
 "model": "seedance_2_0_mini",
 "resolution": "720p",
 "aspect_ratio": "9:16",
 "duration": 4,
 "generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Silver coins rise slowly from the glowing scroll and turn in the air like stars, golden dust spirals around them. Camera flies upward between the floating coins. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "d4e5aa2d-9906-44b0-bdef-5ca46b68adae"
+}
+]
+}
+},
+{
+"index": 31,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 5,
+"generate_audio": false,
 "prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Judas on his knees drops the silver coins on the marble floor, they bounce and roll everywhere, he cries and lowers his head, the two priests walk away without turning. Camera at floor level travels with a rolling coin, then rises and circles around Judas on his knees. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
 "medias": [
 {
 "role": "start_image",
 "value": "8630a1ef-1318-4701-bdeb-76520b5c426b"
+}
+]
+}
+},
+{
+"index": 32,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Judas cries with his face in his hands, his shoulders shake, a coin rolls down the step, grey clouds move. Camera starts close to the coins on the step and rises circling around him, the grey dawn landscape opens behind. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "21f90eee-a763-472e-9f61-64073306c8f2"
+}
+]
+}
+},
+{
+"index": 48,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. The priest drops the bag of coins into the hand of the potter, points to the dry field, wind lifts dust, broken pots roll a little. Low angle from the dry ground: the camera rises from the broken pots and circles around the men. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "e2e54ca7-9cc4-4be1-a6e9-513c05c7602d"
+}
+]
+}
+},
+{
+"index": 49,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Black birds take off from the dead tree, dry grass moves in the wind, dust crosses the field, the red sun goes down behind the city walls. Drone shot: the camera flies low over the cracked earth and the piles of stones, then rises toward the walls and the red sun. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "17ad23cd-47a3-456a-aa74-b6728166f5fa"
 }
 ]
 }
@@ -407,6 +831,40 @@
 {
 "role": "start_image",
 "value": "a1128fa5-42fe-4372-8ade-2033da57aa17"
+}
+]
+}
+},
+{
+"index": 34,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. The masked thief runs fast with the purse, jumps over a basket, the robbed man runs behind him shouting and waving his arm, fruit rolls. Fast tracking shot: the camera runs backward in front of the thief through the market, stalls rush past on both sides. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "fd40808c-08ce-448d-950b-e210039b9086"
+}
+]
+}
+},
+{
+"index": 35,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 5,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. The two men hug, the one facing us slowly opens his cold guilty eyes and hides the bag of coins behind the back of his friend. Camera orbits half a circle around the two men, from the back of the friend to the face of the traitor. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "09868e81-1f0e-4c7b-a7fe-2f2b534bafa7"
 }
 ]
 }
@@ -434,7 +892,7 @@
 "model": "seedance_2_0_mini",
 "resolution": "720p",
 "aspect_ratio": "9:16",
-"duration": 4,
+"duration": 6,
 "generate_audio": false,
 "prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film with a dynamic 3D camera that changes angle, strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Jesus smiles and opens his arms in welcome, his friends smile, candles shine. Camera rises on a crane and moves back over the table, revealing the whole table and the friends. Nobody speaks, mouths closed. Smooth natural motion, one continuous shot, no cuts, no text.",
 "medias": [
