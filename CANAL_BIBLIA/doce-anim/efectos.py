@@ -31,8 +31,8 @@ def coins(at, n, span, g):
     for k in range(n): put(pk(coin(), g*r.uniform(.5, 1)), at+span*k/n+r.uniform(0, span/n), 1)
 for a in (5.0, 10.35, 34.55, 52.1, 77.0, 87.5, 98.4, 107.0, 117.75): put(pk(whoosh(), .12), a, 1)
 for a, g in ((19.8, .06), (24.6, .10), (34.75, .20), (35.9, .14), (37.5, .20), (39.9, .14)): put(pk(splash(), g), a, 1)
-for a, g in ((0.0, .46), (3.28, .26), (9.5, .40), (70.45, .22), (89.45, .42), (100.6, .34), (121.2, .42)): put(pk(boom(), g), a, 1)
-coins(57.2, 6, 2.8, .05); coins(63.0, 3, .5, .05); coins(100.7, 16, 2.2, .08); coins(105.3, 4, 1.0, .06); coins(121.15, 26, 1.3, .09); coins(1.0, 2, .4, .05)
+for a, g in ((0.0, .46), (3.28, .26), (9.5, .40), (70.45, .22), (89.45, .42), (100.6, .34), (119.1, .42)): put(pk(boom(), g), a, 1)
+coins(57.2, 6, 2.8, .05); coins(63.0, 3, .5, .05); coins(100.7, 16, 2.2, .08); coins(105.3, 4, 1.0, .06); coins(119.05, 30, 1.6, .09); coins(1.0, 2, .4, .05)
 for k in range(4):   # latidos: silencio de Jesús frente a Judas
     for d, g in ((0, .30), (.26, .20)): put(pk(boom(.45, 52), g), 94.5+k*1.0+d, 1)
 mix = norm_to(x+F, -14, "integrated")
