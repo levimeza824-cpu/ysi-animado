@@ -1,6 +1,114 @@
-{"total":174.94,"cta":170.5,"q_at":12.9,"q_end":17.0,"franja":"¿A QUÉ ENEMIGO AYUDÓ?","out":"Cena.mp4",
-"ganchos":[[0,2.9,"EL QUE TE|VENDIÓ ESTÁ|EN TU MESA"],[5.5,7.7,"¿QUÉ LE|HARÍAS?"],[9.5,12.7,"AYUDÓ A|UN ENEMIGO"]],
-"intrigas":[[24.1,27.2,"¿POR QUÉ NO QUIERE?"],[43.7,46.6,"¿TAMBIÉN A JUDAS?"],[53.8,58.0,"¿QUIÉN ES EL TRAIDOR?"],[70.7,75.6,"¿A DÓNDE VA?"],[91.0,94.6,"¿PUEDE ESCAPAR?"],[111.0,115.3,"¿POR QUÉ CAEN?"],[126.8,130.2,"¿QUIÉN ES ESTE HOMBRE?"],[144.4,147.0,"¿Y SUS AMIGOS?"],[154.2,157.3,"COMENTA SÍ O NO"],[157.7,170.2,"PRÓXIMO CAPÍTULO: PEDRO LO NIEGA"]],
-"carteles":[],
-"mini":{"l1":"El que lo vendió","l2":"ESTÁ EN SU MESA","box":"La vida de Jesús · Cap. 5","img":"1.png","cara":0.2,"y":0.3,"yt":[["¿QUIÉN","c"],["LO VA A","c"],["VENDER?","r"]]},
-"bub":"SÍGUEME"}
+{
+ "total": 174.94,
+ "cta": 170.5,
+ "q_at": 12.9,
+ "q_end": 17.0,
+ "franja": "¿A QUÉ ENEMIGO AYUDÓ?",
+ "out": "Cena.mp4",
+ "ganchos": [
+  [
+   0,
+   2.9,
+   "EL QUE TE|VENDIÓ ESTÁ|EN TU MESA"
+  ],
+  [
+   5.5,
+   7.7,
+   "¿QUÉ LE|HARÍAS?"
+  ],
+  [
+   9.5,
+   12.7,
+   "AYUDÓ A|UN ENEMIGO"
+  ]
+ ],
+ "intrigas": [
+  [
+   24.1,
+   27.2,
+   "¿POR QUÉ NO QUIERE?"
+  ],
+  [
+   43.7,
+   46.6,
+   "¿TAMBIÉN A JUDAS?"
+  ],
+  [
+   53.8,
+   58.0,
+   "¿QUIÉN ES EL TRAIDOR?"
+  ],
+  [
+   70.7,
+   75.6,
+   "¿A DÓNDE VA?"
+  ],
+  [
+   91.0,
+   94.6,
+   "¿PUEDE ESCAPAR?"
+  ],
+  [
+   111.0,
+   115.3,
+   "¿POR QUÉ CAEN?"
+  ],
+  [
+   126.8,
+   130.2,
+   "¿QUIÉN ES ESTE HOMBRE?"
+  ],
+  [
+   144.4,
+   147.0,
+   "¿Y SUS AMIGOS?"
+  ],
+  [
+   154.2,
+   157.3,
+   "COMENTA SÍ O NO"
+  ],
+  [
+   157.7,
+   170.2,
+   "PRÓXIMO CAPÍTULO: PEDRO LO NIEGA"
+  ]
+ ],
+ "carteles": [],
+ "mini": {
+  "l1": "El que lo vendió",
+  "l2": "ESTÁ EN SU MESA",
+  "box": "La vida de Jesús · Cap. 5",
+  "img": "1.png",
+  "cara": 0.2,
+  "y": 0.3,
+  "yt": [
+   [
+    "¿QUIÉN",
+    "c"
+   ],
+   [
+    "LO VA A",
+    "c"
+   ],
+   [
+    "VENDER?",
+    "r"
+   ]
+  ]
+ },
+ "bub": "SÍGUEME",
+ "sin_transformar": [
+  11,
+  12,
+  13,
+  14,
+  18,
+  22,
+  27,
+  31,
+  34,
+  40,
+  58
+ ]
+}

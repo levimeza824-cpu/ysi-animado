@@ -243,6 +243,6 @@ Las escenas viven en `canal/<nombre>.json`, con sus archivos en `canal/<nombre>/
 
 **Video seguido, sin pausas ni cortes (pedido del usuario, 24 dic 2026), en TODOS los capítulos:** no se deben notar silencios entre frases ni los cambios de escena.
 - `guion.json`: `max_pausa` 0.15, `max_pausa_dialogo` 0.24 y pausas entre líneas de 0,16–0,2 s. Medir la duración ya sin pausas (sigue el mínimo de 2:00): el guion tiene que ser más largo.
-- `cfg.json`: `"suave": 0.34` (los dos planos se mueven durante la transición) y render con `_motor/serie/armar_seguido.sh` (24 cuadros/s). `labios.py` une los trozos de un clip con una transformación, sin saltos.
+- `cfg.json`: `"suave": 0.34` (los dos planos se mueven durante la transición) y render con `_motor/serie/armar_seguido.sh` (24 cuadros/s). `labios.py` quita las pausas del clip pasando rápido por el movimiento real: poner TODOS los clips hablados con pausa en `cfg.json` → `"sin_transformar"` (la transformación deja sombras). Clips acelerados o con cuadros repetidos: `_motor/serie/suaviza.py`.
 - Sin soplidos (`M.paso`) en los cambios de escena, ambientes con `Mezcla.suave = 1.4`, música continua y planos de más de 1,3 s.
 - Única pausa permitida: un sonido protagonista, como el canto del gallo.

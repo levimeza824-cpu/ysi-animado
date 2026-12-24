@@ -39,13 +39,15 @@ for ln in open(H+"/clip_w.txt"):
     end = DUR[i]+(LEAD+.1 if LEAD else .35); xs.append(end); ys.append(ys[-1]+(end-xs[-2]) if LEAD else max(ys[-1]+.02, min(L-.05, ys[-1]+(end-xs[-2]) if len(xs) > 1 else L)))
     t = np.arange(int(end*FPS))/FPS; xa, ya = np.array(xs), np.array(ys)
     # pausas largas del clip que ya no están en la voz: se unen los dos trozos con una transformación (flujo óptico), sin salto ni acelerón
-    cor = [k for k in range(len(xa)-1) if LEAD and ya[k+1]-ya[k] > .4 and (ya[k+1]-ya[k])/(xa[k+1]-xa[k]) > 3]
-    lim = [0]+[k+1 for k in cor]+[len(xa)]; g = np.exp(-.5*(np.arange(-6, 7)/2.0)**2); g /= g.sum()
+    sigue = i in CF.get("sin_transformar", [])   # clips donde la cabeza gira mucho: se pasa rápido por el movimiento real, sin transformar
+    cor = [k for k in range(len(xa)-1) if LEAD and not sigue and ya[k+1]-ya[k] > .4 and (ya[k+1]-ya[k])/(xa[k+1]-xa[k]) > 3]
+    lim = [0]+[k+1 for k in cor]+[len(xa)]; R6 = 9 if sigue else 6; g = np.exp(-.5*(np.arange(-R6, R6+1)/(3.4 if sigue else 2.0))**2); g /= g.sum()
     def mapa(a, b):
         X, Y = np.concatenate([[xa[a]-9], xa[a:b], [xa[b-1]+9]]), np.concatenate([[ya[a]-9], ya[a:b], [ya[b-1]+9]])
-        m = np.convolve(np.interp(np.arange(-6, len(t)+6)/FPS, X, Y), g, "valid") if LEAD else np.interp(t, xa, ya)
+        m = np.convolve(np.interp(np.arange(-R6, len(t)+R6)/FPS, X, Y), g, "valid") if LEAD else np.interp(t, xa, ya)
         if LEAD: m = np.abs(m); m = np.where(m > L-.08, 2*(L-.08)-m, m)
         return np.clip(m*24, 0, len(fr)-1)
+    print(i, 'uniones', [round((xa[k]+xa[k+1])/2, 2) for k in cor])
     I = [mapa(a, b) for a, b in zip(lim, lim[1:])]; sal = np.stack([cuadro(fr, u) for u in I[0]])   # entre dos cuadros se interpola: nada repetido ni a tirones
     for q, k in enumerate(cor):
         c0 = (xa[k]+xa[k+1])/2; wt = np.clip((t-c0)/.30+.5, 0, 1)
