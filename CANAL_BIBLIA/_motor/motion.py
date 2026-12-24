@@ -5,7 +5,7 @@ import os, re, json, math, subprocess
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
-W, H, FPS = (1920, 1080, 30) if os.environ.get("HORIZ") else (1080, 1920, 30)
+W, H, FPS = (1920, 1080, 30) if os.environ.get("HORIZ") else (1080, 1920, int(os.environ.get("FPS", 30)))
 FONT_B = "/usr/share/fonts/opentype/inter/Inter-Bold.otf"
 FONT_M = "/usr/share/fonts/opentype/inter/Inter-SemiBold.otf"
 
@@ -228,7 +228,8 @@ def draw_karaoke(frame, phrases, t, y=250, size=70):
     return Image.alpha_composite(frame, ov)
 
 
-def render(shots, words, audio, out, total, xfade=0.25, sub_y=250, overlay=None, crf=20):
+def render(shots, words, audio, out, total, xfade=0.25, sub_y=250, overlay=None, crf=20, suave=False, t0=0.0, t1=None, preset="medium"):
+    """suave=True: el plano que entra ya se mueve durante el fundido (su clip lleva xfade s de adelanto) y la cámara sigue de un plano al otro. t0,t1: solo ese tramo"""
     """shots: lista de (inicio, fin, dict). words: [{w, s, e}]. audio: wav/mp3 ya mezclado."""
     for _, _, sh in shots:
         if sh.get("dust"):
@@ -236,18 +237,25 @@ def render(shots, words, audio, out, total, xfade=0.25, sub_y=250, overlay=None,
     phrases = phrases_from_words(words)
     n = int(round(total * FPS))
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
-                          "-i", "-", "-i", audio, "-map", "0:v", "-map", "1:a", "-t", f"{total:.3f}", "-c:v", "libx264", "-crf", str(crf),
-                          "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out],
+                          "-i", "-"] + (["-an"] if suave else ["-i", audio, "-map", "0:v", "-map", "1:a", "-t", f"{total:.3f}"]) + [ "-c:v", "libx264", "-crf", str(crf),
+                          "-preset", preset, "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out],
                          stdin=subprocess.PIPE)
-    for i in range(n):
+    for i in range(int(round(t0 * FPS)), n if t1 is None else min(n, int(round(t1 * FPS)))):
         t = i / FPS
         j = max(k for k, (a, b, _) in enumerate(shots) if a <= t + 1e-6) if t >= shots[0][0] else 0
         a, b, sh = shots[j]
-        fr = render_shot(sh, t - a, b - a)
+        lead = xfade if suave and j else 0.0
+        fr = render_shot(sh, t - a + lead, b - a + lead)
         if j + 1 < len(shots) and t > b - xfade:          # fundido corto al siguiente plano
             a2, b2, sh2 = shots[j + 1]
-            nx = render_shot(sh2, 0.0, b2 - a2)
-            fr = Image.blend(fr, nx, (t - (b - xfade)) / xfade)
+            if suave:
+                k = (t - (b - xfade)) / xfade
+                nx = render_shot(sh2, t - (b - xfade), b2 - a2 + xfade)
+                fr, nx = view(fr, 1 + .07 * k * k, .5, .45)[0], view(nx, 1 + .07 * (1 - k) ** 2, .5, .45)[0]
+                fr = Image.blend(fr.convert("RGBA"), nx.convert("RGBA"), ease(k))
+            else:
+                nx = render_shot(sh2, 0.0, b2 - a2)
+                fr = Image.blend(fr, nx, (t - (b - xfade)) / xfade)
         if overlay:
             fr = overlay(fr, t)
         fr = draw_karaoke(fr, phrases, t, y=sub_y)

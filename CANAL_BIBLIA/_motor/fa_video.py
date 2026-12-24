@@ -38,9 +38,9 @@ for (i, a), (_, b) in zip(T, T[1:]):
         SH.append((a, b, {"img": os.path.join(HERE, "img", f"{i}.png"), "ease": False, "dust": 0.7,
                           "cam": [(1.03, 0.5, 0.5), (1.16, 0.5 + (0.02 if n else -0.02), 0.47)]}))
         continue
-    need = b - a + 0.3
+    need = b - a + (CFG["suave"] + .06 if CFG.get("suave") else 0.3)
     sp = max(0.7, min(1.6, dur(src) / need)) if dur(src) < need else 1.0
-    if i == S[-1][0]:
+    if i == S[-1][0] and not CFG.get("suave"):
         sp = 0.8
     SH.append((a, b, {"video": src, "speed": sp, "zoom": 1.06}))
 
@@ -229,7 +229,10 @@ if __name__ == "__main__":
     os.makedirs(os.path.dirname(out), exist_ok=True)
     audio = os.path.join(HERE, "sound", "mix.wav")
     TR = os.environ.get('TRAMO', 'tramo')   # nombre del tramo (permite varios a la vez)
-    if len(sys.argv) == 3:   # tramo de prueba
+    if CFG.get("suave"):   # sin pausas ni cortes: todos los tramos usan la misma línea de tiempo
+        a, b = (float(sys.argv[1]), float(sys.argv[2])) if len(sys.argv) == 3 else (0.0, TOTAL)
+        print(render(SH, words, None, os.path.join(HERE, TR + ".mp4"), TOTAL, xfade=CFG["suave"], overlay=overlay, crf=17, suave=True, t0=a, t1=b, preset="veryfast"))
+    elif len(sys.argv) == 3:   # tramo de prueba
         a, b = float(sys.argv[1]), float(sys.argv[2])
         sh = [(max(0, x - a), y - a, dict(d)) for x, y, d in SH if y > a and x < b]
         ws = [{"w": w["w"], "s": w["s"] - a, "e": w["e"] - a} for w in words if a <= w["s"] < b]

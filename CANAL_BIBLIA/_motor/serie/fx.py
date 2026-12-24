@@ -6,10 +6,11 @@ from dsp import *  # noqa
 from scipy.ndimage import minimum_filter1d, uniform_filter1d
 pk = lambda y, g: y/np.abs(y).max()*g
 class Mezcla:
+    mapa = staticmethod(lambda t: t); suave = 0   # mapa: pasa los tiempos de una versión anterior a la nueva; suave: segundos en que entran y salen los ambientes
     def __init__(s, H, seed):
         s.H = H; x, sr = read_wav(H+"/sound/mix.wav"); s.x = st(x); s.N = s.x.shape[1]; s.T = s.N/SR; s.r = rng(seed); s.F = np.zeros((2, s.N)); s.tt = np.arange(s.N)/SR
     # camas continuas: pts = [(t, volumen 0..1)]
-    def _bed(s, y, pts, lufs): y = norm_to(widen(y, s.r, 13, .8), lufs, "integrated"); s.F += y*curve(s.N, [(0, pts[0][1])]+[tuple(p) for p in pts]+[(s.T, pts[-1][1])])
+    def _bed(s, y, pts, lufs): y = norm_to(widen(y, s.r, 13, .8), lufs, "integrated"); c = curve(s.N, [(0, pts[0][1])]+[(s.mapa(p[0]), p[1]) for p in pts]+[(s.T, pts[-1][1])]); s.F += y*(uniform_filter1d(c, ns(s.suave), mode="nearest") if s.suave else c)
     def viento(s, pts, lufs=-36):
         N, r = s.N, s.r; s._bed(bp(r.standard_normal(N), 180, 700, 2)*(.35+smooth_noise(N, r, .5))+.4*bp(r.standard_normal(N), 700, 1600, 2)*np.abs(smooth_noise(N, r, .8)), pts, lufs)
     def agua(s, pts, lufs=-34):
@@ -18,7 +19,7 @@ class Mezcla:
     def fuego(s, pts, lufs=-40):
         N, r = s.N, s.r; c = (r.random(N) > .9997)*r.uniform(.3, 1, N); k = np.exp(-np.arange(ns(.02))/SR*300); y = bp(np.convolve(c, k)[:N]*r.standard_normal(N), 800, 7000, 2)*6+.3*lp(r.standard_normal(N), 250); s._bed(y, pts, lufs)
     # sonidos sueltos
-    def put(s, y, at, g): place(s.F, st(pk(y, g)), at, 1)
+    def put(s, y, at, g): place(s.F, st(pk(y, g)), s.mapa(at), 1)
     def paso(s, *ats, g=.12, d=.9):   # soplido de cambio de escena
         for at in ats:
             n = ns(d); t = np.arange(n)/n; y = s.r.standard_normal(n); s.put((bp(y, 300, 750, 2)*(1-t)+bp(y, 1000, 2500, 2)*t)*np.sin(np.pi*t)**2, max(0, at), g)

@@ -44,19 +44,24 @@ for who, k, txt, gap in G["lineas"]:
         wavfile.write(V("tmp.wav"), SR, (np.clip(x, -.98, .98)*32767).astype(np.int16)); d = max(2.6, len(x)/SR+.3)
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", V("tmp.wav"), "-af", "apad", "-t", f"{d:.2f}", "-b:a", "160k", V(f"linea_{who}.mp3")]); os.remove(V("tmp.wav"))
         LW[who] = [[w, round(p, 3), round(q, 3)] for w, (p, q) in zip(W, rel)]
-    mp = G.get("max_pausa")
-    if mp and who == "N":   # acorta los silencios largos del narrador (guion.json "max_pausa": segundos)
+    mp = G.get("max_pausa") if who == "N" else G.get("max_pausa_dialogo")
+    if mp:   # acorta los silencios largos del narrador (guion.json "max_pausa": segundos)
         e = env(x); q = e < .012; cut = []; i0 = None
         for n_, z in enumerate(list(q)+[False]):
             if z and i0 is None: i0 = n_
             if not z and i0 is not None:
                 if (n_-i0)*.01 > mp and i0 > 0 and n_ < len(q): c0 = i0*.01+mp/2; cut.append((c0, c0+(n_-i0)*.01-mp))
                 i0 = None
+        z_ = np.where(e > .009)[0]; h0, h1 = max(0, z_[0]*.01-.04), min(len(x)/SR, z_[-1]*.01+.11)   # puntas sin silencio
+        cut = [(0, h0)]+cut+[(h1, len(x)/SR)]
         g = lambda u: u-sum(max(0, min(u, d)-c) for c, d in cut)
         f2 = int(.006*SR); seg = []; p0 = 0
         for c, d in cut+[(len(x)/SR, 0)]:
-            y_ = x[int(p0*SR):int(c*SR)].copy(); y_[:f2] *= np.linspace(0, 1, f2); y_[-f2:] *= np.linspace(1, 0, f2); seg.append(y_); p0 = d
+            y_ = x[int(p0*SR):int(c*SR)].copy()
+            if len(y_) < 2*f2: p0 = d; continue
+            y_[:f2] *= np.linspace(0, 1, f2); y_[-f2:] *= np.linspace(1, 0, f2); seg.append(y_); p0 = d
         x = np.concatenate(seg); rel = [(g(p), max(g(p)+.05, g(q_))) for p, q_ in rel]
+    if who != "N": LW[who] = [[w, round(p, 3), round(q, 3)] for w, (p, q) in zip(W, rel)]   # tiempos ya sin pausas
     parts.append((t, x)); lines.append([who, round(t, 3), round(t+len(x)/SR, 3)])
     words += [dict(text=w, start=round(t+p, 3), end=round(t+q, 3), type="word", who=who) for w, (p, q) in zip(W, rel)]
     t += len(x)/SR+gap

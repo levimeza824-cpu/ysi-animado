@@ -240,3 +240,9 @@ Las escenas viven en `canal/<nombre>.json`, con sus archivos en `canal/<nombre>/
 **Cada personaje habla (pedido del usuario, 24 dic 2026), en TODOS los capítulos:** los personajes importantes dicen sus propias frases, cada uno con su voz y según su personalidad (Judas nervioso, Caifás frío, Jesús sereno), con la boca en movimiento. El narrador solo une las escenas. Las frases salen de lo que la Biblia cuenta, con palabras propias.
 
 **Sonidos reales que se oyen (pedido del usuario, 24 dic 2026):** cuando un animal u objeto importante sale en pantalla (el gallo de Pedro), se oye su sonido REAL, solo y sin voz encima, a la vez que su movimiento (canto + aleteo). Se buscan en `mcp__Higgsfield__search_sound_effects` (sin créditos; bajar uno nuevo para cada video y no subirlo al repositorio) y se dejan 1,5 s de pausa en `guion.json`. Ejemplo: final de `cena-anim/efectos.py`.
+
+**Video seguido, sin pausas ni cortes (pedido del usuario, 24 dic 2026), en TODOS los capítulos:** no se deben notar silencios entre frases ni los cambios de escena.
+- `guion.json`: `max_pausa` 0.15, `max_pausa_dialogo` 0.24 y pausas entre líneas de 0,16–0,2 s. Medir la duración ya sin pausas (sigue el mínimo de 2:00): el guion tiene que ser más largo.
+- `cfg.json`: `"suave": 0.34` (los dos planos se mueven durante la transición) y render con `_motor/serie/armar_seguido.sh` (24 cuadros/s). `labios.py` une los trozos de un clip con una transformación, sin saltos.
+- Sin soplidos (`M.paso`) en los cambios de escena, ambientes con `Mezcla.suave = 1.4`, música continua y planos de más de 1,3 s.
+- Única pausa permitida: un sonido protagonista, como el canto del gallo.
