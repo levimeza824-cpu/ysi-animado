@@ -21,6 +21,10 @@ Q = '"\u201c\u201d'
 words = [{"w": "".join(c for c in x["text"] if c not in Q), "s": x["start"], "e": x["end"]} for x in raw if x["type"] == "word"]
 words = [w for w in words if not any(a - 0.05 <= w["s"] < b for a, b, _ in CFG.get("ganchos", []))]   # el gancho grande tapa solo sus propias palabras
 
+import motion as _mo   # mientras se ve un gancho grande no hay subtítulo debajo (el anterior no se queda encimado)
+_dk = _mo.draw_karaoke
+_mo.draw_karaoke = lambda fr, ph, t, **k: fr if any(x <= t < y for x, y, _ in CFG.get("ganchos", [])) else _dk(fr, ph, t, **k)
+
 T = json.load(open(os.path.join(HERE, "times.json")))   # [(id, inicio)...,("end", fin)]
 T[-1][1] = TOTAL
 
@@ -187,7 +191,7 @@ def gancho(txt, _c={}):
 def overlay(frame, t):
     for a, b, txt in CFG.get("ganchos", []):
         if a <= t < b:   # desde el primer cuadro ya se ve; golpe de tamaño y salida rápida
-            place_scaled(frame, gancho(txt), W / 2, 400, (1 + 0.16 * max(0, 1 - (t - a) / 0.22)) * min(1, (b - t) / 0.18))
+            place_scaled(frame, gancho(txt), W / 2, CFG.get("ganchos_y", {}).get(txt, 400), (1 + 0.16 * max(0, 1 - (t - a) / 0.22)) * min(1, (b - t) / 0.18))
     for a, b, txt in CFG.get("carteles", []):
         if a <= t < b:
             place_scaled(frame, cartel(txt), W / 2, 1480, pop((t - a) / 0.3))
