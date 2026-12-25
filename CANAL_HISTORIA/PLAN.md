@@ -87,3 +87,5 @@ No se hacen episodios nuevos por ahora. El domingo 27 dic 2026 se revisan las vi
 - ep07 Cueva de Tailandia: adelantado al jue 24 dic 11:45 PM Lima (2026-12-25T04:45Z) en YouTube, Facebook y TikTok (schedules 8807543, 8807545, 8807546).
 - ep08 Mineros de Chile: adelantado al vie 25 dic 7 PM Lima (2026-12-26T00:00Z) (schedules 8809079, 8809084, 8809089).
 - ep09 Avión del Hudson: sin cambios, lun 28 dic 7 PM Lima (2026-12-29T00:00Z).
+- ep07 PUBLICADO (24 dic, 11:45 PM Lima): https://www.youtube.com/watch?v=lfy2Fev3ebE · https://facebook.com/reel/2066525144015884/ · https://www.tiktok.com/@historiachuecaoficial/video/7723098065065872660
+- Miniatura siempre (pedido del usuario): portada como primer cuadro en las 3 redes + thumbnailUrl en YouTube. Comprobado en ep07 y ep08.
