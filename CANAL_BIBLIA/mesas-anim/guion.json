@@ -1,16 +1,121 @@
-{"cola": 1.9, "lineas": [
-["N","mark","¿Alguna vez viste a Jesús así de furioso? Mesas por el aire. Monedas por el suelo. Muchos creen que perdió el control. Pero la noche anterior hizo algo que lo cambia todo. Al final te lo cuento.",0.5],
-["N","mark","Es la fiesta más grande del año. Miles de familias llegan a Jerusalén para orar. Pero en la entrada del templo encuentran un mercado.",0.3],
-["V1","vendedor","¡Palomas! ¡Palomas para la ofrenda! ¡Hoy cuestan el doble!",0.5],
-["N","mark","Una viuda cuenta sus monedas. No le alcanza.",0.4],
-["V2","vendedor","Si no tienes dinero, no estorbes.",0.9],
-["N","mark","Entonces alguien se detiene detrás de él. Es Jesús. Mira las monedas. Mira a la viuda. Y empuja la primera mesa.",1.3],
-["S1","jesus","¡Saquen todo esto de aquí!",0.8],
-["N","mark","Cae otra mesa. Y otra más. Las palomas vuelan. Los vendedores corren.",0.6],
-["S2","jesus","Esta es una casa para orar. ¡Y ustedes la hicieron una cueva de ladrones!",0.9],
-["N","mark","Nadie se atreve a detenerlo. Y cuando todo queda en silencio, pasa algo hermoso. Los que se escondían empiezan a entrar. Los ciegos. Los que no podían caminar. Y Jesús los sana ahí mismo.",0.9],
-["N","mark","Los niños cantan. Pero desde una columna, los jefes del templo lo miran con odio.",0.4],
-["C1","caifas","Ese hombre tiene que desaparecer.",0.9],
-["N","mark","¿Y qué hizo Jesús la noche anterior? Fue al templo, miró todo en silencio, y se fue a dormir. No fue un arranque de ira. Tuvo toda una noche para pensarlo.",0.7],
-["N","mark","Ahora dime tú. Cuando ves una injusticia, ¿qué haces? A, te quedas callado. B, dices algo. Comenta tu letra.",0.6],
-["N","mark","En el próximo capítulo, los jefes buscan un traidor. Y alguien toca la puerta. Suscríbete para no perdértelo.",0]]}
+{
+ "cola": 0.6,
+ "lineas": [
+  [
+   "N",
+   "mark",
+   "¿Alguna vez viste a Jesús así de furioso? Mesas por el aire. Monedas por el suelo. Muchos creen que perdió el control. Pero la noche anterior hizo algo que lo cambia todo. Al final te lo cuento.",
+   0.03
+  ],
+  [
+   "N",
+   "mark",
+   "Es la fiesta más grande del año. Miles de familias llegan a Jerusalén para orar. Pero en la entrada del templo encuentran un mercado.",
+   0.03
+  ],
+  [
+   "N",
+   "mark2",
+   "El templo solo aceptaba una moneda especial. Y por cambiarla, también cobraban.",
+   0.03
+  ],
+  [
+   "V1",
+   "vendedor",
+   "¡Palomas! ¡Palomas para la ofrenda! ¡Hoy cuestan el doble!",
+   0.02
+  ],
+  [
+   "N",
+   "mark2",
+   "Las palomas eran la ofrenda de los más pobres. Y esconden un secreto de la familia de Jesús. ¿Cuál será? Escríbelo antes del final.",
+   0.03
+  ],
+  [
+   "N",
+   "mark",
+   "Una viuda cuenta sus monedas. No le alcanza.",
+   0.03
+  ],
+  [
+   "V2",
+   "vendedor",
+   "Si no tienes dinero, no estorbes.",
+   0.02
+  ],
+  [
+   "N",
+   "mark",
+   "Entonces alguien se detiene detrás de él. Es Jesús. Mira las monedas. Mira a la viuda. Y empuja la primera mesa.",
+   0.03
+  ],
+  [
+   "S1",
+   "jesus",
+   "¡Saquen todo esto de aquí!",
+   0.02
+  ],
+  [
+   "N",
+   "mark",
+   "Cae otra mesa. Y otra más. Las palomas vuelan. Los vendedores corren.",
+   0.03
+  ],
+  [
+   "S2",
+   "jesus",
+   "Esta es una casa para orar. ¡Y ustedes la hicieron una cueva de ladrones!",
+   0.02
+  ],
+  [
+   "N",
+   "mark",
+   "Nadie se atreve a detenerlo. Y cuando todo queda en silencio, pasa algo hermoso. Los que se escondían empiezan a entrar. Los ciegos. Los que no podían caminar. Y Jesús los sana ahí mismo.",
+   0.03
+  ],
+  [
+   "N",
+   "mark",
+   "Los niños cantan. Pero desde una columna, los jefes del templo lo miran con odio.",
+   0.03
+  ],
+  [
+   "C1",
+   "caifas",
+   "Ese hombre tiene que desaparecer.",
+   0.02
+  ],
+  [
+   "N",
+   "mark",
+   "¿Y qué hizo Jesús la noche anterior? Fue al templo, miró todo en silencio, y se fue a dormir. No fue un arranque de ira. Tuvo toda una noche para pensarlo.",
+   0.03
+  ],
+  [
+   "N",
+   "mark2",
+   "¿Y el secreto de las palomas? Cuando Jesús era un bebé, María y José lo llevaron a ese mismo templo. No tenían para un cordero. Así que dieron dos aves pequeñas. La ofrenda de los pobres. Jesús venía de una familia como la de esa viuda.",
+   0.03
+  ],
+  [
+   "N",
+   "mark",
+   "Ahora dime tú. Cuando ves una injusticia, ¿qué haces? A, te quedas callado. B, dices algo. Comenta tu letra.",
+   0.03
+  ],
+  [
+   "N",
+   "mark",
+   "En el próximo capítulo, los jefes buscan un traidor. Y alguien toca la puerta.",
+   0.03
+  ],
+  [
+   "N",
+   "mark2",
+   "Capítulo cuatro: Judas y las treinta monedas. Suscríbete y sígueme para que no te pierdas más videos.",
+   0.03
+  ]
+ ],
+ "max_pausa": 0.15,
+ "max_pausa_dialogo": 0.24
+}

@@ -231,7 +231,7 @@ Todos a las 7 PM Lima (00:00Z del día siguiente). YouTube, Facebook y TikTok co
 | cap. | fecha Lima | YouTube 61878 | Facebook 70152 | TikTok 74276 | Instagram 93795 |
 |---|---|---|---|---|---|
 | 2 Los doce | lun 28 dic | 6a3e7e88 | 353ea4f9 | 8397a032 | e3a8fc80 |
-| 3 Las mesas | mar 29 dic | 952a5690 | 347b534d | f64b5821 | 26cf60c8 |
+| 3 Las mesas | mar 29 dic | SIN PROGRAMAR: se borraron las 4 publicaciones a pedido del usuario; se rehace el video | | | |
 | 4 Judas | mié 30 dic | d54b035d | 5eb76008 | 2088e01f | cf631a4b |
 | 5 La cena | jue 31 dic | 053bb1ce | bb383db2 | 746ae23d | dd5a0837 |
 | 6 Pedro y Pilato | vie 1 ene | 28cc06e5 | 96c33582 | 208c9585 | 58cb6d24 |
