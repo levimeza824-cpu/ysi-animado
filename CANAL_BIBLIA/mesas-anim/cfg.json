@@ -1,4 +1,114 @@
-{"total": 114.41, "cta": 110.61, "q_at": 8.75, "q_end": 14.1, "franja": "¿QUÉ HIZO LA NOCHE ANTERIOR?", "out": "Mesas.mp4",
- "ganchos": [[0.0, 3.0, "¿JESÚS|PERDIÓ EL|CONTROL?"], [3.1, 6.2, "¿POR QUÉ|TANTA FURIA?"]],
- "carteles": [[99.2, 101.0, "A TE CALLAS"], [101.05, 102.9, "B DICES ALGO"]],
- "mini": {"l1": "¿Jesús perdió", "l2": "EL CONTROL?", "box": "La vida de Jesús · Cap. 3", "img": "1.png", "cara": 0.42, "y": 0.5, "yt": [["¿JESÚS", "c"], ["PERDIÓ EL", "c"], ["CONTROL?", "r"]]}}
+{
+ "total": 171.81,
+ "cta": 167.645,
+ "q_at": 7.75,
+ "q_end": 11.9,
+ "franja": "¿QUÉ HIZO LA NOCHE ANTERIOR?",
+ "out": "Mesas.mp4",
+ "ganchos": [
+  [
+   0,
+   2.85,
+   "¿JESÚS|PERDIÓ EL|CONTROL?"
+  ],
+  [
+   2.95,
+   5.65,
+   "¿POR QUÉ|TANTA FURIA?"
+  ]
+ ],
+ "carteles": [
+  [
+   154.85,
+   156.2,
+   "A TE CALLAS"
+  ],
+  [
+   156.3,
+   158.65,
+   "B DICES ALGO"
+  ]
+ ],
+ "mini": {
+  "l1": "¿Jesús perdió",
+  "l2": "EL CONTROL?",
+  "box": "La vida de Jesús · Cap. 3",
+  "img": "1.png",
+  "cara": 0.42,
+  "y": 0.5,
+  "yt": [
+   [
+    "¿JESÚS",
+    "c"
+   ],
+   [
+    "PERDIÓ EL",
+    "c"
+   ],
+   [
+    "CONTROL?",
+    "r"
+   ]
+  ]
+ },
+ "intrigas": [
+  [
+   20.4,
+   25.6,
+   "SOLO VALÍA UNA MONEDA"
+  ],
+  [
+   33.4,
+   38.1,
+   "¿QUÉ SECRETO ESCONDEN LAS PALOMAS?"
+  ],
+  [
+   46.4,
+   49.7,
+   "¿QUÉ VA A HACER?"
+  ],
+  [
+   62.9,
+   67.8,
+   "¿NADIE LO DETIENE?"
+  ],
+  [
+   87.3,
+   91.2,
+   "¿QUÉ LES VA A RESPONDER?"
+  ],
+  [
+   107.4,
+   112.6,
+   "¿POR QUÉ JESÚS LA MIRA?"
+  ],
+  [
+   121.0,
+   125.6,
+   "ESTO HIZO LA NOCHE ANTERIOR"
+  ],
+  [
+   130.6,
+   133.6,
+   "EL SECRETO DE LAS PALOMAS"
+  ],
+  [
+   164.0,
+   167.55,
+   "PRÓXIMO CAPÍTULO: JUDAS Y LAS 30 MONEDAS"
+  ]
+ ],
+ "bub": "SÍGUEME",
+ "suave": 0.34,
+ "sin_transformar": [
+  9,
+  12,
+  18,
+  22,
+  30,
+  47,
+  48,
+  50,
+  59
+ ]
+}

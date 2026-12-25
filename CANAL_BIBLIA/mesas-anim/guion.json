@@ -80,9 +80,57 @@
    0.03
   ],
   [
+   "C2",
+   "caifas2",
+   "¿Oyes lo que están gritando esos niños?",
+   0.05
+  ],
+  [
+   "S3",
+   "jesus2",
+   "Sí. ¿Nunca leyeron que la mejor alabanza sale de la boca de los niños?",
+   0.02
+  ],
+  [
+   "N",
+   "mark3",
+   "Al día siguiente, los jefes lo enfrentan delante de todos.",
+   0.03
+  ],
+  [
+   "C3",
+   "caifas2",
+   "¿Quién te dio permiso para hacer esto?",
+   0.02
+  ],
+  [
+   "N",
+   "mark3",
+   "Jesús no tiembla. Les responde con otra pregunta. Y ninguno se atreve a contestar.",
+   0.03
+  ],
+  [
    "C1",
    "caifas",
    "Ese hombre tiene que desaparecer.",
+   0.02
+  ],
+  [
+   "N",
+   "mark3",
+   "Días después, en ese mismo templo, los ricos echan muchas monedas en la ofrenda. Entonces llega una viuda pobre. Solo tiene dos moneditas. Y las echa todas.",
+   0.03
+  ],
+  [
+   "N",
+   "mark4",
+   "Eran las monedas más pequeñas de todas. Nadie se fijó. Jesús sí.",
+   0.03
+  ],
+  [
+   "S4",
+   "jesus2",
+   "Ella dio más que todos. Dio todo lo que tenía.",
    0.02
   ],
   [
@@ -95,6 +143,12 @@
    "N",
    "mark2",
    "¿Y el secreto de las palomas? Cuando Jesús era un bebé, María y José lo llevaron a ese mismo templo. No tenían para un cordero. Así que dieron dos aves pequeñas. La ofrenda de los pobres. Jesús venía de una familia como la de esa viuda.",
+   0.03
+  ],
+  [
+   "N",
+   "mark4",
+   "Por eso le dolió tanto. La casa de su Padre tenía que recibir a todos. También a los más pobres.",
    0.03
   ],
   [

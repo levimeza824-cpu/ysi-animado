@@ -1,0 +1,362 @@
+{
+"b1": [
+{
+"index": 42,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same dove seller as in his reference portrait: chubby, black moustache and short beard, brown and orange striped turban, rust orange tunic, wide brown sash. Close shot of an ancient money changer, an old thin man with a long grey beard, brown headcloth and dark green robe, sitting behind a wooden table in the sunny temple market, holding up one shiny special silver coin between two fingers toward the camera, brass balance scale and piles of coins. Jesus is NOT in this scene.  World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "064a285a-a714-4b3d-908a-be8d74863272"
+}
+]
+}
+},
+{
+"index": 43,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same elderly poor widow as in her reference portrait: small, kind wrinkled face, dark patched shawl, faded blue-grey dress. A poor pilgrim father with his little daughter hands a few coins over a wooden table to an old money changer with a long grey beard, brown headcloth and dark green robe, who secretly pulls some of the coins to his own side, sunny temple market. Jesus is NOT in this scene.  World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "4357751a-ffd9-4fb5-b775-25391f4211ad"
+}
+]
+}
+},
+{
+"index": 44,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same elderly poor widow as in her reference portrait: small, kind wrinkled face, dark patched shawl, faded blue-grey dress. Tender close shot: a poor little girl with patched clothes looking at two small white doves inside a wooden cage at the sunny temple market, her humble mother behind her. Jesus is NOT in this scene.  World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "4357751a-ffd9-4fb5-b775-25391f4211ad"
+}
+]
+}
+},
+{
+"index": 45,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same elderly poor widow as in her reference portrait: small, kind wrinkled face, dark patched shawl, faded blue-grey dress. Mysterious magical image: a white dove standing on an open wooden cage, looking at the camera; behind it, in golden glowing mist, only the soft silhouettes of a young couple walking with a baby in their arms toward the great temple. Jesus is NOT in this scene.  World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "4357751a-ffd9-4fb5-b775-25391f4211ad"
+}
+]
+}
+},
+{
+"index": 47,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same high priest Caiaphas as in his reference portrait: tall and thin, short grey pointed beard, white turban with a golden band, white robe, deep blue vest with gold embroidery; dignified, not a caricature. Medium close shot of the high priest Caiaphas in the sunny temple courtyard, irritated, one hand pointing aside to happy children with palm branches blurred far behind, looking at someone beside the camera, face and mouth clearly visible. Jesus is NOT in this scene.  World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "b9d56684-68ad-436b-b74c-71a1d20b5b19"
+}
+]
+}
+},
+{
+"index": 48,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Jesus as in the reference sheet: same face, long wavy brown hair, short beard, white tunic, deep red mantle (the woman of the sheet is NOT in this scene). Medium close shot of Jesus in the sunny temple courtyard, serene and firm, one hand on the shoulder of a happy small boy with a palm branch, looking at someone beside the camera, face and mouth clearly visible, golden columns behind. World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "6048388b-3148-482f-b4d3-9c5fa1f4eab7"
+}
+]
+}
+},
+{
+"index": 49,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Jesus as in the reference sheet: same face, long wavy brown hair, short beard, white tunic, deep red mantle (the woman of the sheet is NOT in this scene). Keep exactly the same high priest Caiaphas as in his reference portrait: tall and thin, short grey pointed beard, white turban with a golden band, white robe, deep blue vest with gold embroidery; dignified, not a caricature. Wide dramatic shot in the bright morning temple courtyard: the high priest Caiaphas and several priests in white and blue robes walk in line and block the way of Jesus, who stands alone facing them, a crowd watching around. World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "6048388b-3148-482f-b4d3-9c5fa1f4eab7"
+},
+{
+"role": "image_references",
+"value": "b9d56684-68ad-436b-b74c-71a1d20b5b19"
+}
+]
+}
+},
+{
+"index": 50,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same high priest Caiaphas as in his reference portrait: tall and thin, short grey pointed beard, white turban with a golden band, white robe, deep blue vest with gold embroidery; dignified, not a caricature. Medium close shot of the high priest Caiaphas, furious and menacing, one finger raised, two priests behind him, bright morning temple courtyard, looking at someone beside the camera, face and mouth clearly visible. Jesus is NOT in this scene.  World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "b9d56684-68ad-436b-b74c-71a1d20b5b19"
+}
+]
+}
+},
+{
+"index": 51,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Jesus as in the reference sheet: same face, long wavy brown hair, short beard, white tunic, deep red mantle (the woman of the sheet is NOT in this scene). Low angle shot of Jesus standing calm and strong in the bright morning temple courtyard, a gentle hand raised with open palm, steady eyes, blurred backs of priests in the near foreground. World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "6048388b-3148-482f-b4d3-9c5fa1f4eab7"
+}
+]
+}
+},
+{
+"index": 52,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same high priest Caiaphas as in his reference portrait: tall and thin, short grey pointed beard, white turban with a golden band, white robe, deep blue vest with gold embroidery; dignified, not a caricature. Group of ancient temple priests with white and blue robes looking at each other confused and speechless, the high priest Caiaphas in the middle with a tense jaw, people behind them watching, bright daylight. Jesus is NOT in this scene.  World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "b9d56684-68ad-436b-b74c-71a1d20b5b19"
+}
+]
+}
+},
+{
+"index": 53,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Jesus as in the reference sheet: same face, long wavy brown hair, short beard, white tunic, deep red mantle (the woman of the sheet is NOT in this scene). Wide shot of the temple treasury courtyard at warm golden light: a row of big bronze chests with trumpet-shaped openings for coins, many people in line, Jesus sitting on a stone bench at the side watching quietly. World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "6048388b-3148-482f-b4d3-9c5fa1f4eab7"
+}
+]
+}
+},
+{
+"index": 54,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same dove seller as in his reference portrait: chubby, black moustache and short beard, brown and orange striped turban, rust orange tunic, wide brown sash. Two rich men with luxurious purple and gold robes and rings proudly pouring a big bag of gold coins into a bronze trumpet-shaped offering chest, people admiring them. Jesus is NOT in this scene.  World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "064a285a-a714-4b3d-908a-be8d74863272"
+}
+]
+}
+}
+],
+"b2": [
+{
+"index": 55,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same elderly poor widow as in her reference portrait: small, kind wrinkled face, dark patched shawl, faded blue-grey dress. The small elderly poor widow walking slowly and shyly between tall rich people with colorful robes who do not look at her, toward the bronze offering chest, warm light on her. Jesus is NOT in this scene.  World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "4357751a-ffd9-4fb5-b775-25391f4211ad"
+}
+]
+}
+},
+{
+"index": 56,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same elderly poor widow as in her reference portrait: small, kind wrinkled face, dark patched shawl, faded blue-grey dress. Extreme close-up of the wrinkled hand of the elderly poor widow above the bronze trumpet-shaped offering chest, two tiny copper coins on her palm, her humble face blurred behind. Jesus is NOT in this scene.  World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "4357751a-ffd9-4fb5-b775-25391f4211ad"
+}
+]
+}
+},
+{
+"index": 58,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Jesus as in the reference sheet: same face, long wavy brown hair, short beard, white tunic, deep red mantle (the woman of the sheet is NOT in this scene). Keep exactly the same elderly poor widow as in her reference portrait: small, kind wrinkled face, dark patched shawl, faded blue-grey dress. The elderly poor widow walks away humbly in the near middle, busy rich people around ignore her completely; farther behind, sitting on a stone bench, only Jesus looks at her, moved, golden light on both. World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "6048388b-3148-482f-b4d3-9c5fa1f4eab7"
+},
+{
+"role": "image_references",
+"value": "4357751a-ffd9-4fb5-b775-25391f4211ad"
+}
+]
+}
+},
+{
+"index": 59,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Jesus as in the reference sheet: same face, long wavy brown hair, short beard, white tunic, deep red mantle (the woman of the sheet is NOT in this scene). Medium close shot of Jesus in the temple treasury courtyard, moved, tender wet eyes and a soft smile, one open hand pointing aside, looking at someone beside the camera, face and mouth clearly visible, warm golden light. World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "6048388b-3148-482f-b4d3-9c5fa1f4eab7"
+}
+]
+}
+},
+{
+"index": 61,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Mary the mother of Jesus as in her reference portrait: mature woman, sky blue veil and mantle, white tunic. Warm golden memory with soft glowing edges: young Mary, about twenty years old, sky blue veil, and young Joseph, short dark beard, brown tunic, climbing the wide steps of the great temple, she carries a newborn baby wrapped in white cloth. Jesus is NOT in this scene.  World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "2e2ea0b3-f60d-4482-8bf8-8c4474e5d4a6"
+}
+]
+}
+},
+{
+"index": 63,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Mary the mother of Jesus as in her reference portrait: mature woman, sky blue veil and mantle, white tunic. Warm golden memory with soft glowing edges: young Joseph, short dark beard, brown tunic, humbly offering a small basket with two small white doves to an old kind priest at the temple; beside him young Mary, sky blue veil, holds a newborn baby wrapped in white cloth; a lamb for sale blurred behind. Jesus is NOT in this scene.  World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "2e2ea0b3-f60d-4482-8bf8-8c4474e5d4a6"
+}
+]
+}
+},
+{
+"index": 65,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Jesus as in the reference sheet: same face, long wavy brown hair, short beard, white tunic, deep red mantle (the woman of the sheet is NOT in this scene). Keep exactly the same elderly poor widow as in her reference portrait: small, kind wrinkled face, dark patched shawl, faded blue-grey dress. Jesus kneeling beside the seated elderly poor widow, holding her two hands with love, both smile with wet eyes, a white dove near them, golden light in the temple courtyard. World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "6048388b-3148-482f-b4d3-9c5fa1f4eab7"
+},
+{
+"role": "image_references",
+"value": "4357751a-ffd9-4fb5-b775-25391f4211ad"
+}
+]
+}
+},
+{
+"index": 67,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. Keep exactly the same Jesus as in the reference sheet: same face, long wavy brown hair, short beard, white tunic, deep red mantle (the woman of the sheet is NOT in this scene). Keep exactly the same elderly poor widow as in her reference portrait: small, kind wrinkled face, dark patched shawl, faded blue-grey dress. Emotional wide shot: Jesus standing at the open golden doors of the great temple with open arms, poor families, an old blind man, children and the elderly poor widow climbing the steps toward him, big sunbeams. World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "6048388b-3148-482f-b4d3-9c5fa1f4eab7"
+},
+{
+"role": "image_references",
+"value": "4357751a-ffd9-4fb5-b775-25391f4211ad"
+}
+]
+}
+}
+]
+}

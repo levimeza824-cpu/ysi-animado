@@ -1,14 +1,31 @@
 {
 "b1": [
 {
-"index": 40,
+"index": 61,
 "params": {
 "model": "gpt_image_2_6",
 "aspect_ratio": "9:16",
 "quality": "high",
 "resolution": "1k",
 "use_case": "film_story",
-"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. (Use the reference sheet only for the art style.) Night: ONLY ONE person in the whole picture, seen from behind: a man in a dark burgundy hooded cloak, face completely hidden, standing alone in front of a heavy wooden door, his fist raised to knock, lamp light, mist. Jesus is NOT in this scene.  World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. (Use the reference sheet only for the art style.) Warm golden memory with soft glowing edges: young Mary, a smooth-faced twenty year old woman with dark brown hair and no grey hair, sky blue veil and mantle, white tunic, and young Joseph, short dark beard, brown tunic, climbing the wide steps of the great temple, she carries a newborn baby wrapped in white cloth. Jesus is NOT in this scene.  World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "6048388b-3148-482f-b4d3-9c5fa1f4eab7"
+}
+]
+}
+},
+{
+"index": 63,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. (Use the reference sheet only for the art style.) Warm golden memory with soft glowing edges: young Joseph, short dark beard, brown tunic, humbly offering a small basket with two small white doves to an old kind priest at the temple; beside him young Mary, a smooth-faced twenty year old woman with dark brown hair and no grey hair, sky blue veil and mantle, white tunic, holds a newborn baby wrapped in white cloth; a lamb for sale blurred behind. Jesus is NOT in this scene.  World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, no blood, no wounds, no wine cups.",
 "medias": [
 {
 "role": "image_references",
