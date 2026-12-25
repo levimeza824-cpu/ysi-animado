@@ -82,3 +82,8 @@ Ya NO se anuncia ni se revela el tema del próximo video. Al final la voz pide: 
 
 ## Pausa para medir (pedido del usuario, 21 dic 2026)
 No se hacen episodios nuevos por ahora. El domingo 27 dic 2026 se revisan las vistas y resultados de los episodios publicados y, según eso, se decide el siguiente video.
+
+## Cambio de fechas (pedido del usuario, 24 dic 2026, 11:40 PM Lima)
+- ep07 Cueva de Tailandia: adelantado al jue 24 dic 11:45 PM Lima (2026-12-25T04:45Z) en YouTube, Facebook y TikTok (schedules 8807543, 8807545, 8807546).
+- ep08 Mineros de Chile: adelantado al vie 25 dic 7 PM Lima (2026-12-26T00:00Z) (schedules 8809079, 8809084, 8809089).
+- ep09 Avión del Hudson: sin cambios, lun 28 dic 7 PM Lima (2026-12-29T00:00Z).
