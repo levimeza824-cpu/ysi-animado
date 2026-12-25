@@ -39,7 +39,7 @@ if __name__ == "__main__":
     json.dump(T, open(H+"/times.json", "w")); TOT = T[-1][1]
     C = R("cfg.json"); C.update(total=TOT, cta=F(122.55), q_at=F(C["q_at"]), q_end=F(C["q_end"]), suave=.34, bub="SÍGUEME")
     for g in ("ganchos", "carteles"): C[g] = [[F(a) if a else 0.0, F(b), x] for a, b, x in C[g]]
-    C["intrigas"] = [[F(a), F(b), x] for a, b, x in ((23.5, 28.4, "¿POR QUÉ LE PIDE ESO?"), (52.5, 56.6, "¿POR QUÉ LO ODIAN TODOS?"), (77.4, 81.7, "¿A QUIÉN VA A ELEGIR?"), (91.0, 93.8, "¿DICE LA VERDAD?"))]+[[T[k][1]+.1, F(122.4)+EX-.05, "PRÓXIMO CAPÍTULO: JESÚS VUELCA LAS MESAS"]]
+    C["intrigas"] = [[F(a), F(b), x] for a, b, x in ((23.5, 28.4, "¿POR QUÉ LE PIDE ESO?"), (52.5, 56.6, "¿POR QUÉ LO ODIAN TODOS?"), (77.4, 81.7, "¿A QUIÉN VA A ELEGIR?"), (91.0, 93.8, "¿DICE LA VERDAD?"))]+[[dict(map(tuple, T))[43]+.1, F(122.4)+EX-.05, "PRÓXIMO CAPÍTULO: JESÚS VUELCA LAS MESAS"]]
     json.dump(C, open(H+"/cfg.json", "w"), ensure_ascii=False, indent=1)
     M = R("sound.json"); g = lambda t: F(t) if isinstance(t, (int, float)) else t; M.update(total=TOT, cta=F(122.55))
     M["sect"] = [[g(a), g(b), c, x] for a, b, c, x in M["sect"]]
