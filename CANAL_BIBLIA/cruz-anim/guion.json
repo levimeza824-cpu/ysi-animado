@@ -1,15 +1,163 @@
-{"cola": 1.9, "lineas": [
-["N", "mark", "Era mediodía. Y de pronto, el cielo se quedó negro. ¿Qué estaba pasando? Ese día tembló la tierra. Y en el templo se rompió algo que nadie podía tocar. Al final te digo qué era.", 0.6],
-["N", "mark", "Jesús camina con una cruz sobre los hombros. Está agotado. Los soldados obligan a un hombre a ayudarlo. Se llama Simón, y solo pasaba por ahí. Llegan a una colina. Hay tres cruces. A cada lado de Jesús, un ladrón. Abajo, algunos se burlan de él.", 0.7],
-["S1", "jesus", "Padre, perdónalos. No saben lo que hacen.", 0.9],
-["N", "mark", "Los está perdonando. A ellos. Uno de los ladrones lo escucha, y algo se le quiebra por dentro.", 0.5],
-["L1", "ladron", "Jesús, acuérdate de mí.", 0.6],
-["S2", "jesus", "Hoy vas a estar conmigo en el paraíso.", 0.9],
-["N", "mark", "Entonces llega la oscuridad. Tres horas sin sol. Al pie de la cruz está María, su mamá. No se ha ido.", 0.7],
-["S3", "jesus", "Padre, en tus manos dejo mi espíritu.", 1.3],
-["N", "mark", "Silencio.", 1.8],
-["N", "mark", "Y la tierra tiembla. Las rocas se parten. Un soldado romano cae de rodillas.", 0.6],
-["R1", "soldado", "De verdad, este hombre era el Hijo de Dios.", 0.9],
-["N", "mark", "¿Y qué se rompió en el templo? Una cortina enorme. Separaba a la gente del lugar más sagrado. Casi nadie podía pasar. Y se rasgó de arriba hacia abajo. Como si Dios dijera: ahora pueden entrar todos.", 0.8],
-["N", "mark", "Dime tú. ¿Qué te cuesta más perdonar? Uno, una mentira. Dos, una traición. Tres, un abandono. Comenta tu número.", 0.6],
-["N", "mark", "Todos creyeron que ahí terminaba la historia. Pero faltaba el tercer día. Suscríbete para ver el final.", 0]]}
+{
+ "cola": 0.7,
+ "max_pausa": 0.15,
+ "max_pausa_dialogo": 0.24,
+ "lineas": [
+  [
+   "N",
+   "mark2",
+   "¿Cuánto pesaba la cruz de Jesús? La cargó herido, sin dormir, y con su mamá llorando detrás. Ese día el sol se apagó. Y en el templo se rompió algo que casi nadie podía tocar. Al final te digo las dos cosas.",
+   0.03
+  ],
+  [
+   "N",
+   "mark2",
+   "Pilato da la orden. Los soldados atan a Jesús a una columna, y lo azotan.",
+   2.3
+  ],
+  [
+   "N",
+   "mark2",
+   "Entre la gente, una mujer se tapa la boca. Es María, su mamá. Luego trenzan una corona. De espinas. Y se la aprietan en la cabeza. Le ponen un manto, y le pegan en la cara.",
+   0.03
+  ],
+  [
+   "R1",
+   "soldado2",
+   "¡Miren! ¡El rey!",
+   0.02
+  ],
+  [
+   "N",
+   "mark2",
+   "Él podía defenderse. Y no dijo nada. Entonces le cargan la cruz en los hombros. Adivina cuánto pesaba, y escríbelo ahora en los comentarios. Detrás van los soldados, con el látigo en la mano.",
+   0.03
+  ],
+  [
+   "R2",
+   "soldado2",
+   "¡Camina!",
+   0.02
+  ],
+  [
+   "N",
+   "mark2",
+   "Y más atrás va María. Lo sigue paso a paso, llorando.",
+   0.03
+  ],
+  [
+   "S1",
+   "jesus2",
+   "No lloren por mí.",
+   0.02
+  ],
+  [
+   "N",
+   "mark2",
+   "Las piernas ya no le dan. Los soldados agarran a un hombre que venía del campo. Se llama Simón. Y termina cargando la cruz de Jesús. Llegan a una colina. Lo acuestan sobre el madero.",
+   5.0
+  ],
+  [
+   "A1",
+   "maria",
+   "¡Hijo mío! ¡Mi niño!",
+   0.02
+  ],
+  [
+   "N",
+   "mark2",
+   "Levantan la cruz. María lo tuvo en sus brazos cuando era un bebé. Y ahora no puede hacer nada.",
+   0.03
+  ],
+  [
+   "S2",
+   "jesus",
+   "Padre, perdónalos. No saben lo que hacen.",
+   0.02
+  ],
+  [
+   "N",
+   "mark2",
+   "A su lado hay dos ladrones. Uno se burla de él. El otro le dice: cállate, él no hizo nada malo.",
+   0.03
+  ],
+  [
+   "K1",
+   "ladron",
+   "Jesús, acuérdate de mí.",
+   0.02
+  ],
+  [
+   "S3",
+   "jesus",
+   "Hoy vas a estar conmigo en el paraíso.",
+   0.02
+  ],
+  [
+   "N",
+   "mark2",
+   "Entonces el sol se apaga. Tres horas de oscuridad. Y Jesús todavía piensa en su mamá. Le pide a su amigo Juan que la cuide.",
+   0.03
+  ],
+  [
+   "S4",
+   "jesus2",
+   "Juan, ahí tienes a tu madre.",
+   0.02
+  ],
+  [
+   "S5",
+   "jesus",
+   "Padre, en tus manos dejo mi espíritu.",
+   0.02
+  ],
+  [
+   "N",
+   "mark",
+   "Y la tierra tiembla. Las rocas se parten.",
+   1.6
+  ],
+  [
+   "R3",
+   "soldado",
+   "De verdad, este hombre era el Hijo de Dios.",
+   0.02
+  ],
+  [
+   "N",
+   "mark2",
+   "Muchos creen que lo mató una lanza. Pero no. Jesús ya había muerto. Un soldado le abrió el costado, y salió sangre y agua.",
+   0.03
+  ],
+  [
+   "N",
+   "mark",
+   "¿Y qué se rompió en el templo? Una cortina enorme. Separaba a la gente del lugar más sagrado. Casi nadie podía pasar. Y se rasgó de arriba hacia abajo. Como si Dios dijera: ahora pueden entrar todos.",
+   0.03
+  ],
+  [
+   "N",
+   "mark2",
+   "¿Y cuánto pesaba la cruz? La Biblia no lo dice. Pero los estudiosos calculan que entera pesaba más de ciento treinta kilos. Solo el madero de arriba, unos cuarenta y cinco. Como cargar un saco de cemento, sin dormir y recién azotado. ¿Acertaste?",
+   0.03
+  ],
+  [
+   "N",
+   "mark",
+   "Dime tú. ¿Qué te cuesta más perdonar? Uno, una mentira. Dos, una traición. Tres, un abandono. Comenta tu número.",
+   0.03
+  ],
+  [
+   "N",
+   "mark2",
+   "En el próximo capítulo, la tumba vacía. Alguien movió la piedra.",
+   0.03
+  ],
+  [
+   "N",
+   "mark3",
+   "Suscríbete y sígueme para que no te pierdas más videos.",
+   0
+  ]
+ ]
+}

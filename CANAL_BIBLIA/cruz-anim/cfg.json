@@ -1,0 +1,108 @@
+{
+ "total": 168.91,
+ "cta": 164.52,
+ "q_at": 9.9,
+ "q_end": 13.7,
+ "franja": "¿QUÉ SE ROMPIÓ EN EL TEMPLO?",
+ "out": "Cruz.mp4",
+ "ganchos": [
+  [
+   0,
+   2.2,
+   "¿CUÁNTO PESABA|LA CRUZ?"
+  ],
+  [
+   4.45,
+   6.2,
+   "SU MAMÁ|IBA DETRÁS"
+  ],
+  [
+   6.75,
+   8.1,
+   "EL SOL|SE APAGÓ"
+  ]
+ ],
+ "intrigas": [
+  [
+   35.4,
+   38.4,
+   "¿POR QUÉ NO SE DEFIENDE?"
+  ],
+  [
+   40.5,
+   44.0,
+   "¿CUÁNTO PESABA? ADIVINA"
+  ],
+  [
+   53.5,
+   56.4,
+   "¿QUIÉN LO VA A AYUDAR?"
+  ],
+  [
+   75.8,
+   78.8,
+   "¿A QUIÉN PERDONA?"
+  ],
+  [
+   115.27,
+   118.67,
+   "¿LO MATÓ LA LANZA?"
+  ],
+  [
+   141.57,
+   144.77,
+   "ENTERA: MÁS DE 130 KILOS"
+  ],
+  [
+   145.07,
+   147.77,
+   "EL MADERO: UNOS 45 KILOS"
+  ],
+  [
+   152.77,
+   159.97,
+   "COMENTA 1, 2 O 3"
+  ],
+  [
+   160.27,
+   164.47,
+   "PRÓXIMO CAPÍTULO: LA TUMBA VACÍA"
+  ]
+ ],
+ "carteles": [],
+ "bub": "SÍGUEME",
+ "suave": 0.34,
+ "sin_transformar": [
+  16,
+  21,
+  23,
+  32,
+  36,
+  41,
+  46,
+  47,
+  50
+ ],
+ "mini": {
+  "l1": "¿Cuánto pesaba",
+  "l2": "LA CRUZ?",
+  "box": "La vida de Jesús · Cap. 7",
+  "img": "1.png",
+  "cara": 0.4,
+  "y": 0.5,
+  "yt": [
+   [
+    "¿CUÁNTO",
+    "c"
+   ],
+   [
+    "PESABA",
+    "c"
+   ],
+   [
+    "LA CRUZ?",
+    "r"
+   ]
+  ]
+ }
+}

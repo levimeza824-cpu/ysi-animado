@@ -44,6 +44,7 @@ def tiempos(H, S):
     ws = json.load(open(H+"/voice/words_scribe.json"))["words"]; lin = json.load(open(H+"/voice/lineas.json")); G = json.load(open(H+"/guion.json"))
     tot = lin[-1][2] + G["cola"]; k = 0; T = []; L = {l[0]: l for l in lin}
     for s in S:
+        if isinstance(s[1], (int, float)): T.append([s[0], float(s[1])]); continue   # plano atado a un segundo fijo (golpes de sonido)
         if s[5] in L: a = L[s[5]][1]; k = next(i for i, w in enumerate(ws) if w["start"] >= a)
         else:
             k0 = k
