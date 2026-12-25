@@ -1,0 +1,21 @@
+{
+"b1": [
+{
+"index": 49,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "2.5D animated film frame, same clean cartoon drawing design as the reference images. (Use the reference sheet only for the art style.) Epic high view of ancient Jerusalem shaking in a huge earthquake under a black midday sky: stone houses and towers lean and crack, a stone arch breaks, dust clouds rise between the streets, tiny people run out, lightning, the great temple in the background with golden light. Jesus is NOT in this scene.  World with true three-dimensional depth: strong separated layers, something blurred in the near foreground, subject in the middle ground, scenery receding far away. Volumetric light beams, floating dust, soft cast shadows, rim light, shallow depth of field, rich stone, wood and fabric textures. Vertical 9:16 cinematic composition, calm empty area in the top quarter, never pitch black. No text, no letters, single image, no panels, family friendly and respectful, no blood, nothing dripping, no open wounds, no nails visible, no wine cups.",
+"medias": [
+{
+"role": "image_references",
+"value": "6048388b-3148-482f-b4d3-9c5fa1f4eab7"
+}
+]
+}
+}
+]
+}
