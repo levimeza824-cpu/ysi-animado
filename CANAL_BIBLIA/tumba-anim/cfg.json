@@ -1,0 +1,112 @@
+{
+ "total": 154.76,
+ "cta": 150.43,
+ "q_at": 10.95,
+ "q_end": 14.4,
+ "franja": "¿QUÉ MENSAJE ESCONDÍA LA FOGATA?",
+ "out": "Tumba.mp4",
+ "ganchos": [
+  [
+   0,
+   1.7,
+   "¿QUIÉN MOVIÓ|LA PIEDRA?"
+  ],
+  [
+   6.0,
+   8.45,
+   "LES PAGARON|PARA MENTIR"
+  ]
+ ],
+ "intrigas": [
+  [
+   16.9,
+   20.5,
+   "¿QUÉ VIERON LOS SOLDADOS?"
+  ],
+  [
+   37.0,
+   40.15,
+   "¿TÚ LES CREERÍAS?"
+  ],
+  [
+   45.95,
+   49.55,
+   "¿QUIÉN ES ESE HOMBRE?"
+  ],
+  [
+   64.7,
+   67.5,
+   "¿POR QUÉ NO LE CREYERON?"
+  ],
+  [
+   78.75,
+   82.5,
+   "¿Y SI TÚ FUERAS TOMÁS?"
+  ],
+  [
+   96.5,
+   101.85,
+   "¿CUÁNTOS PECES? ADIVINA"
+  ],
+  [
+   108.4,
+   111.95,
+   "¿LO VA A PERDONAR?"
+  ],
+  [
+   133.2,
+   135.9,
+   "ERAN 153"
+  ],
+  [
+   138.3,
+   144.8,
+   "COMENTA 1, 2 O 3"
+  ],
+  [
+   144.95,
+   150.3,
+   "PRÓXIMO CAPÍTULO: SUBIÓ AL CIELO"
+  ]
+ ],
+ "carteles": [],
+ "bub": "SÍGUEME",
+ "suave": 0.34,
+ "sin_transformar": [
+  14,
+  18,
+  25,
+  26,
+  28,
+  31,
+  38,
+  41,
+  42,
+  46,
+  57,
+  58,
+  61
+ ],
+ "mini": {
+  "l1": "¿Quién movió",
+  "l2": "LA PIEDRA?",
+  "box": "La vida de Jesús · Cap. 8",
+  "img": "1.png",
+  "cara": 0.4,
+  "y": 0.5,
+  "yt": [
+   [
+    "¿QUIÉN",
+    "c"
+   ],
+   [
+    "MOVIÓ",
+    "c"
+   ],
+   [
+    "LA PIEDRA?",
+    "r"
+   ]
+  ]
+ }
+}

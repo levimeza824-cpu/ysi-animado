@@ -1,19 +1,157 @@
-{"cola": 1.9, "lineas": [
-["N", "mark", "Una piedra gigante. Soldados en la puerta. Y aun así, la tumba amaneció vacía. ¿Cómo? Y el primero en verlo vivo no fue Pedro. Fue la persona a la que nadie le iba a creer. Quédate y te digo quién.", 0.6],
-["N", "mark", "Es domingo. Todavía está oscuro. De pronto, la tierra tiembla, y una luz baja del cielo. La piedra se mueve. Los soldados caen al suelo del susto.", 0.7],
-["N", "mark", "Poco después llega María Magdalena. Ve la entrada abierta. Mira adentro. No hay nadie. Y se pone a llorar. Detrás de ella, un hombre le habla. Ella cree que es el jardinero.", 0.5],
-["S1", "jesus", "¿Por qué lloras?", 0.7],
-["G1", "magdalena", "Se llevaron a mi Señor, y no sé dónde está.", 0.6],
-["N", "mark", "Entonces él dice una sola palabra.", 0.8],
-["S2", "jesus", "María.", 1.2],
-["N", "mark", "Ella conoce esa voz. Se da la vuelta. Es él. ¡Está vivo!", 0.4],
-["G2", "magdalena", "¡Maestro!", 1.0],
-["N", "mark", "Sí. La primera en ver a Jesús vivo fue una mujer. En esa época, a muchas no les creían. Corrió a contarlo, y los discípulos pensaron que eran locuras. Pero era verdad.", 0.8],
-["N", "mark", "Días después, Jesús prepara desayuno junto al lago. Pedro no se atreve a mirarlo. Lo había negado tres veces. Y Jesús le pregunta tres veces lo mismo.", 0.6],
-["S3", "jesus", "Pedro, ¿me quieres?", 0.7],
-["P1", "pedro", "Señor, tú sabes que te quiero.", 0.6],
-["S4", "jesus", "Entonces cuida a mis ovejas.", 0.8],
-["N", "mark", "Una pregunta por cada vez que lo negó. No le reclamó nada. Le dio otra oportunidad.", 0.8],
-["N", "mark", "Tal vez tú también fallaste, y crees que ya es tarde. Mira a Pedro. Para Jesús, tu historia no termina en tu peor día.", 0.5],
-["S5", "jesus", "Yo estoy contigo todos los días.", 0.8],
-["N", "mark", "¿Qué capítulo te tocó más? Comenta el número, del uno al ocho. Y suscríbete, que vienen más historias.", 0]]}
+{
+ "cola": 0.7,
+ "max_pausa": 0.15,
+ "max_pausa_dialogo": 0.24,
+ "lineas": [
+  [
+   "N",
+   "mark",
+   "¿Quién movió la piedra? Había soldados cuidando la tumba. Y aun así, amaneció vacía. A esos soldados les pagaron para mentir. Y días después, Jesús preparó una fogata que escondía un mensaje para Pedro. Al final te digo cuál. Es domingo. Todavía está oscuro. De pronto, la tierra tiembla.",
+   1.7
+  ],
+  [
+   "N",
+   "mark",
+   "Un ángel baja del cielo y hace rodar la piedra. Los soldados caen al suelo, muertos de miedo.",
+   0.03
+  ],
+  [
+   "R1",
+   "soldado",
+   "¡No está! ¡El cuerpo no está!",
+   0.02
+  ],
+  [
+   "N",
+   "mark",
+   "Corren a contarlo. Y los jefes del templo les ponen una bolsa de monedas en la mano.",
+   0.03
+  ],
+  [
+   "C1",
+   "caifas",
+   "Digan que se lo robaron mientras dormían.",
+   0.02
+  ],
+  [
+   "N",
+   "mark",
+   "Piénsalo. Si estaban dormidos, ¿cómo sabían quién fue? Afuera de la tumba, María Magdalena llora. Mira adentro, y solo ve las telas dobladas. Entonces un hombre se le acerca. Ella cree que es el jardinero.",
+   0.03
+  ],
+  [
+   "S1",
+   "jesus",
+   "¿Por qué lloras?",
+   0.17
+  ],
+  [
+   "G1",
+   "magdalena",
+   "Se llevaron a mi Señor, y no sé dónde está.",
+   0.02
+  ],
+  [
+   "N",
+   "mark",
+   "Y él le dice una sola palabra.",
+   0.03
+  ],
+  [
+   "S2",
+   "jesus",
+   "María.",
+   0.02
+  ],
+  [
+   "N",
+   "mark",
+   "Ella conoce esa voz. Se da la vuelta. Es él. Está vivo.",
+   0.03
+  ],
+  [
+   "G2",
+   "magdalena",
+   "¡Maestro!",
+   0.02
+  ],
+  [
+   "N",
+   "mark",
+   "Corre a contarlo. Y los discípulos no le creen. Piensan que son locuras. Esa noche, las puertas están cerradas con llave. Y de repente, Jesús está en medio de ellos. Pero falta uno. Tomás.",
+   0.03
+  ],
+  [
+   "T1",
+   "tomas",
+   "Si no veo sus manos, no lo creo.",
+   0.02
+  ],
+  [
+   "N",
+   "mark",
+   "Ocho días después, Jesús vuelve. Y va directo hacia él.",
+   0.03
+  ],
+  [
+   "S3",
+   "jesus",
+   "Tomás, mira mis manos.",
+   0.02
+  ],
+  [
+   "T2",
+   "tomas",
+   "¡Señor mío, y Dios mío!",
+   0.02
+  ],
+  [
+   "N",
+   "mark",
+   "Una mañana, Pedro y sus amigos vuelven del lago sin un solo pez. Alguien les grita desde la orilla.",
+   0.03
+  ],
+  [
+   "S4",
+   "jesus",
+   "¡Tiren la red al otro lado!",
+   0.02
+  ],
+  [
+   "N",
+   "mark",
+   "La red casi revienta. ¿Cuántos peces había? La Biblia da el número exacto. Escribe el tuyo ahora, antes de que te lo diga. Pedro salta al agua y nada hasta la orilla. Jesús lo espera con pan, pescado y una fogata. Y Pedro baja la mirada. Lo había negado tres veces.",
+   0.03
+  ],
+  [
+   "S5",
+   "jesus",
+   "Pedro, ¿me quieres?",
+   0.02
+  ],
+  [
+   "P1",
+   "pedro",
+   "Señor, tú sabes que te quiero.",
+   0.02
+  ],
+  [
+   "N",
+   "mark",
+   "Se lo pregunta tres veces. Una por cada vez que lo negó.",
+   0.03
+  ],
+  [
+   "S6",
+   "jesus",
+   "Cuida a mis ovejas.",
+   0.02
+  ],
+  [
+   "N",
+   "mark",
+   "¿Y el mensaje de la fogata? Pedro negó a Jesús calentándose junto a unas brasas. Y Jesús lo perdonó junto a otras brasas. Lo llevó de vuelta al lugar donde falló, para empezar de nuevo. ¿Y los peces? Eran ciento cincuenta y tres. ¿Acertaste? Dime tú. ¿Con quién te identificas hoy? Uno, María, que lloraba. Dos, Tomás, que dudaba. Tres, Pedro, que falló. Comenta tu número. En el próximo capítulo, Jesús sube al cielo. Y luego cae fuego sobre sus amigos. Suscríbete y sígueme para que no te pierdas más videos.",
+   0.0
+  ]
+ ]
+}

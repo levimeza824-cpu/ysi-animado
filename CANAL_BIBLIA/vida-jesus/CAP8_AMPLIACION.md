@@ -1,4 +1,4 @@
-# Capítulo 8, "La tumba vacía": guion ampliado (25 dic 2026). PENDIENTE de aprobación del guion y de los créditos
+# Capítulo 8, "La tumba vacía": guion ampliado (25 dic 2026). APROBADO por el usuario y producido (25 dic 2026). Falta su "sí" para publicar
 
 **Título:** Le pagaron a los soldados para mentir 😱 | La vida de Jesús, cap. 8
 
