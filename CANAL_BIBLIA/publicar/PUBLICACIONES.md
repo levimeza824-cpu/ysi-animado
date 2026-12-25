@@ -239,3 +239,5 @@ Todos a las 7 PM Lima (00:00Z del día siguiente). YouTube, Facebook y TikTok co
 | 8 La tumba | dom 3 ene | a74bf018 | 46226e0b | a99cce49 | 0ba0bbf6 |
 
 Cap. 3: rehecho el 24 dic 2026 (2:52, todo animado, dos escenas nuevas, clips emparejados con `_motor/serie/empareja.py`). Aprobado por el usuario y programado de nuevo para 2026-12-30T00:00Z.
+
+Cap. 2: versión nueva lista el 25 dic 2026 (2:00, 13 fotos fijas animadas con 60 créditos, voz sin pausas, avance del cap. 3): `doce-anim/out/Doce_nuevo_portada.mp4`. EN ESPERA del sí del usuario; en Blotato sigue la versión anterior (lun 28 dic).
