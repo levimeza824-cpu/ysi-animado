@@ -1,149 +1,149 @@
 {
- "cola": 1.5,
+ "cola": 0.55,
  "lineas": [
   [
    "N",
    "mark",
    "¿Por cuánto dinero venderías a tu mejor amigo? Judas puso un precio. Treinta monedas de plata. Pero ese número esconde algo terrible. En la ley antigua, ya tenía un significado. Al final te digo cuál.",
-   0.5
+   0.03
   ],
   [
    "N",
    "mark",
    "Faltan pocos días para la fiesta. Jesús cena con sus amigos. De pronto, entra María, con un frasco muy caro. Lo abre, y derrama el perfume a los pies de Jesús. La casa entera huele a flores. Pero alguien aprieta los puños.",
-   0.4
+   0.03
   ],
   [
    "J1",
    "judas",
    "¡Qué desperdicio! Eso se podía vender, y dar el dinero a los pobres.",
-   0.48
+   0.02
   ],
   [
    "N",
    "mark",
    "Suena bonito. Pero Judas no pensaba en los pobres. Pensaba en la bolsa.",
-   0.35
+   0.03
   ],
   [
    "N",
    "mark2",
    "Él cuidaba el dinero del grupo. Y cuando nadie miraba, metía la mano. Un poco hoy, otro poco mañana. Creía que nadie lo sabía.",
-   0.58
+   0.03
   ],
   [
    "S1",
    "jesus",
    "Déjala tranquila. Ella hizo algo hermoso por mí.",
-   0.78
+   0.02
   ],
   [
    "N",
    "mark2",
    "Y pensar que Judas caminó con Jesús durante años. Comió de su pan. Vio enfermos sanar, y una tormenta quedarse quieta. ¿Cómo alguien así llega a traicionar?",
-   0.48
+   0.03
   ],
   [
    "N",
    "mark",
    "Judas baja la mirada. Y esa noche sale solo por las calles oscuras. Se detiene frente a una puerta. Todavía puede regresar. Pero toca.",
-   1.3
+   0.38
   ],
   [
    "C1",
    "caifas",
    "¿Qué quieres?",
-   0.58
+   0.02
   ],
   [
    "J2",
    "judas",
    "¿Cuánto me dan si les entrego a Jesús?",
-   1.0
+   0.02
   ],
   [
    "N",
    "mark",
    "Las monedas caen una por una. Treinta. Judas las guarda, y vuelve con sus amigos como si nada.",
-   0.5
+   0.03
   ],
   [
    "N",
    "mark2",
    "Desde esa noche, Judas solo espera el momento perfecto. Un lugar sin gente. Una noche sin testigos.",
-   0.48
+   0.03
   ],
   [
    "N",
    "mark",
    "Jesús le sonríe. Le guarda un lugar a su lado. Y Judas no puede mirarlo a los ojos.",
-   0.58
+   0.03
   ],
   [
    "N",
    "mark",
    "¿Y qué significaban treinta monedas? En la ley antigua, era lo que se pagaba por un esclavo muerto. Ese fue el precio que le pusieron a Jesús.",
-   0.48
+   0.03
   ],
   [
    "N",
    "mark2",
    "Y hay algo todavía más extraño. Siglos antes, un profeta ya había escrito esa misma cifra.",
-   0.4
+   0.03
   ],
   [
    "P1",
    "profeta",
    "Treinta monedas de plata. Ese fue mi precio.",
-   0.68
+   0.02
   ],
   [
    "N",
    "mark",
    "Después, Judas se arrepintió y quiso devolver el dinero.",
-   0.45
+   0.03
   ],
   [
    "J3",
    "judas2",
    "He pecado. Entregué a un inocente.",
-   0.5
+   0.02
   ],
   [
    "C2",
    "caifas2",
    "¿Y a nosotros qué? Eso es asunto tuyo.",
-   0.58
+   0.02
   ],
   [
    "N",
    "mark",
    "Pero ya era tarde.",
-   0.48
+   0.03
   ],
   [
    "N",
    "mark2",
    "Con ese dinero compraron un terreno para enterrar extranjeros. La gente le puso un nombre: Campo de Sangre.",
-   0.58
+   0.03
   ],
   [
    "N",
    "mark",
    "Dime la verdad. ¿Qué duele más? A, que te robe un extraño. B, que te traicione un amigo. Comenta tu letra.",
-   0.48
+   0.03
   ],
   [
    "N",
    "mark3",
    "En el próximo capítulo, la última cena. Jesús se arrodilla frente a Judas.",
-   0.5
+   0.03
   ],
   [
    "S9",
    "jesus2",
    "Uno de ustedes me va a traicionar.",
-   0.48
+   0.02
   ],
   [
    "N",
@@ -152,5 +152,6 @@
    0
   ]
  ],
- "max_pausa": 0.3
+ "max_pausa": 0.15,
+ "max_pausa_dialogo": 0.24
 }

@@ -1,88 +1,88 @@
 {
- "total": 171.29,
- "cta": 166.1,
- "q_at": 9.6,
- "q_end": 14.6,
+ "total": 147.45,
+ "cta": 143.24,
+ "q_at": 9.05,
+ "q_end": 13.17,
  "franja": "¿QUÉ SE PAGABA CON 30 MONEDAS?",
  "out": "Judas.mp4",
  "ganchos": [
   [
-   0,
-   2.9,
+   0.0,
+   2.84,
    "¿CUÁNTO|VALE UN|AMIGO?"
   ],
   [
-   2.95,
-   4.85,
+   2.88,
+   4.6,
    "ÉL PUSO|UN PRECIO"
   ],
   [
-   6.6,
-   9.4,
+   6.25,
+   8.88,
    "ESE NÚMERO|ESCONDE ALGO|TERRIBLE"
   ]
  ],
  "intrigas": [
   [
-   27.8,
-   30.5,
+   25.58,
+   27.86,
    "¿QUIÉN SE ENOJÓ?"
   ],
   [
-   45.3,
-   48.9,
+   41.02,
+   44.45,
    "¿QUÉ HACÍA A ESCONDIDAS?"
   ],
   [
-   65.0,
-   67.7,
+   57.97,
+   60.02,
    "¿CÓMO LLEGÓ A ESTO?"
   ],
   [
-   74.8,
-   78.5,
+   66.59,
+   69.13,
    "¿SE ARREPENTIRÁ?"
   ],
   [
-   101.8,
-   105.3,
+   88.47,
+   91.21,
    "¿JESÚS YA LO SABÍA?"
   ],
   [
-   105.6,
-   108.0,
+   91.31,
+   93.58,
    "AQUÍ ESTÁ EL SECRETO"
   ],
   [
-   116.4,
-   120.4,
+   101.3,
+   105.15,
    "ESCRITO SIGLOS ANTES"
   ],
   [
-   139.7,
-   143.0,
+   120.98,
+   123.74,
    "¿QUÉ COMPRARON?"
   ],
   [
-   155.3,
-   157.0,
+   133.76999999999998,
+   135.44,
    "COMENTA A o B"
   ],
   [
-   157.3,
-   165.8,
+   135.6,
+   143.13,
    "PRÓXIMO CAPÍTULO: LA ÚLTIMA CENA"
   ]
  ],
  "carteles": [
   [
-   151.2,
-   153.05,
+   130.67,
+   132.35,
    "A UN EXTRAÑO"
   ],
   [
-   153.15,
-   155.2,
+   132.4,
+   133.67,
    "B UN AMIGO"
   ]
  ],
@@ -108,5 +108,16 @@
    ]
   ]
  },
- "bub": "SÍGUEME"
+ "bub": "SÍGUEME",
+ "suave": 0.34,
+ "sin_transformar": [
+  12,
+  15,
+  21,
+  22,
+  46,
+  52,
+  53,
+  54
+ ]
 }
