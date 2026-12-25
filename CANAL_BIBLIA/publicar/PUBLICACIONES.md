@@ -226,15 +226,16 @@ Aprobado por el usuario el 24 dic ("Sí, prográmalo para el 27"). Música actua
 | TikTok (74276, _portada) | 46ecceb9-ef21-4eb6-bc04-8bafcf37c738 |
 | Instagram (93795) | afe087a1-252c-4072-9712-a4649fc3cf3b |
 
-## La vida de Jesús, caps. 2 y 4 a 8 (programados el 24 dic 2026, hora de Lima; pedido del usuario: "Hay que programar los vídeos que faltan")
+## La vida de Jesús, caps. 2 a 8 (programados el 24 dic 2026, hora de Lima; pedido del usuario: "Hay que programar los vídeos que faltan")
 Todos a las 7 PM Lima (00:00Z del día siguiente). YouTube, Facebook y TikTok con `_portada.mp4`; Instagram con portada aparte. Archivos: `publicar/serie_urls.json`.
 | cap. | fecha Lima | YouTube 61878 | Facebook 70152 | TikTok 74276 | Instagram 93795 |
 |---|---|---|---|---|---|
 | 2 Los doce | lun 28 dic | 6a3e7e88 | 353ea4f9 | 8397a032 | e3a8fc80 |
+| 3 Las mesas | mar 29 dic | 952a5690 | 347b534d | f64b5821 | 26cf60c8 |
 | 4 Judas | mié 30 dic | d54b035d | 5eb76008 | 2088e01f | cf631a4b |
 | 5 La cena | jue 31 dic | 053bb1ce | bb383db2 | 746ae23d | dd5a0837 |
 | 6 Pedro y Pilato | vie 1 ene | 28cc06e5 | 96c33582 | 208c9585 | 58cb6d24 |
 | 7 La cruz | sáb 2 ene | ccdff557 | 835fff16 | ea94efbc | 42f9d10c |
 | 8 La tumba | dom 3 ene | a74bf018 | 46226e0b | a99cce49 | 0ba0bbf6 |
 
-**Cap. 3 (las mesas), mar 29 dic: SIN PROGRAMAR.** El video final nunca se armó: faltan 14 clips (hoy son fotos fijas), quitar pausas y alargar la voz (1:54, mínimo 2:00) con avance del cap. 4.
+Cap. 3: la otra sesión lo terminó y entregó el 24 dic (`Mesas.mp4`, 1:54), pero no se subió al repositorio. Se volvió a armar igual con `_motor/serie/armar.sh mesas-anim Mesas 28.35 54.43 87.48 114.41`. Dura menos de 2:00 y algunos planos son imagen con cámara.
