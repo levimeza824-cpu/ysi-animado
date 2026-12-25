@@ -231,11 +231,11 @@ Todos a las 7 PM Lima (00:00Z del día siguiente). YouTube, Facebook y TikTok co
 | cap. | fecha Lima | YouTube 61878 | Facebook 70152 | TikTok 74276 | Instagram 93795 |
 |---|---|---|---|---|---|
 | 2 Los doce | lun 28 dic | 6a3e7e88 | 353ea4f9 | 8397a032 | e3a8fc80 |
-| 3 Las mesas | mar 29 dic | SIN PROGRAMAR: se borraron las 4 publicaciones a pedido del usuario; se rehace el video | | | |
+| 3 Las mesas (nuevo, 2:52) | mar 29 dic | 56e2769f-b7f0-4065-80c0-8f58ccae62fb | ee371b87-68c8-4df6-8e61-cf6857142e65 | efaba76e-1665-488d-9028-acf6e1e1f9ea | 333a4f06-7854-4c1d-b2d4-151be510a107 |
 | 4 Judas | mié 30 dic | d54b035d | 5eb76008 | 2088e01f | cf631a4b |
 | 5 La cena | jue 31 dic | 053bb1ce | bb383db2 | 746ae23d | dd5a0837 |
 | 6 Pedro y Pilato | vie 1 ene | 28cc06e5 | 96c33582 | 208c9585 | 58cb6d24 |
 | 7 La cruz | sáb 2 ene | ccdff557 | 835fff16 | ea94efbc | 42f9d10c |
 | 8 La tumba | dom 3 ene | a74bf018 | 46226e0b | a99cce49 | 0ba0bbf6 |
 
-Cap. 3: la otra sesión lo terminó y entregó el 24 dic (`Mesas.mp4`, 1:54), pero no se subió al repositorio. Se volvió a armar igual con `_motor/serie/armar.sh mesas-anim Mesas 28.35 54.43 87.48 114.41`. Dura menos de 2:00 y algunos planos son imagen con cámara.
+Cap. 3: rehecho el 24 dic 2026 (2:52, todo animado, dos escenas nuevas, clips emparejados con `_motor/serie/empareja.py`). Aprobado por el usuario y programado de nuevo para 2026-12-30T00:00Z.
