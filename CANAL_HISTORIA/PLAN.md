@@ -90,3 +90,6 @@ No se hacen episodios nuevos por ahora. El domingo 27 dic 2026 se revisan las vi
 - ep07 PUBLICADO (24 dic, 11:45 PM Lima): https://www.youtube.com/watch?v=lfy2Fev3ebE · https://facebook.com/reel/2066525144015884/ · https://www.tiktok.com/@historiachuecaoficial/video/7723098065065872660
 - Miniatura siempre (pedido del usuario): portada como primer cuadro en las 3 redes + thumbnailUrl en YouTube. Comprobado en ep07 y ep08.
 - ep09 Avión del Hudson: adelantado (sí del usuario) al sáb 26 dic 7 PM Lima (2026-12-27T00:00Z). Después no queda ningún episodio programado.
+
+## Episodio 11 (pedido del usuario, 25 dic 2026)
+"Hagamos el capítulo siguiente": Gander, guion en `ep11_gander/GUION.md`, en espera de aprobación.
