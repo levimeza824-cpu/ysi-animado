@@ -1,4 +1,4 @@
-# Capítulo 7, "La cruz": guion ampliado (24 dic 2026). PENDIENTE de aprobación del usuario; no gastar créditos todavía
+# Capítulo 7, "La cruz": guion ampliado (24 dic 2026). Guion APROBADO por el usuario; créditos PENDIENTES de su sí
 
 **Título:** El día que el sol se apagó 🌑 | La vida de Jesús, cap. 7
 
@@ -42,7 +42,7 @@
 **NARRADOR:** ¿Y qué se rompió en el templo? Una cortina enorme. Separaba a la gente del lugar más sagrado. Y se rasgó sola, de arriba hacia abajo. Como si Dios dijera: ahora pueden entrar todos.
 
 ## 8. La sorpresa final: ¿cuánto pesaba la cruz?
-**NARRADOR:** ¿Y cuánto pesaba la cruz? La Biblia no lo dice. Pero los estudiosos calculan que entera pesaba más de ciento treinta kilos. Solo el madero de arriba, unos cincuenta. Como cargar un saco de cemento, sin dormir y recién azotado. ¿Acertaste?
+**NARRADOR:** ¿Y cuánto pesaba la cruz? La Biblia no lo dice. Pero los estudiosos calculan que entera pesaba más de ciento treinta kilos. Solo el madero de arriba, unos cuarenta y cinco. Como cargar un saco de cemento, sin dormir y recién azotado. ¿Acertaste?
 
 ## 9. Pregunta para comentar
 **NARRADOR:** Ahora dime tú. ¿Qué te cuesta más perdonar? Uno, una mentira. Dos, una traición. Tres, un abandono. Comenta tu número.
@@ -59,12 +59,16 @@
 
 ## En pantalla
 - Gancho: "EL SOL SE APAGÓ | A MEDIODÍA" · "Y TEMBLÓ | LA TIERRA". Franja (10–15 s): "¿QUÉ SE ROMPIÓ EN EL TEMPLO?"
-- Intrigas: "¿POR QUÉ NO SE DEFIENDE?" · "¿CUÁNTO PESABA? ADIVINA 👇" · "¿QUIÉN LO VA A AYUDAR?" · "¿A QUIÉN PERDONA?" · "¿LO MATÓ LA LANZA?" · "ENTERA: MÁS DE 130 KILOS" · "EL MADERO: UNOS 50 KILOS" · "COMENTA 1, 2 O 3"
+- Intrigas: "¿POR QUÉ NO SE DEFIENDE?" · "¿CUÁNTO PESABA? ADIVINA 👇" · "¿QUIÉN LO VA A AYUDAR?" · "¿A QUIÉN PERDONA?" · "¿LO MATÓ LA LANZA?" · "ENTERA: MÁS DE 130 KILOS" · "EL MADERO: UNOS 45 KILOS" · "COMENTA 1, 2 O 3"
 
 ## Fuentes
 Azotes, manto y corona: Mateo 27:26-31, Juan 19:1-3. Simón: Lucas 23:26. María y Juan al pie de la cruz: Juan 19:25-27. Perdón: Lucas 23:34. Ladrones: Lucas 23:39-43. Oscuridad y últimas palabras: Lucas 23:44-46. Terremoto, cortina y soldado: Mateo 27:51-54. Lanza, sangre y agua: Juan 19:33-34.
-Peso de la cruz: estimación, no dato bíblico. Edwards, Gabel y Hosmer, "On the Physical Death of Jesus Christ", JAMA 1986: madero horizontal 34–57 kg; cruz entera, más de 136 kg. Muchos estudiosos creen que los condenados cargaban solo el madero. Volver a comprobar la fuente antes de grabar.
+Peso de la cruz: estimación, no dato bíblico. Edwards, Gabel y Hosmer, "On the Physical Death of Jesus Christ", JAMA 1986: madero horizontal 34–57 kg; cruz entera, más de 136 kg. Muchos estudiosos creen que los condenados cargaban solo el madero. Comprobado el 24 dic 2026 por búsqueda (reimpresión en catholicculture.org y gracefiber.com; no se pudo abrir el texto completo). Ninguna fuente antigua da el peso: decir siempre "calculan".
 "Hijo mío" (María), "¡Camina!" y el momento exacto en que María llega son recreación: la Biblia no los cuenta. Palabras propias. No se culpa a ningún pueblo.
 
 ## Duración (pedido del usuario, 24 dic 2026)
 Menos de 3:00 siempre, para que YouTube lo tome como Short. Meta: 2:35–2:50; tope 2:55. Medir la voz antes de pedir imágenes.
+
+## Costo estimado (sin gastar todavía)
+- ElevenLabs: unas 1.720 letras nuevas, unos 1.300 créditos. Tope pedido: 1.500. Se reutilizan de `cruz-anim/voice`: ladrón, "Padre, perdónalos", "Hoy vas a estar conmigo", "Padre, en tus manos", soldado de rodillas, cortina y pregunta final.
+- Higgsfield: unos 55 planos animados, unos 320 créditos (el capítulo 6 costó 320,5). Tope pedido: 350.
