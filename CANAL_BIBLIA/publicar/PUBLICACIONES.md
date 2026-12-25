@@ -241,3 +241,5 @@ Todos a las 7 PM Lima (00:00Z del día siguiente). YouTube, Facebook y TikTok co
 Cap. 3: rehecho el 24 dic 2026 (2:52, todo animado, dos escenas nuevas, clips emparejados con `_motor/serie/empareja.py`). Aprobado por el usuario y programado de nuevo para 2026-12-30T00:00Z.
 
 Cap. 2: versión nueva (2:00, sin fotos fijas) aprobada y programada el 25 dic 2026 para 2026-12-29T00:00Z; se borraron las 4 publicaciones viejas (respaldo en `cap2_viejo_25dic.json`).
+
+Cap. 9 "Subió al cielo": el usuario pidió guardarlo para la próxima semana (25 dic 2026). Borrador en `vida-jesus/CAP9_AMPLIACION.md`, sin aprobar ni producir.
