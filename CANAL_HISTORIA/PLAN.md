@@ -93,3 +93,4 @@ No se hacen episodios nuevos por ahora. El domingo 27 dic 2026 se revisan las vi
 
 ## Episodio 11 (pedido del usuario, 25 dic 2026)
 "Hagamos el capítulo siguiente": Gander, guion en `ep11_gander/GUION.md`, en espera de aprobación.
+- ep11 El pueblo que recibió a 6.700 desconocidos (Gander): APROBADO por el usuario el 25 dic 2026 y programado para el dom 27 dic 7 PM Lima (2026-12-28T00:00Z) en YouTube, Facebook y TikTok con su miniatura (schedules YT 9162331, FB 9162327, TT 9162328). Título de YouTube: máximo 100 caracteres.
