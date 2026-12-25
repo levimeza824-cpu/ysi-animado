@@ -61,3 +61,10 @@ Leídas en resúmenes de búsqueda: esta sesión no puede abrir las páginas com
 
 ## Costo estimado (preguntar antes de gastar)
 - Higgsfield: tope 200 créditos (saldo 2.477). ElevenLabs: tope 1.500 (voz de Erick, 1 toma).
+Estado: APROBADO 25 dic 2026 (tope 200 Higgsfield + 1.500 ElevenLabs). Extra pedido: cada personaje habla con su voz y su boca; dramático, ganchos e intriga al inicio.
+
+
+## Notas de producción (25 dic 2026)
+- Duración: 2:49. Los números van en cifras en los subtítulos.
+- **Frases recreadas:** lo que dicen el controlador, el alcalde, el chofer, la vecina, Bonnie, Nick, Diane y la pasajera está escrito con palabras propias a partir de lo que cuentan las fuentes. No son citas textuales.
+- Los planos 5, 11, 17, 47 y 49–52 reutilizan clips (otro trozo o en espejo) para no pasar de los créditos autorizados.

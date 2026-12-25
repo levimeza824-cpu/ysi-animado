@@ -49,3 +49,4 @@ if __name__ == "__main__":
     mini("ep08", "ep08_mineros_chile", "e01.png", "e22.png", "33 MINEROS", "A 700 METROS", "¿CÓMO SALIERON?", 280)
     mini("ep09", "ep09_avion_hudson", "e28.png", "e24.png", "SIN MOTORES", "155 A BORDO", "¿SOBREVIVIERON?", 280)
     mini("ep10", "ep10_antartida", "e03.png", "e02.png", "¿QUÉ HAY", "DETRÁS?", "DEL MURO DE HIELO", 280)
+    mini("ep11", "ep11_gander", "4.png", "2.png", "7.000", "EXTRAÑOS", "¿LES ABRES?", 300)

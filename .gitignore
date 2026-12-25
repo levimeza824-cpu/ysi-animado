@@ -104,3 +104,14 @@ CANAL_BIBLIA/doce-anim/tmpv/
 CANAL_BIBLIA/*-anim/[ap][0-9].mp4
 CANAL_BIBLIA/doce-anim/out/Doce_nuevo*.mp4
 CANAL_BIBLIA/doce-anim/out/Capitulo_2*.mp4
+
+# Historia Chueca ep11: intermedios
+CANAL_HISTORIA/ep11_gander/p[0-9]*
+CANAL_HISTORIA/ep11_gander/*.log
+CANAL_HISTORIA/ep11_gander/voice/*.wav
+CANAL_HISTORIA/ep11_gander/sound/
+CANAL_HISTORIA/ep11_gander/vid/*_orig.mp4
+CANAL_HISTORIA/ep11_gander/vid/*_par.mp4
+CANAL_HISTORIA/ep11_gander/vid/crudo/
+CANAL_HISTORIA/ep11_gander/vid/base*
+CANAL_HISTORIA/ep11_gander/__pycache__/

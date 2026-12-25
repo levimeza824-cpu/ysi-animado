@@ -1,0 +1,66 @@
+{
+ "total": 169.05,
+ "cta": 165.12,
+ "q_at": 17.2,
+ "q_end": 20.85,
+ "franja": "¿QUÉ PASÓ EN EL AVIÓN DE VUELTA?",
+ "bub": "COMENTA 1 O 2",
+ "out": "Gander.mp4",
+ "suave": 0.34,
+ "sin_transformar": [],
+ "carteles": [],
+ "ganchos": [
+  [
+   0,
+   2.55,
+   "¿Y SI LLEGAN|7.000 EXTRAÑOS?"
+  ],
+  [
+   14.65,
+   15.98,
+   "¿LES ABRIRÍAS|LA PUERTA?"
+  ]
+ ],
+ "intrigas": [
+  [
+   31.0,
+   33.9,
+   "¿DÓNDE VAN A ATERRIZAR?"
+  ],
+  [
+   49.6,
+   53.2,
+   "28 HORAS SIN BAJAR"
+  ],
+  [
+   73.75,
+   76.4,
+   "¿DÓNDE GUARDARON LA COMIDA?"
+  ],
+  [
+   86.0,
+   89.9,
+   "¿QUIÉNES FALTABAN?"
+  ],
+  [
+   103.4,
+   107.0,
+   "¿QUÉ PASÓ ENTRE ELLOS DOS?"
+  ],
+  [
+   127.9,
+   131.3,
+   "¿QUÉ DIJO POR EL MICRÓFONO?"
+  ],
+  [
+   142.6,
+   144.5,
+   "DE S/ 50.000 A S/ 3 MILLONES"
+  ],
+  [
+   155.9,
+   161.7,
+   "COMENTA 1 O 2"
+  ]
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "cola": 0.9,
+ "max_pausa": 0.17,
+ "max_pausa_dialogo": 0.24,
+ "lineas": [
+  [
+   "N",
+   "erick",
+   "Imagina que vives en un pueblito, y de pronto el cielo se llena de aviones gigantes. Uno. Diez. ¡Treinta y ocho! Y todos aterrizan en tu casa. Adentro vienen casi siete mil desconocidos. No tienen maletas, ni cama, ni saben dónde están. ¿Tú les abrirías la puerta? Este pueblo lo hizo. Y en el avión de vuelta pasó algo que todavía hoy cambia vidas. Al final te lo cuento. Once de septiembre de dos mil uno. Atacan Estados Unidos, y el país cierra todo su cielo. Cientos de aviones están sobre el océano. No pueden seguir. Y a muchos no les alcanza el combustible para volver. Entonces, treinta y ocho pilotos reciben la misma orden.",
+   0.06
+  ],
+  [
+   "K1",
+   "control",
+   "Todos los aviones, ¡bajen en Gander!",
+   0.08
+  ],
+  [
+   "N",
+   "erick",
+   "Gander. Un pueblo de unos diez mil habitantes, en una isla de Canadá. Los aviones aterrizan uno detrás de otro. Pero nadie puede bajar. Pasan cinco horas. Diez. Hay un avión que espera veintiocho. Y afuera, el alcalde se hace una pregunta.",
+   0.06
+  ],
+  [
+   "A1",
+   "alcalde",
+   "¿Qué hacemos con siete mil personas?",
+   0.08
+  ],
+  [
+   "N",
+   "erick",
+   "La respuesta la dio el pueblo entero. Los choferes de los buses escolares estaban en huelga.",
+   0.06
+  ],
+  [
+   "H1",
+   "chofer",
+   "La huelga puede esperar. ¡Suban, suban!",
+   0.08
+  ],
+  [
+   "N",
+   "erick",
+   "Y manejaron toda la noche. Las escuelas y las iglesias se volvieron dormitorios. Las farmacias regalaron las medicinas. Los vecinos cocinaron tanto que la comida ya no cabía. ¿Sabes dónde la guardaron? En la pista de hockey. ¡El refrigerador más grande del país! Y cuando se acabaron las camas, la gente abrió su propia casa.",
+   0.06
+  ],
+  [
+   "V1",
+   "vecina",
+   "Pasen, báñense. Aquí hay café.",
+   0.08
+  ],
+  [
+   "N",
+   "erick",
+   "Pero alguien se acordó de otros pasajeros. Los que nadie veía. En la bodega de los aviones había perros, gatos, y hasta dos monos bonobo que iban a un zoológico. Una mujer llamada Bonnie se arrastró entre las maletas, en la oscuridad, para llevarles agua y comida.",
+   0.06
+  ],
+  [
+   "B1",
+   "bonnie",
+   "Tranquilo, pequeño. Ya no estás solo.",
+   0.08
+  ],
+  [
+   "N",
+   "erick",
+   "Y en uno de los refugios, un inglés llamado Nick le habló a una desconocida.",
+   0.06
+  ],
+  [
+   "I1",
+   "nick",
+   "¿Puedo usar la cama de al lado?",
+   0.08
+  ],
+  [
+   "Y1",
+   "diane",
+   "Claro. Está libre.",
+   0.08
+  ],
+  [
+   "N",
+   "erick",
+   "Ella era Diane, de Texas. Un año después, se casaron. ¿Y la luna de miel? Volvieron a la isla donde se conocieron. Pasaron unos cinco días, y el cielo se abrió. Había gente de noventa y cinco países. Llegaron como extraños, y se fueron llorando, abrazados. Y ahora sí, el avión de vuelta. En pleno vuelo, una pasajera tomó el micrófono.",
+   0.06
+  ],
+  [
+   "P1",
+   "pasajera",
+   "Hagamos algo por los hijos de esta gente.",
+   0.08
+  ],
+  [
+   "N",
+   "erick",
+   "Pasaron una hoja, asiento por asiento. Al aterrizar, ya habían prometido unos cincuenta mil soles para becas. Ese fondo siguió creciendo. Hoy pasa los tres millones de soles. Y más de trescientos jóvenes han ido a estudiar gracias a él. Todo empezó con un plato de comida, para un desconocido. Ahora dime la verdad. Si siete mil desconocidos llegaran hoy a tu barrio, ¿qué harías? Uno: les abro mi casa. Dos: les llevo comida, pero a mi casa no entran. Comenta uno o dos. Y escribe qué historia quieres ver en el próximo video. Suscríbete y activa la campanita para no perdértelo.",
+   0.06
+  ]
+ ]
+}
