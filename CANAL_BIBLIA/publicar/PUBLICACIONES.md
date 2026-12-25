@@ -230,7 +230,7 @@ Aprobado por el usuario el 24 dic ("Sí, prográmalo para el 27"). Música actua
 Todos a las 7 PM Lima (00:00Z del día siguiente). YouTube, Facebook y TikTok con `_portada.mp4`; Instagram con portada aparte. Archivos: `publicar/serie_urls.json`.
 | cap. | fecha Lima | YouTube 61878 | Facebook 70152 | TikTok 74276 | Instagram 93795 |
 |---|---|---|---|---|---|
-| 2 Los doce | lun 28 dic | 6a3e7e88 | 353ea4f9 | 8397a032 | e3a8fc80 |
+| 2 Los doce (nuevo, 2:00) | lun 28 dic | caff6229-9516-4b55-9959-02f45a639e1a | 94197eb6-80ca-4106-b9db-90816ed455e9 | 6045f3de-f72b-4651-b50c-181a83f3738e | 8b081674-1cbe-422d-a2d4-4e5a1384f326 |
 | 3 Las mesas (nuevo, 2:52) | mar 29 dic | 56e2769f-b7f0-4065-80c0-8f58ccae62fb | ee371b87-68c8-4df6-8e61-cf6857142e65 | efaba76e-1665-488d-9028-acf6e1e1f9ea | 333a4f06-7854-4c1d-b2d4-151be510a107 |
 | 4 Judas | mié 30 dic | d54b035d | 5eb76008 | 2088e01f | cf631a4b |
 | 5 La cena | jue 31 dic | 053bb1ce | bb383db2 | 746ae23d | dd5a0837 |
@@ -240,4 +240,4 @@ Todos a las 7 PM Lima (00:00Z del día siguiente). YouTube, Facebook y TikTok co
 
 Cap. 3: rehecho el 24 dic 2026 (2:52, todo animado, dos escenas nuevas, clips emparejados con `_motor/serie/empareja.py`). Aprobado por el usuario y programado de nuevo para 2026-12-30T00:00Z.
 
-Cap. 2: versión nueva lista el 25 dic 2026 (2:00, 13 fotos fijas animadas con 60 créditos, voz sin pausas, avance del cap. 3): `doce-anim/out/Doce_nuevo_portada.mp4`. EN ESPERA del sí del usuario; en Blotato sigue la versión anterior (lun 28 dic).
+Cap. 2: versión nueva (2:00, sin fotos fijas) aprobada y programada el 25 dic 2026 para 2026-12-29T00:00Z; se borraron las 4 publicaciones viejas (respaldo en `cap2_viejo_25dic.json`).
