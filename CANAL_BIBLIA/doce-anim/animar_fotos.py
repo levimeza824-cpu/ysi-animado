@@ -20,3 +20,7 @@ A = {
 R = [{"index": i, "params": {"model": "seedance_2_0_mini", "resolution": "720p", "aspect_ratio": "9:16", "duration": 4, "generate_audio": False,
       "prompt": MOV+p+" Nobody speaks, mouths closed."+MEND, "medias": [{"role": "start_image", "value": J[str(i)]}]}} for i, p in A.items()]
 json.dump({"c1": R[:7], "c2": R[7:]}, open("clip_req2.json", "w"), ensure_ascii=False)
+B = {6: "The tired fisherman walks slowly along the shore toward the camera, dragging the fishing net that he holds firmly with both hands; the net always stays in his hands, keeps its shape and is empty; he lowers his head and sighs. Mist drifts over the lake, reeds sway, water ripples, the camera moves from the left around him with strong parallax.",
+8: "Jesus finishes stepping into the rocking boat and stands upright on his side of the boat, keeping his balance, one arm open pointing to the lake; his red mantle stays draped over his shoulder exactly as in the first image. The seated fisherman stays on his own side at a clear distance, holding the net, and looks up at him surprised. The boat rocks, water splashes, the camera glides slowly around the boat."}
+R2 = [dict(r, params=dict(r["params"], prompt=MOV+B[r["index"]]+" Nobody speaks, mouths closed."+MEND)) for r in R if r["index"] in B]
+json.dump({"c1": R[:7], "c2": R[7:], "c3": R2}, open("clip_req2.json", "w"), ensure_ascii=False); print(json.dumps(R2, ensure_ascii=False))

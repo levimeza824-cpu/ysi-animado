@@ -1,0 +1,2 @@
+cd "$(dirname "$0")"; E=../_motor/serie/empareja.py
+{ for i in 3 5 6 8 12 13 16 22 26 28 29 34 38; do echo nuevos/$i.mp4 vid/$i.mp4 3.5; done; for i in 1 4 7 11 17 18 21 25 27 30 32 35 36 37 39 41 42; do echo v1/vid/$i.mp4 vid/$i.mp4 3.5; done; echo ../desierto-anim/vid/40.mp4 vid/2.mp4 3.5; for i in 9 15 31; do echo tmpv/$i.mp4 vid/$i.mp4 2; done; } | xargs -P 4 -L 1 python3 $E; cp ../mesas-anim/vid/14.mp4 vid/43.mp4; cp ../mesas-anim/vid/22.mp4 vid/44.mp4; echo FIN

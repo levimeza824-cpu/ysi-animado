@@ -18,10 +18,11 @@ HOOD = "a man seen from behind in the near foreground wearing a dark burgundy ho
 S = [
  (1, "¿Qué", f"Tense dinner by oil lamp light in a stone house: Jesus sits at a low wooden table facing the camera, looking with sad loving eyes at {HOOD}. Bread on the table, other men blurred.",
   "Jesus slowly lifts his sad eyes to the hooded man and offers him a piece of bread across the table; the hidden hand behind the back squeezes the bag of coins; lamp flickers, camera pushes in.", "S", "clip"),
- (2, "Jesús", ("reuse", "../desierto-anim/vid/40.mp4"), "", "", "clip"),
+ (2, "Jesús", ("v", "vid/2.mp4"), "", "", "clip"),
  (3, "y", "Dramatic row of men standing side by side at dusk seen from a low angle, all lit by warm light, but the one in the center is completely in dark shadow, a red glow behind him, face not visible. " + NOJ, "", "S", "foto"),
  (4, "Pero", f"Night street of an ancient town, moonlight: {HOOD.replace('a man seen from behind in the near foreground', 'a man').replace('holding a small leather bag of silver coins behind his back', 'hiding something under his cloak with both arms, a mysterious golden light escaping between the folds')}, walking toward the camera, looking suspicious. " + NOJ,
   "The hooded man walks toward the camera hugging the hidden thing, golden light pulses between the folds of his cloak, he stops and looks over his shoulder, camera moves back slowly.", "S", "clip"),
+ (45, "muy", ("v", "vid/45.mp4"), "", "S", "clip"),   # escena del cap. 3: abre la puerta
  (5, "Al", "Extreme close-up of two hands covering a hidden object under a dark burgundy cloth on a wooden table, golden light leaking between the fingers, lamp blurred in the near foreground. " + NOJ, "", "S", "foto"),
  (6, "Todo", "Spectacular wide view of the lake of Galilee before dawn, violet and orange sky, mist over the water, a small fishing boat alone far away, reeds and nets in the near foreground. " + NOJ, "", "P", "foto"),
  (7, "Pedro", "Tired Peter in a wooden boat at dawn pulling a big fishing net out of the dark water; the net is completely empty, water dripping, lantern on the boat. " + NOJ,
@@ -68,8 +69,10 @@ S = [
   "Jesus looks into the camera with a warm deep gaze and tilts his head slightly, without speaking, wind in his hair, light moves, camera pushes in.", "S", "clip"),
  (38, "A", "A man in a simple tunic walking away through a stone gate at cold blue dusk while his friend stands with his back turned to him, a deep crack of light between the two. " + NOJ, "", "P", "foto"),
  (39, "B", "Two friends in simple tunics giving each other a warm hug at golden sunset on a stone street, forgiving each other, light all around. " + NOJ, "", "P", "foto"),
- (41, "En", "Spectacular action: Jesus in the great courtyard of the ancient Jerusalem temple turning over a wooden merchant table with both hands, hundreds of coins flying toward the camera, white doves flying away, merchants stepping back.",
+ (43, "En", ("v", "vid/43.mp4"), "", "S", "clip"),   # avance: escenas reales del cap. 3
+ (41, "vuelca", "Spectacular action: Jesus in the great courtyard of the ancient Jerusalem temple turning over a wooden merchant table with both hands, hundreds of coins flying toward the camera, white doves flying away, merchants stepping back.",
   "Jesus overturns the heavy table with great strength, coins fly in slow motion toward the camera, white doves take off, merchants run back, dust and sunbeams, camera moves back fast.", "S", "clip"),
+ (44, "Esta", ("v", "vid/44.mp4"), "", "S", "S2x"),
  (42, "Suscríbete", "Jesus walking toward the camera on a road at golden sunrise with his disciples following behind him, Peter and Matthew at his sides, all full of hope.",
   "Jesus and his disciples walk toward the camera with calm smiles, robes move in the wind, dust glows in the sun, camera moves back.", "SPM", "clip"),
 ]

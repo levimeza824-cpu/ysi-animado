@@ -1,3 +1,61 @@
-{"total": 126.54, "cta": 122.55, "q_at": 10.5, "q_end": 15.8, "franja": "¿QUÉ LE CONFIÓ AL TRAIDOR?", "out": "Doce.mp4",
- "ganchos": [[0.0, 3.2, "¿TU AMIGO|TE VA A|TRAICIONAR?"], [3.3, 5.05, "¿LO SENTARÍAS|A TU MESA?"]],
- "carteles": [[112.15, 113.85, "A LO ALEJAS"], [113.9, 116.45, "B OPORTUNIDAD"]]}
+{
+ "total": 120.04,
+ "cta": 116.05,
+ "q_at": 9.78,
+ "q_end": 14.71,
+ "franja": "¿QUÉ LE CONFIÓ AL TRAIDOR?",
+ "out": "Doce.mp4",
+ "ganchos": [
+  [
+   0.0,
+   3.011,
+   "¿TU AMIGO|TE VA A|TRAICIONAR?"
+  ],
+  [
+   3.085,
+   4.59,
+   "¿LO SENTARÍAS|A TU MESA?"
+  ]
+ ],
+ "carteles": [
+  [
+   101.44,
+   102.98,
+   "A LO ALEJAS"
+  ],
+  [
+   103.03,
+   105.415,
+   "B OPORTUNIDAD"
+  ]
+ ],
+ "suave": 0.34,
+ "bub": "SÍGUEME",
+ "intrigas": [
+  [
+   21.715,
+   26.125,
+   "¿POR QUÉ LE PIDE ESO?"
+  ],
+  [
+   47.805,
+   51.905,
+   "¿POR QUÉ LO ODIAN TODOS?"
+  ],
+  [
+   69.545,
+   73.845,
+   "¿A QUIÉN VA A ELEGIR?"
+  ],
+  [
+   82.37,
+   85.086,
+   "¿DICE LA VERDAD?"
+  ],
+  [
+   12.965,
+   115.85000000000001,
+   "PRÓXIMO CAPÍTULO: JESÚS VUELCA LAS MESAS"
+  ]
+ ]
+}

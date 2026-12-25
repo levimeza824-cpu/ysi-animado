@@ -98,3 +98,8 @@ CANAL_BIBLIA/*-anim/img_mej/
 CANAL_BIBLIA/*-anim/sound/gallo.*
 CANAL_BIBLIA/*-anim/sound/alas.*
 CANAL_BIBLIA/*-anim/p[0-9].*
+# capítulo 2: copias de trabajo (v1/vid está en el historial)
+CANAL_BIBLIA/doce-anim/v1/vid/
+CANAL_BIBLIA/doce-anim/tmpv/
+CANAL_BIBLIA/*-anim/[ap][0-9].mp4
+CANAL_BIBLIA/doce-anim/out/Doce_nuevo*.mp4
