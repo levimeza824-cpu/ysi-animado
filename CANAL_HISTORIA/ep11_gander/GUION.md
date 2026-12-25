@@ -68,3 +68,4 @@ Estado: APROBADO 25 dic 2026 (tope 200 Higgsfield + 1.500 ElevenLabs). Extra ped
 - Duración: 2:49. Los números van en cifras en los subtítulos.
 - **Frases recreadas:** lo que dicen el controlador, el alcalde, el chofer, la vecina, Bonnie, Nick, Diane y la pasajera está escrito con palabras propias a partir de lo que cuentan las fuentes. No son citas textuales.
 - Los planos 5, 11, 17, 47 y 49–52 reutilizan clips (otro trozo o en espejo) para no pasar de los créditos autorizados.
+- **Estado: TERMINADO, esperando el "sí" del usuario para programar.** Video con portada: `out/Gander_portada.mp4`; miniaturas en `mini/`. Gasto: 196 créditos de Higgsfield y unos 1.477 de ElevenLabs.
