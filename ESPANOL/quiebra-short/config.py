@@ -4,6 +4,7 @@ TITLE = "¿Qué pasaría si firmas un contrato MILLONARIO… y terminas en la QU
 OUTFILE = "Futbolista_en_quiebra.mp4"
 HOOK = ["¿QUÉ PASARÍA SI FIRMAS", "UN CONTRATO MILLONARIO?"]
 TEASER = ("EN EL PRÓXIMO VIDEO:", "¿CUÁNTO GANA MBAPPÉ MIENTRAS\nTÚ GANAS EL SUELDO MÍNIMO?")
+TAIL = 2.1
 MARKS = (13, 22, 30)
 SEED = 417
 MINOR = True
@@ -11,20 +12,20 @@ GREEN, BLUE = (40, 170, 90, 255), (70, 150, 230, 255)
 ICONS = ["balon", "trofeo", "auto", "casa", "alcancia", ("pila", "pila.png", 12, 420, 360, 10),
          ("billetes", "billetes.png", 14, 560, 300, 4)]
 BOARDS = {
-    "b_sueldo": ("LE PAGAN", "$50.000\nAL MES", GREEN),
+    "b_sueldo": ("LE PAGAN", "S/ 50.000\nAL MES", GREEN),
     "b_carrera": ("UNA CARRERA DURA", "~10 AÑOS", BLUE),
-    "b_negocio": ("NEGOCIO \"SEGURO\"", "−$500.000"),
-    "b_cero": ("A LOS 33 AÑOS", "SUELDO:\n$0"),
+    "b_negocio": ("NEGOCIO \"SEGURO\"", "−S/ 500.000"),
+    "b_cero": ("A LOS 33 AÑOS", "SUELDO:\nS/ 0"),
     "b_4de10": ("EN INGLATERRA", "HASTA\n4 DE 10\nEN QUIEBRA"),
     "b_problema": ("EL PROBLEMA", "CUÁNTO\nSE QUEDABA", BLUE),
     "b_l1": ("LECCIÓN 1", "TU SUELDO\nNO ES ETERNO", BLUE),
     "b_l2": ("LECCIÓN 2", "GUARDA\nPRIMERO", GREEN),
     "b_l3": ("LECCIÓN 3", "SI NO LO\nENTIENDES,\nNO INVIERTAS", BLUE),
-    "b_coment": ("COMENTA", "¿CONOCES\nUN CASO?", BLUE),
+    "b_coment": ("TU PRIMER SUELDO", "A) GASTARLO\nB) GUARDARLO", BLUE),
 }
-CHARTS = {"chart_retiro": ([0, 30], ["ENTRA", "SALE"], (230, 60, 70, 255), "AL RETIRARSE (MILES $ AL MES)")}
+CHARTS = {"chart_retiro": ([0, 30], ["ENTRA", "SALE"], (230, 60, 70, 255), "AL RETIRARSE (MILES S/ AL MES)")}
 WALL = [n + ".png" for n in BOARDS] + ["chart_retiro.png"]
-STICKERS_IMG = [("s50", "$50.000"), ("s500", "−$500.000", (255, 120, 120, 255), "x"), ("s0", "$0", (255, 120, 120, 255), "x")]
+STICKERS_IMG = [("s50", "S/ 50.000"), ("s500", "−S/ 500.000", (255, 120, 120, 255), "x"), ("s0", "S/ 0", (255, 120, 120, 255), "x")]
 STICKERS = [("p5", "s50", 1.8), ("p16", "s500", 1.8), ("p19", "s0", 1.8)]
 STATIONS = {
     "cancha": {"props": [("balon_feliz.png", 0.9, 1.3, -0.4, "azul"), ("trofeo_feliz.png", 1.2, -1.6, -0.5, False)], "face": "happy"},

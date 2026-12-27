@@ -1092,12 +1092,12 @@ def sub_tokens(ws):
         if k + 1 < n and _bare(ws[k]["w"]) == "por" and _bare(ws[k + 1]["w"]) == "ciento":
             txt += "%"; t2 = ws[k + 1]["w"]; punct = t2[len(t2.rstrip(",.:;!?")):]; k += 2
             words_used = ws[i:k]
-        elif k < n and _bare(ws[k]["w"]) in ("pesos", "dólares"):
-            sym = "$" if _bare(ws[k]["w"]) == "pesos" else "US$"
+        elif k < n and _bare(ws[k]["w"]) in ("pesos", "dólares", "soles"):
+            sym = {"pesos": "$", "soles": "S/ "}.get(_bare(ws[k]["w"]), "US$")
             t2 = ws[k]["w"]; punct = t2[len(t2.rstrip(",.:;!?")):]
             txt = sym + txt; k += 1; words_used = ws[i:k]
-        elif k + 2 < n and _bare(ws[k]["w"]) == "de" and _bare(ws[k + 1]["w"]) in ("pesos", "dólares") and "MILL" in txt:
-            sym = "$" if _bare(ws[k + 1]["w"]) == "pesos" else "US$"
+        elif k + 2 < n and _bare(ws[k]["w"]) == "de" and _bare(ws[k + 1]["w"]) in ("pesos", "dólares", "soles") and "MILL" in txt:
+            sym = {"pesos": "$", "soles": "S/ "}.get(_bare(ws[k + 1]["w"]), "US$")
             t2 = ws[k + 1]["w"]; punct = t2[len(t2.rstrip(",.:;!?")):]
             txt = sym + txt; k += 2; words_used = ws[i:k]
         out.append({"w": txt + punct, "s": words_used[0]["s"], "e": words_used[-1]["e"]})

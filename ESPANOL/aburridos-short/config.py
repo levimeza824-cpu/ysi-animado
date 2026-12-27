@@ -1,27 +1,27 @@
-# Short: negocios aburridos que dejan dinero en 2026  (voz: Fernando Martínez)
+# Short: negocios aburridos que dejan dinero  (voz: Fernando Martínez)
 NAME = "aburridos"
-TITLE = "¿Qué pasaría si abres el negocio MÁS ABURRIDO de tu colonia en 2026? 🧺"
+TITLE = "¿Qué pasaría si abres el negocio MÁS ABURRIDO de tu barrio? 🧺"
 OUTFILE = "Negocios_aburridos.mp4"
 HOOK = ["¿QUÉ PASARÍA SI ABRES", "EL NEGOCIO MÁS ABURRIDO?"]
-TEASER = ("EN EL PRÓXIMO VIDEO:", "¿QUÉ PASARÍA SI PONES UNA\nMÁQUINA DE PELUCHES?")
+TEASER = ("EN EL PRÓXIMO VIDEO:", "¿QUÉ PASARÍA SI FIRMAS UN\nCONTRATO MILLONARIO?")
 MARKS = (8, 17, 26)
 SEED = 311
 MINOR = False
 GREEN, BLUE = (40, 170, 90, 255), (70, 150, 230, 255)
 ICONS = ["casa", "auto", "alcancia", "lavadora", "garrafon", "letrero_p", ("pila", "pila.png", 12, 420, 360, 10)]
 BOARDS = {
-    "b_cuenta": ("HAZ LA CUENTA", "6 LAVADORAS\n$40 LA CARGA", BLUE),
-    "b_dia": ("AL DÍA", "$2.400"),
-    "b_mes": ("AL MES", "$72.000"),
-    "b_gastos": ("LUZ, AGUA, RENTA…", "−75 %"),
-    "b_queda": ("TE QUEDA", "$18.000\nAL MES", GREEN),
+    "b_cuenta": ("HAZ LA CUENTA", "6 LAVADORAS\nS/ 15 LA CARGA", BLUE),
+    "b_dia": ("AL DÍA", "S/ 900"),
+    "b_mes": ("AL MES", "S/ 27.000"),
+    "b_gastos": ("LUZ, AGUA, ALQUILER…", "−75 %"),
+    "b_queda": ("TE QUEDA", "S/ 6.750\nAL MES", GREEN),
     "b_secreto": ("EL SECRETO", "COBRAR POCO,\nMUCHAS VECES", GREEN),
     "b_numeros": ("ANTES DE INVERTIR", "HAZ LOS\nNÚMEROS", BLUE),
-    "b_coment": ("COMENTA", "¿CUÁL\nPONDRÍAS?", BLUE),
+    "b_coment": ("COMENTA", "¿QUÉ NEGOCIO\nDE TU BARRIO?", BLUE),
 }
-CHARTS = {"chart_lava": ([72, 18], ["ENTRA", "TE QUEDA"], (40, 170, 90, 255), "MILES DE PESOS AL MES")}
+CHARTS = {"chart_lava": ([27, 6.75], ["ENTRA", "TE QUEDA"], (40, 170, 90, 255), "MILES DE SOLES AL MES")}
 WALL = [n + ".png" for n in BOARDS] + ["chart_lava.png"]
-STICKERS_IMG = [("s2400", "$2.400"), ("s18", "$18.000")]
+STICKERS_IMG = [("s2400", "S/ 900"), ("s18", "S/ 6.750")]
 STICKERS = [("p8", "s2400", 1.8), ("p17", "s18", 2.0)]
 STATIONS = {
     "colonia": {"props": [("lavadora_sobrado.png", 1.2, 1.4, -0.5, "rosa"), ("casa.png", 2.2, -2.2, -1.6, False)], "face": "happy"},
