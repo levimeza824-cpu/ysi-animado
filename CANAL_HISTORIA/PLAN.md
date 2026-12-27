@@ -97,7 +97,7 @@ No se hacen episodios nuevos por ahora. El domingo 27 dic 2026 se revisan las vi
 
 ## Resultados en Facebook (27 dic 2026) y episodio 12
 Vistas: D. B. Cooper 4.965 · Alcatraz 4.794 · mineros 388 · Lustig/Capone 358 · Torre Eiffel 249 · cueva 234 · hermanitos 231 · Yamaguchi 212 · Antártida 198 (Hudson todavía sin datos). **Funcionan los robos y fugas SIN RESOLVER** con pregunta "¿tú qué crees?". YouTube y TikTok no se midieron.
-- ep12: el robo del Museo Gardner (Boston, 1990). Guion aprobado el 27 dic 2026 (`ep12_museo_gardner/GUION.md`). En producción; no programar sin el "sí" del usuario.
+- ep12: el robo del Museo Gardner (Boston, 1990). Guion aprobado el 27 dic 2026 (`ep12_museo_gardner/GUION.md`). Video APROBADO por el usuario el 27 dic 2026 y programado para el lun 28 dic 7 PM Lima (2026-12-29T00:00Z) en YouTube, Facebook y TikTok con su miniatura (envíos YT a49c1fcf-b9f8-4072-9f9d-6dbc52df5f15, FB 3afa4294-23d7-4944-aadb-f2b3be02125f, TT 19b1a03b-b386-4eb3-8999-e9daead12d4e).
 
 ## Resultados en YouTube (26 dic 2026, noche de Lima; vidIQ)
 53 suscriptores (10 el 19 dic) y unas 8.900 vistas. Vistas: #1 2.141 · #2 1.320 · #4 1.224 · #3 1.154 · #8 1.126 (1 día) · #5 1.066 · #9 772 (en 3 h) · #7 28 · #6 19 · #10 6.
