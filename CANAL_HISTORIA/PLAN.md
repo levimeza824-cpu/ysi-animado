@@ -104,3 +104,6 @@ Vistas: D. B. Cooper 4.965 · Alcatraz 4.794 · mineros 388 · Lustig/Capone 358
 - **#10 dura 3:02 y YouTube lo cuenta como video largo, no Short.** Tope del canal: 2:55.
 - En YouTube el tema pesa menos que en Facebook: los rescates #8 y #9 también van bien. Causa de #6 y #7: sin saber.
 - El canal no está conectado a vidIQ: no se ve retención ni de dónde llegan las vistas.
+
+## Episodio 13 (pedido del usuario, 27 dic 2026)
+El sándwich de los 340 millones (robo de diamantes de Amberes, 2003): guion en `ep13_diamantes_amberes/GUION.md`. GUARDADO para continuar el 28 dic 2026 ("guardemos ese guion para mañana"). Falta su visto bueno y la autorización de créditos. Idea de reserva: el túnel del Banco Central de Fortaleza (Brasil, 2005).
