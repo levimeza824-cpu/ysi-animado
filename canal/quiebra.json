@@ -669,7 +669,7 @@
    "out": "cut"
   },
   {
-   "start": 6.5,
+   "start": 6.19,
    "target": "cancha",
    "headWidth": 0.32,
    "yaw": 10,
@@ -691,7 +691,7 @@
    "out": "cut"
   },
   {
-   "start": 8.51,
+   "start": 8.1,
    "anchor": [
     -17.2,
     1.25,
@@ -719,7 +719,7 @@
    "out": "cut"
   },
   {
-   "start": 9.64,
+   "start": 9.13,
    "anchor": [
     -16.2,
     1.9,
@@ -737,7 +737,7 @@
    "out": "cut"
   },
   {
-   "start": 10.19,
+   "start": 9.82,
    "target": "cancha",
    "headWidth": 0.32,
    "yaw": -10,
@@ -761,7 +761,7 @@
    "out": "cut"
   },
   {
-   "start": 10.93,
+   "start": 10.39,
    "anchor": [
     -96.5,
     1.85,
@@ -780,7 +780,7 @@
    "outDur": 0.3
   },
   {
-   "start": 13.5,
+   "start": 12.65,
    "anchor": [
     -10.2,
     1.25,
@@ -808,7 +808,7 @@
    "out": "cut"
   },
   {
-   "start": 13.96,
+   "start": 12.97,
    "anchor": [
     -8.6,
     0.75,
@@ -826,7 +826,7 @@
    "out": "cut"
   },
   {
-   "start": 15.21,
+   "start": 14.25,
    "target": "lujo",
    "headWidth": 0.32,
    "yaw": -10,
@@ -846,7 +846,7 @@
    "out": "cut"
   },
   {
-   "start": 15.52,
+   "start": 14.55,
    "anchor": [
     -8.6,
     0.75,
@@ -864,7 +864,7 @@
    "out": "cut"
   },
   {
-   "start": 15.84,
+   "start": 15.26,
    "anchor": [
     -11.1,
     1.25,
@@ -892,7 +892,7 @@
    "out": "cut"
   },
   {
-   "start": 17.64,
+   "start": 16.84,
    "target": "lujo",
    "headWidth": 0.32,
    "yaw": -10,
@@ -916,7 +916,7 @@
    "out": "cut"
   },
   {
-   "start": 20.73,
+   "start": 19.4,
    "anchor": [
     -10.2,
     1.25,
@@ -942,7 +942,7 @@
    "out": "cut"
   },
   {
-   "start": 21.39,
+   "start": 20.05,
    "anchor": [
     -93.5,
     1.85,
@@ -961,7 +961,7 @@
    "outDur": 0.3
   },
   {
-   "start": 24.24,
+   "start": 22.57,
    "anchor": [
     -3.2,
     1.25,
@@ -989,7 +989,7 @@
    "out": "cut"
   },
   {
-   "start": 26.64,
+   "start": 24.86,
    "anchor": [
     -2.2,
     1.9,
@@ -1008,7 +1008,7 @@
    "outDur": 0.3
   },
   {
-   "start": 28.28,
+   "start": 26.32,
    "anchor": [
     -90.5,
     1.85,
@@ -1023,11 +1023,10 @@
    ],
    "frameY": 0.0,
    "actions": [],
-   "out": "dissolve",
-   "outDur": 0.3
+   "out": "cut"
   },
   {
-   "start": 29.64,
+   "start": 27.5,
    "anchor": [
     3.8,
     1.25,
@@ -1056,7 +1055,7 @@
    "outDur": 0.3
   },
   {
-   "start": 32.13,
+   "start": 29.79,
    "anchor": [
     -87.5,
     1.85,
@@ -1074,7 +1073,7 @@
    "out": "cut"
   },
   {
-   "start": 33.93,
+   "start": 31.21,
    "anchor": [
     -66.5,
     2.05,
@@ -1093,7 +1092,7 @@
    "outDur": 0.3
   },
   {
-   "start": 36.95,
+   "start": 34.05,
    "target": "retiro",
    "headWidth": 0.32,
    "yaw": 10,
@@ -1113,7 +1112,7 @@
    "out": "cut"
   },
   {
-   "start": 37.71,
+   "start": 34.72,
    "anchor": [
     -84.5,
     1.85,
@@ -1132,7 +1131,7 @@
    "outDur": 0.3
   },
   {
-   "start": 43.5,
+   "start": 40.33,
    "anchor": [
     10.8,
     1.25,
@@ -1160,7 +1159,7 @@
    "out": "cut"
   },
   {
-   "start": 44.35,
+   "start": 40.83,
    "target": "leccion",
    "headWidth": 0.32,
    "yaw": -10,
@@ -1183,7 +1182,7 @@
    "outDur": 0.3
   },
   {
-   "start": 45.8,
+   "start": 42.46,
    "anchor": [
     -81.5,
     1.85,
@@ -1202,7 +1201,7 @@
    "outDur": 0.3
   },
   {
-   "start": 47.49,
+   "start": 44.02,
    "anchor": [
     10.8,
     1.25,
@@ -1231,7 +1230,7 @@
    "outDur": 0.3
   },
   {
-   "start": 48.91,
+   "start": 45.36,
    "anchor": [
     -78.5,
     1.85,
@@ -1249,7 +1248,7 @@
    "out": "cut"
   },
   {
-   "start": 51.13,
+   "start": 47.45,
    "anchor": [
     -75.5,
     1.85,
@@ -1267,7 +1266,7 @@
    "out": "cut"
   },
   {
-   "start": 53.29,
+   "start": 49.46,
    "anchor": [
     -72.5,
     1.85,
@@ -1282,10 +1281,34 @@
    ],
    "frameY": 0.0,
    "actions": [],
-   "out": "cut"
+   "out": "dissolve",
+   "outDur": 0.3
   },
   {
-   "start": 55.67,
+   "start": 51.61,
+   "target": "leccion",
+   "headWidth": 0.32,
+   "yaw": -10,
+   "zoom": 12,
+   "pan": [
+    8,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "leccion",
+     "face": "confused",
+     "pose": {
+      "head": 12
+     }
+    }
+   ],
+   "out": "dissolve",
+   "outDur": 0.3
+  },
+  {
+   "start": 53.7,
    "anchor": [
     -69.5,
     1.85,
@@ -1304,7 +1327,7 @@
    "outDur": 0.3
   },
   {
-   "start": 57.56,
+   "start": 57.72,
    "anchor": [
     -17.1,
     1.25,
@@ -1330,7 +1353,7 @@
    "out": "cut"
   },
   {
-   "start": 58.89,
+   "start": 58.73,
    "target": "cancha",
    "headWidth": 0.32,
    "yaw": -10,
@@ -1351,5 +1374,5 @@
    ]
   }
  ],
- "end": 65.09
+ "end": 65.04
 }

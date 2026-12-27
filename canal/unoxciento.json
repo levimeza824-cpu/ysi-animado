@@ -639,7 +639,7 @@
    "outDur": 0.3
   },
   {
-   "start": 5.51,
+   "start": 5.48,
    "anchor": [
     -96.5,
     1.85,
@@ -658,7 +658,7 @@
    "outDur": 0.3
   },
   {
-   "start": 7.65,
+   "start": 7.64,
    "anchor": [
     -10.1,
     1.25,
@@ -686,7 +686,7 @@
    "out": "cut"
   },
   {
-   "start": 10.32,
+   "start": 10.24,
    "target": "habitos",
    "headWidth": 0.32,
    "yaw": 10,
@@ -706,7 +706,7 @@
    "out": "cut"
   },
   {
-   "start": 11.77,
+   "start": 11.72,
    "anchor": [
     -17.2,
     1.25,
@@ -735,7 +735,7 @@
    "outDur": 0.3
   },
   {
-   "start": 13.06,
+   "start": 13.0,
    "anchor": [
     -69.5,
     2.05,
@@ -753,7 +753,7 @@
    "out": "cut"
   },
   {
-   "start": 16.07,
+   "start": 16.04,
    "anchor": [
     -93.5,
     1.85,
@@ -772,7 +772,7 @@
    "outDur": 0.3
   },
   {
-   "start": 19.5,
+   "start": 19.46,
    "target": "mejora",
    "headWidth": 0.32,
    "yaw": 10,
@@ -792,7 +792,7 @@
    "out": "cut"
   },
   {
-   "start": 20.67,
+   "start": 20.32,
    "anchor": [
     -90.5,
     1.85,
@@ -811,7 +811,7 @@
    "outDur": 0.3
   },
   {
-   "start": 21.99,
+   "start": 22.04,
    "anchor": [
     -17.2,
     1.25,
@@ -838,11 +838,10 @@
      "shake": 0.4
     }
    ],
-   "out": "dissolve",
-   "outDur": 0.3
+   "out": "cut"
   },
   {
-   "start": 23.19,
+   "start": 22.88,
    "anchor": [
     -87.5,
     1.85,
@@ -861,7 +860,7 @@
    "outDur": 0.3
   },
   {
-   "start": 25.27,
+   "start": 25.26,
    "target": "mejora",
    "headWidth": 0.32,
    "yaw": 10,
@@ -881,7 +880,7 @@
    "out": "cut"
   },
   {
-   "start": 26.26,
+   "start": 26.24,
    "anchor": [
     -84.5,
     1.85,
@@ -900,7 +899,7 @@
    "outDur": 0.3
   },
   {
-   "start": 28.21,
+   "start": 27.66,
    "anchor": [
     -3.2,
     1.25,
@@ -929,7 +928,7 @@
    "outDur": 0.3
   },
   {
-   "start": 31.7,
+   "start": 31.72,
    "anchor": [
     -81.5,
     1.85,
@@ -947,7 +946,7 @@
    "out": "cut"
   },
   {
-   "start": 34.23,
+   "start": 34.24,
    "anchor": [
     -72.5,
     2.05,
@@ -966,7 +965,7 @@
    "outDur": 0.3
   },
   {
-   "start": 35.91,
+   "start": 35.9,
    "anchor": [
     3.9,
     1.25,
@@ -992,7 +991,7 @@
    "out": "cut"
   },
   {
-   "start": 38.95,
+   "start": 38.92,
    "target": "dinero",
    "headWidth": 0.32,
    "yaw": -10,
@@ -1060,7 +1059,7 @@
    "out": "cut"
   },
   {
-   "start": 49.36,
+   "start": 49.4,
    "target": "habitos",
    "headWidth": 0.32,
    "yaw": 10,
@@ -1081,7 +1080,7 @@
    "outDur": 0.3
   },
   {
-   "start": 51.27,
+   "start": 51.28,
    "anchor": [
     -75.5,
     1.85,
@@ -1100,7 +1099,7 @@
    "outDur": 0.3
   },
   {
-   "start": 53.09,
+   "start": 53.0,
    "anchor": [
     -17.1,
     1.25,
@@ -1126,7 +1125,7 @@
    "out": "cut"
   },
   {
-   "start": 58.33,
+   "start": 58.96,
    "target": "mejora",
    "headWidth": 0.32,
    "yaw": -10,
@@ -1147,5 +1146,5 @@
    ]
   }
  ],
- "end": 62.79
+ "end": 63.45
 }

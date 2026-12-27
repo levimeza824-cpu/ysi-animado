@@ -459,7 +459,7 @@
   },
   {
    "type": "plane",
-   "image": "mil30/cards/b_reto.png",
+   "image": "mil30/cards/b_tu.png",
    "pos": [
     -78.5,
     0.9,
@@ -616,7 +616,7 @@
    "out": "cut"
   },
   {
-   "start": 4.09,
+   "start": 4.0,
    "target": "invierte",
    "headWidth": 0.32,
    "yaw": 10,
@@ -639,7 +639,7 @@
    "outDur": 0.3
   },
   {
-   "start": 5.68,
+   "start": 5.6,
    "anchor": [
     -96.5,
     1.85,
@@ -658,7 +658,7 @@
    "outDur": 0.3
   },
   {
-   "start": 8.77,
+   "start": 8.4,
    "anchor": [
     -10.1,
     1.25,
@@ -687,7 +687,7 @@
    "outDur": 0.3
   },
   {
-   "start": 10.24,
+   "start": 10.0,
    "anchor": [
     -93.5,
     1.85,
@@ -705,7 +705,7 @@
    "out": "cut"
   },
   {
-   "start": 13.52,
+   "start": 13.34,
    "anchor": [
     -90.5,
     1.85,
@@ -724,7 +724,7 @@
    "outDur": 0.3
   },
   {
-   "start": 16.2,
+   "start": 16.12,
    "target": "bolsillo",
    "headWidth": 0.32,
    "yaw": 10,
@@ -746,7 +746,7 @@
    "out": "cut"
   },
   {
-   "start": 17.62,
+   "start": 17.54,
    "anchor": [
     -3.2,
     1.25,
@@ -774,7 +774,7 @@
    "out": "cut"
   },
   {
-   "start": 18.48,
+   "start": 18.09,
    "anchor": [
     -87.5,
     1.85,
@@ -793,7 +793,7 @@
    "outDur": 0.3
   },
   {
-   "start": 20.28,
+   "start": 20.26,
    "target": "crece",
    "headWidth": 0.32,
    "yaw": -10,
@@ -814,7 +814,7 @@
    "outDur": 0.3
   },
   {
-   "start": 21.75,
+   "start": 21.72,
    "anchor": [
     -72.5,
     2.05,
@@ -850,7 +850,7 @@
    "out": "cut"
   },
   {
-   "start": 25.87,
+   "start": 25.96,
    "anchor": [
     -69.5,
     2.05,
@@ -869,7 +869,7 @@
    "outDur": 0.3
   },
   {
-   "start": 28.59,
+   "start": 28.46,
    "target": "crece",
    "headWidth": 0.32,
    "yaw": -10,
@@ -893,7 +893,7 @@
    "out": "cut"
   },
   {
-   "start": 30.62,
+   "start": 31.0,
    "anchor": [
     3.8,
     1.25,
@@ -919,7 +919,7 @@
    "out": "cut"
   },
   {
-   "start": 34.85,
+   "start": 35.52,
    "target": "espera",
    "headWidth": 0.32,
    "yaw": 10,
@@ -940,7 +940,7 @@
    "outDur": 0.3
   },
   {
-   "start": 38.49,
+   "start": 39.22,
    "anchor": [
     -66.5,
     2.05,
@@ -959,7 +959,7 @@
    "outDur": 0.3
   },
   {
-   "start": 40.46,
+   "start": 41.2,
    "anchor": [
     -17.1,
     1.25,
@@ -988,7 +988,7 @@
    "outDur": 0.3
   },
   {
-   "start": 42.29,
+   "start": 43.04,
    "anchor": [
     -81.5,
     1.85,
@@ -1003,11 +1003,10 @@
    ],
    "frameY": 0.0,
    "actions": [],
-   "out": "dissolve",
-   "outDur": 0.3
+   "out": "cut"
   },
   {
-   "start": 43.73,
+   "start": 43.88,
    "target": "invierte",
    "headWidth": 0.32,
    "yaw": -10,
@@ -1028,7 +1027,7 @@
    "outDur": 0.3
   },
   {
-   "start": 45.27,
+   "start": 45.74,
    "anchor": [
     -78.5,
     1.85,
@@ -1046,14 +1045,14 @@
    "out": "cut"
   },
   {
-   "start": 47.88,
+   "start": 48.26,
    "anchor": [
     -75.5,
     1.85,
     -3.0
    ],
    "distance": 4.3,
-   "yaw": -4,
+   "yaw": 4,
    "zoom": 4,
    "pan": [
     0,
@@ -1065,18 +1064,18 @@
    "outDur": 0.3
   },
   {
-   "start": 50.79,
+   "start": 49.54,
    "anchor": [
     -17.1,
     1.25,
     -0.3
    ],
    "distance": 8.0,
-   "yaw": 6,
+   "yaw": -6,
    "pitch": 4,
    "zoom": 9,
    "pan": [
-    10,
+    -10,
     0
    ],
    "frameY": 0.0,
@@ -1091,13 +1090,13 @@
    "out": "cut"
   },
   {
-   "start": 55.24,
+   "start": 54.5,
    "target": "invierte",
    "headWidth": 0.32,
-   "yaw": 10,
+   "yaw": -10,
    "zoom": 12,
    "pan": [
-    -8,
+    8,
     0
    ],
    "actions": [

@@ -32,7 +32,7 @@ STATIONS = {
 }
 SHOTS = [
     ("st", "colonia", {"dist": 8.2, "dx": 0.3, "zoom": 4, "acts": [(0, "colonia", {"face": "happy", "pose": {"armL": 150, "armR": -150}, "hop": 0.12})]}),  # 0 hook
-    ("face", "colonia", {"acts": [(0, "colonia", {"face": "confused", "pose": {"head": 12}})]}),                     # 1 ¿cuánto en 2026?
+    ("face", "colonia", {"acts": [(0, "colonia", {"face": "confused", "pose": {"head": 12}})]}),                     # 1 ¿cuánto al mes?
     ("st", "lava", {"dist": 7.8, "dx": 0.3, "acts": [(0, "lava", {"face": "neutral", "pose": {"armR": -60}})]}),      # 2 nadie sueña
     ("face", "lava", {"acts": [(0, "lava", {"face": "happy", "hop": 0.1})]}),                                        # 3 nadie la pone
     ("wall", "b_cuenta", {}),                                                                                        # 4 haz la cuenta
@@ -63,6 +63,7 @@ SHOTS = [
     ("wall", "b_numeros", {}),                                                                                       # 32
     ("=",),                                                                                                          # 33
     ("wall", "b_coment", {}),                                                                                        # 34
+    ("=",),                                                                                                          # 35 coméntalo
     ("st", "colonia", {"dist": 8.0, "dx": 0.4, "acts": [(0, "colonia", {"face": "happy", "hop": 0.12})]}),            # 35 próximo
     ("=",),                                                                                                          # 36
     ("face", "colonia", {"acts": [(0, "colonia", {"face": "confused", "pose": {"head": 12}})]}),                     # 37

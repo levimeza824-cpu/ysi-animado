@@ -38,7 +38,7 @@ SHOTS = [
     ("st", "invierte", {"dist": 8.2, "dx": 0.3, "zoom": 4, "acts": [(0, "invierte", {"face": "happy", "pose": {"armL": 150, "armR": -150}, "hop": 0.12})]}),  # 0 hook
     ("face", "invierte", {"acts": [(0, "invierte", {"face": "confused", "pose": {"head": 12}})]}),                   # 1 ¿cuánto?
     ("wall", "b_360", {"zoom": 3}),                                                                                  # 2
-    ("st", "bolsillo", {"dist": 7.6, "dx": 0.4, "acts": [(0, "bolsillo", {"face": "neutral", "pose": {"armR": -60}})]}),  # 3 ni un peso más
+    ("st", "bolsillo", {"dist": 7.6, "dx": 0.4, "acts": [(0, "bolsillo", {"face": "neutral", "pose": {"armR": -60}})]}),  # 3 ni un sol más
     ("wall", "b_8", {}),                                                                                             # 4 8 %
     ("=",),                                                                                                          # 5 en promedio
     ("wall", "b_10", {}),                                                                                            # 6 10 años
@@ -58,7 +58,8 @@ SHOTS = [
     ("st", "invierte", {"dist": 7.8, "dx": 0.4, "acts": [(0, "invierte", {"face": "neutral", "pose": {"armR": -60}})]}),  # 20 el truco
     ("wall", "b_truco", {}),                                                                                         # 21
     ("face", "invierte", {"acts": [(0, "invierte", {"face": "happy", "hop": 0.1})]}),                                # 22 no tocarlo
-    ("wall", "b_tu", {"zoom": 3}),                                                                                 # 23 reto terminado
+    ("wall", "b_tu", {"zoom": 3}),                                                                                 # 23 ¿y tú,
+    ("=",),                                                                                                          # 24 cuánto
     ("wall", "b_coment", {}),                                                                                        # 24
     ("st", "invierte", {"dist": 8.0, "dx": 0.4, "acts": [(0, "invierte", {"face": "happy", "hop": 0.12})]}),          # 25 próximo
     ("=",),                                                                                                          # 26

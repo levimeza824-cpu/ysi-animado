@@ -3,7 +3,7 @@ Uso: final_facebook.py <carpeta> <Nombre>          (historia: con la frase de Er
 Lee out/<Nombre>.mp4, voice/voice_full48.wav, voice/words_scribe.json, cfg.json → fb/out/<Nombre>_sigueme.mp4
 1) quita la voz vieja de los últimos segundos (se resta, porque la conocemos exacta) y deja música y efectos;
 2) pone la frase "Sígueme…"; 3) vuelve a dibujar solo el final con el botón azul "+ SÍGUEME"."""
-import json, os, re, subprocess, sys
+import json, os, subprocess, sys
 import numpy as np
 D, N = os.path.abspath(sys.argv[1]), sys.argv[2]
 S = os.path.dirname(os.path.abspath(__file__)); MOT = os.path.dirname(S); R = os.path.dirname(os.path.dirname(MOT)); sr = 48000
@@ -13,10 +13,8 @@ FR = json.load(open(MOT + "/frases/sigueme.json"))["erick" if "HISTORIA" in D el
 F = D + "/fb"; [os.makedirs(F + x, exist_ok=True) for x in ("/out", "/voice")]
 for f in ("vid", "img", "lim", "ref", "times.json"):
     if os.path.exists(f"{D}/{f}") and not os.path.lexists(f"{F}/{f}"): os.symlink("../" + f, f"{F}/{f}")
-t = open(D + "/plan.py").read()
-t = t.replace('"..", "..", "CANAL_BIBLIA"', '"..", "..", "..", "CANAL_BIBLIA"').replace('/../../CANAL_BIBLIA', '/../../../CANAL_BIBLIA')
-t = re.sub(r'"\.\.", "_motor"', '"..", "..", "_motor"', t).replace('/../_motor', '/../../_motor')
-open(F + "/plan.py", "w").write(t)
+# mismo plan del video, leído desde su carpeta
+open(F + "/plan.py", "w").write('import os, sys\n_D = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(1, _D); __file__ = os.path.join(_D, "plan.py")\nexec(compile(open(__file__).read(), __file__, "exec"))\n')
 c = json.load(open(D + "/cfg.json")); base = f"{D}/out/{N}.mp4"
 W = json.load(open(D + "/voice/words_scribe.json")); w = W["words"]
 i = max(k for k, q in enumerate(w) if q["text"].lower().startswith("suscr")); C, prev = w[i]["start"], w[i - 1]["end"]
@@ -26,7 +24,6 @@ m = raw(base); L = m.shape[1]; v = np.pad(v, (0, max(0, L - len(v))))[:L]
 cut = min(range(int((prev - .03) * sr), int((C + .05) * sr), 240), key=lambda j: (v[j:j + 960] ** 2).sum())
 # desfase exacto entre la voz y el video, y ganancia por trocitos
 a0, a1 = int((C - 6) * sr), int(min(w[-1]["end"], L / sr) * sr); mm = m.mean(0)
-lag = max(range(-2500, 2501), key=lambda k: 0) if False else None
 A, B = mm[a0:a1], v[a0:a1]; n = 1 << int(np.ceil(np.log2(2 * len(A)))); cc = np.fft.irfft(np.fft.rfft(A, n) * np.conj(np.fft.rfft(B, n)), n)
 k = int(np.argmax(cc)); lag = k if k < n // 2 else k - n
 vv = np.roll(v, lag); h = int(.08 * sr); g = np.zeros(L); G0 = (A * np.roll(vv[a0:a1], 0)).sum() / (vv[a0:a1] ** 2).sum()
@@ -48,7 +45,7 @@ o += new * G0; pk = np.abs(o[:, cut:]).max(); print("pico", round(pk, 2), "| fra
 write_wav(F + "/voice/mezcla.wav", o)
 w = w[:i] + [dict(text=a, start=round(off + b, 3), end=round(off + e_, 3), type="word", who="N") for a, b, e_ in FR["palabras"]]
 json.dump({**W, "words": w}, open(F + "/voice/words_scribe.json", "w"), ensure_ascii=False)
-c["btn"] = ["SÍGUEME", "SIGUIENDO"]; c.setdefault("suave", 0.0); json.dump(c, open(F + "/cfg.json", "w"), ensure_ascii=False)
+c["btn"] = ["SÍGUEME", "SIGUIENDO"]; c["bub"] = "COMENTA" if "GUEME" in c.get("bub", "").upper() else c.get("bub", "COMENTA"); c.setdefault("suave", 0.0); json.dump(c, open(F + "/cfg.json", "w"), ensure_ascii=False)
 if not c["suave"]: c.pop("suave"); json.dump(c, open(F + "/cfg.json", "w"), ensure_ascii=False)
 fps = eval(subprocess.check_output(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=r_frame_rate", "-of", "csv=p=0", base], text=True).strip().strip(","))
 T0 = int(C - .4); T1 = c["total"]; TM = round((T0 + T1) / 2 * fps) / fps

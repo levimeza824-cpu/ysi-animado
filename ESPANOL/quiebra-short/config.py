@@ -4,7 +4,6 @@ TITLE = "¿Qué pasaría si firmas un contrato MILLONARIO… y terminas en la QU
 OUTFILE = "Futbolista_en_quiebra.mp4"
 HOOK = ["¿QUÉ PASARÍA SI FIRMAS", "UN CONTRATO MILLONARIO?"]
 TEASER = ("EN EL PRÓXIMO VIDEO:", "¿CUÁNTO GANA MBAPPÉ MIENTRAS\nTÚ GANAS EL SUELDO MÍNIMO?")
-TAIL = 2.1
 MARKS = (13, 22, 30)
 SEED = 417
 MINOR = True
@@ -65,7 +64,10 @@ SHOTS = [
     ("wall", "b_l1", {}),                                                                                              # 27
     ("wall", "b_l2", {}),                                                                                              # 28
     ("wall", "b_l3", {}),                                                                                              # 29
-    ("wall", "b_coment", {}),                                                                                          # 30 comenta
+    ("face", "leccion", {"acts": [(0, "leccion", {"face": "confused", "pose": {"head": 12}})]}),                       # 30 tu primer sueldo
+    ("=",),                                                                                                            # 31 ¿qué harías?
+    ("wall", "b_coment", {}),                                                                                          # 32 A o B
+    ("=",), ("=",), ("=",), ("=",),                                                                                    # 33-36
     ("st", "cancha", {"dist": 8.0, "dx": 0.4, "acts": [(0, "cancha", {"face": "happy", "hop": 0.12})]}),               # 31 próximo video
     ("face", "cancha", {"acts": [(0, "cancha", {"face": "confused", "pose": {"head": 12}})]}),                         # 32 ¿cuánto gana Mbappé?
 ]
