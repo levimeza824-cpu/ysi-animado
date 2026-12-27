@@ -35,22 +35,22 @@ def put(im,o,cx,cy,s=1.,a=1.):
     if s!=1: o=o.resize((max(1,int(o.width*s)),max(1,int(o.height*s))),Image.LANCZOS)
     if a<1: o=o.copy(); o.putalpha(o.getchannel("A").point(lambda v:int(v*a)))
     im.alpha_composite(o,(int(cx-o.width/2),int(cy-o.height/2)))
-G=[(pill("¿NO PUEDES DORMIR?",80,R,B),.0,3.5,1130),(pill("¿CUÁNTO VALÍA UN PAJARITO?",54,R,B),6.4,10.6,1460),(pill("¿POR QUÉ SOBRABA UNO?",58,R,B),45.4,48.1,1460)]
-C=[(pill(x,42,(255,255,255,235),(45,32,20,255),22,(28,12)),a,b) for x,a,b in (("Mateo 6:26",22.7,28.6),("Mateo 6:34",30.0,37.2),("Mateo 10:29",39.6,42.0),("Lucas 12:6-7",48.4,55.2))]
-K=pill("ESCRÍBEME QUÉ TE PREOCUPA",54,Y,(20,20,20,255),40)
+G=[(pill("¿SIENTES QUE\nME FALLASTE?",80,R,B),.0,3.4,1100),(pill("¿QUÉ HABÍA EN ESA FOGATA?",54,R,B),7.9,12.2,1460),(pill("¿PUEDES PERDONARTE?",58,R,B),29.0,32.2,1460),(pill("CASI NADIE LO NOTA",58,R,B),40.9,43.4,1460)]
+C=[(pill(x,42,(255,255,255,235),(45,32,20,255),22,(28,12)),a,b) for x,a,b in (("Juan 18:18",16.6,19.6),("Lucas 22:61-62",20.0,24.4),("Juan 21:9",38.2,40.6),("Juan 21:9",43.8,47.2),("Juan 21:15-17",47.7,55.8))]
+K=pill("¿QUÉ CAMBIARÍAS? COMENTA",54,Y,(20,20,20,255),40)
 def boton(si):
     w,h=620,140; im=Image.new("RGBA",(w+40,h+40)); s=Image.new("RGBA",im.size); ImageDraw.Draw(s).rounded_rectangle((22,28,22+w,28+h),70,fill=(0,0,0,150)); im.alpha_composite(s.filter(ImageFilter.GaussianBlur(10)))
     d=ImageDraw.Draw(im); d.rounded_rectangle((20,20,20+w,20+h),70,fill=(70,75,85,255) if si else (24,119,242,255)); f=ft(66); tx="SIGUIENDO" if si else "SÍGUEME"; x=20+92; y=20+h//2
     if si: d.line([(x-26,y+2),(x-6,y+24),(x+30,y-22)],fill=B,width=12,joint="curve")
     else: d.line([(x-28,y),(x+28,y)],fill=B,width=13); d.line([(x,y-28),(x,y+28)],fill=B,width=13)
     d.text((20+150+(w-180)/2,y),tx,font=f,fill=B,anchor="mm"); return im
-B0,B1=boton(0),boton(1); TB=66.75
+B0,B1=boton(0),boton(1); TB=69.55
 def capas(im,t):
     for o,a,b,y in G:
         if a<=t<=b: put(im,o,W/2,y,(1. if a==0 and t<.3 else pop((t-a)/.4) if a else 1.)*(1-ease((t-b+.3)/.3))*(1+.015*math.sin(t*5)))
     for o,a,b in C:
         if a<=t<=b: k=min(ease((t-a)/.4),1-ease((t-b+.4)/.4)); put(im,o,W/2,1450+20*(1-k),1.,k)
-    if 59.9<=t<=66.6: put(im,K,W/2,1460,pop((t-59.9)/.45)*(1-ease((t-66.3)/.3))*(1+.02*math.sin(t*5)))
+    if 63.8<=t<=69.4: put(im,K,W/2,1460,pop((t-63.8)/.45)*(1-ease((t-69.1)/.3))*(1+.02*math.sin(t*5)))
     if t>=TB:
         u=t-TB; put(im,B1 if u>1.1 else B0,W/2,1470,pop(u/.45)*(1+(.08*math.sin((u-1.1)/.25*math.pi) if 0<u-1.1<.25 else 0)))
         if .35<u<1.7:

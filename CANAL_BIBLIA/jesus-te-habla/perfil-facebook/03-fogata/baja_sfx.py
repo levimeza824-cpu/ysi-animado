@@ -1,6 +1,6 @@
 import re,glob,os,subprocess
 from concurrent.futures import ThreadPoolExecutor
-N={"ac1a28ac":"ovejas","3bf10e3e":"pajarito","8e9b11ca":"alas","ee73b91e":"lluvia","c1cf6213":"noche","aba345d3":"moneda"}
+N={"951f2f06":"fuego","f1d1e9ce":"olas","8b66c4dd":"gallo","1bf59ce3":"lluvia","0a9069af":"brasa","0884fd28":"ovejas"}
 t=open(max(glob.glob("/root/.claude/projects/*/*.jsonl"),key=os.path.getmtime)).read().replace('\\"','"')
 U={a:u for a,u in re.findall(r'"id":"epidemic_sound:([0-9a-f]{8})[^"]*","provider":"epidemic_sound","url":"([^"]+)"',t)}
 def g(k):

@@ -1,7 +1,7 @@
 """sonido.py: voz + música + ambientes reales -> tmp/mix.wav"""
 import subprocess
 from plan import TOTAL
-E=[("ovejas",20,31.4,6.1,-17,1),("ovejas",60,62.1,7.4,-15,1),("noche",5,12.0,9.6,-19,1),("alas",2,21.5,3.6,-17,.6),("pajarito",0,5.9,2,-20,.1),("pajarito",0,25.2,2,-18,.1),("pajarito",0,40.3,2,-19,.1),("moneda",0,37.6,2,-16,.05),("lluvia",10,46.0,4.6,-19,.6),("pajarito",0,49.6,2,-21,.1)]
+E=[("fuego",10,0,4.9,-15,.4),("olas",20,4.3,8.4,-22,.6),("fuego",40,16.0,3.6,-19,.4),("fuego",50,19.3,2.9,-22,.3),("gallo",0,21.3,2.45,-17,.1),("lluvia",30,22.0,3.0,-19,.4),("olas",60,32.3,8.6,-20,.6),("brasa",20,37.9,3.0,-19,.3),("fuego",70,40.6,6.9,-19,.5),("olas",90,47.2,5.0,-22,.5),("ovejas",5,52.0,4.3,-17,.6),("ovejas",30,61.7,10,-19,1)]
 c=["ffmpeg","-v","error","-y","-i","voice/voice.wav","-i","../../../_motor/musica/jesus_te_habla_B.mp3"]; f=["[0]aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-15:TP=-2:LRA=7,aresample=48000[v]",f"[1]atrim=0:{TOTAL},asetpts=PTS-STARTPTS,loudnorm=I=-26:TP=-6,aresample=48000,afade=t=in:d=0.6,afade=t=out:st={TOTAL-2}:d=2[m]"]; L="[v][m]"
 for i,(n,ss,t,d,db,fa) in enumerate(E):
     c+=["-ss",str(ss),"-t",str(d),"-i",f"sound/{n}.wav"]; f.append(f"[{i+2}]aformat=channel_layouts=stereo,volume={db}dB,afade=t=in:d={fa},afade=t=out:st={max(0,d-fa):.2f}:d={fa},adelay={int(t*1000)}:all=1[e{i}]"); L+=f"[e{i}]"
