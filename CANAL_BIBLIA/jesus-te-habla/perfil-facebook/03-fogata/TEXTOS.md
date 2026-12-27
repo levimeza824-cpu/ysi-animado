@@ -1,5 +1,5 @@
 # Mensaje 3: La segunda fogata (perfil personal de Facebook, sube el usuario a mano)
-Archivo: `Fogata_portada.mp4` (lleva la miniatura A al inicio). Fecha sugerida: jue 31 dic 2026, 7 PM Lima. Marcar "contenido hecho con IA".
+Archivo: `Fogata_v2.mp4` (lleva la miniatura A al inicio). Fecha sugerida: jue 31 dic 2026, 7 PM Lima. Marcar "contenido hecho con IA".
 
 ¿Sientes que le fallaste a Dios y que ya es tarde para volver? 🔥
 Pedro también lo pensó… hasta que vio lo que Jesús había preparado en la orilla.

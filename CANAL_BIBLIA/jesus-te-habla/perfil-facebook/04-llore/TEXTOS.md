@@ -1,5 +1,5 @@
 # Mensaje 4: Yo también lloré (perfil personal de Facebook, sube el usuario a mano)
-Archivo: `Llore_portada.mp4` (lleva la miniatura A al inicio). Fecha sugerida: sáb 2 ene 2027, 7 PM Lima. Marcar "contenido hecho con IA".
+Archivo: `Llore_v2.mp4` (lleva la miniatura A al inicio). Fecha sugerida: sáb 2 ene 2027, 7 PM Lima. Marcar "contenido hecho con IA".
 
 ¿Hay una silla vacía en tu casa? 🕊️
 Jesús también lloró por alguien que amaba… y lo que casi nadie piensa es lo que Él ya sabía en ese momento.

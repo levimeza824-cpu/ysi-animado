@@ -2,6 +2,7 @@
 import sys,os,json,math,subprocess,numpy as np
 from PIL import Image,ImageDraw,ImageFont,ImageFilter
 from plan import S,XF,TOTAL
+sys.path.insert(0,'..'); import mejora as ME
 W,H,F=1080,1920,24; FB="/usr/share/fonts/opentype/inter/Inter-Bold.otf"; ft=lambda n:ImageFont.truetype(FB,n)
 Y,B,R=(255,214,0,255),(255,255,255,255),(215,25,35,255); os.makedirs("tmp",exist_ok=True)
 ease=lambda x:(lambda x:x*x*(3-2*x))(min(max(x,0.),1.))
@@ -35,7 +36,8 @@ def put(im,o,cx,cy,s=1.,a=1.):
     if s!=1: o=o.resize((max(1,int(o.width*s)),max(1,int(o.height*s))),Image.LANCZOS)
     if a<1: o=o.copy(); o.putalpha(o.getchannel("A").point(lambda v:int(v*a)))
     im.alpha_composite(o,(int(cx-o.width/2),int(cy-o.height/2)))
-G=[(pill("¿NO PUEDES DORMIR?",80,R,B),.0,3.5,1130),(pill("¿CUÁNTO VALÍA UN PAJARITO?",54,R,B),6.4,10.6,1460),(pill("¿POR QUÉ SOBRABA UNO?",58,R,B),45.4,48.1,1460)]
+HK=ME.titulo([("¿NO PUEDES",150,(255,255,255,255)),("DORMIR?",190,(255,60,60,255))]); HY,CX,CY=1075,540,560; SI=(11.0,15.2)
+G=[(pill("¿CUÁNTO VALÍA UN PAJARITO?",54,R,B),6.4,10.6,1460),(pill("¿POR QUÉ SOBRABA UNO?",58,R,B),45.4,48.1,1460)]
 C=[(pill(x,42,(255,255,255,235),(45,32,20,255),22,(28,12)),a,b) for x,a,b in (("Mateo 6:26",22.7,28.6),("Mateo 6:34",30.0,37.2),("Mateo 10:29",39.6,42.0),("Lucas 12:6-7",48.4,55.2))]
 K=pill("ESCRÍBEME QUÉ TE PREOCUPA",54,Y,(20,20,20,255),40)
 def boton(si):
@@ -57,7 +59,7 @@ def capas(im,t):
             k=ease((u-.35)/.7); x,y=W/2+300+(1-k)*170,1510+(1-k)*140; ov=Image.new("RGBA",im.size); d=ImageDraw.Draw(ov); r=36; d.ellipse((x-r,y-r,x+r,y+r),fill=(255,255,255,235),outline=(0,0,0,90),width=4)
             if u>1.1: q=36+130*(u-1.1); d.ellipse((x-q,y-q,x+q,y+q),outline=(255,255,255,int(max(0,210*(1-(u-1.1)/.6)))),width=6)
             im.alpha_composite(ov)
-    subs(im,t)
+    subs(im,t); ME.gancho(im,HK,t,HY,put); ME.sigue(im,t,*SI,put)
 yy,xx=np.mgrid[0:H,0:W]; VI=(1-.22*np.clip(np.hypot((xx-W/2)/(W*.75),(yy-H/2)/(H*.62))-.55,0,1))[...,None].astype(np.float32)
 SB=(1-.34*np.exp(-((yy-1370)/170.)**2))[...,None].astype(np.float32)   # leve sombra tras los textos
 def lector(n,ss=0):
@@ -76,7 +78,7 @@ def tramo(i0,i1,emite):
             a0=max(0,a-XF/2); b0=b+XF/2 if b<TOTAL else b+.1
             if a0<=t+1e-6<b0-1e-6:
                 if n not in L: L[n]=lector(n,max(0,round((t-a0)*F)/F))
-                act.append((n,a0,L[n][0]()))
+                fr=L[n][0](); act.append((n,a0,np.asarray(ME.zoom(Image.fromarray(fr),t,CX,CY)) if n==1 else fr))
             elif n in L and L[n]: L[n][1].kill(); L[n]=0
         x=act[0][2].astype(np.float32)
         if len(act)>1: k=ease((t-act[1][1]+.02)/XF); x=x*(1-k)+act[1][2]*k
