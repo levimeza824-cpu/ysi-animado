@@ -69,5 +69,5 @@ SHOTS = [
     ("wall", "b_coment", {}),                                                                                          # 32 A o B
     ("=",), ("=",), ("=",), ("=",),                                                                                    # 33-36
     ("st", "cancha", {"dist": 8.0, "dx": 0.4, "acts": [(0, "cancha", {"face": "happy", "hop": 0.12})]}),               # 31 próximo video
-    ("face", "cancha", {"acts": [(0, "cancha", {"face": "confused", "pose": {"head": 12}})]}),                         # 32 ¿cuánto gana Mbappé?
+    ("wall", "b_coment", {}),   # última toma: tarjeta (el adelanto no tapa la cara)
 ]

@@ -60,5 +60,5 @@ SHOTS = [
     ("wall", "b_coment", {}),                                                                                        # 27
     ("st", "mejora", {"dist": 8.0, "dx": 0.4, "acts": [(0, "mejora", {"face": "happy", "hop": 0.12})]}),              # 28 próximo
     ("=",),                                                                                                          # 29
-    ("face", "mejora", {"acts": [(0, "mejora", {"face": "confused", "pose": {"head": 12}})]}),                       # 30
+    ("wall", "b_coment", {}),   # última toma: tarjeta (el adelanto no tapa la cara)
 ]

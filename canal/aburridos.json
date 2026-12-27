@@ -1131,28 +1131,25 @@
      "hop": 0.12
     }
    ],
-   "out": "cut"
+   "out": "dissolve",
+   "outDur": 0.3
   },
   {
    "start": 59.82,
-   "target": "colonia",
-   "headWidth": 0.32,
-   "yaw": -10,
-   "zoom": 12,
-   "pan": [
-    8,
-    0
+   "anchor": [
+    -75.5,
+    1.85,
+    -3.0
    ],
-   "actions": [
-    {
-     "at": 0,
-     "who": "colonia",
-     "face": "confused",
-     "pose": {
-      "head": 12
-     }
-    }
-   ]
+   "distance": 4.3,
+   "yaw": -4,
+   "zoom": 4,
+   "pan": [
+    0,
+    6
+   ],
+   "frameY": 0.0,
+   "actions": []
   }
  ],
  "end": 64.81

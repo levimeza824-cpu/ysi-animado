@@ -1354,24 +1354,20 @@
   },
   {
    "start": 58.73,
-   "target": "cancha",
-   "headWidth": 0.32,
-   "yaw": -10,
-   "zoom": 12,
-   "pan": [
-    8,
-    0
+   "anchor": [
+    -69.5,
+    1.85,
+    -3.0
    ],
-   "actions": [
-    {
-     "at": 0,
-     "who": "cancha",
-     "face": "confused",
-     "pose": {
-      "head": 12
-     }
-    }
-   ]
+   "distance": 4.3,
+   "yaw": -4,
+   "zoom": 4,
+   "pan": [
+    0,
+    6
+   ],
+   "frameY": 0.0,
+   "actions": []
   }
  ],
  "end": 65.04
