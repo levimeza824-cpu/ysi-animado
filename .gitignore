@@ -132,3 +132,7 @@ CANAL_BIBLIA/jesus-te-habla/perfil-facebook/*/sound/
 CANAL_BIBLIA/jesus-te-habla/perfil-facebook/*/tmp/
 CANAL_HISTORIA/*/vid/crudo/
 CANAL_HISTORIA/ep13_diamantes_amberes/out/Diamantes.mp4
+CANAL_HISTORIA/*/fb/sound/
+CANAL_HISTORIA/*/fb/p[0-9]*
+CANAL_HISTORIA/*/fb/*.log
+CANAL_HISTORIA/*/fb/voice/*.wav

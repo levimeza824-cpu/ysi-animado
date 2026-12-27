@@ -66,16 +66,18 @@ def button(subscribed):
     ImageDraw.Draw(sh).rounded_rectangle((24, 30, 24 + w, 30 + h), 75, fill=(0, 0, 0, 140))
     im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(10)))
     d = ImageDraw.Draw(im)
-    col = (90, 90, 96, 255) if subscribed else (225, 30, 40, 255)
+    col = (90, 90, 96, 255) if subscribed else ((24, 119, 242, 255) if CFG.get("btn") else (225, 30, 40, 255))
     d.rounded_rectangle((20, 20, 20 + w, 20 + h), 75, fill=col)
     # ícono: campana (sin suscribir: triángulo de play)
     cx, cy = 20 + 95, 20 + h // 2
     if subscribed:
         d.line([(cx - 26, cy + 2), (cx - 6, cy + 24), (cx + 30, cy - 22)], fill=(255, 255, 255, 255), width=12, joint="curve")
+    elif CFG.get("btn"):   # Facebook: signo +
+        d.line([(cx - 30, cy), (cx + 30, cy)], fill=(255, 255, 255, 255), width=14); d.line([(cx, cy - 30), (cx, cy + 30)], fill=(255, 255, 255, 255), width=14)
     else:
         d.rounded_rectangle((cx - 42, cy - 30, cx + 42, cy + 30), 16, fill=(255, 255, 255, 255))
         d.polygon([(cx - 12, cy - 16), (cx - 12, cy + 16), (cx + 16, cy)], fill=col)
-    txt = "SUSCRITO" if subscribed else "SUSCRÍBETE"
+    txt = CFG.get("btn", ["SUSCRÍBETE", "SUSCRITO"])[int(subscribed)]   # Facebook: ["SÍGUEME", "SIGUIENDO"]
     tw = d.textlength(txt, font=F_BTN)
     d.text((20 + 165 + (w - 185 - tw) / 2, cy - 40), txt, font=F_BTN, fill=(255, 255, 255, 255))
     return im

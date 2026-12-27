@@ -1,0 +1,3 @@
+# final "SÍGUEME" para Facebook: 0–164 s del video normal + trozo nuevo + sonido nuevo + miniatura al inicio
+V="[0:v]trim=end_frame=3936,setpts=PTS-STARTPTS,setsar=1[c];[1:v]setsar=1[d];[2:v]setsar=1[e];[3:v]scale=1080:1920,setsar=1,format=yuv420p[m];[m][c][d][e]concat=n=4:v=1:a=0[v];[4:a]adelay=208:all=1,alimiter=limit=0.8:level=false[a]"
+ffmpeg -v error -y -i ../out/Diamantes.mp4 -i p5.mp4 -i p6.mp4 -loop 1 -framerate 24 -t 0.208 -i ../out/mini_vertical.jpg -i sound/mix.wav -filter_complex "$V" -map "[v]" -map "[a]" -c:v libx264 -preset veryfast -crf 20 -maxrate 4300k -bufsize 8M -c:a aac -b:a 192k -movflags +faststart -shortest out/Diamantes_sigueme.mp4; echo LISTO
