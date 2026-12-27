@@ -1,6 +1,6 @@
 # ¿Cuánto vale un pajarito?: texto para el perfil de Facebook
 
-Subir **Pajarito_portada.mp4** como reel, a mano, y activar la etiqueta de contenido creado con IA.
+Subir **Pajarito_v2.mp4** como reel, a mano, y activar la etiqueta de contenido creado con IA.
 
 ```
 ¿Otra vez no puedes dormir pensando en las deudas? 🕊️
