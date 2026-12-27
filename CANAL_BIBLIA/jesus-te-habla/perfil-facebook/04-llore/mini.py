@@ -7,9 +7,9 @@ def hacer(img,sal,L1,L2):
     y=1130
     for t,n,c in L1:
         while d.textlength(t,font=f(n))>930: n-=2
-        d.text((W/2,y),t,font=f(n),fill=c,anchor="mt",stroke_width=9,stroke_fill=(0,0,0)); y+=int(n*1.12)
+        d.text((W/2,y),t,font=f(n),fill=c,anchor="mt",stroke_width=9,stroke_fill=(0,0,0)); y+=int(n*1.24)
     n=54; w=d.textlength(L2,font=f(n))
     d.rounded_rectangle((W/2-w/2-34,y+22,W/2+w/2+34,y+22+96),22,fill=(255,214,0)); d.text((W/2,y+70),L2,font=f(n),fill=(20,20,20),anchor="mm")
     im.save(sal,quality=93)
-hacer("img/1.png","mini/mini_A.jpg",[("¿SIENTES QUE",112,(255,255,255)),("ME FALLASTE?",130,(255,60,60))],"NO ES TARDE PARA VOLVER")
-hacer("img/10.png","mini/mini_B.jpg",[("¿YA ES TARDE",112,(255,255,255)),("PARA VOLVER?",130,(255,60,60))],"ESCUCHA ESTE MENSAJE")
+hacer("img/10.png","mini/mini_A.jpg",[("¿EXTRAÑAS",124,(255,255,255)),("A ALGUIEN?",140,(255,60,60))],"JESÚS TAMBIÉN LLORÓ")
+hacer("img/1.png","mini/mini_B.jpg",[("¿HAY UNA SILLA",112,(255,255,255)),("VACÍA?",150,(255,60,60))],"ESTE MENSAJE ES PARA TI")
