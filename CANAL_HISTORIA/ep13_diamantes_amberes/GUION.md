@@ -1,6 +1,6 @@
 # Historia Chueca #13: El sándwich de los 340 millones (Amberes, Bélgica, 2003)
 
-**Estado:** BORRADOR (27 dic 2026). Falta el visto bueno del usuario. No se ha gastado ningún crédito.
+**Estado:** guion APROBADO por el usuario (27 dic 2026), con topes de 230 créditos de Higgsfield y 1.700 de ElevenLabs. Gastado: 0. El usuario pidió guardarlo: la producción empieza el 28 dic 2026, cuando avise. No programar sin su "sí" al video terminado.
 **Título YouTube:** Robaron la bóveda más segura… y los atrapó un sándwich | Historia Chueca #13
 **Duración objetivo:** 2:45–2:55 (tope 2:55). Erick narra, 1 toma. 2.5D en mundo 3D, todo animado, cámaras de ángulos distintos.
 **Por qué este tema:** en Facebook, lo que más funcionó fueron los robos y fugas sin resolver (Cooper 4.965 y Alcatraz 4.794 vistas).
@@ -69,5 +69,5 @@ Leídas en resúmenes de búsqueda (las páginas completas no se abren desde aqu
 - El pánico de "Speedy" al viajar con las pruebas: comprobado. El bosque (Floordambos, junto a la E19): una sola fuente detallada.
 - Diálogos recreados.
 
-## Costo estimado (preguntar antes de gastar)
+## Costo (topes ya autorizados; pasar de ahí, preguntar)
 Hasta 230 créditos de Higgsfield (el #12 costó 199 reutilizando escenas; con 230 se repiten menos) y 1.700 de ElevenLabs.
