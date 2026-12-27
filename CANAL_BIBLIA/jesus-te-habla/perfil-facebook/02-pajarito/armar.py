@@ -12,7 +12,7 @@ for w in WD:
     if w[0][-1] in ".?,:" or len(c)>=3: PH.append(c);c=[]
 i=0
 while i<len(PH):   # una palabra sola se une a la anterior
-    if i and len(PH[i])==1 and len(PH[i-1])<=3 and PH[i-1][-1][0][-1] not in ".?,": PH[i-1]+=PH.pop(i)
+    if i and len(PH[i])==1 and len(PH[i-1])<=3 and PH[i-1][-1][0][-1] not in ".?," and len(" ".join(w[0] for w in PH[i-1]+PH[i]))<=20: PH[i-1]+=PH.pop(i)
     else: i+=1
 fs=ft(74)
 def subs(im,t):
@@ -54,7 +54,7 @@ def capas(im,t):
     if t>=TB:
         u=t-TB; put(im,B1 if u>1.1 else B0,W/2,1470,pop(u/.45)*(1+(.08*math.sin((u-1.1)/.25*math.pi) if 0<u-1.1<.25 else 0)))
         if .35<u<1.7:
-            k=ease((u-.35)/.7); x,y=W/2+190+(1-k)*250,1490+(1-k)*140; ov=Image.new("RGBA",im.size); d=ImageDraw.Draw(ov); r=36; d.ellipse((x-r,y-r,x+r,y+r),fill=(255,255,255,235),outline=(0,0,0,90),width=4)
+            k=ease((u-.35)/.7); x,y=W/2+300+(1-k)*170,1510+(1-k)*140; ov=Image.new("RGBA",im.size); d=ImageDraw.Draw(ov); r=36; d.ellipse((x-r,y-r,x+r,y+r),fill=(255,255,255,235),outline=(0,0,0,90),width=4)
             if u>1.1: q=36+130*(u-1.1); d.ellipse((x-q,y-q,x+q,y+q),outline=(255,255,255,int(max(0,210*(1-(u-1.1)/.6)))),width=6)
             im.alpha_composite(ov)
     subs(im,t)
@@ -87,7 +87,7 @@ if __name__=="__main__":
     a=sys.argv[1]
     if a=="t":   # tramo k de n
         k,n=int(sys.argv[2]),int(sys.argv[3]); N=round(TOTAL*F); i0,i1=N*k//n,N*(k+1)//n
-        p=subprocess.Popen(["ffmpeg","-y","-v","error","-f","rawvideo","-pix_fmt","rgb24","-s",f"{W}x{H}","-r",str(F),"-i","-","-c:v","libx264","-crf","17","-preset","fast","-pix_fmt","yuv420p",f"tmp/p{k}.mp4"],stdin=subprocess.PIPE)
+        p=subprocess.Popen(["ffmpeg","-y","-v","error","-f","rawvideo","-pix_fmt","rgb24","-s",f"{W}x{H}","-r",str(F),"-i","-","-c:v","libx264","-crf","20","-preset","fast","-pix_fmt","yuv420p",f"tmp/p{k}.mp4"],stdin=subprocess.PIPE)
         tramo(i0,i1,lambda i,im:p.stdin.write(im.tobytes())); p.stdin.close(); p.wait()
     else:
         for t in map(float,a.split(",")): i=round(t*F); tramo(i,i+1,lambda i,im:im.resize((432,768)).save(f"tmp/f_{t:05.1f}.jpg"))
