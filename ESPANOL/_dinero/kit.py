@@ -219,7 +219,7 @@ class Drawer:
         self.save(im, "telefono.png", w, h)
         self.faces("telefono", 0.5, 0.48, 0.6, ("sobrado", "feliz"))
 
-    def taza(self, txt="$50"):
+    def taza(self, txt="CAFÉ"):
         w, h = 520, 520
         im, d = new(w, h)
         for k in range(3):
