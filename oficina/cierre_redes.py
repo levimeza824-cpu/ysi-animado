@@ -58,7 +58,7 @@ for red, fr, b0, b1, col, ic in (("youtube", "suscribete", "SUSCRÍBETE", "SUSCR
     pop0 = f"min(1,0.55+(t-{t0:.3f})*3)"; pop1 = f"(1+0.10*max(0,1-(t-{t1:.3f})/0.22))"
     fps = subprocess.check_output(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=r_frame_rate", "-of", "csv=p=0", base], text=True).strip().strip(",")
     vf = (f"[0:v]setsar=1,format=yuv420p[b];[2:v]format=rgba,fps={fps},{esc(pop0.replace('t-', 'max(t,'+format(t0,'.3f')+')-'))}[p];[3:v]format=rgba,fps={fps},{esc(pop1.replace('t-', 'max(t,'+format(t1,'.3f')+')-'))}[q];"
-          f"[b][p]overlay=x=(W-w)/2:y=1375-h/2:enable='between(t,{t0:.3f},{t1:.3f})'[x];[x][q]overlay=x=(W-w)/2:y=1375-h/2:enable='gt(t,{t1:.3f})',ass={T}/{red}.ass:fontsdir={os.path.dirname(kit.BLACK)}[v0]")
+          f"[b][p]overlay=x=(W-w)/2:y=1392-h/2:enable='between(t,{t0:.3f},{t1:.3f})'[x];[x][q]overlay=x=(W-w)/2:y=1392-h/2:enable='gt(t,{t1:.3f})',ass={T}/{red}.ass:fontsdir={os.path.dirname(kit.BLACK)}[v0]")
     cmd = ["ffmpeg", "-v", "error", "-y", "-i", base, "-i", f"{T}/{red}.wav", "-loop", "1", "-t", f"{D:.3f}", "-i", f"{T}/{red}0.png", "-loop", "1", "-t", f"{D:.3f}", "-i", f"{T}/{red}1.png"]
     if red == "facebook":
         cmd += ["-loop", "1", "-framerate", fps, "-t", "0.2", "-i", f"publicados/miniaturas/facebook/{n}_facebook.jpg"]
