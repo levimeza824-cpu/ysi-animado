@@ -1,6 +1,6 @@
 # Historia Chueca #13: El sándwich de los 340 millones (Amberes, Bélgica, 2003)
 
-**Estado:** guion APROBADO por el usuario (27 dic 2026), con topes de 230 créditos de Higgsfield y 1.700 de ElevenLabs. Gastado: 0. El usuario pidió guardarlo: la producción empieza el 28 dic 2026, cuando avise. No programar sin su "sí" al video terminado.
+**Estado:** guion APROBADO por el usuario (27 dic 2026), con topes de 230 créditos de Higgsfield y 1.700 de ElevenLabs. Video PRODUCIDO el 27 dic 2026, en espera de su "sí" para programarlo. Gastado: 229,25 y unos 1.500. El texto que suena de verdad es el de `guion.py`: se quitaron los "diamantes chiquitos" de la basura (sin fuente que lo confirme) y en su lugar hay una cinta de video y un recibo con el nombre de Leonardo.
 **Título YouTube:** Robaron la bóveda más segura… y los atrapó un sándwich | Historia Chueca #13
 **Duración objetivo:** 2:45–2:55 (tope 2:55). Erick narra, 1 toma. 2.5D en mundo 3D, todo animado, cámaras de ángulos distintos.
 **Por qué este tema:** en Facebook, lo que más funcionó fueron los robos y fugas sin resolver (Cooper 4.965 y Alcatraz 4.794 vistas).
@@ -27,7 +27,7 @@
 **EL NERVIOSO:** ¡Yo no viajo con esto! ¡Tíralo aquí y vámonos!
 **NARRADOR:** Y dejan las bolsas ahí. Lo que no sabían es que ese bosque tenía dueño. Un señor jubilado, harto de que le ensuciaran su terreno.
 **DUEÑO DEL BOSQUE:** ¡Otra vez basura! Ahora sí llamo a la policía.
-**NARRADOR:** La policía casi no le hace caso. Hasta que él lee un sobre: Centro de Diamantes, Amberes. Llegan volando. Entre la basura hay papeles, diamantes chiquitos, y un sándwich de salami a medio comer. Con el ADN de Leonardo.
+**NARRADOR:** La policía casi no le hace caso. Hasta que él lee un sobre: Centro de Diamantes, Amberes. Llegan volando. Entre la basura hay una cinta de video, un recibo con el nombre de Leonardo, y un sándwich de salami a medio comer. Con su ADN.
 **NARRADOR:** ¿Y él? Todavía estaba libre. Pero ese mismo viernes regresó al edificio del robo, tan tranquilo, como si nada. Y ahí lo atraparon. Le dieron diez años de cárcel. A tres de sus compañeros, cinco.
 **NARRADOR:** Años después, dio su propia versión.
 **LEONARDO:** Un comerciante de diamantes me contrató. Y ahí no había tanto.

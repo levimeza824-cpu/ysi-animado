@@ -51,3 +51,4 @@ if __name__ == "__main__":
     mini("ep10", "ep10_antartida", "e03.png", "e02.png", "¿QUÉ HAY", "DETRÁS?", "DEL MURO DE HIELO", 280)
     mini("ep11", "ep11_gander", "4.png", "2.png", "7.000", "EXTRAÑOS", "¿LES ABRES?", 300)
     mini("ep12", "ep12_museo_gardner", "v1.png", "9.png", "ROBO DE", "81 MINUTOS", "¿LES ABRIRÍAS?", 60, 860)
+    mini("ep13", "ep13_diamantes_amberes", "v1.png", "10.png", "S/ 340", "MILLONES", "¿LO DELATÓ ESTO?", 215, -130)

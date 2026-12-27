@@ -2,7 +2,7 @@
 import cv2, numpy as np, subprocess, os
 from concurrent.futures import ThreadPoolExecutor as P
 # clip: zoom inicial, final, centro inicial (x,y), centro final
-C = {"38": (1, 1.42, .5, .5, .42, .5), "38b": (1.3, 1, .3, .45, .6, .5), "9b": (1, 1.4, .3, .5, .55, .45), "10b": (1, 1.35, .6, .4, .5, .75), "37": (1.38, 1, .25, .85, .5, .4), "12": (1, 1.14, .5, .4, .5, .4), "32": (1, 1.13, .5, .3, .5, .35), "29b": (1, 1.18, .5, .5, .55, .45)}
+C = {"21": (1.5, 1.95, .42, .47, .45, .45), "8c": (1, 1.25, .5, .5, .5, .6), "53b": (1, 1.3, .5, .5, .7, .5), "60": (1, 1.3, .5, .5, .5, .4), "37": (1, 1.2, .5, .5, .7, .7), "19": (1.15, 1, .4, .4, .5, .5)}
 def f(k):
     z0, z1, x0, y0, x1, y1 = C[k]; o = f"vid/crudo/cam_{k}.mp4"
     if not os.path.exists(o): subprocess.run(["cp", f"vid/{k}.mp4", o])
