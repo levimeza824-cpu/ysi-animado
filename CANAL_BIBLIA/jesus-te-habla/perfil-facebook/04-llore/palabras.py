@@ -11,6 +11,7 @@ W=[[g,a,b] for g,(a,b) in zip(G,T)]
 for w in W:
     for s,e in Q:
         if s-.12<=w[1]<e and w[2]>e+.03: w[1]=e
+        elif w[1]<s and w[2]>e+.03 and e-s>.25: w[1]=e
         if w[1]<s and s<w[2]<=e+.03: w[2]=s
 for w in W: w[1]=round(w[1],2);w[2]=round(max(w[2],w[1]+.05),2)
 json.dump(W,open('voice/words.json','w'),ensure_ascii=False)
