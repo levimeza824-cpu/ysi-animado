@@ -136,3 +136,11 @@ CANAL_HISTORIA/*/fb/sound/
 CANAL_HISTORIA/*/fb/p[0-9]*
 CANAL_HISTORIA/*/fb/*.log
 CANAL_HISTORIA/*/fb/voice/*.wav
+CANAL_BIBLIA/*/fb/p[0-9]*
+CANAL_BIBLIA/*/fb/sound/
+CANAL_BIBLIA/*/fb/voice/*.wav
+CANAL_BIBLIA/*/fb/img
+CANAL_BIBLIA/*/fb/vid
+CANAL_BIBLIA/*/fb/lim
+CANAL_BIBLIA/*/fb/ref
+CANAL_BIBLIA/*/fb/times.json
