@@ -144,3 +144,11 @@ CANAL_BIBLIA/*/fb/vid
 CANAL_BIBLIA/*/fb/lim
 CANAL_BIBLIA/*/fb/ref
 CANAL_BIBLIA/*/fb/times.json
+canal/*/out/[tw][0-9]*.mp4
+canal/*/out/v1.mp4
+CANAL_BIBLIA/*/fb/__pycache__/
+CANAL_HISTORIA/*/fb/img
+CANAL_HISTORIA/*/fb/ref
+CANAL_HISTORIA/*/fb/lim
+CANAL_HISTORIA/*/fb/vid
+CANAL_HISTORIA/*/fb/times.json
