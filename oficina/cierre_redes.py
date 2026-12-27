@@ -34,6 +34,18 @@ def boton(txt, col, icono, path):
     d.text((175, y), txt, font=f, fill=B, anchor="lm"); im.save(path)
 
 
+def adelanto(path):
+    """Si adelantos.json trae el nombre, dibuja la tarjeta con el texto correcto (tapa a la vieja, mismo tamaño y lugar)."""
+    A = json.load(open("oficina/cierres/adelantos.json")).get(n)
+    if not A: return None
+    im = Image.new("RGBA", Image.open(f"ESPANOL/{n}-short/teaser.png").size, (0, 0, 0, 0)); d = ImageDraw.Draw(im); w, h = im.size
+    d.rounded_rectangle([0, 0, w - 1, h - 1], 50, fill=(39, 25, 37, 255), outline=(255, 214, 64, 255), width=8)
+    d.text((w / 2, 40), "EN EL PRÓXIMO VIDEO:", font=AB(62), fill=(255, 214, 64, 255), anchor="ma"); s = 76
+    while max(AB(s).getlength(l) for l in A) > w * .92: s -= 2
+    for i, l in enumerate(A): d.text((w / 2, 150 + i * s * 1.25), l, font=AB(s), fill="white", anchor="ma")
+    im.save(path); return path
+
+
 ts = lambda x: "%d:%02d:%05.2f" % (x // 3600, x % 3600 // 60, x % 60)
 for red, fr, b0, b1, col, ic in (("youtube", "suscribete", "SUSCRÍBETE", "SUSCRITO", (225, 30, 40, 255), ">"), ("facebook", "sigueme", "SÍGUEME", "SIGUIENDO", (24, 119, 242, 255), "+")):
     s0 = raw(f"oficina/cierres/{fr}.mp3", 1)[0]; P = F[fr]
@@ -60,9 +72,12 @@ for red, fr, b0, b1, col, ic in (("youtube", "suscribete", "SUSCRÍBETE", "SUSCR
     vf = (f"[0:v]setsar=1,format=yuv420p[b];[2:v]format=rgba,fps={fps},{esc(pop0.replace('t-', 'max(t,'+format(t0,'.3f')+')-'))}[p];[3:v]format=rgba,fps={fps},{esc(pop1.replace('t-', 'max(t,'+format(t1,'.3f')+')-'))}[q];"
           f"[b][p]overlay=x=(W-w)/2:y=1392-h/2:enable='between(t,{t0:.3f},{t1:.3f})'[x];[x][q]overlay=x=(W-w)/2:y=1392-h/2:enable='gt(t,{t1:.3f})',ass={T}/{red}.ass:fontsdir={os.path.dirname(kit.BLACK)}[v0]")
     cmd = ["ffmpeg", "-v", "error", "-y", "-i", base, "-i", f"{T}/{red}.wav", "-loop", "1", "-t", f"{D:.3f}", "-i", f"{T}/{red}0.png", "-loop", "1", "-t", f"{D:.3f}", "-i", f"{T}/{red}1.png"]
+    if adelanto(f"{T}/ad.png"):
+        tz = END - .28; cmd += ["-loop", "1", "-t", f"{D:.3f}", "-i", f"{T}/ad.png"]
+        vf = vf.replace("[0:v]setsar=1,format=yuv420p[b]", f"[0:v]setsar=1,format=yuv420p[b0];[4:v]format=rgba,fps={fps}[ad];[b0][ad]overlay=x=(W-w)/2:y=(H-h)/2-120:enable='gte(t,{tz:.3f})'[b]")
     if red == "facebook":
-        cmd += ["-loop", "1", "-framerate", fps, "-t", "0.2", "-i", f"publicados/miniaturas/facebook/{n}_facebook.jpg"]
-        vf += ";[4:v]scale=1080:1920,setsar=1,format=yuv420p[m];[m][v0]concat=n=2:v=1:a=0[v];[1:a]adelay=200:all=1[a]"
+        k4 = cmd.count("-i"); cmd += ["-loop", "1", "-framerate", fps, "-t", "0.2", "-i", f"publicados/miniaturas/facebook/{n}_facebook.jpg"]
+        vf += f";[{k4}:v]scale=1080:1920,setsar=1,format=yuv420p[m];[m][v0]concat=n=2:v=1:a=0[v];[1:a]adelay=200:all=1[a]"
     else: vf += ";[v0]null[v];[1:a]anull[a]"
     cmd += ["-filter_complex", vf, "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", f"{T}/{red}.mp4"]
     subprocess.run(cmd, check=True); os.replace(f"{T}/{red}.mp4", f"publicados/{n}_{red}.mp4") if os.stat(T).st_dev == os.stat("publicados").st_dev else subprocess.run(["mv", f"{T}/{red}.mp4", f"publicados/{n}_{red}.mp4"], check=True)
