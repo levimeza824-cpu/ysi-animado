@@ -1,0 +1,656 @@
+{
+"b1": [
+{
+"index": 1,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. From the character sheet use only the characters named here, identical: THIN COP (very tall and thin, long face, thin gold glasses, thin dark moustache, navy uniform, peaked cap), CHUBBY COP (short, round, big bushy black moustache, tight navy uniform, crooked cap), BLOND GUARD (messy straw-blond hair, burgundy sweater, keys), SECOND GUARD (dark skin, short curly black hair, round glasses, burgundy sweater), OLD OFFICER (grey beard, light blue shirt, navy cap, flashlight). Scene: suspense shot from INSIDE a dark museum hallway at night looking at a big glass and iron front door: outside in cold blue street light and fog stand the THIN COP and the CHUBBY COP very close to the glass, faces lit from below, one shines a bright flashlight straight into the camera, their long shadows stretch over the floor toward the viewer. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": [
+{
+"role": "image_references",
+"value": "cfaf1797-b2d4-4532-8108-d45191b94307"
+}
+]
+}
+},
+{
+"index": 2,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. From the character sheet use only the characters named here, identical: THIN COP (very tall and thin, long face, thin gold glasses, thin dark moustache, navy uniform, peaked cap), CHUBBY COP (short, round, big bushy black moustache, tight navy uniform, crooked cap), BLOND GUARD (messy straw-blond hair, burgundy sweater, keys), SECOND GUARD (dark skin, short curly black hair, round glasses, burgundy sweater), OLD OFFICER (grey beard, light blue shirt, navy cap, flashlight). Scene: extreme close-up macro shot from the side of the BLOND GUARD's trembling hand stopping just in front of a big old brass door lock, his worried face with a drop of sweat out of the corner behind it, the two blurred cop silhouettes glowing through the frosted glass. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": [
+{
+"role": "image_references",
+"value": "cfaf1797-b2d4-4532-8108-d45191b94307"
+}
+]
+}
+},
+{
+"index": 3,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. From the character sheet use only the characters named here, identical: THIN COP (very tall and thin, long face, thin gold glasses, thin dark moustache, navy uniform, peaked cap), CHUBBY COP (short, round, big bushy black moustache, tight navy uniform, crooked cap), BLOND GUARD (messy straw-blond hair, burgundy sweater, keys), SECOND GUARD (dark skin, short curly black hair, round glasses, burgundy sweater), OLD OFFICER (grey beard, light blue shirt, navy cap, flashlight). Scene: medium close-up, slight low angle, of the THIN COP outside at the museum entrance at night in fog, stern face, clearly visible open mouth under his thin moustache, flashlight in hand, blue street lamp behind. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": [
+{
+"role": "image_references",
+"value": "cfaf1797-b2d4-4532-8108-d45191b94307"
+}
+]
+}
+},
+{
+"index": 4,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. From the character sheet use only the characters named here, identical: THIN COP (very tall and thin, long face, thin gold glasses, thin dark moustache, navy uniform, peaked cap), CHUBBY COP (short, round, big bushy black moustache, tight navy uniform, crooked cap), BLOND GUARD (messy straw-blond hair, burgundy sweater, keys), SECOND GUARD (dark skin, short curly black hair, round glasses, burgundy sweater), OLD OFFICER (grey beard, light blue shirt, navy cap, flashlight). The place belongs to the same museum palace of the place reference (pink-ochre walls, pointed gothic arches, balconies with orange flowers, mosaic floor, golden frames, blue moonlight), but the composition and camera are completely new. Scene: wide side view at floor level in the museum entrance hall, the heavy door is swinging open, blue fog and light pour in, the THIN COP and CHUBBY COP step in with big shadows, the small BLOND GUARD holds the door open politely. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": [
+{
+"role": "image_references",
+"value": "cfaf1797-b2d4-4532-8108-d45191b94307"
+},
+{
+"role": "image_references",
+"value": "f4618b53-3c4d-4f20-b86f-fa7181fcef5c"
+}
+]
+}
+},
+{
+"index": 5,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. From the character sheet use only the characters named here, identical: THIN COP (very tall and thin, long face, thin gold glasses, thin dark moustache, navy uniform, peaked cap), CHUBBY COP (short, round, big bushy black moustache, tight navy uniform, crooked cap), BLOND GUARD (messy straw-blond hair, burgundy sweater, keys), SECOND GUARD (dark skin, short curly black hair, round glasses, burgundy sweater), OLD OFFICER (grey beard, light blue shirt, navy cap, flashlight). Scene: extreme close-up dutch angle of the CHUBBY COP's face lit by a flashlight from below in a dark corridor, mischievous grin, his big fake moustache is coming unstuck on one side and he holds it with two fingers. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": [
+{
+"role": "image_references",
+"value": "cfaf1797-b2d4-4532-8108-d45191b94307"
+}
+]
+}
+},
+{
+"index": 6,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. The place belongs to the same museum palace of the place reference (pink-ochre walls, pointed gothic arches, balconies with orange flowers, mosaic floor, golden frames, blue moonlight), but the composition and camera are completely new. Scene: spectacular low-angle view along an endless tall gallery with dark red walls full of big golden frames, the first frames near the camera are already empty and dark, the far ones still have glowing landscape paintings, moonlight beams. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": [
+{
+"role": "image_references",
+"value": "f4618b53-3c4d-4f20-b86f-fa7181fcef5c"
+}
+]
+}
+},
+{
+"index": 8,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. The place belongs to the same museum palace of the place reference (pink-ochre walls, pointed gothic arches, balconies with orange flowers, mosaic floor, golden frames, blue moonlight), but the composition and camera are completely new. Scene: mysterious empty small museum room with blue wallpaper at night seen through a half-open door from the corridor, a wooden table with a chair under a window, one tiny empty rectangle on the wall above the table, a small round motion sensor on the wall glows faintly red, moonbeam with dust, nobody there. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": [
+{
+"role": "image_references",
+"value": "f4618b53-3c4d-4f20-b86f-fa7181fcef5c"
+}
+]
+}
+},
+{
+"index": 9,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. The place belongs to the same museum palace of the place reference (pink-ochre walls, pointed gothic arches, balconies with orange flowers, mosaic floor, golden frames, blue moonlight), but the composition and camera are completely new. Scene: high aerial drone view of an old brick and stone city at night in March with fog, 1980s cars parked on a wet street, warm windows, and in the middle the four-storey palace museum with a glowing glass roof, big moon. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": [
+{
+"role": "image_references",
+"value": "f4618b53-3c4d-4f20-b86f-fa7181fcef5c"
+}
+]
+}
+},
+{
+"index": 10,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. From the character sheet use only the characters named here, identical: THIN COP (very tall and thin, long face, thin gold glasses, thin dark moustache, navy uniform, peaked cap), CHUBBY COP (short, round, big bushy black moustache, tight navy uniform, crooked cap), BLOND GUARD (messy straw-blond hair, burgundy sweater, keys), SECOND GUARD (dark skin, short curly black hair, round glasses, burgundy sweater), OLD OFFICER (grey beard, light blue shirt, navy cap, flashlight). The place belongs to the same museum palace of the place reference (pink-ochre walls, pointed gothic arches, balconies with orange flowers, mosaic floor, golden frames, blue moonlight), but the composition and camera are completely new. Scene: view from the highest balcony straight down into the huge museum courtyard at night, tiny BLOND GUARD and SECOND GUARD far below walk with flashlights beside the fountain, orange flowers blurred in the near foreground. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": [
+{
+"role": "image_references",
+"value": "cfaf1797-b2d4-4532-8108-d45191b94307"
+},
+{
+"role": "image_references",
+"value": "f4618b53-3c4d-4f20-b86f-fa7181fcef5c"
+}
+]
+}
+},
+{
+"index": 12,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. From the character sheet use only the characters named here, identical: THIN COP (very tall and thin, long face, thin gold glasses, thin dark moustache, navy uniform, peaked cap), CHUBBY COP (short, round, big bushy black moustache, tight navy uniform, crooked cap), BLOND GUARD (messy straw-blond hair, burgundy sweater, keys), SECOND GUARD (dark skin, short curly black hair, round glasses, burgundy sweater), OLD OFFICER (grey beard, light blue shirt, navy cap, flashlight). Scene: medium close-up over the shoulder of the BLOND GUARD (blurred in the foreground, seen from behind at his desk) of the CHUBBY COP leaning in with narrowed suspicious eyes, his big moustache neatly on, clearly visible open mouth, desk lamp light. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": [
+{
+"role": "image_references",
+"value": "cfaf1797-b2d4-4532-8108-d45191b94307"
+}
+]
+}
+},
+{
+"index": 13,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. From the character sheet use only the characters named here, identical: THIN COP (very tall and thin, long face, thin gold glasses, thin dark moustache, navy uniform, peaked cap), CHUBBY COP (short, round, big bushy black moustache, tight navy uniform, crooked cap), BLOND GUARD (messy straw-blond hair, burgundy sweater, keys), SECOND GUARD (dark skin, short curly black hair, round glasses, burgundy sweater), OLD OFFICER (grey beard, light blue shirt, navy cap, flashlight). Scene: hidden camera angle from under a wooden security desk looking up, a big round glowing red alarm button under the table top in the foreground, sharp; behind it, out of focus, the BLOND GUARD walks away from the desk with raised hands while the two cops watch. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": [
+{
+"role": "image_references",
+"value": "cfaf1797-b2d4-4532-8108-d45191b94307"
+}
+]
+}
+},
+{
+"index": 14,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. From the character sheet use only the characters named here, identical: THIN COP (very tall and thin, long face, thin gold glasses, thin dark moustache, navy uniform, peaked cap), CHUBBY COP (short, round, big bushy black moustache, tight navy uniform, crooked cap), BLOND GUARD (messy straw-blond hair, burgundy sweater, keys), SECOND GUARD (dark skin, short curly black hair, round glasses, burgundy sweater), OLD OFFICER (grey beard, light blue shirt, navy cap, flashlight). Scene: high angle from the top of a curved stone staircase, the SECOND GUARD hurries down the steps toward the hall where the THIN COP waits with shining handcuffs behind his back and the CHUBBY COP stands beside the BLOND GUARD. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": [
+{
+"role": "image_references",
+"value": "cfaf1797-b2d4-4532-8108-d45191b94307"
+}
+]
+}
+}
+],
+"b2": [
+{
+"index": 15,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. From the character sheet use only the characters named here, identical: THIN COP (very tall and thin, long face, thin gold glasses, thin dark moustache, navy uniform, peaked cap), CHUBBY COP (short, round, big bushy black moustache, tight navy uniform, crooked cap), BLOND GUARD (messy straw-blond hair, burgundy sweater, keys), SECOND GUARD (dark skin, short curly black hair, round glasses, burgundy sweater), OLD OFFICER (grey beard, light blue shirt, navy cap, flashlight). Scene: medium close-up, eye level, of the SECOND GUARD in the museum hall, frightened and confused, round glasses slightly crooked, clearly visible open mouth, the THIN COP blurred behind him. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": [
+{
+"role": "image_references",
+"value": "cfaf1797-b2d4-4532-8108-d45191b94307"
+}
+]
+}
+},
+{
+"index": 16,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. From the character sheet use only the characters named here, identical: THIN COP (very tall and thin, long face, thin gold glasses, thin dark moustache, navy uniform, peaked cap), CHUBBY COP (short, round, big bushy black moustache, tight navy uniform, crooked cap), BLOND GUARD (messy straw-blond hair, burgundy sweater, keys), SECOND GUARD (dark skin, short curly black hair, round glasses, burgundy sweater), OLD OFFICER (grey beard, light blue shirt, navy cap, flashlight). The place belongs to the same museum palace of the place reference (pink-ochre walls, pointed gothic arches, balconies with orange flowers, mosaic floor, golden frames, blue moonlight), but the composition and camera are completely new. Scene: menacing medium close-up from a very low angle of the THIN COP under a hanging lamp, cold confident smile, glasses reflecting light, clearly visible open mouth, gothic arches rising above him. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": [
+{
+"role": "image_references",
+"value": "cfaf1797-b2d4-4532-8108-d45191b94307"
+},
+{
+"role": "image_references",
+"value": "f4618b53-3c4d-4f20-b86f-fa7181fcef5c"
+}
+]
+}
+},
+{
+"index": 17,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. From the character sheet use only the characters named here, identical: THIN COP (very tall and thin, long face, thin gold glasses, thin dark moustache, navy uniform, peaked cap), CHUBBY COP (short, round, big bushy black moustache, tight navy uniform, crooked cap), BLOND GUARD (messy straw-blond hair, burgundy sweater, keys), SECOND GUARD (dark skin, short curly black hair, round glasses, burgundy sweater), OLD OFFICER (grey beard, light blue shirt, navy cap, flashlight). Scene: comic but tense, in an old basement with brick vaults and pipes, the BLOND GUARD and the SECOND GUARD sit on the floor back to back, each rolled up in a lot of silver tape around the body like funny silkworm cocoons, eyes wide open looking at each other, unharmed, one hanging bulb swings. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": [
+{
+"role": "image_references",
+"value": "cfaf1797-b2d4-4532-8108-d45191b94307"
+}
+]
+}
+},
+{
+"index": 18,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. From the character sheet use only the characters named here, identical: THIN COP (very tall and thin, long face, thin gold glasses, thin dark moustache, navy uniform, peaked cap), CHUBBY COP (short, round, big bushy black moustache, tight navy uniform, crooked cap), BLOND GUARD (messy straw-blond hair, burgundy sweater, keys), SECOND GUARD (dark skin, short curly black hair, round glasses, burgundy sweater), OLD OFFICER (grey beard, light blue shirt, navy cap, flashlight). The place belongs to the same museum palace of the place reference (pink-ochre walls, pointed gothic arches, balconies with orange flowers, mosaic floor, golden frames, blue moonlight), but the composition and camera are completely new. Scene: dramatic low shot from the bottom of the great staircase, THIN COP and CHUBBY COP seen from behind climbing the stairs in the dark with flashlights, their gigantic shadows cover the pink wall with arches, paintings glimmer above. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": [
+{
+"role": "image_references",
+"value": "cfaf1797-b2d4-4532-8108-d45191b94307"
+},
+{
+"role": "image_references",
+"value": "f4618b53-3c4d-4f20-b86f-fa7181fcef5c"
+}
+]
+}
+},
+{
+"index": 20,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. From the character sheet use only the characters named here, identical: THIN COP (very tall and thin, long face, thin gold glasses, thin dark moustache, navy uniform, peaked cap), CHUBBY COP (short, round, big bushy black moustache, tight navy uniform, crooked cap), BLOND GUARD (messy straw-blond hair, burgundy sweater, keys), SECOND GUARD (dark skin, short curly black hair, round glasses, burgundy sweater), OLD OFFICER (grey beard, light blue shirt, navy cap, flashlight). Scene: inside a heavy golden frame hanging on a green damask wall a stormy sea painting comes to life in 3D: a small old wooden sailing ship fights huge dark green waves under golden light, foam and water spill out over the frame into the room; the THIN COP's flashlight lights it from the side. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": [
+{
+"role": "image_references",
+"value": "cfaf1797-b2d4-4532-8108-d45191b94307"
+}
+]
+}
+},
+{
+"index": 22,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. From the character sheet use only the characters named here, identical: THIN COP (very tall and thin, long face, thin gold glasses, thin dark moustache, navy uniform, peaked cap), CHUBBY COP (short, round, big bushy black moustache, tight navy uniform, crooked cap), BLOND GUARD (messy straw-blond hair, burgundy sweater, keys), SECOND GUARD (dark skin, short curly black hair, round glasses, burgundy sweater), OLD OFFICER (grey beard, light blue shirt, navy cap, flashlight). Scene: extreme close-up from BEHIND a canvas in the dark: a straight thin slit opens along the wooden stretcher edge and a blinding flashlight beam shines through the gap with flying dust, on the other side the silhouettes of the two cops. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": [
+{
+"role": "image_references",
+"value": "cfaf1797-b2d4-4532-8108-d45191b94307"
+}
+]
+}
+},
+{
+"index": 23,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. From the character sheet use only the characters named here, identical: THIN COP (very tall and thin, long face, thin gold glasses, thin dark moustache, navy uniform, peaked cap), CHUBBY COP (short, round, big bushy black moustache, tight navy uniform, crooked cap), BLOND GUARD (messy straw-blond hair, burgundy sweater, keys), SECOND GUARD (dark skin, short curly black hair, round glasses, burgundy sweater), OLD OFFICER (grey beard, light blue shirt, navy cap, flashlight). Scene: funny side view, the CHUBBY COP and the THIN COP carry a golden framed painting on tiptoe through a dark red gallery; in the painting three old-fashioned cartoon musicians (lady at a harpsichord, man with lute, singer) have come to life and hold on to the frame looking frightened. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": [
+{
+"role": "image_references",
+"value": "cfaf1797-b2d4-4532-8108-d45191b94307"
+}
+]
+}
+},
+{
+"index": 24,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. From the character sheet use only the characters named here, identical: THIN COP (very tall and thin, long face, thin gold glasses, thin dark moustache, navy uniform, peaked cap), CHUBBY COP (short, round, big bushy black moustache, tight navy uniform, crooked cap), BLOND GUARD (messy straw-blond hair, burgundy sweater, keys), SECOND GUARD (dark skin, short curly black hair, round glasses, burgundy sweater), OLD OFFICER (grey beard, light blue shirt, navy cap, flashlight). Scene: shot from inside a glass display case at shelf height, the big curious face of the CHUBBY COP squeezed against the glass, distorted, reaching for an old green bronze drinking cup on the shelf in the foreground, behind him the THIN COP looks at huge valuable paintings and shakes his head. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": [
+{
+"role": "image_references",
+"value": "cfaf1797-b2d4-4532-8108-d45191b94307"
+}
+]
+}
+},
+{
+"index": 25,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. From the character sheet use only the characters named here, identical: THIN COP (very tall and thin, long face, thin gold glasses, thin dark moustache, navy uniform, peaked cap), CHUBBY COP (short, round, big bushy black moustache, tight navy uniform, crooked cap), BLOND GUARD (messy straw-blond hair, burgundy sweater, keys), SECOND GUARD (dark skin, short curly black hair, round glasses, burgundy sweater), OLD OFFICER (grey beard, light blue shirt, navy cap, flashlight). Scene: high angle from the ceiling, the CHUBBY COP stands on tiptoe on a wobbly chair and unscrews a small golden metal eagle from the top of a long wooden pole, golden frames all around, the chair tilts dangerously. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": [
+{
+"role": "image_references",
+"value": "cfaf1797-b2d4-4532-8108-d45191b94307"
+}
+]
+}
+},
+{
+"index": 26,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. From the character sheet use only the characters named here, identical: THIN COP (very tall and thin, long face, thin gold glasses, thin dark moustache, navy uniform, peaked cap), CHUBBY COP (short, round, big bushy black moustache, tight navy uniform, crooked cap), BLOND GUARD (messy straw-blond hair, burgundy sweater, keys), SECOND GUARD (dark skin, short curly black hair, round glasses, burgundy sweater), OLD OFFICER (grey beard, light blue shirt, navy cap, flashlight). Scene: medium close-up in three-quarter profile of the THIN COP in a dark gallery holding rolled canvases under his arm, puzzled, one eyebrow up, clearly visible open mouth. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": [
+{
+"role": "image_references",
+"value": "cfaf1797-b2d4-4532-8108-d45191b94307"
+}
+]
+}
+},
+{
+"index": 27,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. From the character sheet use only the characters named here, identical: THIN COP (very tall and thin, long face, thin gold glasses, thin dark moustache, navy uniform, peaked cap), CHUBBY COP (short, round, big bushy black moustache, tight navy uniform, crooked cap), BLOND GUARD (messy straw-blond hair, burgundy sweater, keys), SECOND GUARD (dark skin, short curly black hair, round glasses, burgundy sweater), OLD OFFICER (grey beard, light blue shirt, navy cap, flashlight). Scene: medium close-up, slightly from above, of the CHUBBY COP hugging a small golden metal eagle to his chest like a teddy bear, embarrassed blush, shy eyes, clearly visible open mouth. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": [
+{
+"role": "image_references",
+"value": "cfaf1797-b2d4-4532-8108-d45191b94307"
+}
+]
+}
+},
+{
+"index": 29,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. From the character sheet use only the characters named here, identical: THIN COP (very tall and thin, long face, thin gold glasses, thin dark moustache, navy uniform, peaked cap), CHUBBY COP (short, round, big bushy black moustache, tight navy uniform, crooked cap), BLOND GUARD (messy straw-blond hair, burgundy sweater, keys), SECOND GUARD (dark skin, short curly black hair, round glasses, burgundy sweater), OLD OFFICER (grey beard, light blue shirt, navy cap, flashlight). Scene: small dark security control room of the museum, shot from behind and between old glowing blue monitors toward the room, the CHUBBY COP pulls a black video cassette out of an old recorder and grins, the THIN COP tears a strip of blank paper from a printer, an old beige computer in the corner blinks with a tiny green light that nobody notices. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": [
+{
+"role": "image_references",
+"value": "cfaf1797-b2d4-4532-8108-d45191b94307"
+}
+]
+}
+}
+],
+"b3": [
+{
+"index": 28,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. From the character sheet use only the characters named here, identical: THIN COP (very tall and thin, long face, thin gold glasses, thin dark moustache, navy uniform, peaked cap), CHUBBY COP (short, round, big bushy black moustache, tight navy uniform, crooked cap), BLOND GUARD (messy straw-blond hair, burgundy sweater, keys), SECOND GUARD (dark skin, short curly black hair, round glasses, burgundy sweater), OLD OFFICER (grey beard, light blue shirt, navy cap, flashlight). Scene: cobblestone side street at night in fog behind the museum, camera low behind the open trunk of an old red 1980s car, THIN COP and CHUBBY COP hurry out of a small side door loaded with rolled canvases, the golden eagle and the bronze cup. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": [
+{
+"role": "image_references",
+"value": "cfaf1797-b2d4-4532-8108-d45191b94307"
+}
+]
+}
+},
+{
+"index": 31,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. From the character sheet use only the characters named here, identical: THIN COP (very tall and thin, long face, thin gold glasses, thin dark moustache, navy uniform, peaked cap), CHUBBY COP (short, round, big bushy black moustache, tight navy uniform, crooked cap), BLOND GUARD (messy straw-blond hair, burgundy sweater, keys), SECOND GUARD (dark skin, short curly black hair, round glasses, burgundy sweater), OLD OFFICER (grey beard, light blue shirt, navy cap, flashlight). The place belongs to the same museum palace of the place reference (pink-ochre walls, pointed gothic arches, balconies with orange flowers, mosaic floor, golden frames, blue moonlight), but the composition and camera are completely new. Scene: bright misty sunrise, low angle on the street in front of the palace museum, two old police cars with blue lights stop, the OLD OFFICER and two other officers in light blue shirts run to the entrance, long shadows, birds fly up. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": [
+{
+"role": "image_references",
+"value": "cfaf1797-b2d4-4532-8108-d45191b94307"
+},
+{
+"role": "image_references",
+"value": "f4618b53-3c4d-4f20-b86f-fa7181fcef5c"
+}
+]
+}
+},
+{
+"index": 32,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. From the character sheet use only the characters named here, identical: THIN COP (very tall and thin, long face, thin gold glasses, thin dark moustache, navy uniform, peaked cap), CHUBBY COP (short, round, big bushy black moustache, tight navy uniform, crooked cap), BLOND GUARD (messy straw-blond hair, burgundy sweater, keys), SECOND GUARD (dark skin, short curly black hair, round glasses, burgundy sweater), OLD OFFICER (grey beard, light blue shirt, navy cap, flashlight). Scene: medium close-up from below, from the dark basement looking up the stairs, of the OLD OFFICER bending forward with a flashlight, worried, clearly visible open mouth in his grey beard, morning light from the door behind him. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": [
+{
+"role": "image_references",
+"value": "cfaf1797-b2d4-4532-8108-d45191b94307"
+}
+]
+}
+},
+{
+"index": 33,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. From the character sheet use only the characters named here, identical: THIN COP (very tall and thin, long face, thin gold glasses, thin dark moustache, navy uniform, peaked cap), CHUBBY COP (short, round, big bushy black moustache, tight navy uniform, crooked cap), BLOND GUARD (messy straw-blond hair, burgundy sweater, keys), SECOND GUARD (dark skin, short curly black hair, round glasses, burgundy sweater), OLD OFFICER (grey beard, light blue shirt, navy cap, flashlight). Scene: detective office at night, extreme perspective from beside a huge cork board with hundreds of photos of paintings, blank papers and red strings running deep into the distance, two detectives in long coats seen from behind with a lamp, piles of folders up to the ceiling. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": [
+{
+"role": "image_references",
+"value": "cfaf1797-b2d4-4532-8108-d45191b94307"
+}
+]
+}
+},
+{
+"index": 34,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. From the character sheet use only the characters named here, identical: THIN COP (very tall and thin, long face, thin gold glasses, thin dark moustache, navy uniform, peaked cap), CHUBBY COP (short, round, big bushy black moustache, tight navy uniform, crooked cap), BLOND GUARD (messy straw-blond hair, burgundy sweater, keys), SECOND GUARD (dark skin, short curly black hair, round glasses, burgundy sweater), OLD OFFICER (grey beard, light blue shirt, navy cap, flashlight). Scene: symbolic, a lonely wet park bench in autumn fog under a street lamp, on it lie two navy peaked caps and a fake black moustache, falling leaves, the faint transparent silhouettes of a very tall thin man and a short round man dissolving into the fog behind the bench. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": [
+{
+"role": "image_references",
+"value": "cfaf1797-b2d4-4532-8108-d45191b94307"
+}
+]
+}
+},
+{
+"index": 36,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. Scene: night, dramatic aerial three-quarter view of an old delivery truck crossing a long steel suspension bridge over a dark river toward a big city skyline with lights, its rear door slightly open and a golden painting glowing inside. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": []
+}
+},
+{
+"index": 37,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. The place belongs to the same museum palace of the place reference (pink-ochre walls, pointed gothic arches, balconies with orange flowers, mosaic floor, golden frames, blue moonlight), but the composition and camera are completely new. Scene: museum courtyard by day full of sunlight, extreme low angle from the fountain, a rain of shining gold coins falls from the glass roof around a huge pile of gold coins, astonished visitors of all ages look up with open arms. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": [
+{
+"role": "image_references",
+"value": "f4618b53-3c4d-4f20-b86f-fa7181fcef5c"
+}
+]
+}
+},
+{
+"index": 38,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. The place belongs to the same museum palace of the place reference (pink-ochre walls, pointed gothic arches, balconies with orange flowers, mosaic floor, golden frames, blue moonlight), but the composition and camera are completely new. Scene: by day in a green damask gallery, seen THROUGH a big empty golden frame from behind the wall side: a little girl with a red coat and her grandfather stand in front of it and look sadly into the empty frame at the camera, visitors behind. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": [
+{
+"role": "image_references",
+"value": "f4618b53-3c4d-4f20-b86f-fa7181fcef5c"
+}
+]
+}
+},
+{
+"index": 40,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. From the character sheet use only the characters named here, identical: THIN COP (very tall and thin, long face, thin gold glasses, thin dark moustache, navy uniform, peaked cap), CHUBBY COP (short, round, big bushy black moustache, tight navy uniform, crooked cap), BLOND GUARD (messy straw-blond hair, burgundy sweater, keys), SECOND GUARD (dark skin, short curly black hair, round glasses, burgundy sweater), OLD OFFICER (grey beard, light blue shirt, navy cap, flashlight). Scene: extreme close-up at floor level, shiny black boots of the THIN COP step on a dark museum floor, each footprint lights up in glowing cyan behind him, a small sensor on the wall blinks, a long strip of blank paper comes out of an old printer in the foreground. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": [
+{
+"role": "image_references",
+"value": "cfaf1797-b2d4-4532-8108-d45191b94307"
+}
+]
+}
+},
+{
+"index": 42,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. Scene: close shot in the dark blue-wallpapered room, a tiny golden framed portrait of a gentleman with a top hat drinking at a café table hangs above a wooden table, a strange long shadow without any person falls over the wall toward it. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": []
+}
+},
+{
+"index": 44,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. The place belongs to the same museum palace of the place reference (pink-ochre walls, pointed gothic arches, balconies with orange flowers, mosaic floor, golden frames, blue moonlight), but the composition and camera are completely new. Scene: long corridor of the museum in one-point perspective at night, far away the silhouette of an unrecognisable guard with a lantern walks away from the camera, closed doors with arches on both sides, his long shadow reaches the lens. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": [
+{
+"role": "image_references",
+"value": "f4618b53-3c4d-4f20-b86f-fa7181fcef5c"
+}
+]
+}
+},
+{
+"index": 45,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. From the character sheet use only the characters named here, identical: THIN COP (very tall and thin, long face, thin gold glasses, thin dark moustache, navy uniform, peaked cap), CHUBBY COP (short, round, big bushy black moustache, tight navy uniform, crooked cap), BLOND GUARD (messy straw-blond hair, burgundy sweater, keys), SECOND GUARD (dark skin, short curly black hair, round glasses, burgundy sweater), OLD OFFICER (grey beard, light blue shirt, navy cap, flashlight). Scene: intimate three-quarter side shot of the BLOND GUARD sitting on a chair under a single lamp, one hand on his heart, sincere sad eyes, foggy window behind, a detective's coat blurred in the foreground. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": [
+{
+"role": "image_references",
+"value": "cfaf1797-b2d4-4532-8108-d45191b94307"
+}
+]
+}
+}
+],
+"b4": [
+{
+"index": 47,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. Scene: mysterious office with wood panels in blue dawn light, a big leather armchair behind a desk seen from a low angle, on its seat stands a small EMPTY golden picture frame lit by a single ray of light. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": []
+}
+},
+{
+"index": 49,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "9:16",
+"quality": "high",
+"resolution": "1k",
+"use_case": "film_story",
+"prompt": "Vertical 9:16 frame in EXACTLY the same 2.5D style as the references: flat chibi cartoon characters with thick black outlines, dot eyes, rosy cheeks, inside a highly detailed cinematic 3D-rendered world with volumetric light, haze and rich colors. Scene: secret attic of an old house, shot from behind wooden boxes and spider webs, in a beam of dusty light several rolled canvases and a corner of a golden painting stick out from under an old blanket, a grey cat sits on top looking at the camera. True three-dimensional depth: something blurred in the near foreground, subject in the middle ground, scenery receding far away, rim light, soft cast shadows. Vertical cinematic composition, dramatic but never pitch black. Generic cartoon people, not real faces. Uniforms without badges. Paintings on the walls are simple landscapes. No text, no letters, no logos, no numbers, no flags, single image, no panels.",
+"medias": []
+}
+}
+]
+}

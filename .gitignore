@@ -116,3 +116,15 @@ CANAL_HISTORIA/ep11_gander/vid/crudo/
 CANAL_HISTORIA/ep11_gander/vid/base*
 CANAL_HISTORIA/ep11_gander/__pycache__/
 CANAL_HISTORIA/ep11_gander/out/Gander.mp4
+
+# Historia Chueca ep12: intermedios
+CANAL_HISTORIA/ep12_museo_gardner/p[0-9]*
+CANAL_HISTORIA/ep12_museo_gardner/*.log
+CANAL_HISTORIA/ep12_museo_gardner/voice/*.wav
+CANAL_HISTORIA/ep12_museo_gardner/sound/
+CANAL_HISTORIA/ep12_museo_gardner/vid/*_orig.mp4
+CANAL_HISTORIA/ep12_museo_gardner/vid/*_par.mp4
+CANAL_HISTORIA/ep12_museo_gardner/vid/crudo/
+CANAL_HISTORIA/ep12_museo_gardner/vid/base*
+CANAL_HISTORIA/ep12_museo_gardner/__pycache__/
+CANAL_HISTORIA/ep12_museo_gardner/out/Gardner.mp4
