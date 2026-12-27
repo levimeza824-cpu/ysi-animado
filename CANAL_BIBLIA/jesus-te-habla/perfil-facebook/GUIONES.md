@@ -1,0 +1,73 @@
+# Jesús te habla: 3 mensajes para el perfil personal de Facebook
+
+**Estado:** BORRADOR (27 dic 2026). Falta el visto bueno del usuario. Sin gasto.
+**Estilo:** el de la versión 2 del #1: unos 13 s de Jesús de frente hablando (labios) y luego su rostro sobre paisajes. Voz Manuel (`SYJGdd62L3imfzgTqyem`), seguido, sin puntos suspensivos. Rostro original de `01-tu-nombre/v2/img`.
+**Uso:** solo en el perfil personal (Blotato no publica en perfiles: lo sube el usuario a mano, con etiqueta de IA). No va en Fe Animada.
+**Final:** botón SÍGUEME, no SUSCRÍBETE. Pregunta fácil en lugar de "escribe amén", porque Facebook puede bajar el alcance de los pedidos directos de comentar.
+**Cada mensaje es distinto** en tema, historia bíblica y paisajes, para no parecer contenido repetido.
+
+## Mensaje 2: El pajarito que nadie quería pagar (deudas y preocupación)
+**Gancho en pantalla:** "¿NO PUEDES DORMIR?" · **Franja:** "¿CUÁNTO VALÍA UN PAJARITO?"
+**Voz:**
+¿Otra vez no puedes dormir, pensando en cómo vas a pagar? Quédate conmigo un momento. Te voy a contar de un pajarito que nadie quería pagar, y vas a entender cuánto vales para mí.
+
+Yo sé de esas cuentas que haces de madrugada. Sé que sumas, restas, y no alcanza. Y sé que delante de tu familia dices que todo está bien.
+
+Mira las aves. No siembran ni guardan en graneros, y mi Padre las alimenta. ¿No vales tú mucho más que ellas?
+
+No te digo que mañana no habrá problemas. Te digo que no vas a enfrentarlos solo. Haz lo que puedas hoy. El mañana, déjamelo a mí.
+
+Y ahora, el pajarito. En mi tiempo se vendían dos por una moneda. Pero si pagabas dos monedas, no te daban cuatro. Te daban cinco. El quinto iba de regalo, porque para la gente no valía nada.
+
+Pues ni de ese se olvida Dios. Y si no se olvida del que nadie contó, ¿cómo se va a olvidar de ti?
+
+Dime, ¿qué preocupación me quieres entregar hoy? Y si conoces a alguien que no está durmiendo bien, envíale este mensaje. Sigue este perfil para escuchar el próximo.
+
+**Citas en pantalla:** Mateo 6:26 · Mateo 6:34 · Mateo 10:29 · Lucas 12:6-7
+**Paisajes:** ciudad de madrugada con una ventana encendida · aves al amanecer · campo de trigo · un gorrión en una rama · cielo que se aclara.
+
+## Mensaje 3: La segunda fogata (culpa y volver a empezar)
+**Gancho en pantalla:** "¿SIENTES QUE ME FALLASTE?" · **Franja:** "¿QUÉ HABÍA EN ESA FOGATA?"
+**Voz:**
+¿Sientes que me fallaste, y que ya es tarde para volver? Escúchame. Uno de mis mejores amigos también lo pensó. Y yo lo esperé junto a una fogata, por una razón que casi nadie nota.
+
+Se llamaba Pedro. Me prometió que nunca me dejaría. Y esa misma noche, calentándose junto al fuego, dijo tres veces que no me conocía. Después lloró con amargura.
+
+Tal vez tú también cargas una noche así. Algo que dijiste. Algo que hiciste. Algo que todavía no te perdonas.
+
+Después de resucitar, fui a buscar a Pedro. No fui a gritarle. Le preparé el desayuno. Pan y pescado, a la orilla del lago.
+
+Y aquí está lo que casi nadie nota. Lo esperé junto a un fuego de brasas. Igual que aquella noche. Tres veces me había negado, y tres veces le pregunté: ¿me amas? Y en el mismo lugar de su vergüenza, le di una nueva misión.
+
+Yo no vine a recordarte tu caída. Vine a levantarte. Hoy puedes volver a empezar.
+
+Si hoy empezaras de nuevo, ¿qué sería lo primero que cambiarías? Comparte esto con alguien que necesita otra oportunidad. Sigue este perfil para escuchar el próximo.
+
+**Citas en pantalla:** Lucas 22:61-62 · Juan 18:18 · Juan 21:9 · Juan 21:15-17
+**Paisajes:** fogata de noche · lluvia sobre piedra · lago antes del amanecer · brasas con pan y pescado · sol saliendo sobre el agua.
+
+## Mensaje 4: Yo también lloré (la pérdida de un ser querido)
+**Gancho en pantalla:** "¿EXTRAÑAS A ALGUIEN?" · **Franja:** "¿POR QUÉ LLORÓ JESÚS?"
+**Voz:**
+¿Hay una silla vacía en tu casa? Entonces este mensaje es para ti. Yo también lloré por alguien que amaba. Y al final te cuento por qué esas lágrimas cambian todo.
+
+Sé que todavía miras su foto. Sé que a veces quieres llamarlo, y recuerdas que ya no contesta. Y sé que te dicen que seas fuerte, cuando tú solo quieres llorar.
+
+Llora. Llorar no es falta de fe. Es amor.
+
+Cuando murió mi amigo Lázaro, sus hermanas estaban destrozadas. María llegó a mis pies y me dijo: si hubieras estado aquí, mi hermano no habría muerto. No la regañé. Lloré con ella.
+
+Y ahora, lo que casi nadie piensa. Yo ya sabía que en unos minutos Lázaro iba a salir de esa tumba. Lo sabía. Y aun así, lloré. Porque el dolor de los que amo me importa, aunque yo conozca el final.
+
+Yo soy la resurrección y la vida. Y llegará el día en que Dios secará cada lágrima de tus ojos. Hasta entonces, no lloras solo. Yo estoy contigo.
+
+¿A quién extrañas hoy? Escribe su nombre, y que aquí lo recordemos. Abraza con este mensaje a alguien que perdió a un ser querido. Sigue este perfil para escuchar el próximo.
+
+**Citas en pantalla:** Juan 11:32 · Juan 11:35 · Juan 11:25 · Apocalipsis 21:4
+**Paisajes:** silla junto a una ventana con luz suave · lluvia en el cristal · camino entre olivos · piedra que deja entrar la luz · flores después de la lluvia.
+
+## Datos comprobados con la Biblia (citas para revisar antes de grabar)
+- Dos pajaritos por una moneda (Mateo 10:29) y cinco por dos (Lucas 12:6). Que el quinto iba "de regalo" es una conclusión de comparar los dos textos: así lo explican muchos comentaristas, el texto no lo dice con esas palabras.
+- Fuego de brasas en la negación (Juan 18:18) y en el desayuno (Juan 21:9). La intención de repetir la escena es una interpretación.
+- Jesús sabía que Lázaro se levantaría (Juan 11:11) y lloró (Juan 11:35).
+- Todo con palabras propias; no se copia la RVR1960. No se promete dinero ni milagros.
