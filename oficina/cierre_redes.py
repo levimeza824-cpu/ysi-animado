@@ -2,6 +2,8 @@
 Uso: python3 oficina/cierre_redes.py <nombre> [base.mp4]
   publicados/<n>.mp4 → publicados/<n>_youtube.mp4  (voz y botón rojo SUSCRÍBETE)
                      → publicados/<n>_facebook.mp4 (voz y botón azul + SÍGUEME, con la miniatura en los primeros 0,2 s)
+                     → publicados/<n>_tiktok.mp4 y _instagram.mp4 (también SÍGUEME; TikTok lleva su miniatura al inicio)
+  REDES=tiktok,instagram python3 … saca solo esas redes.
 La frase (voz Fernando) entra al terminar la voz del short, sobre el adelanto del próximo video. La duración no cambia."""
 import json, os, subprocess, sys, tempfile
 import numpy as np
@@ -47,7 +49,8 @@ def adelanto(path):
 
 
 ts = lambda x: "%d:%02d:%05.2f" % (x // 3600, x % 3600 // 60, x % 60)
-for red, fr, b0, b1, col, ic in (("youtube", "suscribete", "SUSCRÍBETE", "SUSCRITO", (225, 30, 40, 255), ">"), ("facebook", "sigueme", "SÍGUEME", "SIGUIENDO", (24, 119, 242, 255), "+")):
+AZ = (24, 119, 242, 255); REDES = os.environ.get("REDES", "youtube,facebook,tiktok,instagram").split(",")
+for red, fr, b0, b1, col, ic in [x for x in (("youtube", "suscribete", "SUSCRÍBETE", "SUSCRITO", (225, 30, 40, 255), ">"), ("facebook", "sigueme", "SÍGUEME", "SIGUIENDO", AZ, "+"), ("tiktok", "sigueme", "SÍGUEME", "SIGUIENDO", AZ, "+"), ("instagram", "sigueme", "SÍGUEME", "SIGUIENDO", AZ, "+")) if x[0] in REDES]:
     s0 = raw(f"oficina/cierres/{fr}.mp3", 1)[0]; P = F[fr]
     ini = END + .10; hueco = D - ini - .12; fin = P[-1][2] + .06
     v = max(1.0, fin / hueco); assert v < 1.16, f"no cabe: {fin:.2f} s en {hueco:.2f} s"
@@ -75,8 +78,8 @@ for red, fr, b0, b1, col, ic in (("youtube", "suscribete", "SUSCRÍBETE", "SUSCR
     if adelanto(f"{T}/ad.png"):
         tz = END - .28; cmd += ["-loop", "1", "-t", f"{D:.3f}", "-i", f"{T}/ad.png"]
         vf = vf.replace("[0:v]setsar=1,format=yuv420p[b]", f"[0:v]setsar=1,format=yuv420p[b0];[4:v]format=rgba,fps={fps}[ad];[b0][ad]overlay=x=(W-w)/2:y=(H-h)/2-120:enable='gte(t,{tz:.3f})'[b]")
-    if red == "facebook":
-        k4 = cmd.count("-i"); cmd += ["-loop", "1", "-framerate", fps, "-t", "0.2", "-i", f"publicados/miniaturas/facebook/{n}_facebook.jpg"]
+    if red in ("facebook", "tiktok"):
+        k4 = cmd.count("-i"); cmd += ["-loop", "1", "-framerate", fps, "-t", "0.2", "-i", f"publicados/miniaturas/{red}/{n}_{red}.jpg"]
         vf += f";[{k4}:v]scale=1080:1920,setsar=1,format=yuv420p[m];[m][v0]concat=n=2:v=1:a=0[v];[1:a]adelay=200:all=1[a]"
     else: vf += ";[v0]null[v];[1:a]anull[a]"
     cmd += ["-filter_complex", vf, "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", f"{T}/{red}.mp4"]
