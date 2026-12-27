@@ -36,7 +36,7 @@
 **NARRADOR:** ¿Tú qué crees? Uno: el quinto hombre se quedó con todo. Dos: Leonardo sabe dónde están. Comenta uno o dos. Y escribe qué misterio quieres ver en el próximo video. Suscríbete y activa la campanita para no perdértelo.
 
 ## Voces (una distinta por personaje)
-Erick narra · Leonardo: elegante, tranquilo, un poco burlón · el Nervioso: rápido y agudo · el Guardia: joven, asustado · el Dueño del bosque: abuelo gruñón · el Policía: serio, desconcertado. 10 frases habladas en total.
+Erick narra · Leonardo: elegante, tranquilo, un poco burlón · el Nervioso: rápido y agudo · el Guardia: joven, asustado · el Dueño del bosque: abuelo gruñón · el Policía: serio, desconcertado. 8 frases habladas en total.
 
 ## Textos en pantalla (intriga cada 15–25 s)
 "¿TE ATRAPA UN SÁNDWICH?" · "340 MILLONES" · franja · "AMBERES, 2003" · "10 CAPAS DE SEGURIDAD" · "¿QUIÉN ES ESTE CLIENTE?" · "¿SONARÁ LA ALARMA?" · "¿LACA PARA EL CABELLO?" · "+100 CAJAS" · "ALARMA: TODO BIEN" · "¿QUÉ DEJARON AHÍ?" · "¡EL SÁNDWICH!" · "¿POR QUÉ VOLVIÓ?" · "¿MIENTE?" · "EL REY DE LAS LLAVES" · "¿1 O 2?" · SUSCRÍBETE
