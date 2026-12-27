@@ -80,3 +80,6 @@ Yo soy la resurrección y la vida. Y llegará el día en que Dios secará cada l
 
 ## Datos del perfil (capturas del usuario, 27 dic 2026)
 Monetización de contenido: 4 de 6 criterios. Faltan 10.000 seguidores (tiene 5.398) y 150.000 visualizaciones únicas en 28 días (tiene 22.265). Cumplirlos da lista de espera, no acceso seguro. Estrellas y suscripciones ya activas (cobro mínimo USD 25). Público: México 32,9 %, Colombia 15 %, EE. UU. 13,6 %, India 11,6 %, Cuba 6,8 %; el 73,5 % tiene 35 años o más.
+
+## Lágrimas (pedido del usuario, 27 dic 2026)
+Jesús llora cuando el mensaje lo pide, para que se sienta más real: ojos húmedos en la parte del dolor y una lágrima en la frase más fuerte. Mensaje 2: en "¿cómo se va a olvidar de ti?". Mensaje 3: al recordar la negación. Mensaje 4 ("Yo también lloré"): es el centro del video. Llanto sereno, sin exagerar.
