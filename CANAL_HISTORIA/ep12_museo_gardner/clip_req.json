@@ -1,0 +1,631 @@
+{
+"c1": [
+{
+"index": 3,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": true,
+"prompt": "2.5D animated film shot. Keep exactly the same drawn character, clothes, art style and place as the reference image. Medium close-up, face and mouth large and clearly visible. The tall thin policeman with thin glasses, firm and loud, speaks to someone just beside the camera. He says in Spanish exactly the voice line of the reference audio: \"Policía de Boston. Recibimos un aviso. ¡Abra la puerta!\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. Nobody else speaks. Quick push-in from a low angle, he raises his flashlight, fog swirls behind. The body, hands and hair move gently from the first to the last frame, never frozen. One continuous shot, no cuts, no text, no music.",
+"medias": [
+{
+"role": "image_references",
+"value": "7f8d5d52-44c9-4bd6-9057-b328c1e8fdbb"
+},
+{
+"role": "audio_references",
+"value": "82bb8e41-42a1-43be-a5d4-c93a7b6cb48a"
+}
+]
+}
+},
+{
+"index": 12,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": true,
+"prompt": "2.5D animated film shot. Keep exactly the same drawn character, clothes, art style and place as the reference image. Medium close-up, face and mouth large and clearly visible. The chubby policeman with the bushy moustache, suspicious, narrowing his eyes, speaks to someone just beside the camera. He says in Spanish exactly the voice line of the reference audio: \"Yo a ti te conozco. Aléjate del escritorio.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. Nobody else speaks. Camera arcs slowly around him, he leans in over the desk and narrows his eyes. The blurred room behind him stays empty and still. The body, hands and hair move gently from the first to the last frame, never frozen. One continuous shot, no cuts, no text, no music.",
+"medias": [
+{
+"role": "image_references",
+"value": "601e5f26-465a-4ab1-83e1-05ebe36db282"
+},
+{
+"role": "audio_references",
+"value": "4081fd52-3ff5-4e42-8a12-cd2fe5dbf111"
+}
+]
+}
+},
+{
+"index": 15,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": true,
+"prompt": "2.5D animated film shot. Keep exactly the same drawn character, clothes, art style and place as the reference image. Medium close-up, face and mouth large and clearly visible. The guard with round glasses, scared, speaks to someone just beside the camera. He says in Spanish exactly the voice line of the reference audio: \"¿Por qué me arrestan?\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. Nobody else speaks. Handheld camera drifts around him, he looks over his shoulder and pushes up his glasses. The body, hands and hair move gently from the first to the last frame, never frozen. One continuous shot, no cuts, no text, no music.",
+"medias": [
+{
+"role": "image_references",
+"value": "815a4563-4fb6-49c4-81f9-2505cf78161f"
+},
+{
+"role": "audio_references",
+"value": "1e7eb543-8ee8-4436-aa6b-a550235f5496"
+}
+]
+}
+},
+{
+"index": 16,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": true,
+"prompt": "2.5D animated film shot. Keep exactly the same drawn character, clothes, art style and place as the reference image. Medium close-up, face and mouth large and clearly visible. The tall thin man in the navy uniform, cold and menacing, speaks to someone just beside the camera. He says in Spanish exactly the voice line of the reference audio: \"No es un arresto. Caballeros, ¡esto es un robo!\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. Nobody else speaks. Camera rises slowly from below as he leans forward, the hanging lamp swings and light glides over his glasses. The body, hands and hair move gently from the first to the last frame, never frozen. One continuous shot, no cuts, no text, no music.",
+"medias": [
+{
+"role": "image_references",
+"value": "d55a282d-d0ab-42dd-ae1b-ed2486778e82"
+},
+{
+"role": "audio_references",
+"value": "9a509682-73da-4bfa-ac2c-38d61d27c6b1"
+}
+]
+}
+},
+{
+"index": 26,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": true,
+"prompt": "2.5D animated film shot. Keep exactly the same drawn character, clothes, art style and place as the reference image. Medium close-up, face and mouth large and clearly visible. The tall thin man with thin glasses, confused, speaks to someone just beside the camera. He says in Spanish exactly the voice line of the reference audio: \"¿Y eso para qué lo quieres?\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. Nobody else speaks. Camera makes a short arc from left to right, he points at something beside the camera. The body, hands and hair move gently from the first to the last frame, never frozen. One continuous shot, no cuts, no text, no music.",
+"medias": [
+{
+"role": "image_references",
+"value": "d58b1f25-a93d-4661-a780-5948c6fb23bc"
+},
+{
+"role": "audio_references",
+"value": "550ea417-f70f-40af-a816-1e920a76e4c0"
+}
+]
+}
+},
+{
+"index": 27,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": true,
+"prompt": "2.5D animated film shot. Keep exactly the same drawn character, clothes, art style and place as the reference image. Medium close-up, face and mouth large and clearly visible. The chubby man with the bushy moustache, embarrassed, speaks to someone just beside the camera. He says in Spanish exactly the voice line of the reference audio: \"No sé. Me gustó.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. Nobody else speaks. Camera pushes in from slightly above, he hugs the golden eagle tighter and shrugs. The eagle does not move or speak. He is alone, nobody behind him. The body, hands and hair move gently from the first to the last frame, never frozen. One continuous shot, no cuts, no text, no music.",
+"medias": [
+{
+"role": "image_references",
+"value": "8cd3413d-4caa-431a-aa45-0fa89043e836"
+},
+{
+"role": "audio_references",
+"value": "4451df04-1c76-4c66-b82d-872b7e31832c"
+}
+]
+}
+},
+{
+"index": 32,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": true,
+"prompt": "2.5D animated film shot. Keep exactly the same drawn character, clothes, art style and place as the reference image. Medium close-up, face and mouth large and clearly visible. The old police officer with the grey beard, calling out, speaks to someone just beside the camera. He says in Spanish exactly the voice line of the reference audio: \"¿Hay alguien aquí abajo?\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. Nobody else speaks. Camera looks up from the dark, his flashlight beam sweeps over the lens, dust floats. The body, hands and hair move gently from the first to the last frame, never frozen. One continuous shot, no cuts, no text, no music.",
+"medias": [
+{
+"role": "image_references",
+"value": "f26d8ce7-3891-4fb9-8dbb-8d3cfa0fb205"
+},
+{
+"role": "audio_references",
+"value": "d346921e-74ba-4fa0-a63e-c345d348500b"
+}
+]
+}
+},
+{
+"index": 1,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film, dynamic 3D camera with strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. The thin cop knocks hard on the glass door with his fist, the chubby one sweeps his flashlight beam across the lens with lens flare, fog swirls behind them, fast camera push-in toward the door at floor level. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "fbd282d1-e968-491d-b333-30fcfb99a8f7"
+}
+]
+}
+},
+{
+"index": 2,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film, dynamic 3D camera with strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. The trembling hand moves slowly closer to the lock and turns it, the camera orbits around the hand, a drop of sweat rolls down his face, the silhouettes behind the glass move. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "dd737ce1-f0f8-4b6d-bd3e-6226ab0d0088"
+}
+]
+}
+},
+{
+"index": 4,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film, dynamic 3D camera with strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. The door swings wide open, the two cops march inside past the guard with heavy steps, fog rolls over the floor, camera slides sideways at floor level following their boots then tilts up. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "3ac7a0d5-85d3-4c08-9e31-d0f052d26a89"
+}
+]
+}
+},
+{
+"index": 5,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film, dynamic 3D camera with strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. He stares at the camera, then his fake moustache peels off and hangs from one side, he grins mischievously and presses it back, the camera rolls and pushes in fast, light flickers on his face. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "8978646e-bfc9-4826-a1a8-e423dc8adda1"
+}
+]
+}
+},
+{
+"index": 6,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film, dynamic 3D camera with strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Camera flies fast along the gallery wall while the paintings vanish one after another from their golden frames with a puff of golden dust, leaving the frames empty. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "0f9ae41f-0a8d-46e8-ad13-b2ab1430ebec"
+}
+]
+}
+}
+],
+"c2": [
+{
+"index": 8,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film, dynamic 3D camera with strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Slow creeping camera passes through the half-open door into the empty blue room, the door moves by itself, the curtain waves, dust floats in the moonbeam, the sensor light fades out. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "5244b300-5283-47ad-af9d-e8ee2ac631dc"
+}
+]
+}
+},
+{
+"index": 9,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film, dynamic 3D camera with strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Drone descends quickly from the clouds in a spiral toward the glowing glass roof, clouds pass, a car drives by with headlights, fog drifts. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "cd5eeee2-03e7-4356-8c8a-7ff959991ffe"
+}
+]
+}
+},
+{
+"index": 10,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film, dynamic 3D camera with strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Camera cranes down from the balcony over the courtyard while the two small guards at the bottom walk toward the fountain sweeping their flashlight beams over the mosaic floor, the fountain sparkles, flowers sway. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "00ae1a55-031e-49dc-b2fc-a8fb5dcdba4a"
+}
+]
+}
+},
+{
+"index": 13,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film, dynamic 3D camera with strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Camera glides along the underside of the desk past the pulsing red alarm button, the guard steps back farther and farther away with raised hands, his fingers just cannot reach it, red light pulses. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "9a9b0e5b-f009-48b7-a28b-62a1780acef3"
+}
+]
+}
+},
+{
+"index": 14,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film, dynamic 3D camera with strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Camera follows from above the second guard running down the curved stairs, he stops surprised, the thin cop steps forward and clicks the shiny handcuffs, shadows move on the wall. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "cf618060-8889-44f5-9787-2e3e33057e8a"
+}
+]
+}
+},
+{
+"index": 17,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film, dynamic 3D camera with strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. The camera orbits low around the two guards, the hanging bulb swings so the shadows rotate, they wriggle and hop inside their silver cocoons, look at each other and blink. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "9935075f-bd52-4c61-9773-4947eb190606"
+}
+]
+}
+},
+{
+"index": 18,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film, dynamic 3D camera with strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. The two climb the stairs step by step, the camera follows close to the steps, flashlight beams sweep over the walls and golden frames flash one after another, giant shadows move. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "1dec80ea-90d7-4af8-b544-74ad13d3275c"
+}
+]
+}
+},
+{
+"index": 20,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film, dynamic 3D camera with strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. The painting is alive: the ship rises and falls on the huge waves, water splashes over the frame into the room, camera flies through the frame into the storm and passes beside the ship. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "fb301494-37b7-4293-8ed0-7c072e8968cc"
+}
+]
+}
+},
+{
+"index": 22,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film, dynamic 3D camera with strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. The thin slit quickly runs along the edge of the canvas, light beams burst through and widen, the canvas folds forward and falls toward the camera revealing the two silhouettes, dust and threads fly. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "9330adbd-70ad-465b-8968-3ead8e804f7f"
+}
+]
+}
+},
+{
+"index": 23,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film, dynamic 3D camera with strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Side dolly along the gallery as the two tiptoe with the painting, the painted musicians inside wobble, hold on to the frame and look around alarmed, columns pass in the near foreground. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "aaa971a1-79ac-46b3-8e7a-0969ef5929e4"
+}
+]
+}
+},
+{
+"index": 24,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film, dynamic 3D camera with strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. He opens the glass case, takes the old bronze cup, blows off the dust into the camera and admires it with shining eyes. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "8ca29984-5da4-447b-ad54-ba1e0aafddd9"
+}
+]
+}
+},
+{
+"index": 25,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film, dynamic 3D camera with strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Camera swoops down around him as he unscrews the little golden eagle, the chair wobbles, he almost falls, catches the eagle and hugs it happily. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "583cc00b-d0ad-482a-9ad6-696732a390e5"
+}
+]
+}
+}
+],
+"c3": [
+{
+"index": 29,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film, dynamic 3D camera with strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. He pulls out the black cassette and hides it under his jacket, both leave through the door, the camera slides slowly toward the old beige computer in the corner whose small green light keeps blinking, monitors flicker. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "af414186-93c7-4d2f-b5e8-d21d7e877f0f"
+}
+]
+}
+},
+{
+"index": 28,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film, dynamic 3D camera with strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. They throw the rolls into the trunk and jump in, the car starts and drives away fast from the camera, its red tail lights disappear into the thick fog. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "6ca3df0b-7cbb-40ff-a36d-ebe7a25f3b45"
+}
+]
+}
+},
+{
+"index": 31,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film, dynamic 3D camera with strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. The old officer runs up the steps toward the entrance with his flashlight, camera follows right behind him, blue police lights rotate and flash, pigeons fly up past the lens, sun rises. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "af4e139b-136e-478b-97d0-20a6310941cc"
+}
+]
+}
+},
+{
+"index": 33,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film, dynamic 3D camera with strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Camera races along the red strings over the board, papers fly off the desk and swirl around, a detective pins another blank sheet and turns around. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "6a328527-5e13-4e36-8da0-101f16857473"
+}
+]
+}
+},
+{
+"index": 34,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film, dynamic 3D camera with strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Camera circles slowly around the bench, the two foggy silhouettes turn around, walk away and dissolve into mist, leaves blow over the caps, one cap rolls off. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "b72eafb8-1cfc-4759-bd01-ebc7988ebfee"
+}
+]
+}
+},
+{
+"index": 37,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film, dynamic 3D camera with strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Camera spins and rises from the fountain through the rain of gold coins, visitors reach out and catch coins, the pile grows, sun rays flash. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "1e97f839-4d2f-4271-a1c9-e66262192bb3"
+}
+]
+}
+},
+{
+"index": 38,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film, dynamic 3D camera with strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. The camera moves slowly backwards through the empty frame, the girl tilts her head and stretches her hand toward the empty space, the grandfather puts his hand on her shoulder, visitors walk behind. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "3c325db1-570a-48ca-b11c-6e90dfe3cf4a"
+}
+]
+}
+},
+{
+"index": 40,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film, dynamic 3D camera with strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. The thin cop and the chubby cop walk toward and past the low camera, with every step a new glowing cyan footprint lights up on the floor and the red sensor on the wall blinks. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "5d080c5b-c9d3-4387-8dad-d61c393e7e0c"
+}
+]
+}
+},
+{
+"index": 42,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film, dynamic 3D camera with strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. The strange shadow slides over the wall, covers the tiny painting and when it moves on the painting is gone and only a pale rectangle remains, the curtain moves, camera pushes in. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "777dabe7-c8dc-4964-a842-6e88a6c776b6"
+}
+]
+}
+},
+{
+"index": 47,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film, dynamic 3D camera with strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. The leather chair slowly turns by itself toward the camera revealing the small empty golden frame on its seat, the ray of light glides over it, camera pushes in, papers on the desk flutter. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "6bc7e77e-7bd0-4c29-a514-4a2e64b235b4"
+}
+]
+}
+},
+{
+"index": 49,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "9:16",
+"duration": 4,
+"generate_audio": false,
+"prompt": "2.5D cartoon characters inside a true three-dimensional world, cinematic animated film, dynamic 3D camera with strong depth parallax. Characters really move and act. Keep the exact characters, faces and art style. Camera creeps between the boxes, the cat jumps down and pulls the blanket away so that the golden painting shines, dust swirls in the light. Nobody speaks, mouths closed. The movement starts in the very first frame and never stops until the last frame, nobody freezes. Smooth natural motion, one single continuous take, no cuts, no scene change, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "981b1bd7-3ce8-419a-bfe8-e193b7fbab55"
+}
+]
+}
+}
+]
+}
