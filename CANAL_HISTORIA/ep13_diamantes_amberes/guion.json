@@ -1,0 +1,103 @@
+{
+ "cola": 0.9,
+ "max_pausa": 0.17,
+ "max_pausa_dialogo": 0.24,
+ "lineas": [
+  [
+   "N",
+   "erick",
+   "¿Qué pasaría si haces el robo perfecto, y te atrapan por un sándwich?",
+   0.06
+  ],
+  [
+   "P",
+   "policia",
+   "Aquí hay un sándwich. Mordido.",
+   0.08
+  ],
+  [
+   "N",
+   "erick",
+   "Le pasó a esta banda. Se llevó unos trescientos cuarenta millones de soles en diamantes. Pero uno de ellos sigue sin nombre. Al final te cuento qué se sabe de él. Amberes, Bélgica. La ciudad de los diamantes. Dos pisos bajo tierra hay una bóveda con diez capas de seguridad. Sensores de calor, de luz, de movimiento. Y una puerta de acero gigante. Arriba, un italiano elegante alquila una oficina. Se llama Leonardo, y saluda a todos.",
+   0.06
+  ],
+  [
+   "L1",
+   "leonardo",
+   "Buenos días. Vengo a guardar unas piedritas.",
+   0.08
+  ],
+  [
+   "N",
+   "erick",
+   "Pero no vendía diamantes. Durante más de dos años, bajó a la bóveda como un cliente más. Y lo estudió todo. Febrero de dos mil tres. Es fin de semana. El edificio está vacío. La banda baja a oscuras.",
+   0.06
+  ],
+  [
+   "V1",
+   "nervioso",
+   "¿Y si suena la alarma?",
+   0.08
+  ],
+  [
+   "L2",
+   "leonardo",
+   "Entonces corre.",
+   0.08
+  ],
+  [
+   "N",
+   "erick",
+   "Pero no sonó. Según él mismo contó, el día antes había engañado a un sensor con laca para el cabello. Sí, laca. Al sensor de luz le pusieron un pedazo de cinta. ¿Y la llave enorme de la puerta? Estaba guardada en el cuarto de al lado. Adentro abren más de cien cajas. Diamantes, oro, joyas. Y se van sin que nadie los vea. Afuera, la ciudad sigue durmiendo. El lunes, un guardia baja a la bóveda.",
+   0.06
+  ],
+  [
+   "G",
+   "guardia",
+   "No puede ser. ¡La puerta está abierta!",
+   0.08
+  ],
+  [
+   "N",
+   "erick",
+   "Y mira qué raro. En la central, la alarma decía que todo estaba bien. El robo era perfecto. Solo faltaba quemar la basura. Paran junto a un bosque, en la carretera. Pero uno de ellos entra en pánico.",
+   0.06
+  ],
+  [
+   "V2",
+   "nervioso",
+   "¡Yo no viajo con esto! ¡Tíralo aquí y vámonos!",
+   0.03
+  ],
+  [
+   "N",
+   "erick",
+   "Y dejan las bolsas ahí. Lo que no sabían es que ese bosque tenía dueño. Un señor jubilado, harto de que le ensuciaran su terreno.",
+   0.06
+  ],
+  [
+   "B",
+   "dueno",
+   "¡Otra vez basura! Ahora sí llamo a la policía.",
+   0.08
+  ],
+  [
+   "N",
+   "erick",
+   "La policía casi no le hace caso. Hasta que él lee un sobre: Centro de Diamantes, Amberes. Llegan volando. Entre la basura hay una cinta de video, un recibo con el nombre de Leonardo, y un sándwich de salami a medio comer. Con su ADN. ¿Y él? Todavía estaba libre. Pero ese mismo viernes regresó al edificio del robo, tan tranquilo, como si nada. Y ahí lo atraparon. Le dieron diez años de cárcel. A tres de sus compañeros, cinco. Años después, dio su propia versión.",
+   0.06
+  ],
+  [
+   "L3",
+   "leonardo",
+   "Un comerciante de diamantes me contrató. Y ahí no había tanto.",
+   0.08
+  ],
+  [
+   "N",
+   "erick",
+   "Según él, todo era un engaño para cobrar el seguro, y solo se llevaron unos sesenta y ocho millones de soles. La policía nunca encontró pruebas de eso. Y ahora sí, el quinto hombre. Leonardo lo llamaba el Rey de las Llaves. Un señor mayor, que según él era uno de los mejores copiando llaves en todo el mundo. Nunca quiso decir su nombre. Nunca lo atraparon. Y los diamantes tampoco aparecieron. ¿Tú qué crees? Uno: el quinto hombre se quedó con todo. Dos: Leonardo sabe dónde están. Comenta uno o dos. Y escribe qué misterio quieres ver en el próximo video. Suscríbete y activa la campanita para no perdértelo.",
+   0.06
+  ]
+ ]
+}
