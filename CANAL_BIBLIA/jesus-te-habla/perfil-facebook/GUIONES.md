@@ -1,6 +1,6 @@
 # Jesús te habla: 3 mensajes para el perfil personal de Facebook
 
-**Estado:** guiones APROBADOS por el usuario (27 dic 2026). AUTORIZADO: hasta 330 de Higgsfield y 3.500 de ElevenLabs para los 3, empezando por un clip de prueba. Mensaje 2 TERMINADO (27 dic, `02-pajarito/Pajarito_portada.mp4`, 1:10; falta que el usuario lo apruebe y lo suba). Gastado: 108 y 662.
+**Estado:** guiones APROBADOS por el usuario (27 dic 2026). AUTORIZADO: hasta 330 de Higgsfield y 3.500 de ElevenLabs para los 3, empezando por un clip de prueba. Mensaje 2 TERMINADO (27 dic, `02-pajarito/Pajarito_portada.mp4`, 1:10; APROBADO por el usuario; lo sube a mano el mar 29 dic, 7 PM). Gastado: 108 y 662.
 **Estilo (pedido del usuario, 27 dic 2026):** Jesús habla frente a la cámara con paisajes bonitos alrededor, visto desde distintos ángulos, con música de fondo (`_motor/musica/jesus_te_habla_B.mp3`). Los ángulos nuevos se hacen a partir del rostro original. Voz Manuel (`SYJGdd62L3imfzgTqyem`), seguido, sin puntos suspensivos. Rostro original de `01-tu-nombre/v2/img`.
 **Uso:** solo en el perfil personal (Blotato no publica en perfiles: lo sube el usuario a mano, con etiqueta de IA). No va en Fe Animada.
 **Final (pedido del usuario, 27 dic 2026):** "Sígueme para más" y comentar, con botón SÍGUEME; NUNCA "suscríbete". Pregunta fácil en lugar de "escribe amén", porque Facebook puede bajar el alcance de los pedidos directos de comentar.
