@@ -20,14 +20,14 @@ def redbox(im, cx, cy, t, size):
     d.rounded_rectangle((b[0]-p, b[1]-p, b[2]+p, b[3]+p), 18, fill=(214,20,30,255), outline=(255,255,255,255), width=5)
     d.text((cx, cy), t, font=f, anchor="mm", fill="white")
 
-def mini(ep, carpeta, img_v, img_bg, l1, l2, roja, crop_fg=300):
+def mini(ep, carpeta, img_v, img_bg, l1, l2, roja, crop_fg=300, ty=0):   # ty: baja el título de la vertical para no tapar las caras
     H = os.path.join(R, carpeta); out = os.path.join(H, "mini"); os.makedirs(out, exist_ok=True)
     src = Image.open(os.path.join(H, "img", img_v)).convert("RGBA")
     v = src.resize((1080, 1930), Image.LANCZOS).crop((0, 0, 1080, 1920))
     top = Image.new("RGBA", v.size, (0,0,0,0)); td = ImageDraw.Draw(top)
     for y in range(760): td.line((0,y,1080,y), fill=(0,0,0,int(190*(1-y/760))))
     v.alpha_composite(top)
-    gold(v, (540, 330), l1, 120); gold(v, (540, 470), l2, 120); redbox(v, 540, 640, roja, 80)
+    gold(v, (540, 330+ty), l1, 120); gold(v, (540, 470+ty), l2, 120); redbox(v, 540, 640+ty, roja, 80)
     v.convert("RGB").save(os.path.join(out, f"{ep}_vertical.jpg"), quality=92)
     bg = Image.open(os.path.join(H, "img", img_bg)).convert("RGBA").resize((1280, 2288)).crop((0, 300, 1280, 1020))
     bg = ImageEnhance.Brightness(bg.filter(ImageFilter.GaussianBlur(6))).enhance(0.55)
@@ -50,3 +50,4 @@ if __name__ == "__main__":
     mini("ep09", "ep09_avion_hudson", "e28.png", "e24.png", "SIN MOTORES", "155 A BORDO", "¿SOBREVIVIERON?", 280)
     mini("ep10", "ep10_antartida", "e03.png", "e02.png", "¿QUÉ HAY", "DETRÁS?", "DEL MURO DE HIELO", 280)
     mini("ep11", "ep11_gander", "4.png", "2.png", "7.000", "EXTRAÑOS", "¿LES ABRES?", 300)
+    mini("ep12", "ep12_museo_gardner", "v1.png", "9.png", "ROBO DE", "81 MINUTOS", "¿LES ABRIRÍAS?", 60, 860)

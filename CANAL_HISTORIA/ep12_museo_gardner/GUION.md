@@ -1,6 +1,6 @@
 # Historia Chueca #12: El robo de los marcos vacíos (Museo Gardner, Boston, 1990)
 
-**Estado:** guion EN ESPERA de la aprobación del usuario (27 dic 2026). Sin gastar créditos.
+**Estado:** guion APROBADO por el usuario (27 dic 2026), con topes de 200 créditos de Higgsfield y 1.500 de ElevenLabs. Gastado: 198,75 y 1.497. El texto que suena de verdad es el de `guion.py`.
 **Título YouTube:** Le abrió la puerta a la policía… y vaciaron el museo en 81 minutos | Historia Chueca #12
 **Duración objetivo:** 2:45–2:55. Erick narra, 1 toma. Todo animado en 2.5D dentro de un mundo 3D, cámaras de ángulos distintos.
 **Ganchos en pantalla:** "¿LES ABRIRÍAS?" y "¡NO ERAN POLICÍAS!"
@@ -28,6 +28,9 @@
 **NARRADOR:** Y ahora sí, la sala que nadie puede explicar. El museo tenía sensores que anotaban cada paso. Marcaron a los ladrones arriba, sala por sala. Pero abajo, de otra sala, también robaron un cuadro pequeño. Y ahí, durante el robo, los sensores no marcaron a nadie.
 **NARRADOR:** El último en pasar fue un guardia, en su ronda, antes del robo. Él siempre dijo que era inocente, y nunca lo acusaron. También dicen que el sensor pudo fallar. ¿Y el marco de ese cuadro? Apareció vacío, sobre la silla del jefe de seguridad.
 **NARRADOR:** ¿Tú qué crees que pasó con los cuadros? Uno: siguen escondidos en alguna casa. Dos: ya los destruyeron. Comenta uno o dos. Y escribe qué misterio quieres ver en el próximo video. Suscríbete y activa la campanita para no perdértelo.
+
+## Cambios al grabar (avisados al usuario al entregar)
+La voz quedó en 2:28 y se alargó con datos reales: pasaron de largo frente a cuadros más caros, se llevaron el video de seguridad, la computadora guardó una copia de los sensores, y la dueña dejó escrito que nada se podía cambiar de lugar. Esto último es verdad (testamento de Isabella Gardner), pero los marcos vacíos son decisión del museo: no decir que siguen ahí "por el testamento". El gancho se acortó a "Dos policías tocan tu puerta a la una de la madrugada. ¿Les abrirías?".
 
 ## Textos en pantalla
 "1:24 A. M." · "¿LES ABRIRÍAS?" · "¡NO ERAN POLICÍAS!" · franja · "BOSTON, 1990" · "1 SOLO BOTÓN" · "ESTO ES UN ROBO" · "¿QUÉ SE LLEVARON?" · "¿PARA QUÉ EL ÁGUILA?" · "81 MINUTOS" · "13 OBRAS" · "+S/ 1.700 MILLONES" · "¿QUIÉNES ERAN?" · "PREMIO: S/ 34 MILLONES" · "MARCOS VACÍOS" · "¿QUIÉN ENTRÓ?" · "¿1 O 2?" · SUSCRÍBETE
