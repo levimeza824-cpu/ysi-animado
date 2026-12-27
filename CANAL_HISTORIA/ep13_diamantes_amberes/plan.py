@@ -85,7 +85,7 @@ TALK = {"P": "The detective with the big grey moustache, serious and puzzled", "
 HABLA = {"P": "Camera makes a short arc around the sandwich toward his face, fog drifts behind.", "L1": "Camera slides sideways along the counter, he tosses the tiny pouch lightly and winks.", "V1": "Handheld camera trembles around him, he looks up and to both sides, sweat runs down.",
          "L2": "Camera rises slowly from below, he turns his head and lifts one eyebrow.", "G": "Fast push-in, he grabs his cap with both hands and shakes his head.", "V2": "Camera circles quickly around him, he shakes the garbage bag and stamps his feet.",
          "B": "Camera looks up at him and pushes in, he shakes his stick, birds fly up behind.", "L3": "Slow camera arc around the armchair, he raises a finger and smiles."}
-LARGO = {55: 5}
+LARGO = {}
 if __name__ == "__main__":
     base.main(H, S, TALK)
     if sys.argv[1] == "clips":   # duración ajustada: el clip se alarga con cuadros nuevos (estira.py)
