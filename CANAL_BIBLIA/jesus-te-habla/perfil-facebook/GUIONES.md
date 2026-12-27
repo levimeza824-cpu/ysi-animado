@@ -1,9 +1,9 @@
 # Jesús te habla: 3 mensajes para el perfil personal de Facebook
 
-**Estado:** guiones APROBADOS por el usuario (27 dic 2026). Costo presentado, falta autorizar los créditos. Sin gasto.
+**Estado:** guiones APROBADOS por el usuario (27 dic 2026). AUTORIZADO: hasta 330 de Higgsfield y 3.500 de ElevenLabs para los 3, empezando por un clip de prueba. Gastado: 7,25 y 662.
 **Estilo (pedido del usuario, 27 dic 2026):** Jesús habla frente a la cámara con paisajes bonitos alrededor, visto desde distintos ángulos, con música de fondo (`_motor/musica/jesus_te_habla_B.mp3`). Los ángulos nuevos se hacen a partir del rostro original. Voz Manuel (`SYJGdd62L3imfzgTqyem`), seguido, sin puntos suspensivos. Rostro original de `01-tu-nombre/v2/img`.
 **Uso:** solo en el perfil personal (Blotato no publica en perfiles: lo sube el usuario a mano, con etiqueta de IA). No va en Fe Animada.
-**Final:** botón SÍGUEME, no SUSCRÍBETE. Pregunta fácil en lugar de "escribe amén", porque Facebook puede bajar el alcance de los pedidos directos de comentar.
+**Final (pedido del usuario, 27 dic 2026):** "Sígueme para más" y comentar, con botón SÍGUEME; NUNCA "suscríbete". Pregunta fácil en lugar de "escribe amén", porque Facebook puede bajar el alcance de los pedidos directos de comentar.
 **Cada mensaje es distinto** en tema, historia bíblica y paisajes, para no parecer contenido repetido.
 
 ## Mensaje 2: ¿Cuánto vale un pajarito? (deudas y preocupación)
@@ -21,7 +21,7 @@ Y ahora, el pajarito. En mi tiempo se vendían dos por una moneda. Pero si pagab
 
 Pues ni de ese se olvida Dios. Y si no se olvida del que nadie contó, ¿cómo se va a olvidar de ti?
 
-Dime, ¿qué preocupación me quieres entregar hoy? Y si conoces a alguien que no está durmiendo bien, envíale este mensaje. Sigue este perfil para escuchar el próximo.
+Dime, ¿qué preocupación me quieres entregar hoy? Escríbela aquí, en los comentarios. Y si conoces a alguien que no está durmiendo bien, envíale este mensaje. Sígueme para más.
 
 **Citas en pantalla:** Mateo 6:26 · Mateo 6:34 · Mateo 10:29 · Lucas 12:6-7
 **Paisajes:** ciudad de madrugada con una ventana encendida · aves al amanecer · campo de trigo · un gorrión en una rama · cielo que se aclara.
@@ -41,7 +41,7 @@ Y aquí está lo que casi nadie nota. Lo esperé junto a un fuego de brasas. Igu
 
 Yo no vine a recordarte tu caída. Vine a levantarte. Hoy puedes volver a empezar.
 
-Si hoy empezaras de nuevo, ¿qué sería lo primero que cambiarías? Comparte esto con alguien que necesita otra oportunidad. Sigue este perfil para escuchar el próximo.
+Si hoy empezaras de nuevo, ¿qué sería lo primero que cambiarías? Comparte esto con alguien que necesita otra oportunidad. Sígueme para más.
 
 **Citas en pantalla:** Lucas 22:61-62 · Juan 18:18 · Juan 21:9 · Juan 21:15-17
 **Paisajes:** fogata de noche · lluvia sobre piedra · lago antes del amanecer · brasas con pan y pescado · sol saliendo sobre el agua.
@@ -61,7 +61,7 @@ Y ahora, lo que casi nadie piensa. Yo ya sabía que en unos minutos Lázaro iba 
 
 Yo soy la resurrección y la vida. Y llegará el día en que Dios secará cada lágrima de tus ojos. Hasta entonces, no lloras solo. Yo estoy contigo.
 
-¿A quién extrañas hoy? Escribe su nombre, y que aquí lo recordemos. Abraza con este mensaje a alguien que perdió a un ser querido. Sigue este perfil para escuchar el próximo.
+¿A quién extrañas hoy? Escribe su nombre, y que aquí lo recordemos. Abraza con este mensaje a alguien que perdió a un ser querido. Sígueme para más.
 
 **Citas en pantalla:** Juan 11:32 · Juan 11:35 · Juan 11:25 · Apocalipsis 21:4
 **Paisajes:** silla junto a una ventana con luz suave · lluvia en el cristal · camino entre olivos · piedra que deja entrar la luz · flores después de la lluvia.
@@ -77,3 +77,6 @@ Yo soy la resurrección y la vida. Y llegará el día en que Dios secará cada l
 - Opción A, seedance mini (hablando y paisajes): hasta 110 por video, 330 los tres. Labios por comprobar con este rostro realista: probar primero UN clip.
 - Opción B, `intone` en las partes habladas: unos 330 por video, 1.000 los tres.
 - Voz Manuel: unos 1.100 créditos de ElevenLabs por video; 3.500 los tres con margen.
+
+## Datos del perfil (capturas del usuario, 27 dic 2026)
+Monetización de contenido: 4 de 6 criterios. Faltan 10.000 seguidores (tiene 5.398) y 150.000 visualizaciones únicas en 28 días (tiene 22.265). Cumplirlos da lista de espera, no acceso seguro. Estrellas y suscripciones ya activas (cobro mínimo USD 25). Público: México 32,9 %, Colombia 15 %, EE. UU. 13,6 %, India 11,6 %, Cuba 6,8 %; el 73,5 % tiene 35 años o más.
