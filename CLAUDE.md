@@ -285,6 +285,6 @@ Las escenas viven en `canal/<nombre>.json`, con sus archivos en `canal/<nombre>/
 - **Personas reales:** nombres cambiados y dibujos sin parecido, sobre todo si son personas privadas. En la descripción: "Basado en un caso real. Nombres cambiados y diálogos recreados".
 
 **Llamado a mitad del video (pedido del usuario, 28 dic 2026), en TODOS los videos nuevos, además del llamado del final:** hacia la mitad, justo antes del momento más fuerte, la voz dice "Si este video te está gustando, suscríbete aquí arriba" y la historia continúa enseguida con una intriga ("y ahora mira lo que pasó"). Dura unos 5 s, sin cortar la música ni dejar pausa.
-- El botón aparece animado en la parte de arriba, una mano lo toca y suena la campanita.
+- El botón aparece animado en la parte de arriba, una mano lo toca y suena la campanita (`CANAL_HISTORIA/caso_premio_escondido/boton.py`: `capa(t, red)` y `campana()`, sin créditos).
 - YouTube: "Suscríbete" (botón rojo + campana). Facebook, TikTok e Instagram: "Sígueme" (botón azul +). Grabar las dos frases en la misma toma de voz.
 - En Cuentacasos lo dice un personaje, no un narrador (por ejemplo, Rosa la chismosa). Ejemplo: `CANAL_HISTORIA/caso_premio_escondido/GUION.md`, escena 3B.
