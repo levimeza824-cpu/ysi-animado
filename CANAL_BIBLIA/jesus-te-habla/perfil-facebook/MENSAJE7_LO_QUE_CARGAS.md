@@ -39,5 +39,7 @@ Y dime aquí, en los comentarios: ¿qué te pesa más hoy, la salud, la familia 
 - Interpretación: que la gente casi no la veía y que la llamaban "la encorvada".
 - No se promete curación. Cuidado en la descripción: no aconsejar dejar médicos ni tratamientos.
 
+**VIDEO LISTO el 28 dic 2026:** `07-te-cuida/salida/Quien_te_cuida.mp4` (1:35), 2 miniaturas y `TEXTOS.md`. Gasto real: 64.197 créditos de ElevenLabs, 0 de Higgsfield (se rehicieron 3 clips de apoyo). Espera el visto bueno del usuario; lo sube él a mano (sugerido: sáb 9 ene, 7 PM).
+
 ## Costo estimado (ElevenLabs, nada de Higgsfield)
 Igual que el Mensaje 6, que gastó 61.101. Tope a pedir: 65.000.
