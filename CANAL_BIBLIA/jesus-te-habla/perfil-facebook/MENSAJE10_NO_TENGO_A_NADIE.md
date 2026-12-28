@@ -3,28 +3,22 @@
 **Por qué este tema:** la mayoría del público tiene 55 años o más, y la soledad (hijos lejos, viudez, casa vacía) toca a muchos. Historia nueva: el hombre del estanque de Betesda. No repite ninguna de los mensajes 2 a 9.
 **Gancho en pantalla:** "¿TE SIENTES SOLO?" · **Intriga:** "¿QUÉ LE RESPONDIÓ A JESÚS?"
 
-## Voz
-Espera. No te vayas todavía. ¿Hace cuánto que nadie te pregunta cómo estás? Yo sí te lo pregunto. Quédate, porque te voy a contar de un hombre que me dijo cuatro palabras muy tristes, y al final vas a abrir tu WhatsApp por alguien que hoy las está pensando.
+## Voz (versión corta pedida por el usuario: 1:10 a 1:20)
+Espera. No te vayas todavía. ¿Hace cuánto que nadie te pregunta cómo estás? Quédate, porque un hombre me dijo cuatro palabras muy tristes, y al final vas a abrir tu WhatsApp por alguien que hoy las está pensando.
 
-Sé que a veces la casa se queda en silencio. Pones un solo plato en la mesa. Miras el teléfono, y no suena. Y dices que estás bien, para no preocupar a nadie.
+Sé que a veces pones un solo plato en la mesa. Miras el teléfono, y no suena. Y dices que estás bien.
 
-En Jerusalén había un estanque, lleno de enfermos que esperaban sanar. Y ahí, en el suelo, había un hombre que llevaba treinta y ocho años enfermo. Pasaba mucha gente. Yo me detuve.
+Junto a un estanque, en el suelo, había un hombre que llevaba treinta y ocho años enfermo. Le pregunté: ¿quieres sanar? ¿Y sabes qué me respondió? No me dijo que sí. Me dijo: Señor, no tengo a nadie.
 
-Le pregunté: ¿quieres sanar? ¿Y sabes qué me respondió? No me dijo que sí. Me dijo: Señor, no tengo a nadie.
+Yo le dije: levántate, toma tu camilla y anda. Y caminó.
 
-No tengo a nadie. Hay palabras que duelen más que una enfermedad.
+Pero casi nadie nota esto. Él no sabía quién era yo. Y más tarde, en el templo, lo volví a encontrar.
 
-Y yo le dije: levántate, toma tu camilla y anda. Y caminó.
+Por eso, no digas que no tienes a nadie. Cuando tu casa está en silencio, yo estoy ahí. Me tienes a mí.
 
-Pero aquí está lo que casi nadie nota. Él ni siquiera sabía quién era yo. Yo ya me había ido entre la gente. Y más tarde, en el templo, lo volví a encontrar.
+Ahora abre tu WhatsApp, y envíale este video a alguien que vive solo. Y compártelo en tu Facebook, porque alguien hoy se siente así.
 
-Porque no vine solo a levantarlo. Vine para que nunca más dijera: no tengo a nadie.
-
-Y tú tampoco lo digas. Cuando la casa está en silencio, yo estoy ahí. Me tienes a mí.
-
-Ahora sí. Abre tu WhatsApp, y envíale este video a alguien que vive solo. Y pregúntale cómo está. Y compártelo en tu Facebook, porque alguien hoy cree que no tiene a nadie.
-
-Y dime aquí, en los comentarios: ¿a quién extrañas hoy, a tu mamá, a un hijo o a un amigo? Sígueme para más.
+Y dime en los comentarios: ¿a quién extrañas hoy, a tu mamá, a un hijo o a un amigo? Sígueme para más.
 
 ## Imagen (todo en movimiento, 2.5D en mundo 3D, tomas nuevas, ninguna desde arriba)
 - Inicio: Jesús muy cerca, de frente, fondo oscuro, junto a una ventana de noche, con la luz de una sola vela y los ojos con lágrimas.
@@ -44,4 +38,4 @@ Y dime aquí, en los comentarios: ¿a quién extrañas hoy, a tu mamá, a un hij
 - Es un mensaje de compañía: no prometer curación.
 
 ## Costo estimado (ElevenLabs, nada de Higgsfield)
-Parecido al Mensaje 9, que gastó 61.967. Tope a pedir: 65.000.
+En proporción al Mensaje 9 (61.967 por 98 s): unos 48.000. Tope a pedir: 52.000.
