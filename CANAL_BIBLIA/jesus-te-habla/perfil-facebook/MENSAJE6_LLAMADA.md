@@ -1,5 +1,5 @@
 # Mensaje 6: La llamada que esperas (hijos que se alejaron)
-**Estado:** guion APROBADO y autorizado (tope 65.000 créditos de ElevenLabs, nada de Higgsfield). Gasto: 61.101. (Mensaje 5 "Espera" APROBADO el 27 dic 2026; lo sube el usuario a mano.)
+**Estado:** VIDEO APROBADO el 27 dic 2026 (lo sube el usuario a mano; sugerido jue 7 ene 7 PM). Guion APROBADO y autorizado (tope 65.000 créditos de ElevenLabs, nada de Higgsfield). Gasto: 61.101. (Mensaje 5 "Espera" APROBADO el 27 dic 2026; lo sube el usuario a mano.)
 **Por qué este tema:** en el mensaje del pajarito, el 60 % del público tiene 55 años o más y la mayoría son mujeres.
 **Gancho en pantalla:** "¿TU HIJO YA NO TE LLAMA?" · **Franja:** "¿QUÉ FRASE NO LO DEJÓ DECIR?"
 

@@ -107,3 +107,5 @@ Vistas: D. B. Cooper 4.965 · Alcatraz 4.794 · mineros 388 · Lustig/Capone 358
 
 ## Episodio 13 (pedido del usuario, 27 dic 2026)
 El sándwich de los 340 millones (robo de diamantes de Amberes, 2003): `ep13_diamantes_amberes/`. Video terminado el 27 dic 2026 (229,25 créditos de Higgsfield y unos 1.500 de ElevenLabs), APROBADO y programado para el mar 29 dic 7 PM Lima (2026-12-30T00:00Z) en YouTube, Facebook (versión "Sígueme", `fb/out/Diamantes_sigueme.mp4`) y TikTok. Truco nuevo: los personajes que se cuelan en las imágenes se quitan con `flux_3_1_image` modo fast (0,5 créditos, `limpia.py`). Idea de reserva: el túnel del Banco Central de Fortaleza (Brasil, 2005).
+
+Episodio 14 (Los ladrones que desaparecieron rodeados, Acassuso 2006): guion en `ep14_banco_rio/GUION.md`, espera aprobación. Primer hueco libre: mié 30 dic 7 PM Lima.
