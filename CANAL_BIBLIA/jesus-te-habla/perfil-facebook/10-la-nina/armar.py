@@ -10,10 +10,10 @@ pop=lambda x:0. if x<=0 else 1. if x>=1 else 1+2.2*(x-1)**3+1.2*(x-1)**2
 WD=json.load(open("voice/words.json")); PH=[];c=[]
 for w in WD:
     c.append(w)
-    if w[0][-1] in ".?,:" or len(c)>=3: PH.append(c);c=[]
+    if w[0][-1] in ".?,:!" or len(c)>=3: PH.append(c);c=[]
 i=0
 while i<len(PH):   # una palabra sola se une a la anterior
-    if i and len(PH[i])==1 and len(PH[i-1])<=3 and PH[i-1][-1][0][-1] not in ".?," and len(" ".join(w[0] for w in PH[i-1]+PH[i]))<=20: PH[i-1]+=PH.pop(i)
+    if i and len(PH[i])==1 and len(PH[i-1])<=3 and PH[i-1][-1][0][-1] not in ".?,!" and len(" ".join(w[0] for w in PH[i-1]+PH[i]))<=20: PH[i-1]+=PH.pop(i)
     else: i+=1
 fs=ft(74)
 def subs(im,t):
@@ -37,17 +37,17 @@ def put(im,o,cx,cy,s=1.,a=1.):
     if a<1: o=o.copy(); o.putalpha(o.getchannel("A").point(lambda v:int(v*a)))
     im.alpha_composite(o,(int(cx-o.width/2),int(cy-o.height/2)))
 N=(20,20,20,255)
-HK=ME.titulo([("¿QUIÉN",150,B),("ME AYUDA?",175,(255,70,60,255))]); HY=1100; SI=(14.6,17.6)
-TI=[]
-G=[(pill("¿SABES QUIÉN ES\nESTA NIÑA?",62,R,B),8.0,11.4,1500),(pill("¿FUE SU CULPA?",62,R,B),19.95,22.9,1470),(pill("LLORAR NO ES SER DÉBIL",56,Y,N),31.45,34.3,1470),(pill("¿JESÚS TAMBIÉN LLORÓ?",58,R,B),36.1,39.4,1470)]
-C=[]
+HK=ME.titulo([("¡MAMÁ!",190,B),("¿DÓNDE ESTÁS?",140,(255,70,60,255))]); HY=1100; SI=(14.6,17.4)
+TI=[(pill("DEJEN QUE LOS NIÑOS\nVENGAN A MÍ",64,Y,N),62.95,65.0,1500),(pill("ESA NIÑA ERES TÚ",72,R,B),74.55,77.4,1480),(pill("ENVÍASELO\nPOR WHATSAPP",68,(30,170,85,255),B),88.9,91.2,1500),(pill("COMPÁRTELO\nEN TU FACEBOOK",64,(24,119,242,255),B),92.9,94.9,1500),(pill("¿QUIÉN TE ABRAZABA?\nMAMÁ, PAPÁ O ABUELA",60,Y,N),96.2,99.7,1500)]
+G=[(pill("¿SABES QUIÉN ES\nESTA NIÑA?",62,R,B),8.9,12.2,1500),(pill("¿FUE SU CULPA?",62,R,B),20.7,23.65,1470),(pill("LLORAR NO ES SER DÉBIL",56,Y,N),32.2,35.05,1470),(pill("¿JESÚS TAMBIÉN LLORÓ?",58,R,B),36.85,40.15,1470),(pill("¿TÚ TAMBIÉN LLORAS\nDE NOCHE?",60,R,B),44.4,48.0,1500),(pill("¿DIOS SE CANSA DE MÍ?",58,R,B),55.5,58.0,1470)]
+C=[(pill("Marcos 10:13-14",44,(0,0,0,170),B),58.4,62.7),(pill("Marcos 10:16",44,(0,0,0,170),B),65.1,67.0)]
 def boton(si):
     w,h=620,140; im=Image.new("RGBA",(w+40,h+40)); s=Image.new("RGBA",im.size); ImageDraw.Draw(s).rounded_rectangle((22,28,22+w,28+h),70,fill=(0,0,0,150)); im.alpha_composite(s.filter(ImageFilter.GaussianBlur(10)))
     d=ImageDraw.Draw(im); d.rounded_rectangle((20,20,20+w,20+h),70,fill=(70,75,85,255) if si else (24,119,242,255)); f=ft(66); tx="SIGUIENDO" if si else "SÍGUEME"; x=20+92; y=20+h//2
     if si: d.line([(x-26,y+2),(x-6,y+24),(x+30,y-22)],fill=B,width=12,joint="curve")
     else: d.line([(x-28,y),(x+28,y)],fill=B,width=13); d.line([(x,y-28),(x,y+28)],fill=B,width=13)
     d.text((20+150+(w-180)/2,y),tx,font=f,fill=B,anchor="mm"); return im
-B0,B1=boton(0),boton(1); TB=99.0
+B0,B1=boton(0),boton(1); TB=99.85
 def capas(im,t):
     for o,a,b,y in G:
         if a<=t<=b: put(im,o,W/2,y,(1. if a==0 and t<.3 else pop((t-a)/.4) if a else 1.)*(1-ease((t-b+.3)/.3))*(1+.015*math.sin(t*5)))

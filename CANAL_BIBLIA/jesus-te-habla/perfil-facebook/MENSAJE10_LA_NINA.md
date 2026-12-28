@@ -1,22 +1,34 @@
 # Mensaje 10: La niña que lloraba sola
-**Estado (28 dic 2026):** EN PRODUCCIÓN. El usuario aprobó la prueba y pidió: 1:35–1:45, conversación real que llegue al corazón, niña llorando y Jesús hablándole de frente con consejos. Voz nueva de 1:41 (`10-la-nina/palabras.py` tiene el texto definitivo). Armados los primeros 40 s. Gastado: 52.472 de 55.000 ElevenLabs. Para terminar faltan unos 20.000 (3 tomas habladas H, I, J + 7 de apoyo + sonidos): 18.000 más que el tope; ESPERA PERMISO del usuario. Flow `9sYnLI69c1ikz3O9KQtX`. Sugerido: vie 15 ene, 7 PM (lo sube él a mano).
+**Estado (28 dic 2026):** VIDEO LISTO, espera el visto bueno del usuario (`10-la-nina/salida/La_nina_que_lloraba_sola.mp4`, 1:42). El inicio se rehízo a pedido suyo: la niña llora desesperada desde el primer segundo. Gastado: 71.906 créditos de ElevenLabs (tope 73.000). Nada de Higgsfield. ElevenLabs bloqueó subir el audio del llanto como guía: el clip se pidió solo con imagen y texto, y la boca se ajustó con `bocas.py`. Fecha sugerida: vie 15 ene, 7 PM.
 **Idea del usuario:** una niña triste llora porque su mamá no está y nadie la ayuda; Jesús llega y le habla. Que la gente se sienta como esa niña.
-**Gancho en pantalla:** "¿QUIÉN ME AYUDA?" · **Intriga:** "¿SABES QUIÉN ES ESTA NIÑA?"
+**Gancho en pantalla:** "¡MAMÁ! ¿DÓNDE ESTÁS?" · **Intriga:** "¿SABES QUIÉN ES ESTA NIÑA?"
 **Sorpresa:** la niña es quien mira el video, muchos años después.
 
-## Voz
-NIÑA (llorando): ¿Mamá? Mi mamá no está. Me siento sola. ¿Quién me ayuda? No hay nadie.
+## Voz (texto definitivo)
+NIÑA: ¡Mamá! ¡Mamá! ¿Dónde estás? ¡No te veo! Mi mamá no está. ¿Quién me ayuda?
 JESÚS: Aquí estoy, pequeña. No llores sola.
 NIÑA: ¿Tú también te vas a ir?
 JESÚS: No. Yo me quedo.
-JESÚS (a la cámara): Espera, no deslices. ¿Sabes quién es esta niña? Mírala bien, porque tú la conoces. Al final te lo digo.
+NIÑA: Es que la extraño mucho. Le guardé su silla, por si vuelve.
+JESÚS: Qué bonito la quieres.
+NIÑA: ¿Fue mi culpa?
+JESÚS: No, pequeña. Mírame. No fue tu culpa.
 NIÑA: Cuando me preguntan, yo digo que estoy bien.
-JESÚS: Lo sé. Pero yo te escucho, hasta cuando lloras bajito.
-JESÚS (a la cámara): Una vez, mis amigos no dejaban que los niños se me acercaran. Me molesté. Les dije: dejen que los niños vengan a mí. Y los abracé.
+JESÚS: ¿Y estás bien?
+NIÑA: No.
+JESÚS: Entonces llora, tranquila. Llorar no es ser débil. Yo también lloré, cuando perdí a alguien que quería.
+NIÑA: ¿Tú lloraste?
+JESÚS: Sí. Mucho. ¿Te digo algo? Cuando te duela, no te lo guardes. Cuéntaselo a alguien que te quiera. Y en la noche, cuéntamelo a mí. Yo te escucho hasta cuando lloras bajito.
+NIÑA: ¿Y si mañana vuelvo a estar triste?
+JESÚS: Mañana también voy a estar aquí. Y pasado mañana. Todos los días.
+NIÑA: ¿Y no te molesto?
+JESÚS: Una vez, mis amigos no dejaban que los niños se me acercaran. Me molesté. Les dije: dejen que los niños vengan a mí. Y los abracé.
 NIÑA: ¿A mí también me abrazas?
 JESÚS: A ti también.
-JESÚS (a la cámara): ¿Ya sabes quién es? Ese niño, esa niña, eres tú. Creciste. Trabajaste. Cuidaste a todos. Pero por dentro, a veces todavía preguntas: ¿quién me ayuda? Y hoy te respondo lo mismo: aquí estoy. Yo me quedo.
-JESÚS: Ahora toca compartir, abre tu WhatsApp, y envíaselo a alguien que un día te secó las lágrimas. Compártelo en tu Facebook. Y dime en los comentarios: ¿quién te abrazaba cuando eras niño, tu mamá, tu papá o tu abuela? Sígueme para más.
+JESÚS: Ven aquí.
+JESÚS: ¿Ya sabes quién es? Ese niño, esa niña, eres tú. Creciste, trabajaste, cuidaste a todos. Pero por dentro, a veces todavía preguntas: ¿quién me ayuda? Y hoy te respondo lo mismo: Aquí estoy. Yo me quedo.
+JESÚS: Ahora toca compartir, abre tu WhatsApp y envíaselo a alguien que un día te secó las lágrimas. Compártelo en tu Facebook.
+JESÚS: Y dime en los comentarios: ¿quién te abrazaba cuando llorabas? ¿Tu mamá, tu papá o tu abuela? Sígueme para más.
 
 ## Imagen (todo en movimiento, 2.5D en mundo 3D, tomas nuevas, ninguna desde arriba)
 - Niña de unos 7 años creada con IA (no es una persona real), siempre la misma: trenza, suéter amarillo tejido y una muñeca de trapo. Vestida y tratada con respeto; tristeza sin golpes, heridas ni peligro.
@@ -30,7 +42,7 @@ JESÚS: Ahora toca compartir, abre tu WhatsApp, y envíaselo a alguien que un d�
 - Sonidos: lluvia suave, sollozo bajito, pasos, pájaros, ovejitas. Música: la de siempre, piano suave.
 - Citas: Marcos 10:13-14 · Marcos 10:16.
 - Letreros: "¿SABES QUIÉN ES ESTA NIÑA?" · "DEJEN QUE LOS NIÑOS VENGAN A MÍ" · "ESA NIÑA ERES TÚ" · "ENVÍASELO POR WHATSAPP" · "COMPÁRTELO EN TU FACEBOOK" · "¿QUIÉN TE ABRAZABA? MAMÁ, PAPÁ O ABUELA" · SÍGUEME (seg 12 y final).
-- Miniaturas (2 para elegir): "¿QUIÉN ME AYUDA?" · "ESA NIÑA ERES TÚ".
+- Miniaturas (2 para elegir): "¡MAMÁ! ¿DÓNDE ESTÁS?" · "ESA NIÑA ERES TÚ".
 
 ## Datos (Marcos 10:13-16)
 - Los discípulos reprendían a quienes traían niños: 10:13. Jesús se indignó y dijo "Dejad a los niños venir a mí": 10:14. Los tomó en brazos y los bendijo: 10:16.

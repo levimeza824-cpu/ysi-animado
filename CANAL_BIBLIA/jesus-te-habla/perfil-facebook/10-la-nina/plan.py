@@ -1,8 +1,8 @@
-"""plan.py: (toma, fin); las que empiezan con b son tomas de apoyo, sin boca. PREV=1 -> solo la primera parte (0-39,9 s)"""
+"""plan.py: (toma, fin); las que empiezan con b son tomas de apoyo, sin boca. DD = lo que se corrió todo al alargar el inicio"""
 import os
 XF=.24
-C=[('n1',7.2),('A',13.13),('B',18.1),('C',24.2),('D',29.3),('blamp',32.95),('E',39.95)]
+C=[('n1',7.96),('A',13.89),('B',18.86),('C',24.96),('D',30.06),('blamp',33.71),('E',40.71),('borar',48.46),('F',55.36),('bprado',57.46),('bdisc',61.2),('bninos',66.1),('bprado2',68.7),('bhug',71.42),('I',75.42),('bmayor',79.3),('bfoto',83.2),('babrazo',87.25),('btel',91.3),('bcamino',94.55),('bcierre',102.2)]
 S=[];a=0
 for n,b in C: S.append((n,a,b,int(n[0]!="b"))); a=b
 TOTAL=S[-1][2]
-A={'n1':0,'A':7.09,'B':13.14,'C':18.12,'D':24.25,'E':33.02,'F':47.64,'H':44.57,'I':70.7,'J':93.87}  # inicio en la voz del audio dado a cada clip
+DD=.76; A={"n1":0}; A.update({k:round(v+DD,2) for k,v in {"A":7.09,"B":13.14,"C":18.12,"D":24.25,"E":33.02,"F":47.64,"I":70.66}.items()})  # inicio en la voz del audio dado a cada clip
