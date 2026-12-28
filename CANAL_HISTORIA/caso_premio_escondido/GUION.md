@@ -98,5 +98,8 @@ Diana: fría, luego desesperada · Tomás: dolido, luego furioso · Rosa: chismo
 - Que el juez dijera que se habría quedado con la mitad lo cuentan varios medios.
 - Ella alegó sus propias razones contra él en el juicio; no presentarla como un monstruo: la opción B le da su lado.
 
-## Costo (sin autorizar)
-Estimado: 90.000–120.000 créditos de ElevenLabs. Hoy quedan unos 34.300; se renueva el 8 ene.
+## Costo
+- El usuario pidió el 28 dic usar los créditos de los DOS (ElevenLabs y Higgsfield) para este video. Falta su sí al tope.
+- Gastado: 381 créditos de ElevenLabs en las 2 miniaturas (`mini/`, hechas con `mini_caso.py`).
+- Tope propuesto: 260 de Higgsfield (unos 45 imágenes y 170 s de clips con Seedance mini, 1 crédito por segundo) y 2.500 de ElevenLabs (voces). Saldos: 1.532 y unos 33.900.
+- Personajes: los de `img/mA.png` y `img/mB.png` son la referencia de Diana y Tomás.
