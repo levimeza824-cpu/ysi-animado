@@ -1,10 +1,10 @@
 # Mensaje 8: ¿Crees que ya es tarde para ti?
-**Estado:** guion escrito el 28 dic 2026. ESPERA el visto bueno del usuario y la autorización de créditos (tope 65.000 de ElevenLabs, nada de Higgsfield). No generar nada antes.
+**Estado:** guion APROBADO y autorizado (tope 65.000 créditos de ElevenLabs, nada de Higgsfield) el 28 dic 2026. Cambio pedido por el usuario: la frase del inicio va como PREGUNTA. Flow de ElevenLabs `yMuZNzsSICElVh6mAoIJ`, carpeta `08-no-es-tarde/`.
 **Por qué este tema:** el 60 % del público tiene 55 años o más. No repite pajarito, fogata, Lázaro, "Espera", el hijo que vuelve ni la mujer encorvada.
 **Gancho en pantalla:** "¿YA ES TARDE PARA TI?" · **Franja:** "¿CUÁNTAS VECES SALIÓ A BUSCARLOS?"
 
 ## Voz
-Espera. No deslices todavía. Alguien te hizo creer que ya es tarde para ti. Y yo vine a decirte otra cosa. Quédate, porque al final vas a abrir tu WhatsApp, y vas a saber para quién era este mensaje.
+Espera. No deslices todavía. ¿Alguien te hizo creer que ya es tarde para ti? Yo vine a decirte otra cosa. Quédate, porque al final vas a abrir tu WhatsApp, y vas a saber para quién era este mensaje.
 
 Sé que te miras al espejo, y cuentas los años. Sé que piensas: si hubiera empezado antes. Y sé que a veces sientes que ya nadie te necesita.
 
