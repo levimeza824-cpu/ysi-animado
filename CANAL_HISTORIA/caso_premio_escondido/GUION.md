@@ -34,6 +34,12 @@ Pantalla: "¿TÚ SE LO DIRÍAS?"
 **MAMÁ:** Me estás pidiendo que le mienta a tu esposo. Hija… los secretos siempre encuentran la puerta.
 Pantalla: "LA ÚNICA QUE SABÍA"
 
+### 3B. Llamado a mitad de la novela (unos 5 s, justo antes de la firma)
+Rosa asoma la cabeza por un lado de la escena, susurra como chismosa y señala el botón de arriba. El botón entra, una mano lo toca y suena la campanita. La música no se corta y la historia sigue enseguida.
+**ROSA, versión YouTube:** Si esta novela te está gustando, suscríbete aquí arriba. Y ahora mira cómo le miente en su cara.
+**ROSA, versión Facebook, TikTok e Instagram:** Si esta novela te está gustando, sígueme aquí arriba. Y ahora mira cómo le miente en su cara.
+Pantalla: botón rojo SUSCRÍBETE + campana (YouTube) / botón azul + SÍGUEME (las demás)
+
 ### 4. La firma (62–85) · Oficina de abogados, lluvia
 **TOMÁS:** Ya está. Firmé. ¿Hay algo que deba saber, Diana?
 **DIANA:** Nada. Ya te lo dije todo.
