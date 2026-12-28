@@ -1,5 +1,5 @@
 # Mensaje 10: La niña que lloraba sola
-**Estado:** GUION APROBADO y autorizado (tope 55.000 créditos de ElevenLabs, nada de Higgsfield ni GitHub) el 28 dic 2026. PRUEBA HECHA (28 dic): voces de la niña (Lulu `CPv3Zr3CQCqE4ZzuCgBP`) y de Jesús, 1 imagen y 1 clip; el filtro lo aceptó. Gastado: unos 7.134. Espera el visto bueno de la prueba para seguir. Flow `9sYnLI69c1ikz3O9KQtX`. Carpeta `10-la-nina/`. Sugerido: vie 15 ene, 7 PM (lo sube él a mano).
+**Estado (28 dic 2026):** EN PRODUCCIÓN. El usuario aprobó la prueba y pidió: 1:35–1:45, conversación real que llegue al corazón, niña llorando y Jesús hablándole de frente con consejos. Voz nueva de 1:41 (`10-la-nina/palabras.py` tiene el texto definitivo). Armados los primeros 40 s. Gastado: 52.472 de 55.000 ElevenLabs. Para terminar faltan unos 20.000 (3 tomas habladas H, I, J + 7 de apoyo + sonidos): 18.000 más que el tope; ESPERA PERMISO del usuario. Flow `9sYnLI69c1ikz3O9KQtX`. Sugerido: vie 15 ene, 7 PM (lo sube él a mano).
 **Idea del usuario:** una niña triste llora porque su mamá no está y nadie la ayuda; Jesús llega y le habla. Que la gente se sienta como esa niña.
 **Gancho en pantalla:** "¿QUIÉN ME AYUDA?" · **Intriga:** "¿SABES QUIÉN ES ESTA NIÑA?"
 **Sorpresa:** la niña es quien mira el video, muchos años después.
