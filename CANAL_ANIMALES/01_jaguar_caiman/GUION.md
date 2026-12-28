@@ -23,7 +23,7 @@ Pantalla: "¿VES EL TRONCO?"
 
 ### 3. El cazador (30–48 s) · El cazador es cazado
 Planos (7): la cámara mira por los ojos de alguien entre la hierba · patas en el barro a ras del suelo · seguimiento lateral · músculos del hombro muy cerca · giro alrededor de la cabeza · ojos dorados que miran a cámara · el jaguar entra al agua sin hacer ruido.
-Pero hoy, el cazador es la presa. Porque alguien lo está mirando a él. El jaguar. El felino más grande de toda América. Más de cien kilos que caminan sin hacer ruido. ¿Y a los gatos no les molestaba el agua? A este le encanta. Ojo, que al final te muestro un rival que podría hacer retroceder hasta a este jaguar.
+Pero hoy, el cazador es la presa. Porque alguien lo está mirando a él. Un jaguar. Vamos a llamarlo Sombra. El felino más grande de toda América. Más de cien kilos que caminan sin hacer ruido. ¿Y a los gatos no les molestaba el agua? A este le encanta. Ojo, que al final te muestro un rival que podría hacer retroceder hasta a Sombra.
 Pantalla: "ALGUIEN LO ESTÁ MIRANDO"
 *(sonido protagonista: gruñido bajo, 1 s)*
 
@@ -38,22 +38,22 @@ Pantalla: "NO BUSCA EL CUELLO"
 ### 5. La pelea (cámara a ras del agua, bajo el agua y giro completo; 8 o 9 planos cortos)
 El jaguar baja sin hacer ruido. Un paso. Otro paso. Se queda quieto. El caimán no se ha dado cuenta. Tres metros. Dos metros. Y salta.
 *(sonido protagonista: chapuzón y rugido, 2 s)*
-El agua explota. El caimán gira con toda su fuerza, y le lanza un coletazo. El jaguar se hunde. Desaparece. Por un momento, en el río solo se ven burbujas.
+El agua explota. El caimán gira con toda su fuerza, y le lanza un coletazo. El jaguar se hunde. Desaparece. En el río solo se ven burbujas.
 *(silencio bajo el agua, 1 s)*
-¿Se acabó? No. El jaguar vuelve a salir, y no lo ha soltado. El caimán abre la boca, pero no puede alcanzarlo, porque lo tiene justo detrás. Se retuerce. Lo arrastra hacia lo hondo. Y entonces, el jaguar llega al punto exacto que estaba buscando.
+¿Se acabó? No. Sombra vuelve a salir, y no lo ha soltado. El caimán abre la boca, pero no puede alcanzarlo, porque lo tiene justo detrás. Se retuerce. Lo arrastra hacia lo hondo. Y entonces, el jaguar llega al punto exacto que estaba buscando.
 Pantalla: "¿DÓNDE ESTÁ EL JAGUAR?"
 *(corte a negro muy breve, sonido seco, aves que salen volando)*
 
 ### 6. El ganador (contraluz; el jaguar sale del agua empapado y arrastra una silueta hacia la hierba)
-Gana el jaguar. Una sola mordida, y el caimán ya no se puede mover. Y esto no es un cuento. Pasa de verdad, en los ríos de Sudamérica. Hay fotos y videos que lo muestran.
+Gana Sombra. El Trono Salvaje es suyo. Una sola mordida, y el caimán ya no se puede mover. Y esto no es un cuento. Pasa de verdad, en los ríos de Sudamérica.
 Pantalla: "GANA EL JAGUAR"
 
 ### 7. La sorpresa (de noche; dos ojos enormes que salen del agua; el jaguar retrocede un paso)
-Pero te prometí otro rival. Porque el caimán que viste no era el más grande. En la selva, también en el Perú, vive el caimán negro. Un macho grande puede pesar más de trescientos kilos. Más del doble que este jaguar. ¿Y si el que estaba en el agua era él?
+Pero te prometí otro rival. Porque el caimán que viste no era el más grande. En la selva, también en el Perú, vive el caimán negro. Un macho grande puede pesar más de trescientos kilos. Más del doble que Sombra. ¿Y si viene por el trono?
 Pantalla: "EL CAIMÁN NEGRO: +300 KILOS"
 
 ### 8. Llamados y avance
-Tú decides. A, gana el jaguar. B, gana el caimán negro. Escríbelo en los comentarios. Y envíale este video por WhatsApp a ese amigo que siempre dice que tiene la razón.
+Tú decides. A, Sombra defiende el trono. B, se lo quita el caimán negro. Escríbelo en los comentarios. Y envíale este video por WhatsApp a ese amigo que siempre dice que tiene la razón.
 **Avance · "PRÓXIMA BATALLA" (2–3 escenas: aleta, y una sombra más grande debajo):** En la próxima batalla, el tiburón blanco huye. ¿De quién?
 **YouTube:** Suscríbete, para que no te la pierdas.
 **Facebook, TikTok e Instagram:** Sígueme, para que no te la pierdas.

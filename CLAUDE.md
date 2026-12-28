@@ -301,7 +301,7 @@ Las escenas viven en `canal/<nombre>.json`, con sus archivos en `canal/<nombre>/
 9. **Medidas:** 2:30–2:50 (tope 2:55), dinero en soles, nombres cambiados, 2 miniaturas para elegir.
 10. **Antes de gastar y antes de publicar:** pedir el "sí" del usuario.
 
-**Dinero en 1 Minuto cambia de nicho a ANIMALES (pedido del usuario, 28 dic 2026; reemplaza la idea de pasarlo a parejas):** batallas de animales "¿quién gana?", guiones en `CANAL_ANIMALES/`. Nombre por elegir (recomendado: "Duelo Salvaje | Batallas de Animales"). Falta su decisión sobre los shorts de finanzas ya programados.
+**Dinero en 1 Minuto cambia de nicho a ANIMALES (pedido del usuario, 28 dic 2026; reemplaza la idea de pasarlo a parejas):** batallas de animales "¿quién gana?", guiones en `CANAL_ANIMALES/`. Nombre por elegir (recomendado: "Instinto Salvaje | Animales"; tiene que ser abierto y fácil de buscar). Cómo distinguirse de la competencia: `CANAL_ANIMALES/CANAL.md`. Falta su decisión sobre los shorts de finanzas ya programados.
 - **Imagen:** animales con aspecto REAL en un mundo 3D con profundidad, como documental de cine; nunca dibujos. La pelea se ve.
 - **Sangre:** casi nada, el mismo nivel de Facebook en todas las redes. Sin heridas abiertas ni el momento de la muerte.
 - **Duración:** 2:50 a 2:55. Narrador intenso; los animales no hablan y se oyen sus sonidos reales.
