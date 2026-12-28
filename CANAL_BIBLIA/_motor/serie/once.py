@@ -7,8 +7,8 @@ def gens():
         if not isinstance(o, dict): return
         for s in [o]+list(o.get("sessions", []) or []):
             for g in s.get("generations", []) or []:
-                sid = s.get("session_id") or g.get("session_id")
-                u = g.get("content_url") or ""; sid = sid or (u.split("content_generation/")[1].split("/")[0] if "content_generation/" in u else None)
+                u = g.get("content_url") or ""; varias = len(s.get("generations") or []) > 1   # con varias a la vez, la sesión buena es la de la dirección
+                sid = (u.split("content_generation/")[1].split("/")[0] if "content_generation/" in u else None) or (None if varias else s.get("session_id") or g.get("session_id"))
                 if sid: G.setdefault(sid, {}).update(**({"url": u} if u else {}), status=g.get("status"), cred=(g.get("price") or {}).get("credits"), dur=g.get("duration_secs"), gid=g.get("id") or g.get("generation_id"))
         for m in o.get("media", []) or []:
             u = m.get("url", "")
