@@ -49,7 +49,9 @@
 **NARRADOR:** Dime tú. Si Jesús volviera hoy, ¿qué harías primero? A, le pides perdón. B, le das las gracias. Comenta tu letra.
 
 ## 10. Avance del capítulo 10 (letrero "PRÓXIMO CAPÍTULO: EL PERSEGUIDOR")
-**NARRADOR:** En el próximo capítulo, un hombre persigue a los amigos de Jesús. Hasta que una luz lo tira al suelo. Suscríbete y sígueme para que no te pierdas más videos.
+**NARRADOR:** En el próximo capítulo, un hombre persigue a los amigos de Jesús. Hasta que una luz lo tira al suelo.
+**NARRADOR (YouTube, botón rojo):** Suscríbete y comenta, para que no te pierdas más videos.
+**NARRADOR (Facebook, TikTok e Instagram, botón azul):** Sígueme y comenta, para que no te pierdas más videos.
 
 ## Cómo se ve
 - Mundo con profundidad 3D y cámara en movimiento en todos los planos. Tres colores: amanecer dorado (monte), azul con lámparas (la espera), naranja vivo (el fuego).
@@ -73,4 +75,4 @@ Recreación: Mateo hace la pregunta (la Biblia dice que la hicieron todos); la d
 ## Costo estimado (sin gastar todavía)
 - Medir la voz antes de pedir imágenes. Meta 2:35–2:50, tope 2:55.
 - ElevenLabs: tope pedido 1.700 créditos (voces nuevas: hombre de blanco, mujer extranjera, burlón).
-- Higgsfield: unos 55 planos, todos animados. Tope pedido: 380 créditos (saldo 2.477).
+- Higgsfield: unos 55 planos, todos animados. Tope pedido: 380 créditos (saldo 1.532 el 28 dic).
