@@ -234,6 +234,11 @@ def overlay(frame, t):
     return frame
 
 
+def SUBY(t):   # mientras el botón de mitad del video está arriba, el subtítulo baja
+    bm = CFG.get("boton_medio")
+    return 1390 if bm and bm[0] - 0.3 <= t <= bm[0] + 5.4 else 250
+
+
 if __name__ == "__main__":
     out = os.path.join(HERE, "out", "master.mp4")
     os.makedirs(os.path.dirname(out), exist_ok=True)
@@ -241,7 +246,7 @@ if __name__ == "__main__":
     TR = os.environ.get('TRAMO', 'tramo')   # nombre del tramo (permite varios a la vez)
     if CFG.get("suave"):   # sin pausas ni cortes: todos los tramos usan la misma línea de tiempo
         a, b = (float(sys.argv[1]), float(sys.argv[2])) if len(sys.argv) == 3 else (0.0, TOTAL)
-        print(render(SH, words, None, os.path.join(HERE, TR + ".mp4"), TOTAL, xfade=CFG["suave"], overlay=overlay, crf=17, suave=True, t0=a, t1=b, preset="veryfast"))
+        print(render(SH, words, None, os.path.join(HERE, TR + ".mp4"), TOTAL, xfade=CFG["suave"], sub_y=SUBY, overlay=overlay, crf=17, suave=True, t0=a, t1=b, preset="veryfast"))
     elif len(sys.argv) == 3:   # tramo de prueba
         a, b = float(sys.argv[1]), float(sys.argv[2])
         sh = [(max(0, x - a), y - a, dict(d)) for x, y, d in SH if y > a and x < b]

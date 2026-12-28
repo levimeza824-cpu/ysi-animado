@@ -161,3 +161,4 @@ CANAL_HISTORIA/caso_*/fb/p[0-9].*
 CANAL_HISTORIA/caso_*/voice/antes/
 CANAL_HISTORIA/caso_*/vid/.*
 CANAL_HISTORIA/caso_*/fb/voice/*.wav
+CANAL_HISTORIA/caso_*/out/Premio.mp4

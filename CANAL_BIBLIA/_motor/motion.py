@@ -258,7 +258,7 @@ def render(shots, words, audio, out, total, xfade=0.25, sub_y=250, overlay=None,
                 fr = Image.blend(fr, nx, (t - (b - xfade)) / xfade)
         if overlay:
             fr = overlay(fr, t)
-        fr = draw_karaoke(fr, phrases, t, y=sub_y)
+        fr = draw_karaoke(fr, phrases, t, y=sub_y(t) if callable(sub_y) else sub_y)
         p.stdin.write(fr.convert("RGB").tobytes())
     p.stdin.close(); p.wait()
     return out

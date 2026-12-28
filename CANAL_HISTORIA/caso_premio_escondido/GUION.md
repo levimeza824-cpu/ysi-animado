@@ -1,6 +1,6 @@
 # Cuentacasos: El premio escondido (California, 1996-2001)
 
-**Estado:** guion APROBADO por el usuario (28 dic 2026), con topes de 260 créditos de Higgsfield y 2.500 de ElevenLabs, y la miniatura A. En producción. No programar sin su "sí" al video.
+**Estado:** guion APROBADO por el usuario (28 dic 2026), con topes de 260 créditos de Higgsfield y 2.500 de ElevenLabs, y la miniatura A. Video TERMINADO y entregado (2:35); espera su visto bueno. No programar sin su "sí" al video.
 **Título:** Ganó MILLONES en la lotería… y se lo ocultó a su esposo | Historia real
 **Duración:** 2:30–2:50. Sin narrador. Medir la voz antes de pedir imágenes; los tiempos de cada escena son aproximados.
 **Nombres cambiados:** Diana (ella), Tomás (él).
