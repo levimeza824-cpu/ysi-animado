@@ -272,3 +272,14 @@ Las escenas viven en `canal/<nombre>.json`, con sus archivos en `canal/<nombre>/
 - En Fe Animada e Historia Chueca van después del avance del próximo capítulo; que el video no pase de 2:55.
 
 **El llamado del WhatsApp tiene que variar (pedido del usuario, 28 dic 2026), "Jesús te habla":** el primer párrafo engancha con una prueba o pregunta distinta en cada mensaje, no siempre "al final vas a abrir tu WhatsApp". Ejemplo: "¿Tienes un amigo de verdad? Toca compartir, abre tu WhatsApp y fíjate quién sale primero o segundo", y al final se le pide enviárselo. Mensajes cortos: 1:10 a 1:20. No afirmar que el orden de los contactos es una señal.
+
+**CUENTACASOS | HISTORIAS REALES (pedido del usuario, 28 dic 2026, "para siempre"): nombre y estilo nuevos del canal Historia Chueca.** Desde el episodio 14 en adelante. Marca y textos: `CANAL_HISTORIA/marca/CUENTACASOS.md`.
+- **Temas:** casos REALES comprobados de parejas (infidelidad, doble vida, divorcios), pleitos de familia, herencias, dinero escondido, robos y misterios. Mezclar los de pareja con los de misterio.
+- **Como una novela, SIN NARRADOR:** la historia la cuentan solo los personajes hablando, cada uno con su voz y la boca en movimiento. Fechas y lugares van en letreros. (Aquí reemplaza a "Erick narra".)
+- **Morbo y polémica:** peleas, reclamos, secretos y traiciones, con mucho drama. Un giro o pregunta nueva cada 15–25 s. Sin sangre, sin escenas íntimas y sin burlarse de las víctimas.
+- **Primer segundo:** empieza en plena pelea o en el momento más fuerte, con la pregunta grande en pantalla. Nada de presentaciones.
+- **Final:** giro real, dos bandos para comentar (A o B), llamados de siempre y avance del siguiente caso.
+- **Duración:** 2:30–2:50 (tope 2:55), vertical, 2.5D en mundo 3D, todo animado.
+- **Frecuencia recomendada (falta su visto bueno):** 1 caso por semana, martes 7 PM Lima; un video largo horizontal al mes uniendo 4 casos.
+- **Miniatura:** 2 opciones por video para que elija. Una cara muy asustada o sorprendida, un secreto a la vista y máximo 4 palabras. Tiene que mostrar algo que sí pasa en el video.
+- **Personas reales:** nombres cambiados y dibujos sin parecido, sobre todo si son personas privadas. En la descripción: "Basado en un caso real. Nombres cambiados y diálogos recreados".
