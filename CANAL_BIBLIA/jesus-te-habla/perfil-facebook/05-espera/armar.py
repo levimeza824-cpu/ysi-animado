@@ -38,7 +38,7 @@ def put(im,o,cx,cy,s=1.,a=1.):
     im.alpha_composite(o,(int(cx-o.width/2),int(cy-o.height/2)))
 HK=ME.titulo([("ESPERA…",190,(255,70,60,255)),("ESTO ES PARA TI",112,B)]); HY=1120; SI=(13.9,18.4)
 TI=[(ME.titulo([("¿QUÉ LLEVAS TIEMPO",96,B),("ESPERANDO?",150,Y)]),8.05,10.65,1110)]
-G=[(pill("LO ENTENDERÁS AL FINAL",56,R,B),4.6,7.7,1460),(pill("¿TE DA VERGÜENZA? ¿SÍ O NO?",52,R,B),31.0,35.0,1460),(pill("¿QUIÉN LLEVÓ A PEDRO A JESÚS?",50,R,B),42.0,45.7,1460),(pill("MIRA EL N.º 2 DE TU LISTA",56,Y,(20,20,20,255)),59.6,62.6,1460),(pill("¿HACE CUÁNTO NO LE ESCRIBES?",52,R,B),62.95,65.8,1460),(pill("ESCRIBE ESA LETRA AQUÍ",56,Y,(20,20,20,255)),80.4,83.15,1470)]
+G=[(pill("LO ENTENDERÁS AL FINAL",56,R,B),4.6,7.7,1460),(pill("¿TE DA VERGÜENZA? ¿SÍ O NO?",52,R,B),31.0,35.0,1460),(pill("¿QUIÉN LLEVÓ A PEDRO A JESÚS?",50,R,B),42.0,45.7,1460),(pill("MIRA EL N.º 2 DE TU LISTA",56,Y,(20,20,20,255)),59.6,62.6,1460),(pill("PIENSA EN ESA PERSONA",56,R,B),62.95,65.8,1460),(pill("ESCRIBE ESA LETRA AQUÍ",56,Y,(20,20,20,255)),80.4,83.15,1470)]
 C=[(pill(x,42,(255,255,255,235),(45,32,20,255),22,(28,12)),a,b) for x,a,b in (("Salmo 56:8",21.4,24.2),("Lucas 22:54-62",35.6,40.0),("Juan 1:40-42",45.9,50.2))]
 def boton(si):
     w,h=620,140; im=Image.new("RGBA",(w+40,h+40)); s=Image.new("RGBA",im.size); ImageDraw.Draw(s).rounded_rectangle((22,28,22+w,28+h),70,fill=(0,0,0,150)); im.alpha_composite(s.filter(ImageFilter.GaussianBlur(10)))
