@@ -37,17 +37,17 @@ def put(im,o,cx,cy,s=1.,a=1.):
     if a<1: o=o.copy(); o.putalpha(o.getchannel("A").point(lambda v:int(v*a)))
     im.alpha_composite(o,(int(cx-o.width/2),int(cy-o.height/2)))
 N=(20,20,20,255)
-HK=ME.titulo([("¿Y A TI, QUIÉN",116,B),("TE CUIDA?",200,(255,70,60,255))]); HY=1110; SI=(12.0,15.6)
-TI=[(ME.titulo([("LO QUE CASI",104,B),("NADIE NOTA",150,Y)]),51.0,53.5,1530)]
-G=[(pill("¿QUÉ NO LE PIDIÓ ELLA?",58,R,B),5.9,8.9,1460),(pill("ESCRIBE «YO» SI ERES TÚ",56,Y,N),19.4,22.2,1460),(pill("¿CUÁNTOS AÑOS\nAGUANTARÍAS TÚ?",56,R,B),31.1,34.5,1480),(pill("¿TÚ LA DEFENDERÍAS?",58,R,B),45.6,48.3,1460),(pill("ABRE TU WHATSAPP",60,(24,150,75,255),B),71.4,74.6,1460),(pill("ENVÍASELO A ELLA",60,Y,N),75.2,79.0,1460),(pill("COMPÁRTELO EN TU FACEBOOK",54,(24,119,242,255),B),81.7,86.0,1460),(pill("¿QUÉ TE PESA MÁS?\nSALUD, FAMILIA O DINERO",54,R,B),89.5,93.3,1480)]
-C=[(pill(x,42,(255,255,255,235),(45,32,20,255),22,(28,12)),a,b) for x,a,b in (("Lucas 13:11",26.9,30.7),("Lucas 13:12-13",39.4,44.9),("Lucas 13:16",58.4,61.3))]
+HK=ME.titulo([("¿YA ES TARDE",150,B),("PARA TI?",200,(255,70,60,255))]); HY=1110; SI=(12.0,15.6)
+TI=[(ME.titulo([("SALIÓ",110,B),("5 VECES",180,Y)]),63.85,66.6,1575)]
+G=[(pill("¿YA NADIE TE NECESITA?",56,R,B),20.9,23.3,1460),(pill("¿CUÁNTAS VECES SALIÓ\nA BUSCARLOS?",56,R,B),31.3,34.2,1480),(pill("COMENTA TU NÚMERO",58,Y,N),34.5,37.0,1460),(pill("¿TE PARECE JUSTO?\n¿SÍ O NO?",58,R,B),56.4,60.0,1480),(pill("ABRE TU WHATSAPP",60,(24,150,75,255),B),83.5,87.4,1460),(pill("COMPÁRTELO EN TU FACEBOOK",54,(24,119,242,255),B),87.9,92.5,1460),(pill("¿QUÉ VUELVES A EMPEZAR?\nFE, FAMILIA O UN SUEÑO",54,R,B),95.2,98.9,1480)]
+C=[(pill(x,42,(255,255,255,235),(45,32,20,255),22,(28,12)),a,b) for x,a,b in (("Mateo 20:1-5",26.2,28.5),("Mateo 20:6-7",37.3,42.9),("Mateo 20:8-9",48.1,52.0))]
 def boton(si):
     w,h=620,140; im=Image.new("RGBA",(w+40,h+40)); s=Image.new("RGBA",im.size); ImageDraw.Draw(s).rounded_rectangle((22,28,22+w,28+h),70,fill=(0,0,0,150)); im.alpha_composite(s.filter(ImageFilter.GaussianBlur(10)))
     d=ImageDraw.Draw(im); d.rounded_rectangle((20,20,20+w,20+h),70,fill=(70,75,85,255) if si else (24,119,242,255)); f=ft(66); tx="SIGUIENDO" if si else "SÍGUEME"; x=20+92; y=20+h//2
     if si: d.line([(x-26,y+2),(x-6,y+24),(x+30,y-22)],fill=B,width=12,joint="curve")
     else: d.line([(x-28,y),(x+28,y)],fill=B,width=13); d.line([(x,y-28),(x,y+28)],fill=B,width=13)
     d.text((20+150+(w-180)/2,y),tx,font=f,fill=B,anchor="mm"); return im
-B0,B1=boton(0),boton(1); TB=93.55
+B0,B1=boton(0),boton(1); TB=99.15
 def capas(im,t):
     for o,a,b,y in G:
         if a<=t<=b: put(im,o,W/2,y,(1. if a==0 and t<.3 else pop((t-a)/.4) if a else 1.)*(1-ease((t-b+.3)/.3))*(1+.015*math.sin(t*5)))
