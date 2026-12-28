@@ -11,5 +11,5 @@ def hacer(img,sal,L1,L2):
     n=54; w=d.textlength(L2,font=f(n))
     d.rounded_rectangle((W/2-w/2-34,y+22,W/2+w/2+34,y+22+96),22,fill=(255,214,0)); d.text((W/2,y+70),L2,font=f(n),fill=(20,20,20),anchor="mm")
     im.save(sal,quality=93)
-hacer("img/3.jpg","mini/mini_A.jpg",[("¿TU HIJO YA NO",112,(255,255,255)),("TE LLAMA?",190,(255,70,60))],"ESTO ES PARA TI")
-hacer("img/8.jpg","mini/mini_B.jpg",[("NO APAGUES",150,(255,70,60)),("LA LUZ",190,(255,255,255))],"SI ESPERAS UNA LLAMADA")
+hacer("img/1.jpg","mini/mini_A.jpg",[("¿QUIÉN TE",150,(255,255,255)),("CUIDA A TI?",190,(255,70,60))],"ESTO ES PARA TI")
+hacer("img/7.jpg","mini/mini_B.jpg",[("18 AÑOS SIN",140,(255,255,255)),("PEDIR AYUDA",190,(255,70,60))],"Y ÉL LA VIO PRIMERO")
