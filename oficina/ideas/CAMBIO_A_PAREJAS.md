@@ -1,3 +1,5 @@
+> **Reemplazado el 28 dic 2026:** el usuario decidió que Dinero en 1 Minuto pase a animales (ver `CANAL_ANIMALES/`).
+
 # Dinero en 1 Minuto → parejas (conversación del 28 dic 2026, para seguir mañana)
 **Estado:** propuesta. El usuario quiere cambiar de nicho porque finanzas tiene pocas vistas. Aún NO aprobó guion, nombre ni gasto. Fórmula: `FORMULA_PAREJA.md`.
 ## Plan propuesto
