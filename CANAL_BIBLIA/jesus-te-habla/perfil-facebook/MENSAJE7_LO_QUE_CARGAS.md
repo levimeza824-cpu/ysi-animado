@@ -1,5 +1,5 @@
 # Mensaje 7: ¿Quién te cuida a ti? (la que carga con todos)
-**Estado:** guion APROBADO y autorizado (tope 65.000 créditos de ElevenLabs, nada de Higgsfield) el 27 dic 2026, con un cambio pedido por el usuario: el mismo comienzo de sus 2 videos de referencia (primer plano de frente con fondo oscuro, "Espera", WhatsApp, compartir y comentar). Va con palabras propias, sin la amenaza de "no volverás a ver mis mensajes". Flow de ElevenLabs `LpcC8aLuJT2GA9cOl00M`, carpeta `07-te-cuida/`.
+**Estado:** VIDEO APROBADO por el usuario el 28 dic 2026, con la miniatura A (la recomendada, ya puesta al inicio). Lo sube él a mano; sugerido sáb 9 ene, 7 PM. Flow `LpcC8aLuJT2GA9cOl00M`, carpeta `07-te-cuida/`. Comienzo pedido por el usuario: "Espera", WhatsApp, compartir y comentar, sin amenazas.
 **Por qué este tema:** el 60 % del público del pajarito tiene 55 años o más y la mayoría son mujeres. No repite pajarito, fogata, Lázaro, Pedro y Andrés ni el hijo que vuelve.
 **Gancho en pantalla:** "¿Y A TI, QUIÉN TE CUIDA?" · **Franja:** "¿QUÉ NO LE PIDIÓ ELLA?"
 
