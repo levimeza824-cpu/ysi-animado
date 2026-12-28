@@ -34,3 +34,10 @@ Escríbele. Y si crees que lo necesita, envíale este video. Después cuéntame 
 
 **Costo en ElevenLabs (solo cotizado):** voz 620; HeyGen Avatar 6 a 1080p (`heygen-avatar6`, foto + audio, 1 sola toma) 606 por segundo = ~54.500 por 90 s; prueba de 10 s ~6.060; reserva para rehacer una parte ~9.000. Tope pedido: 71.000. Descartados: Seedance 2 mini ~82.500 (cortes cada 15 s), Aurora 1 ~76.500, Seedance 2.5 ~252.000.
 Flow de cotización: `iXKKMGzaXYtGsRIiTnmi`. Música: la nuestra, gratis.
+
+## Avance de la prueba (28 dic 2026)
+- Pedidos del usuario: 2.5D en mundo 3D, ovejas comiendo en TODAS las tomas, lágrimas, gancho desde el segundo 0, tomas todas nuevas, ángulos distintos. **Nada de tomas desde arriba / dron** (las descartó).
+- Toma 1 (cámara baja entre flores): lista, `05-espera/vid/1.mp4`. Toma 2 (de costado, junto al arroyo): `img/3.jpg`, sesión `PFucMCuzd7GHOsZPIBIb`.
+- `img/2.jpg` (desde arriba) queda sin usar.
+- El filtro de ElevenLabs bloqueó 2 veces los clips donde Jesús dice la frase del WhatsApp (no los cobra). Esa frase va con voz encima de ovejas y paisaje, sin boca en pantalla.
+- Gasto hasta aquí: 10.071 créditos de ElevenLabs del tope de 71.000.
