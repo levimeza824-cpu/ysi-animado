@@ -1,5 +1,5 @@
 # Mensaje 9: ¿No puedes dormir?
-**Estado:** GUION ESCRITO el 28 dic 2026, espera el visto bueno del usuario. Nada gastado. Sugerido: mié 13 ene, 7 PM (lo sube él a mano).
+**Estado:** GUION APROBADO y autorizado (tope 65.000 créditos de ElevenLabs, nada de Higgsfield ni GitHub) el 28 dic 2026. EN PRODUCCIÓN, carpeta `09-no-duermes/`. Sugerido: mié 13 ene, 7 PM (lo sube él a mano).
 **Por qué este tema:** el 60 % del público tiene 55 años o más, y las preocupaciones de noche son algo que casi todos viven. No repite pajarito, fogata, Lázaro, "Espera", el hijo que vuelve, la mujer encorvada ni la viña.
 **Gancho en pantalla:** "¿NO PUEDES DORMIR?" · **Intriga:** "¿QUIÉN MÁS IBA EN LA TORMENTA?"
 
