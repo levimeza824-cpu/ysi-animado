@@ -3,7 +3,7 @@ capa(t, red) -> imagen RGBA 1080x1920 (t en segundos, dura 4.6). campana() -> au
 import math, os, subprocess, wave, sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
-FB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "_fuentes", "Montserrat-Black.ttf")
+FB = os.path.join(os.path.dirname(os.path.realpath(__file__)), "..", "_fuentes", "Montserrat-Black.ttf")
 W, H, Y, TOQUE, DUR = 1080, 1920, 330, 1.7, 4.6
 R = {"youtube": ("SUSCRÍBETE", "SUSCRITO", (214, 20, 30)), "facebook": ("+ SÍGUEME", "SIGUIENDO", (24, 104, 242))}
 def rebote(x): x = min(1, max(0, x)); return 1 + 2.2 * (x - 1) ** 3 + 1.2 * (x - 1) ** 2

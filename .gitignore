@@ -152,3 +152,12 @@ CANAL_HISTORIA/*/fb/ref
 CANAL_HISTORIA/*/fb/lim
 CANAL_HISTORIA/*/fb/vid
 CANAL_HISTORIA/*/fb/times.json
+CANAL_HISTORIA/caso_*/fb/sound/
+CANAL_HISTORIA/caso_*/vid/[0-9]*.mp4
+CANAL_HISTORIA/caso_*/fb/vid/
+CANAL_HISTORIA/caso_*/vid/c16_o.mp4
+CANAL_HISTORIA/caso_*/p[0-9].*
+CANAL_HISTORIA/caso_*/fb/p[0-9].*
+CANAL_HISTORIA/caso_*/voice/antes/
+CANAL_HISTORIA/caso_*/vid/.*
+CANAL_HISTORIA/caso_*/fb/voice/*.wav

@@ -63,17 +63,22 @@ Pantalla: "MINTIÓ EN LOS PAPELES"
 **TOMÁS:** Eso lo va a decidir un juez.
 Pantalla: "¡YA ERA MILLONARIA!"
 
+**TOMÁS:** Suegra, míreme. ¿Usted también lo sabía?
+**MAMÁ:** Yo se lo advertí, hijo. Los secretos siempre encuentran la puerta.
+
 ### 6. El juicio (112–142) · Juzgado
 **JUEZ:** Señora, ¿por qué no declaró el premio?
 **DIANA:** ¡Porque fue un regalo de mi compañera!
 **TOMÁS:** ¡Mentira! ¡Me miraste a los ojos, y me dijiste que no había nada!
 **JUEZ:** ¡Silencio! Señora, no le creo lo del regalo. Usted lo ocultó a propósito.
-**DIANA:** ¡Yo tenía mis razones! ¡Él no sabía cuidar el dinero!
-**TOMÁS:** ¡Y tú no sabías decir la verdad!
+**DIANA:** ¡Yo tenía mis razones! ¡Tenía miedo de perderlo todo!
+**TOMÁS:** ¡Y yo tenía derecho a saber la verdad!
 **DIANA:** Está bien. Le doy la mitad.
 **JUEZ:** La mitad era si decía la verdad. Ahora, todo es de él.
 **DIANA:** ¿Todo?
 **JUEZ:** Hasta el último centavo.
+**DIANA:** Lo perdí todo, por once días de silencio.
+**ROSA:** ¡Ay, amiga! Perdiste más de cuatro millones de soles, por no decir la verdad.
 Pantalla: "¿LA MITAD… O NADA?"
 
 ### 7. Los dos bandos (142–155) · Pasillo, cada uno a un lado

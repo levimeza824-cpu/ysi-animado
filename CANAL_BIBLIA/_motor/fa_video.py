@@ -200,6 +200,10 @@ def overlay(frame, t):
     for a, b, im in INTR:
         if a <= t < b:
             place_scaled(frame, im, W / 2, 1500, pop((t - a) / 0.35) * min(1, (b - t) / 0.25))
+    bm = CFG.get("boton_medio")   # llamado a mitad del video: [inicio, "youtube"|"facebook"], dibujado por boton.py de la carpeta
+    if bm and 0 <= t - bm[0] < 4.6:
+        import boton
+        frame.alpha_composite(boton.capa(t - bm[0], bm[1]))
     q = t - Q_AT
     if -0.05 < q < Q_END - Q_AT:
         s = pop(q / 0.4)
