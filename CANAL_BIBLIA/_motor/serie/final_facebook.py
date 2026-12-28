@@ -9,7 +9,7 @@ D, N = os.path.abspath(sys.argv[1]), sys.argv[2]
 S = os.path.dirname(os.path.abspath(__file__)); MOT = os.path.dirname(S); R = os.path.dirname(os.path.dirname(MOT)); sr = 48000
 sys.path.insert(0, R + "/_kit/motor_sonido")
 from dsp import read_wav, write_wav
-FR = json.load(open(MOT + "/frases/sigueme.json"))["erick" if "HISTORIA" in D else "mark"]
+FR = json.load(open(MOT + "/frases/sigueme.json"))[json.load(open(D + "/cfg.json")).get("frase", "erick" if "HISTORIA" in D else "mark")]   # cfg "frase": quién habla al final
 F = D + "/fb"; [os.makedirs(F + x, exist_ok=True) for x in ("/out", "/voice")]
 for f in ("vid", "img", "lim", "ref", "times.json"):
     if os.path.exists(f"{D}/{f}") and not os.path.lexists(f"{F}/{f}"): os.symlink("../" + f, f"{F}/{f}")
