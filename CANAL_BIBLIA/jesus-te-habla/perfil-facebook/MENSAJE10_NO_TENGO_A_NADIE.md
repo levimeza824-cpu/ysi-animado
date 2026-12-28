@@ -1,10 +1,10 @@
 # Mensaje 10: ¿Sientes que no tienes a nadie?
 **Estado:** GUION ESCRITO (28 dic 2026), espera el visto bueno del usuario y la autorización de créditos. Sugerido: vie 15 ene, 7 PM (lo sube él a mano).
 **Por qué este tema:** la mayoría del público tiene 55 años o más, y la soledad (hijos lejos, viudez, casa vacía) toca a muchos. Historia nueva: el hombre del estanque de Betesda. No repite ninguna de los mensajes 2 a 9.
-**Gancho en pantalla:** "¿TE SIENTES SOLO?" · **Intriga:** "¿QUÉ LE RESPONDIÓ A JESÚS?"
+**Gancho en pantalla:** "¿TIENES UN AMIGO DE VERDAD?" · **Intriga:** "MIRA QUIÉN SALE PRIMERO" · "¿QUÉ LE RESPONDIÓ A JESÚS?"
 
-## Voz (versión corta pedida por el usuario: 1:10 a 1:20)
-Espera. No te vayas todavía. ¿Hace cuánto que nadie te pregunta cómo estás? Quédate, porque un hombre me dijo cuatro palabras muy tristes, y al final vas a abrir tu WhatsApp por alguien que hoy las está pensando.
+## Voz (versión corta, 1:10 a 1:20; gancho nuevo de WhatsApp pedido por el usuario)
+Espera. ¿Tienes un amigo de verdad? Haz esta prueba conmigo. Toca compartir, abre tu WhatsApp, y fíjate quién sale primero, o segundo. No lo envíes todavía. Primero escucha lo que me dijo un hombre, y vas a saber por qué te lo pido.
 
 Sé que a veces pones un solo plato en la mesa. Miras el teléfono, y no suena. Y dices que estás bien.
 
@@ -16,9 +16,9 @@ Pero casi nadie nota esto. Él no sabía quién era yo. Y más tarde, en el temp
 
 Por eso, no digas que no tienes a nadie. Cuando tu casa está en silencio, yo estoy ahí. Me tienes a mí.
 
-Ahora abre tu WhatsApp, y envíale este video a alguien que vive solo. Y compártelo en tu Facebook, porque alguien hoy se siente así.
+¿Recuerdas quién salió primero? Envíale ahora este mensaje. Quizá hoy también se siente así. Y si lo necesitas tú, guárdalo y compártelo en tu Facebook.
 
-Y dime en los comentarios: ¿a quién extrañas hoy, a tu mamá, a un hijo o a un amigo? Sígueme para más.
+Y dime en los comentarios: ¿quién te salió, un familiar o un amigo? Sígueme para más.
 
 ## Imagen (todo en movimiento, 2.5D en mundo 3D, tomas nuevas, ninguna desde arriba)
 - Inicio: Jesús muy cerca, de frente, fondo oscuro, junto a una ventana de noche, con la luz de una sola vela y los ojos con lágrimas.
@@ -29,8 +29,8 @@ Y dime en los comentarios: ¿a quién extrañas hoy, a tu mamá, a un hijo o a u
 - Lágrima en "no tengo a nadie" y en "Me tienes a mí".
 - Sonidos reales: reloj de casa vacía, agua del estanque, murmullo de gente, pájaros, tono de mensaje.
 - Citas: Juan 5:2-5 · Juan 5:6-7 · Juan 5:8-9 · Juan 5:13-14.
-- Letreros: "¿QUÉ 4 PALABRAS LE DIJO?" · "38 AÑOS ENFERMO" · "¿QUÉ LE RESPONDIÓ?" · "LO VOLVIÓ A ENCONTRAR" · "ABRE TU WHATSAPP" · "COMPÁRTELO EN TU FACEBOOK" · "¿A QUIÉN EXTRAÑAS? MAMÁ, HIJO O AMIGO" · SÍGUEME (seg 12 y final).
-- Miniaturas (2 para elegir): "¿TE SIENTES SOLO?" · "NO TENGO A NADIE".
+- Letreros: "TOCA COMPARTIR Y MIRA QUIÉN SALE PRIMERO" · "38 AÑOS ENFERMO" · "¿QUÉ LE RESPONDIÓ?" · "LO VOLVIÓ A ENCONTRAR" · "ENVÍASELO AHORA" · "COMPÁRTELO EN TU FACEBOOK" · "¿QUIÉN TE SALIÓ? FAMILIAR O AMIGO" · SÍGUEME (seg 12 y final).
+- Miniaturas (2 para elegir): "¿TIENES UN AMIGO DE VERDAD?" · "NO TENGO A NADIE".
 
 ## Datos (Juan 5:1-15)
 - Estanque con cinco pórticos y muchos enfermos: 5:2-3. Treinta y ocho años enfermo: 5:5. "¿Quieres ser sano?": 5:6. "Señor, no tengo quien me meta en el estanque": 5:7 (de ahí sale "no tengo a nadie", que son 4 palabras). "Levántate, toma tu lecho, y anda": 5:8-9. No sabía quién era, Jesús se había apartado entre la gente: 5:13. Jesús lo encuentra en el templo: 5:14.

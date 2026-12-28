@@ -270,3 +270,5 @@ Las escenas viven en `canal/<nombre>.json`, con sus archivos en `canal/<nombre>/
 5. **Descripción:** lleva los mismos llamados (👇 comentar, 🔁 enviar por WhatsApp y compartir, ➕ seguir) y máximo 5 hashtags. No se dibujan logos reales.
 - En clips de Seedance, la frase del WhatsApp va con voz encima de otra imagen (el filtro bloquea esos clips si la dice la boca). Ejemplo completo: `CANAL_BIBLIA/jesus-te-habla/perfil-facebook/07-te-cuida/` (letreros en `armar.py`, textos en `TEXTOS.md`).
 - En Fe Animada e Historia Chueca van después del avance del próximo capítulo; que el video no pase de 2:55.
+
+**El llamado del WhatsApp tiene que variar (pedido del usuario, 28 dic 2026), "Jesús te habla":** el primer párrafo engancha con una prueba o pregunta distinta en cada mensaje, no siempre "al final vas a abrir tu WhatsApp". Ejemplo: "¿Tienes un amigo de verdad? Toca compartir, abre tu WhatsApp y fíjate quién sale primero o segundo", y al final se le pide enviárselo. Mensajes cortos: 1:10 a 1:20. No afirmar que el orden de los contactos es una señal.
