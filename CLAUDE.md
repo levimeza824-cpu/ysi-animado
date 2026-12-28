@@ -288,3 +288,15 @@ Las escenas viven en `canal/<nombre>.json`, con sus archivos en `canal/<nombre>/
 - El botón aparece animado en la parte de arriba, una mano lo toca y suena la campanita (`CANAL_HISTORIA/caso_premio_escondido/boton.py`: `capa(t, red)` y `campana()`, sin créditos).
 - YouTube: "Suscríbete" (botón rojo + campana). Facebook, TikTok e Instagram: "Sígueme" (botón azul +). Grabar las dos frases en la misma toma de voz.
 - En Cuentacasos lo dice un personaje, no un narrador (por ejemplo, Rosa la chismosa). Ejemplo: `CANAL_HISTORIA/caso_premio_escondido/GUION.md`, escena 3B.
+
+**RECETA FIJA DE CUENTACASOS (pedido del usuario, 28 dic 2026: "guárdalo para que los otros videos también salgan tan similar como esto"):** todos los casos siguen el modelo de "El premio escondido" (`CANAL_HISTORIA/caso_premio_escondido/`). Revisar esta lista antes de escribir el guion y otra vez antes de entregar:
+1. **Tema:** algo que la gente vive o comenta en su día a día: parejas, celos, infidelidad, plata escondida, suegras, herencias, pleitos de familia, o un caso real que salió en las noticias. Siempre comprobado con fuentes; lo recreado se anota.
+2. **Segundo 0:** ya están peleando. Pregunta grande en pantalla y un secreto que se promete contar.
+3. **Sin narrador:** 5 o 6 personajes, cada uno con su voz, su carácter y su boca en movimiento. Uno es chismoso y gracioso (como Rosa).
+4. **Morbo y polémica:** una mentira en la cara, alguien que descubre todo, un reclamo a gritos y un castigo o giro final. Un letrero de intriga cada 15–25 s. Sin sangre, sin escenas íntimas y sin burlarse de las víctimas.
+5. **Llamado a mitad del video:** lo dice el chismoso ("Si esta novela te está gustando…"), con el botón animado arriba y la campanita (`boton.py`), y la historia sigue enseguida.
+6. **Final:** dos bandos (A o B), envíalo por WhatsApp a tu pareja, escena del próximo caso y botón. "Suscríbete" solo en YouTube; "Sígueme" en Facebook, TikTok e Instagram.
+7. **Imagen:** dibujo 2.5D en mundo 3D, todo animado, cámaras de ángulos distintos, lugares y luces que cambian con cada escena.
+8. **Sonido:** música distinta por momento, efectos reales que se oyen (lluvia, taza rota, martillo del juez), sin pausas ni cortes.
+9. **Medidas:** 2:30–2:50 (tope 2:55), dinero en soles, nombres cambiados, 2 miniaturas para elegir.
+10. **Antes de gastar y antes de publicar:** pedir el "sí" del usuario.

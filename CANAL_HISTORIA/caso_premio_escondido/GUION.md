@@ -1,6 +1,6 @@
 # Cuentacasos: El premio escondido (California, 1996-2001)
 
-**Estado:** guion escrito el 28 dic 2026. FALTA la aprobación del usuario y del gasto. Nada generado.
+**Estado:** guion APROBADO por el usuario (28 dic 2026), con topes de 260 créditos de Higgsfield y 2.500 de ElevenLabs, y la miniatura A. En producción. No programar sin su "sí" al video.
 **Título:** Ganó MILLONES en la lotería… y se lo ocultó a su esposo | Historia real
 **Duración:** 2:30–2:50. Sin narrador. Medir la voz antes de pedir imágenes; los tiempos de cada escena son aproximados.
 **Nombres cambiados:** Diana (ella), Tomás (él).
@@ -105,7 +105,7 @@ Diana: fría, luego desesperada · Tomás: dolido, luego furioso · Rosa: chismo
 - Ella alegó sus propias razones contra él en el juicio; no presentarla como un monstruo: la opción B le da su lado.
 
 ## Costo
-- El usuario pidió el 28 dic usar los créditos de los DOS (ElevenLabs y Higgsfield) para este video. Falta su sí al tope.
+- El usuario pidió el 28 dic usar los créditos de los DOS (ElevenLabs y Higgsfield) para este video.
 - Gastado: 381 créditos de ElevenLabs en las 2 miniaturas (`mini/`, hechas con `mini_caso.py`).
-- Tope propuesto: 260 de Higgsfield (unos 45 imágenes y 170 s de clips con Seedance mini, 1 crédito por segundo) y 2.500 de ElevenLabs (voces). Saldos: 1.532 y unos 33.900.
+- Tope AUTORIZADO (28 dic): 260 de Higgsfield (unos 45 imágenes y 170 s de clips con Seedance mini, 1 crédito por segundo) y 2.500 de ElevenLabs (voces). Saldos: 1.532 y unos 33.900.
 - Personajes: los de `img/mA.png` y `img/mB.png` son la referencia de Diana y Tomás.
