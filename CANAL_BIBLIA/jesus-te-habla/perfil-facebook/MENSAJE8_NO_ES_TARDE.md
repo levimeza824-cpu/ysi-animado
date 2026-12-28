@@ -1,5 +1,5 @@
 # Mensaje 8: ¿Crees que ya es tarde para ti?
-**Estado:** VIDEO LISTO el 28 dic 2026 (1:41), espera el visto bueno del usuario; lo sube él a mano (sugerido lun 11 ene, 7 PM). Gasto real: 64.434 créditos de ElevenLabs, 0 de Higgsfield (usuario, 28 dic: "no quiero que utilicen los créditos" de otros servicios). El inicio va como PREGUNTA. Flow `yMuZNzsSICElVh6mAoIJ`, carpeta `08-no-es-tarde/`, textos en `08-no-es-tarde/TEXTOS.md`.
+**Estado:** VIDEO APROBADO por el usuario el 28 dic 2026 (1:41, miniatura A al inicio); lo sube él a mano (sugerido lun 11 ene, 7 PM). Gasto real: 64.434 créditos de ElevenLabs, 0 de Higgsfield (usuario, 28 dic: "no quiero que utilicen los créditos" de otros servicios). El inicio va como PREGUNTA. Flow `yMuZNzsSICElVh6mAoIJ`, carpeta `08-no-es-tarde/`, textos en `08-no-es-tarde/TEXTOS.md`.
 **Por qué este tema:** el 60 % del público tiene 55 años o más. No repite pajarito, fogata, Lázaro, "Espera", el hijo que vuelve ni la mujer encorvada.
 **Gancho en pantalla:** "¿YA ES TARDE PARA TI?" · **Franja:** "¿CUÁNTAS VECES SALIÓ A BUSCARLOS?"
 
