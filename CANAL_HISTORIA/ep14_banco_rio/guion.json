@@ -1,0 +1,109 @@
+{
+ "cola": 0.7,
+ "max_pausa": 0.17,
+ "max_pausa_dialogo": 0.24,
+ "lineas": [
+  [
+   "N",
+   "erick",
+   "¿Qué pasaría si trescientos policías rodean tu banco, y tú desapareces?",
+   0.06
+  ],
+  [
+   "P1",
+   "policia",
+   "¡Aquí no hay nadie! Solo… ¿pistolas de juguete?",
+   0.1
+  ],
+  [
+   "N",
+   "erick",
+   "Pasó en Argentina. Esta banda se llevó unos sesenta y cinco millones de soles. La policía no los encontraba. Hasta que los delató la persona menos pensada. Al final te digo quién. Trece de enero de dos mil seis. Un barrio de ricos, cerca de Buenos Aires. Es mediodía, y hace mucho calor. Unos hombres entran a un banco.",
+   0.06
+  ],
+  [
+   "G1",
+   "gris",
+   "Buenas tardes. Esto es un robo. Tranquilos, nadie va a salir herido.",
+   0.1
+  ],
+  [
+   "N",
+   "erick",
+   "Adentro hay veintitrés personas. En minutos, la calle se llena de patrullas. Francotiradores en los techos. Cámaras de televisión. Todo el país mirando. Están atrapados. O eso parecía. El Hombre del Traje Gris habla con la policía. Tranquilo, educado. Y pide algo muy raro.",
+   0.06
+  ],
+  [
+   "G2",
+   "gris",
+   "Tenemos hambre. Mándenos pizzas. Y gaseosas.",
+   0.1
+  ],
+  [
+   "N",
+   "erick",
+   "Y mira esto. Una de las personas atrapadas cumplía años. ¿Qué hicieron los ladrones? Le cantaron.",
+   0.06
+  ],
+  [
+   "C",
+   "coro",
+   "¡Que los cumplas feliz!",
+   0.1
+  ],
+  [
+   "N",
+   "erick",
+   "Afuera, la policía creía que estaban nerviosos. Pero solo estaban ganando tiempo. Porque el robo de verdad pasaba abajo, en el sótano. Ahí abrían las cajas de seguridad, una por una. Más de ciento cuarenta. Dólares, oro, joyas.",
+   0.06
+  ],
+  [
+   "I",
+   "ingeniero",
+   "Apúrense. El bote ya está listo.",
+   0.1
+  ],
+  [
+   "N",
+   "erick",
+   "Sí. Un bote. Debajo de un banco. ¿Cómo? Meses antes, ellos habían cavado un túnel. Salía detrás de un mueble del sótano, y llegaba a un desagüe enorme que corre bajo la ciudad. Nunca pensaron salir por la puerta. Arriba, el teléfono deja de sonar. Pasa una hora. Nadie contesta. Ya son las siete de la noche, y la policía entra.",
+   0.06
+  ],
+  [
+   "P2",
+   "policia",
+   "¡Quietos todos! ¿Todos quiénes?",
+   0.1
+  ],
+  [
+   "N",
+   "erick",
+   "Los rehenes, sanos y salvos. Los ladrones, ninguno. En el piso, las armas de juguete, bien ordenadas. Y en la pared, una nota.",
+   0.06
+  ],
+  [
+   "G3",
+   "gris",
+   "En barrio de ricachones, sin armas ni rencores, es solo plata y no amores.",
+   0.1
+  ],
+  [
+   "N",
+   "erick",
+   "A esa hora, ellos ya navegaban en botes de goma, bajo los pies de trescientos policías. Más adelante los esperaba una camioneta, parada justo encima de una alcantarilla. El plan era perfecto. Sin disparos. Sin heridos. Pero uno de ellos cometió un error, y no fue en el banco. Fue en su casa.",
+   0.06
+  ],
+  [
+   "E",
+   "esposa",
+   "¿Con que tienes otra? Aló, ¿policía? Yo sé quién robó ese banco.",
+   0.1
+  ],
+  [
+   "N",
+   "erick",
+   "Los delató su propia esposa. Uno por uno, fueron cayendo. Les dieron entre nueve y quince años de cárcel. Hoy, todos ellos están libres. Pero falta algo. La mayor parte de la plata nunca apareció. Y dicen que faltan dos ladrones. Les decían el Doc y el Nene. La justicia nunca pudo ponerles nombre. ¿Tú qué crees? Uno: ellos dos tienen la plata. Dos: ya se la gastaron. Comenta uno o dos. Próximo capítulo: una empresa vendía pasto de mentira. Y debajo, cavaba un túnel hasta el Banco Central de Brasil. Suscríbete, para que no te pierdas más videos.",
+   0.06
+  ]
+ ]
+}
