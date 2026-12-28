@@ -1,6 +1,6 @@
 # Historia Chueca #14: Los ladrones que desaparecieron rodeados (Acassuso, Argentina, 2006)
 
-**Estado:** guion ESPERA el visto bueno del usuario. Nada gastado.
+**Estado:** guion APROBADO por el usuario (27 dic 2026), con tope de 95.000 créditos de ElevenLabs y nada de Higgsfield. GUARDADO: el usuario pidió dejarlo para pasado mañana (mar 29 dic, hora de Lima). Nada gastado. No programar sin su "sí" al video.
 **Título YouTube:** 300 policías los rodeaban… y desaparecieron | Historia Chueca #14
 **Duración objetivo:** 2:45–2:55 (tope 2:55). Erick narra. 2.5D en mundo 3D, todo animado, cámaras de ángulos distintos.
 **Por qué este tema:** los robos y fugas son lo que mejor funciona en Facebook (Cooper 4.965 y Alcatraz 4.794 vistas), y es una historia latina.
@@ -74,5 +74,5 @@ Leídas en resúmenes de búsqueda (las páginas completas no se abren desde aqu
 - Avance (Fortaleza, Brasil, 2005; empresa falsa de césped sintético): comprobar al escribir el #15.
 - Diálogos recreados.
 
-## Costo (estimado; pedir autorización antes de gastar)
+## Costo (AUTORIZADO, tope 95.000; pasar de ahí, preguntar)
 Todo con ElevenLabs, nada de Higgsfield: unos 86.000 créditos, tope propuesto 95.000 (unas 35 imágenes, 30 clips de apoyo, 10 clips con boca y las voces). Disponibles el 27 dic: unos 312.000.
