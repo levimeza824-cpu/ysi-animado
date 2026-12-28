@@ -43,3 +43,6 @@ Y dime aquí, en los comentarios: ¿cómo está tu mar hoy, en calma o con torme
 
 ## Costo estimado (ElevenLabs, nada de Higgsfield)
 Parecido al Mensaje 8, que gastó 64.434. Tope a pedir: 65.000.
+
+## VIDEO LISTO (28 dic 2026)
+`09-no-duermes/salida/No_puedes_dormir.mp4`, 98 s. Gasto real: 61.967 créditos de ElevenLabs, 0 de Higgsfield. Espera el visto bueno del usuario; fecha sugerida: mié 13 ene, 7 PM.

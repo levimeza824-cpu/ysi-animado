@@ -37,17 +37,17 @@ def put(im,o,cx,cy,s=1.,a=1.):
     if a<1: o=o.copy(); o.putalpha(o.getchannel("A").point(lambda v:int(v*a)))
     im.alpha_composite(o,(int(cx-o.width/2),int(cy-o.height/2)))
 N=(20,20,20,255)
-HK=ME.titulo([("¿YA ES TARDE",150,B),("PARA TI?",200,(255,70,60,255))]); HY=1110; SI=(12.0,15.6)
-TI=[(ME.titulo([("SALIÓ",110,B),("5 VECES",180,Y)]),63.85,66.6,1575)]
-G=[(pill("¿YA NADIE TE NECESITA?",56,R,B),20.9,23.3,1460),(pill("¿CUÁNTAS VECES SALIÓ\nA BUSCARLOS?",56,R,B),31.3,34.2,1480),(pill("COMENTA TU NÚMERO",58,Y,N),34.5,37.0,1460),(pill("¿TE PARECE JUSTO?\n¿SÍ O NO?",58,R,B),56.4,60.0,1480),(pill("ABRE TU WHATSAPP",60,(24,150,75,255),B),83.5,87.4,1460),(pill("COMPÁRTELO EN TU FACEBOOK",54,(24,119,242,255),B),87.9,92.5,1460),(pill("¿QUÉ VUELVES A EMPEZAR?\nFE, FAMILIA O UN SUEÑO",54,R,B),95.2,98.9,1480)]
-C=[(pill(x,42,(255,255,255,235),(45,32,20,255),22,(28,12)),a,b) for x,a,b in (("Mateo 20:1-5",26.2,28.5),("Mateo 20:6-7",37.3,42.9),("Mateo 20:8-9",48.1,52.0))]
+HK=ME.titulo([("¿NO PUEDES",140,B),("DORMIR?",195,(255,70,60,255))]); HY=1095; SI=(12.0,15.1)
+TI=[(ME.titulo([("HABÍA",110,B),("OTRAS BARCAS",130,Y)]),58.5,62.1,1575)]
+G=[(pill("¿QUIÉN MÁS IBA\nEN LA TORMENTA?",58,R,B),8.4,11.5,1480),(pill("¿QUÉ HACÍA JESÚS?",60,R,B),35.5,38.9,1460),(pill("¿QUIÉNES IBAN CON ÉL?",56,R,B),55.4,58.1,1460),(pill("ABRE TU WHATSAPP",60,(24,150,75,255),B),81.8,86.4,1460),(pill("COMPÁRTELO EN TU FACEBOOK",54,(24,119,242,255),B),86.75,90.5,1460),(pill("¿TU MAR: EN CALMA\nO CON TORMENTA?",58,R,B),92.9,95.95,1480)]
+C=[(pill(x,42,(255,255,255,235),(45,32,20,255),22,(28,12)),a,b) for x,a,b in (("Marcos 4:35-38",31.6,34.9),("Marcos 4:39",47.0,50.0),("Marcos 4:36",62.5,65.6))]
 def boton(si):
     w,h=620,140; im=Image.new("RGBA",(w+40,h+40)); s=Image.new("RGBA",im.size); ImageDraw.Draw(s).rounded_rectangle((22,28,22+w,28+h),70,fill=(0,0,0,150)); im.alpha_composite(s.filter(ImageFilter.GaussianBlur(10)))
     d=ImageDraw.Draw(im); d.rounded_rectangle((20,20,20+w,20+h),70,fill=(70,75,85,255) if si else (24,119,242,255)); f=ft(66); tx="SIGUIENDO" if si else "SÍGUEME"; x=20+92; y=20+h//2
     if si: d.line([(x-26,y+2),(x-6,y+24),(x+30,y-22)],fill=B,width=12,joint="curve")
     else: d.line([(x-28,y),(x+28,y)],fill=B,width=13); d.line([(x,y-28),(x,y+28)],fill=B,width=13)
     d.text((20+150+(w-180)/2,y),tx,font=f,fill=B,anchor="mm"); return im
-B0,B1=boton(0),boton(1); TB=99.15
+B0,B1=boton(0),boton(1); TB=96.1
 def capas(im,t):
     for o,a,b,y in G:
         if a<=t<=b: put(im,o,W/2,y,(1. if a==0 and t<.3 else pop((t-a)/.4) if a else 1.)*(1-ease((t-b+.3)/.3))*(1+.015*math.sin(t*5)))
