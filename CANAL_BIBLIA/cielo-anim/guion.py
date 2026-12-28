@@ -4,9 +4,9 @@ P2|Y dos hombres de blanco nos dejaron una promesa que todavía no se cumple. Al
 M1|Señor, llevas cuarenta días con nosotros. ¿Ahora sí vas a ser el rey?|.2
 S1|Eso no les toca saberlo, Mateo. Pero van a recibir poder.|.18
 T1|¿Poder? ¿Nosotros? Si somos pescadores.|.2
-S2|Cuenten lo que vieron, hasta el último rincón de la tierra. Yo voy a estar con ustedes, todos los días.|1.6
+S2|Cuenten lo que vieron, hasta el último rincón de la tierra. Yo voy a estar con ustedes, todos los días.|1.9
 J1|Pedro, mira sus pies. ¡Ya no toca el suelo!|.12
-P3|¡Señor! ¡No te vayas!|3.4
+P3|¡Señor! ¡No te vayas!|3.9
 M2|Lo tapó una nube. Ya no lo veo.|.9
 H1|Amigos, ¿por qué siguen mirando al cielo?|.15
 T2|¿Y ustedes quiénes son?|1.5
@@ -15,10 +15,10 @@ A1|Mi hijo dijo que esperáramos. Vamos a orar.|1.8
 T3|Ya van nueve días, Pedro. ¿Y si se olvidó de nosotros?|.18
 P4|Yo lo negué tres veces, y él no se olvidó de mí. Yo espero.|.8
 M3|¿Oyen eso? Parece un huracán.|.12
-J3|¡Pero viene de adentro de la casa!|2.6
+J3|¡Pero viene de adentro de la casa!|2.9
 T4|¡Pedro! ¡Tienes fuego en la cabeza!|.12
 P5|¡Y tú también! Pero no quema.|.2
-A2|No tengan miedo. Es lo que él prometió.|2.0
+A2|No tengan miedo. Es lo que él prometió.|2.2
 E1|Yo vengo de Egipto. ¡Y ese hombre está hablando en mi idioma!|.12
 R1|¡Y yo vengo de Roma, y también le entiendo!|.12
 B1|¡Bah! ¡Lo que están es borrachos!|.12
@@ -26,7 +26,7 @@ P6|¿Borrachos? ¡Si son las nueve de la mañana!|.15
 P7|Hace unas semanas, una criada me preguntó por él, y tuve miedo. Hoy ya no. ¡Jesús está vivo! ¡Nosotros lo vimos!|1.4
 V1|¿Y ahora qué hacemos?|.18
 P8|Cambien de vida, y bautícense. Dios los perdona.|1.6
-T5|Juan, ¿cuántos creyeron hoy? ¿Treinta? ¿Trescientos?|1.7
+T5|Juan, ¿cuántos creyeron hoy? ¿Treinta? ¿Trescientos?|2.5
 J4|Tres mil, Tomás. ¡En un solo día!|1.0
 P9|¿Y la promesa? Esto nos dijeron en el monte.|.15
 H2|Jesús va a volver, igual que lo vieron irse.|.9
