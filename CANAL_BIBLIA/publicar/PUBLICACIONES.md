@@ -242,4 +242,12 @@ Cap. 3: rehecho el 24 dic 2026 (2:52, todo animado, dos escenas nuevas, clips em
 
 Cap. 2: versión nueva (2:00, sin fotos fijas) aprobada y programada el 25 dic 2026 para 2026-12-29T00:00Z; se borraron las 4 publicaciones viejas (respaldo en `cap2_viejo_25dic.json`).
 
-Cap. 9 "Subió al cielo": el usuario pidió guardarlo para la próxima semana (25 dic 2026). Borrador en `vida-jesus/CAP9_AMPLIACION.md`, sin aprobar ni producir.
+Cap. 9 "Subió al cielo" (2:30, sin narrador, solo ElevenLabs): aprobado por el usuario el 27 dic 2026 y programado para lun 4 ene 2027, 7 PM Lima (2027-01-05T00:00Z). YouTube con "Suscríbete" (`cielo-anim/out/Cielo_portada.mp4`); las otras 3 con "Sígueme" (`cielo-anim/fb/out/Cielo_sigueme.mp4`).
+| red | id |
+|---|---|
+| YouTube (61878) | f5809446-9ba5-41e3-beb7-55101e0cfe68 |
+| Facebook (70152) | bddc5e26-2963-4fd8-9231-8d28f896078a |
+| TikTok (74276) | 63c2fe57-65b1-45e9-a7db-b26ccd83fc2d |
+| Instagram (93795) | cb08b078-0be5-4bd0-a3fc-731da1db214d |
+
+Siguiente: cap. 10 "El perseguidor" (Saulo), sin guion todavía. Primer hueco: mar 5 ene.

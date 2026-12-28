@@ -7,4 +7,4 @@
 - Seguir con el resto SOLO si el usuario aprueba la prueba. No programar nada sin su "sí".
 - **Estado (27 dic noche):** 48 planos animados listos, bocas ajustadas (`dtw.py` + `hab.sh`), planos sin boca (`corta.py`), sonido con `sonido.py` (música y efectos de ElevenLabs), ganchos en `cfg.json`. Armado: `../_motor/serie/armar_seguido.sh "$PWD" Cielo 150.16`; versión Sígueme: `../_motor/serie/final_facebook.py "$PWD" Cielo` (frase de Pedro).
 - **Créditos ElevenLabs:** ~174.600 imágenes, clips y voces + 1.240 música y efectos + 826 transcripción = ~176.700 de 210.000. Higgsfield: 0. OJO: transcribir ya NO es gratis (826).
-- Falta el "sí" del usuario para programar (primer hueco: lun 4 ene, 7 PM Lima).
+- Aprobado y programado: lun 4 ene, 7 PM Lima (ids en `publicar/PUBLICACIONES.md`).
