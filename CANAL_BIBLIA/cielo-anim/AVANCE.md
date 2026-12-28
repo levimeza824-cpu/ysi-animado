@@ -5,3 +5,6 @@
 - Clip hablado: conectar la imagen al puerto `reference_images` (no `start_frame`) y la línea a `reference_audios`; si no, da error.
   El modelo metió una pausa de 1 s antes de "Y no me quemé": se aceleró al doble y se pasó `empareja.py`.
 - Seguir con el resto SOLO si el usuario aprueba la prueba. No programar nada sin su "sí".
+- **Estado (27 dic noche):** 48 planos animados listos, bocas ajustadas (`dtw.py` + `hab.sh`), planos sin boca (`corta.py`), sonido con `sonido.py` (música y efectos de ElevenLabs), ganchos en `cfg.json`. Armado: `../_motor/serie/armar_seguido.sh "$PWD" Cielo 150.16`; versión Sígueme: `../_motor/serie/final_facebook.py "$PWD" Cielo` (frase de Pedro).
+- **Créditos ElevenLabs:** ~174.600 imágenes, clips y voces + 1.240 música y efectos + 826 transcripción = ~176.700 de 210.000. Higgsfield: 0. OJO: transcribir ya NO es gratis (826).
+- Falta el "sí" del usuario para programar (primer hueco: lun 4 ene, 7 PM Lima).
