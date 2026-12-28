@@ -1,5 +1,5 @@
-# Mensaje 10: ¿Sientes que no tienes a nadie?
-**Estado:** GUION ESCRITO (28 dic 2026), espera el visto bueno del usuario y la autorización de créditos. Sugerido: vie 15 ene, 7 PM (lo sube él a mano).
+# Mensaje 11 (guardado para después): ¿Sientes que no tienes a nadie?
+**Estado:** GUION GUARDADO (28 dic 2026): el usuario prefirió hacer antes el de la niña (Mensaje 10). Sin aprobar ni autorizar créditos.
 **Por qué este tema:** la mayoría del público tiene 55 años o más, y la soledad (hijos lejos, viudez, casa vacía) toca a muchos. Historia nueva: el hombre del estanque de Betesda. No repite ninguna de los mensajes 2 a 9.
 **Gancho en pantalla:** "¿TIENES UN AMIGO DE VERDAD?" · **Intriga:** "MIRA QUIÉN SALE PRIMERO" · "¿QUÉ LE RESPONDIÓ A JESÚS?"
 
