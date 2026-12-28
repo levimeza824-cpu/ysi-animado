@@ -1,0 +1,19 @@
+{
+ "cola": 0.5,
+ "max_pausa": 0.17,
+ "max_pausa_dialogo": 0.24,
+ "lineas": [
+  [
+   "R5",
+   "rosafb",
+   "Si esta novela te está gustando, sígueme aquí arriba. Y ahora mira cómo le miente en su cara.",
+   0.3
+  ],
+  [
+   "R7",
+   "rosafb",
+   "Sígueme, para que no te pierdas el próximo caso.",
+   0.3
+  ]
+ ]
+}
