@@ -1,5 +1,7 @@
 # Capítulo 9, "Subió al cielo": guion (25 dic 2026). GUARDADO para la próxima semana a pedido del usuario. Falta que lo lea y lo apruebe. Sin gastar créditos
 
+> REEMPLAZADO el 28 dic 2026 por `CAP9_SIN_NARRADOR.md` (sin narrador, todo en ElevenLabs).
+
 **Título:** Cayó fuego sobre ellos… y nadie se quemó 😱 | La vida de Jesús, cap. 9
 
 ## 1. Gancho
