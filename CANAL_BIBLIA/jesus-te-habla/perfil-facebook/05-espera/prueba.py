@@ -13,7 +13,7 @@ H1=ME.titulo([("ESPERAâ€¦",190,R),("ESTO ES PARA TI",112,B)]); H2=ME.titulo([("Â
 WD=json.load(open("tmp/words_prueba.json")); PH=[];c=[]
 for w in WD:
     c.append(w)
-    if w[0][-1] in ".?," or len(c)>=3: PH.append(c); c=[]
+    if w[0][-1] in ".?," or len(c)>=4: PH.append(c); c=[]
 def subs(im,t):
     k=[p for p in PH if p[0][1]-.05<=t]
     if not k or t>k[-1][-1][2]+.3: return
@@ -23,7 +23,7 @@ def subs(im,t):
     for i,s in enumerate(X): d.text((x,1330),s,font=f,fill=Y if i==cur else B,stroke_width=6,stroke_fill=(0,0,0,255)); x+=d.textlength(s+" ",font=f)
 def lee(n):
     b=subprocess.check_output(["ffmpeg","-v","error","-i",f"vid/{n}.mp4","-vf",f"scale={W}:{H}:flags=lanczos,unsharp=5:5:0.4","-f","rawvideo","-pix_fmt","rgb24","-"]); return np.frombuffer(b,np.uint8).reshape(-1,H,W,3)
-C=3.52; X=.3; v1=lee(1); v2=lee(3)
+C=3.62; X=.24; v1=lee(1); v2=lee(3)
 p=subprocess.Popen(["ffmpeg","-y","-v","error","-f","rawvideo","-pix_fmt","rgb24","-s",f"{W}x{H}","-r","24","-i","-","-i","tmp/mix.wav","-c:v","libx264","-crf","19","-preset","fast","-pix_fmt","yuv420p","-c:a","aac","-b:a","192k","-movflags","+faststart","-t",str(T),"tmp/prueba.mp4"],stdin=subprocess.PIPE)
 for i in range(round(T*F)):
     t=i/F; k=ease((t-(C-X/2))/X); a=v1[min(i,len(v1)-1)]; j=i-round((C-X/2)*F)

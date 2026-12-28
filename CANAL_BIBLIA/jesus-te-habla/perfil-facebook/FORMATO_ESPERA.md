@@ -41,3 +41,5 @@ Flow de cotización: `iXKKMGzaXYtGsRIiTnmi`. Música: la nuestra, gratis.
 - `img/2.jpg` (desde arriba) queda sin usar.
 - El filtro de ElevenLabs bloqueó 2 veces los clips donde Jesús dice la frase del WhatsApp (no los cobra). Esa frase va con voz encima de ovejas y paisaje, sin boca en pantalla.
 - Gasto hasta aquí: 10.071 créditos de ElevenLabs del tope de 71.000.
+- Prueba armada: `05-espera/salida/prueba_espera.mp4` (6,8 s, `prueba.py`). Clip 2 = `vid/3.mp4`. Pendiente: aprobación del usuario. Lágrimas del costado casi no se ven: pedirlas más marcadas en las tomas siguientes.
+- Monetización del perfil (captura del 27 dic): 4 de 6 criterios; 5.449 de 10.000 seguidores y 26.748 de 150.000 visualizaciones únicas en 28 días.
