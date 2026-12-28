@@ -2,7 +2,7 @@
 <carpeta>/clip_w.txt: "<id>.mp4 palabra@a-b …" (whisper del clip). Se une solo con voice/linea_words.json. vid/<id>_orig.mp4 -> vid/<id>.mp4"""
 import re, os, json, subprocess, sys, difflib, unicodedata, numpy as np
 H = os.path.abspath(sys.argv[1]); CF = json.load(open(H+"/cfg.json")) if os.path.exists(H+"/cfg.json") else {}; LEAD = CF.get("suave", 0); FPS = int(os.environ.get("FPS", 30)); sys.path.insert(0, H); from plan import S  # noqa
-LW = json.load(open(H+"/voice/linea_words.json")); LIN = {s[0]: s[5] for s in S}
+LW = json.load(open(H+"/voice/linea_words.json")); LIN = {s[0]: s[5] for s in S}; PW = json.load(open(H+"/voice/plano_words.json")) if os.path.exists(H+"/voice/plano_words.json") else {}   # palabras de cada plano (dtw.py)
 T = json.load(open(H+"/times.json")); DUR = {a[0]: b[1]-a[1] for a, b in zip(T, T[1:])}
 norm = lambda w: re.sub(r"[^a-z0-9ñ]", "", "".join(c for c in unicodedata.normalize("NFD", w.lower()) if unicodedata.category(c) != "Mn"))
 def pares(l, c):
@@ -26,12 +26,12 @@ SOLO = [int(x) for x in sys.argv[2:]]
 for ln in open(H+"/clip_w.txt"):
     if SOLO and int(ln.split(".")[0]) not in SOLO: continue
     if not ln.strip(): continue
-    i = int(re.match(r"(\d+)", ln).group(1)); cw = [(m[0], float(m[1]), float(m[2])) for m in re.findall(r"(\S+)@([\d.]+)-([\d.]+)", ln)]; l, c = pares([[w, p+LEAD, q+LEAD] for w, p, q in LW[LIN[i]]], cw)
+    i = int(re.match(r"(\d+)", ln).group(1)); cw = [(m[0], float(m[1]), float(m[2])) for m in re.findall(r"(\S+)@([\d.]+)-([\d.]+)", ln)]; l, c = pares([[w, p+LEAD, q+LEAD] for w, p, q in (PW.get(str(i)) or LW[LIN[i]])], cw)
     o, v = f"{H}/vid/{i}_orig.mp4", f"{H}/vid/{i}.mp4"
     job, hecho = open(f"{H}/vid/.{i}.job").read(), f"{H}/vid/.{i}.hecho"
     if not os.path.exists(hecho) or open(hecho).read() != job: os.replace(v, o)   # clip recién bajado
     w, h = 720, 1280; fr = np.frombuffer(subprocess.check_output(["ffmpeg", "-v", "error", "-i", o, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"]), np.uint8).reshape(-1, h, w, 3); L = len(fr)/24
-    xs, ys = [0.0], [c[0][1]-l[0][1] if LEAD else max(0, c[0][1]-l[0][1])]   # whisper pone la 1.ª palabra en 0: se alinea por su final
+    xs, ys = [0.0], [max(-.32, c[0][1]-l[0][1]) if LEAD else max(0, c[0][1]-l[0][1])]   # whisper pone la 1.ª palabra en 0: se alinea por su final
     for k in range(len(c)):
         for a, b in ((l[k][0], c[k][0]), (l[k][1], c[k][1])):
             if k == 0 and (a, b) == (l[0][0], c[0][0]): continue

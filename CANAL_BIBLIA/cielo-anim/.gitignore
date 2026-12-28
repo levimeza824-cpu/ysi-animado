@@ -1,0 +1,8 @@
+rev/
+*.wav
+vid/*_orig.mp4
+p?.mp4
+p?.log
+p0.txt
+vid/.*
+__pycache__/
