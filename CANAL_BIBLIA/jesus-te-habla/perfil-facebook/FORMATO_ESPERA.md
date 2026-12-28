@@ -16,3 +16,21 @@ Sé que llevas tiempo esperando una respuesta. Sé que oraste, y te pareció que
 Pero dime algo con sinceridad. ¿Te da vergüenza hablar de mí delante de tus amigos? No te estoy regañando. Pedro también tuvo vergüenza, y yo lo seguí queriendo.
 Ahora sí. Abre tu WhatsApp y mira el segundo nombre de la lista. ¿Hace cuánto no le preguntas cómo está de verdad? A veces la persona que pide una señal está esperando un mensaje tuyo. Hoy, la señal puedes ser tú.
 Envíale este video a esa persona, y a tres amigos más. Y cuéntame aquí: ¿con qué letra empieza el nombre que te salió? Sígueme para más.
+
+## Largo, versión de 90 s (28 dic 2026): 233 palabras, ~1.290 letras
+El usuario aprobó el largo y pidió 90 s; esta ampliación (Andrés, Juan 1:40-42; Pedro, Lucas 22) ESPERA su visto bueno. Nada gastado.
+
+Espera. No pases tan rápido, que esto es para ti. Al final te voy a pedir que abras tu WhatsApp, y vas a entender por qué.
+
+Sé que llevas tiempo esperando una respuesta. Tal vez hoy sonreíste delante de todos, y por dentro estabas cansado. Sé que oraste de noche, y te pareció que nadie escuchaba. Yo te escuché. Ni una sola lágrima tuya se me perdió. Y no tienes que llegar a mí con todo arreglado. Ven como estás.
+
+Pero dime algo con sinceridad. ¿Te da vergüenza hablar de mí delante de tus amigos? No te estoy regañando. Pedro también tuvo vergüenza. Dijo tres veces que no me conocía, y yo lo seguí queriendo.
+
+¿Y sabes cómo llegó Pedro hasta mí? No fue por un milagro. Fue por su hermano Andrés, que lo buscó y le dijo: lo encontramos. Una sola frase. Andrés casi no sale en la historia. Pero sin esa frase, tal vez hoy nadie hablaría de Pedro.
+
+Ahora sí. Abre tu WhatsApp y mira el segundo nombre de la lista. ¿Hace cuánto no le preguntas cómo está de verdad? A veces la persona que pide una señal está esperando un mensaje tuyo. No tienes que darle un sermón. Hoy, tú puedes ser su Andrés.
+
+Escríbele. Y si crees que lo necesita, envíale este video. Después cuéntame aquí: ¿con qué letra empieza el nombre que te salió? Sígueme para más.
+
+**Costo en ElevenLabs (solo cotizado):** voz 620; HeyGen Avatar 6 a 1080p (`heygen-avatar6`, foto + audio, 1 sola toma) 606 por segundo = ~54.500 por 90 s; prueba de 10 s ~6.060; reserva para rehacer una parte ~9.000. Tope pedido: 71.000. Descartados: Seedance 2 mini ~82.500 (cortes cada 15 s), Aurora 1 ~76.500, Seedance 2.5 ~252.000.
+Flow de cotización: `iXKKMGzaXYtGsRIiTnmi`. Música: la nuestra, gratis.
