@@ -9,19 +9,22 @@
 **Voz:** un narrador intenso. Los animales no hablan: se oyen sus sonidos reales, solos y sin voz encima.
 
 ## Guion
-### 1. El gancho (río al amanecer; ojos del caimán a ras del agua, el jaguar salta hacia la cámara)
-Este jaguar acaba de cometer una locura. Saltó al agua, justo encima de un caimán. Uno de los dos no va a salir de este río. ¿Quién gana? Elige ahora.
-Pantalla: "¿QUIÉN GANA?" · A JAGUAR / B CAIMÁN
-*(sonido protagonista: rugido y chapuzón, 1,5 s)*
+### 1. El gancho (0–12 s) · Ya están peleando
+Planos (6, de 1,5 a 2 s): cámara lenta frente a las garras que vienen hacia nosotros · cenital, los dos en el aire · chapuzón que moja el lente · bajo el agua, giro entre burbujas · ojo del caimán muy cerca · ojo del jaguar muy cerca, y la imagen se detiene en movimiento lento.
+*(segundo 0: rugido real, sin voz, 1 s)*
+¡Saltó encima de un caimán! Y uno de los dos no va a salir de este río. Míralos bien, y elige ahora. A, el jaguar. B, el caimán. Y no cambies tu respuesta.
+Pantalla: "¿QUIÉN SALE VIVO?" · A JAGUAR / B CAIMÁN
 
-### 2. La trampa (vuelo de dron sobre el río; luego bajo el agua)
-Y ojo, que al final te voy a mostrar un rival que puede hacer retroceder hasta a este jaguar.
-Es temprano. El río parece dormido. Y ese tronco que flota no es un tronco. Es un caimán. Tiene placas de hueso en la espalda, una boca llena de dientes, y toda la paciencia del mundo. No persigue a nadie. Espera a que alguien se acerque a tomar agua.
-Pantalla: "ESO NO ES UN TRONCO"
+### 2. La trampa (12–30 s) · Todo parece tranquilo
+Planos (7): dron que baja hacia el río · cámara a ras del agua junto al "tronco" · el "tronco" abre un ojo · bajo el agua, la cámara pasa por debajo de la panza enorme · primer plano de los dientes · un ave se posa muy cerca · chasquido de la mandíbula, el ave escapa por un pelo.
+Un minuto antes. El río parece dormido. ¿Ves ese tronco? Míralo otra vez. Acaba de abrir un ojo. Es un caimán. Tiene placas de hueso en la espalda, una boca llena de dientes, y toda la paciencia del mundo. No persigue a nadie. Espera. Y cuando te acercas…
+*(sonido protagonista: chasquido de la mandíbula, 1 s)*
+Pantalla: "¿VES EL TRONCO?"
 
-### 3. El cazador (entre la hierba; patas en el barro, músculos, ojos dorados)
-Pero hoy no es él quien está cazando. Arriba, entre la hierba, hay alguien que lleva rato mirándolo. El jaguar. El felino más grande de toda América. Los machos más grandes pasan de los ciento veinte kilos. Y aquí viene lo raro. A casi todos los gatos les molesta el agua. A este le encanta.
-Pantalla: "¿UN GATO QUE NADA?"
+### 3. El cazador (30–48 s) · El cazador es cazado
+Planos (7): la cámara mira por los ojos de alguien entre la hierba · patas en el barro a ras del suelo · seguimiento lateral · músculos del hombro muy cerca · giro alrededor de la cabeza · ojos dorados que miran a cámara · el jaguar entra al agua sin hacer ruido.
+Pero hoy, el cazador es la presa. Porque alguien lo está mirando a él. El jaguar. El felino más grande de toda América. Más de cien kilos que caminan sin hacer ruido. ¿Y a los gatos no les molestaba el agua? A este le encanta. Ojo, que al final te muestro un rival que podría hacer retroceder hasta a este jaguar.
+Pantalla: "ALGUIEN LO ESTÁ MIRANDO"
 *(sonido protagonista: gruñido bajo, 1 s)*
 
 ### 4. El arma secreta (cámara gira alrededor de su cabeza; radiografía 3D limpia de cráneo y colmillos)
@@ -54,6 +57,20 @@ Tú decides. A, gana el jaguar. B, gana el caimán negro. Escríbelo en los come
 **Avance · "PRÓXIMA BATALLA" (2–3 escenas: aleta, y una sombra más grande debajo):** En la próxima batalla, el tiburón blanco huye. ¿De quién?
 **YouTube:** Suscríbete, para que no te la pierdas.
 **Facebook, TikTok e Instagram:** Sígueme, para que no te la pierdas.
+
+## Cámaras (pedido del usuario, 28 dic 2026)
+Nunca dos planos seguidos con el mismo ángulo, y cada plano se mueve. Unos 50 planos de 2 a 4 s; en la pelea, de 1,5 a 2 s.
+| Ángulo | Para qué |
+|---|---|
+| A ras del agua | peligro, el espectador está dentro del río |
+| Bajo el agua | misterio y suspenso |
+| Dron y cenital | ver el lugar y quién persigue a quién |
+| Por los ojos del animal | acechar con el jaguar |
+| Ángulo bajo | que se vean enormes |
+| Seguimiento lateral | velocidad |
+| Órbita alrededor | presentar a cada rival |
+| Muy cerca: ojo, garra, dientes | tensión antes del golpe |
+| Cámara lenta | solo en el salto y en la mordida al aire |
 
 ## Miniaturas (2 para elegir, sin sangre)
 - **A:** las dos caras de frente, medio jaguar y medio caimán, el agua en el medio. Texto: "¿QUIÉN GANA?"

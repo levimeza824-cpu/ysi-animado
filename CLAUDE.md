@@ -306,3 +306,4 @@ Las escenas viven en `canal/<nombre>.json`, con sus archivos en `canal/<nombre>/
 - **Sangre:** casi nada, el mismo nivel de Facebook en todas las redes. Sin heridas abiertas ni el momento de la muerte.
 - **Duración:** 2:50 a 2:55. Narrador intenso; los animales no hablan y se oyen sus sonidos reales.
 - Marcar siempre la casilla de contenido hecho con IA y no decir nunca que es una grabación.
+- **Cámaras y enganche (pedido del usuario, 28 dic 2026):** ángulos siempre distintos y en movimiento (a ras del agua, bajo el agua, dron, ojos del animal, órbita, muy cerca, cámara lenta). Las 3 primeras escenas llevan cada una su propio enganche (pelea ya empezada, algo escondido, un giro).
