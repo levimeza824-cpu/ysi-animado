@@ -1,11 +1,11 @@
 # Mensaje 10: La niña que lloraba sola
-**Estado (28 dic 2026):** VIDEO LISTO, espera el visto bueno del usuario (`10-la-nina/salida/La_nina_que_lloraba_sola.mp4`, 1:42). El inicio se rehízo a pedido suyo: la niña llora desesperada desde el primer segundo. Gastado: 71.906 créditos de ElevenLabs (tope 73.000). Nada de Higgsfield. ElevenLabs bloqueó subir el audio del llanto como guía: el clip se pidió solo con imagen y texto, y la boca se ajustó con `bocas.py`. Fecha sugerida: vie 15 ene, 7 PM.
+**Estado (28 dic 2026):** VIDEO LISTO, espera el visto bueno del usuario (`10-la-nina/salida/La_nina_que_lloraba_sola.mp4`, 1:42). Inicio definitivo, idea del usuario: la niña busca a su mamá dentro de la casa llorando, Jesús llega por detrás, ella voltea y él le habla (tomas `busca` y `llega`, voz con `inicio2.py`). Gastado: unos 85.900 créditos de ElevenLabs (tope 73.000 + 15.000 autorizados para este inicio). Nada de Higgsfield. ElevenLabs bloqueó subir el audio del llanto como guía: los clips se pidieron con imagen y texto, y la boca se ajustó con `bocas.py`. Fecha sugerida: vie 15 ene, 7 PM.
 **Idea del usuario:** una niña triste llora porque su mamá no está y nadie la ayuda; Jesús llega y le habla. Que la gente se sienta como esa niña.
 **Gancho en pantalla:** "¡MAMÁ! ¿DÓNDE ESTÁS?" · **Intriga:** "¿SABES QUIÉN ES ESTA NIÑA?"
 **Sorpresa:** la niña es quien mira el video, muchos años después.
 
 ## Voz (texto definitivo)
-NIÑA: ¡Mamá! ¡Mamá! ¿Dónde estás? ¡No te veo! Mi mamá no está. ¿Quién me ayuda?
+NIÑA: ¡Mamá! ¡Mamá! ¿Dónde estás? ¡No te encuentro! ¡No te veo! ¿Quién me ayuda?
 JESÚS: Aquí estoy, pequeña. No llores sola.
 NIÑA: ¿Tú también te vas a ir?
 JESÚS: No. Yo me quedo.
@@ -28,7 +28,7 @@ JESÚS: A ti también.
 JESÚS: Ven aquí.
 JESÚS: ¿Ya sabes quién es? Ese niño, esa niña, eres tú. Creciste, trabajaste, cuidaste a todos. Pero por dentro, a veces todavía preguntas: ¿quién me ayuda? Y hoy te respondo lo mismo: Aquí estoy. Yo me quedo.
 JESÚS: Ahora toca compartir, abre tu WhatsApp y envíaselo a alguien que un día te secó las lágrimas. Compártelo en tu Facebook.
-JESÚS: Y dime en los comentarios: ¿quién te abrazaba cuando llorabas? ¿Tu mamá, tu papá o tu abuela? Sígueme para más.
+JESÚS: Y dime en los comentarios: ¿quién te abrazaba cuando eras niño? ¿Tu mamá, tu papá o tu abuela? Sígueme para más.
 
 ## Imagen (todo en movimiento, 2.5D en mundo 3D, tomas nuevas, ninguna desde arriba)
 - Niña de unos 7 años creada con IA (no es una persona real), siempre la misma: trenza, suéter amarillo tejido y una muñeca de trapo. Vestida y tratada con respeto; tristeza sin golpes, heridas ni peligro.

@@ -11,5 +11,5 @@ def hacer(img,sal,L1,L2):
     n=54; w=d.textlength(L2,font=f(n))
     d.rounded_rectangle((W/2-w/2-34,y+22,W/2+w/2+34,y+22+96),22,fill=(255,214,0)); d.text((W/2,y+70),L2,font=f(n),fill=(20,20,20),anchor="mm")
     im.save(sal,quality=93)
-hacer("img/llora.jpg","mini/mini_A.jpg",[("¡MAMÁ!",220,(255,255,255)),("¿DÓNDE ESTÁS?",160,(255,70,60))],"MIRA QUIÉN LLEGÓ")
+hacer("img/llega.jpg","mini/mini_A.jpg",[("¡MAMÁ!",220,(255,255,255)),("¿DÓNDE ESTÁS?",160,(255,70,60))],"MIRA QUIÉN LLEGÓ")
 hacer("img/hug.jpg","mini/mini_B.jpg",[("ESA NIÑA",170,(255,255,255)),("ERES TÚ",210,(255,70,60))],"JESÚS LE RESPONDIÓ ESTO")
