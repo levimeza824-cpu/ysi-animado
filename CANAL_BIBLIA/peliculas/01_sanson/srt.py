@@ -1,13 +1,26 @@
 """Subtítulos para subir a YouTube (gratis): sal/Sanson_<red>.srt"""
 import json,re,sys
+import escenas as X
+TX=dict(Z=["Atrapó zorras, y las ató de dos en dos, cola con cola, con una antorcha en medio."],
+A=["El león lo tiró al suelo.","Entonces el Espíritu de Dios vino sobre él.","Sansón lo abrazó por detrás,","le metió las manos en la boca, y se la abrió,","hasta que la mandíbula se partió.","La Biblia dice que lo despedazó como quien despedaza un cabrito."],
+B=["Les llevó miel a sus padres, y comieron felices.","¡Qué dulce! ¿De dónde la sacaste, hijo?","La encontré en el camino.","No les dijo que había salido de un león muerto."],K=["Y vinieron con la plata en la mano."],
+C=["Sansón dormía en las rodillas de Dalila.","Y cayó la primera trenza.","Después otra.","Y otra.","Con cada una se le iba la fuerza.","Siete trenzas.","Una vida entera de promesa, tirada en el suelo.","Y él seguía durmiendo."],
+D=["Golpeó como siempre.","Pero esta vez, nadie cayó.","¿Qué me pasa? ¿Dónde está mi fuerza?","El hombre que venció a mil, no pudo contra unos pocos."],
+O=["Lo pusieron de rodillas junto al fuego. Con esos ojos había elegido a cada mujer. Con esos ojos se había enamorado de Dalila.","Y el hierro bajó.","Mira bien, Sansón. Es lo último que vas a ver.","¡No!","","Lo último que vio fue fuego.","No… no veo…",""],
+F=["En la oscuridad no hay días.","Solo el ruido de la piedra, y las burlas.","El hombre que hacía temblar ciudades, ahora comía del suelo."],G=["Señor… ¿todavía me oyes?"],
+H=["Lo empujaron de un lado a otro.","Lo hicieron tropezar.","Y el templo entero se reía.","¡Miren al hombre que mataba leones!"],I=["Y que paguen por mis dos ojos.","La mano derecha en una columna. La izquierda, en la otra."],
+J=["","Primero cayó el polvo.","Y los que se reían, miraron hacia arriba.","Hasta su dios de piedra se vino abajo."])
+TS=["Y el ángel subió en la llama del altar.","El Espíritu de Dios vino sobre él.","Dios abrió la peña, y brotó agua.","Frente a Hebrón.","Como estopa al tocar el fuego.","Las rompió como un hilo.","Arrancó la estaca, el telar.","Entre Zora y Estaol."]
 def h(t):m=int(round(t*1000));return "%02d:%02d:%02d,%03d"%(m//3600000,m//60000%60,m//1000%60,m%1000)
 for red in("yt","sig"):
     W=[w for w in json.load(open("voice/words_scribe.json"))["words"] if red=="yt" or not w["who"].endswith("yt")]
     if red=="sig":W=sorted(W+json.load(open("voice/sig.json"))["words"],key=lambda w:w["start"])
-    CT=10878/24;D=(540-7)/24;W=[dict(w,start=w["start"]+(D if w["start"]>=CT else 0),end=w["end"]+(D if w["start"]>=CT else 0)) for w in W]
-    X=[("n1ojos",.55,"Lo@0-.16 pusieron@.24-.56 de@.6-.64 rodillas@.72-1.28 junto@1.32-1.52 al@1.6-1.68 fuego.@1.76-2.16 Con@2.72-2.88 esos@2.96-3.2 ojos@3.28-3.68 había@3.76-4.08 elegido@4.12-4.64 a@4.68-4.72 cada@4.88-5.12 mujer.@5.2-5.96 Con@6.24-6.32 esos@6.4-6.72 ojos@6.84-7.12 se@7.36-7.44 había@7.52-7.76 enamorado@7.84-8.48 de@8.52-8.56 Dalila.@8.64-9.44"),
-    ("P9",10.35,"Mira@.24-.56 bien,@.6-.92 Sansón.@.96-1.8 Es@2.08-2.24 lo@2.32-2.56 último@2.64-3.12 que@3.2-3.28 vas@3.36-3.44 a@3.52-3.6 ver.@3.76-4.1"),("S22",14.6,"¡No!@.24-2.1"),("n1ojos",7.05,"Y@9.76-9.84 el@9.92-10 hierro@10.08-10.48 bajó.@10.72-11.4")]
-    W=sorted(W+[dict(who=q,text=x.split("@")[0],start=CT+o+float(x.split("@")[1].split("-")[0]),end=CT+o+float(x.split("-")[-1])) for q,o,z in X for x in z.split()],key=lambda w:w["start"])
+    W=[dict(w,start=X.S(w["start"]),end=X.S(w["start"])+w["end"]-w["start"]) for w in W]
+    for k in X.OR:
+        for q,z in zip(X.E[k]["V"],TX[k]):
+            if z:W.append(dict(who=f"{k}{q[3]}",text=z,start=X.L0(k)+q[3]+.05,end=X.L0(k)+q[3]+q[2]-q[1]-.1,junto=1))
+    for q,z in zip(X.SUELTAS,TS):W.append(dict(who=f"s{q[3]}",text=z,start=X.S(q[3])+.05,end=X.S(q[3])+q[2]-q[1]-.1))
+    W=sorted(W,key=lambda w:w["start"])
     B=[];c=[]
     for w in W:
         if c and (w["who"]!=c[-1]["who"] or w["start"]-c[-1]["end"]>.7 or len(" ".join(x["text"] for x in c))+len(w["text"])>62 or (c[-1]["text"][-1] in ".?!" and len(c)>3)):B.append(c);c=[]

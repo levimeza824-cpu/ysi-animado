@@ -11,6 +11,10 @@ FINCLIP={"d2b":2.7,"h1":3.3};DESDE={("m6",567):3.0,("b5",575):2.2,("m2",29):2.0}
 PL=[[k,a,b,next((v for q,v in DESDE.items() if q==k or (isinstance(q,tuple) and q[0]==k and int(a)==q[1])),d),h] for k,a,b,d,h in planos.plan()]
 # la madre corre una sola vez, de lado: un solo plano seguido y sin labios
 _q=[i for i,p in enumerate(PL) if p[0]=="b8"];PL[_q[0]]=["b8",PL[_q[0]][1],PL[_q[1]][2],0,None];del PL[_q[1]]
+# la pelea: primero el león salta (d3), luego las escenas nuevas (escenas.py, A) y sigue con el león muerto (y27)
+for p in PL:
+    if p[0]=="d9":p[0]="d3"
+    elif p[0]=="d3":p[0]="y27"
 MUDO=[("b5",575),("m6",567)]
 @lru_cache(3)
 def clip(k):
@@ -60,10 +64,10 @@ def titulo(n):
 # letreros: inicio, fin, líneas, posición (abajo | izq | der)
 LET=[(.35,3.3,["¿Quién pudo vencer","al hombre más fuerte?"]),(15.6,19.3,["Lo venció una pregunta"]),(26.6,30.6,["¿Quién le cortó el cabello?"]),
 (38.4,42.0,["Israel, hace unos 3.100 años"]),(63.2,66.9,["Una promesa,","y una sola señal: su cabello"]),(88.6,91.6,["¿Quién era ese mensajero?"]),(111.6,115.6,["¿Cuál era su debilidad?"]),
-(134.2,137.3,["Algo lo sigue entre las viñas"]),(156.9,161.0,["Su primer secreto"]),(178.0,181.8,["¿Tú sabes la respuesta?"]),(193.0,197.2,["La primera traición"]),(216.0,219.6,["Una apuesta que salió cara"]),(230.6,234.6,["Va a volver a pasar"]),
+(134.2,137.3,["Algo lo sigue entre las viñas"]),(158.7,161.7,["Su primer secreto"]),(178.0,181.8,["¿Tú sabes la respuesta?"]),(193.0,197.2,["La primera traición"]),(216.0,219.6,["Una apuesta que salió cara"]),(230.6,234.6,["Va a volver a pasar"]),
 (251.4,254.8,["300 zorras con antorchas"]),(269.4,273.4,["Lo entrega su propio pueblo"]),(284.0,287.6,["¿Podrán las sogas con él?"]),(296.4,300.8,["Un hombre contra mil"]),
 (321.4,325.4,["Gaza: una trampa de noche"]),(340.4,343.6,["¿Quién podía detenerlo?"]),(354.6,358.2,["El precio de una traición"]),(371.4,374.6,["Primera mentira"]),(381.7,384.9,["Segunda mentira"]),(389.2,392.4,["Tercera mentira"]),
-(397.2,401.6,["¿Por qué no se fue?"]),(416.4,420.6,["El secreto que nunca contó"]),(431.0,434.6,["¿Quién tiene la navaja?"]),(449.6,453.0,["Dios ya se había apartado"]),(465.0,469.0,["¿Así termina el más fuerte?"]),(482.4,486.6,["Nadie lo vigiló"]),
+(397.2,401.6,["¿Por qué no se fue?"]),(416.4,420.6,["El secreto que nunca contó"]),(429.2,432.8,["¿Quién tiene la navaja?"]),(449.6,453.0,["Dios ya se había apartado"]),(465.0,469.0,["¿Así termina el más fuerte?"]),(482.4,486.6,["Nadie lo vigiló"]),
 (503.4,507.6,["Tres mil personas en el techo"]),(533.0,536.8,["Una última oración"]),(564.6,568.4,["¿Quién le cortó el cabello?"]),(569.3,573.0,["No fue Dalila con sus manos"]),(577.2,581.2,["Su fuerza venía de Dios"]),
 (587.4,591.7,["A","Dalila,","por venderlo"],"der"),(592.2,596.6,["B","Sansón,","por quedarse"],"izq"),(597.2,601.4,["Envíala por WhatsApp"]),(608.4,616.6,["Próxima película","JOSÉ, EL SOÑADOR"])]
 @lru_cache(None)
@@ -88,10 +92,13 @@ def pon(b,c,a):
     al=c[...,3:]/255*a;return b*(1-al)+c[...,:3]*al
 VI=1-.30*np.clip(((YX[1]/W-.5)**2*1.5+(YX[0]/H-.5)**2*1.3)-.16,0,1)[...,None]*1.6
 RU=[np.random.default_rng(q).normal(0,1,(H+64,W+64,1)).astype(np.float32) for q in range(3)];RU=[cv2.GaussianBlur(r,(0,0),.7)[...,None]*2.3 for r in RU]
+import escenas as _X
+CORTE=[x/24 for q in _X.E.values() for x in(q["C0"],q["C1"])]
+def seco(x):return any(abs(x-c)<.05 for c in CORTE)   # ahí entra una escena nueva: el fundido lo hace ella
 def cuadro(n,red,grano=2.6):
     t=n/FPS;b=None
     for i,p in enumerate(PL):
-        if p[1]-H2<=t<p[2]+H2 or (i==0 and t<p[2]) or (i==len(PL)-1 and t>=p[1]):
+        if p[1]-(0 if seco(p[1]) else H2)<=t<p[2]+(0 if seco(p[2]) else H2) or (i==0 and t<p[2]) or (i==len(PL)-1 and t>=p[1]):
             if b is None:b=del_plano(i,n);continue
             w=np.clip((t-(p[1]-H2))/(2*H2),0,1);w=w*w*(3-2*w)
             if w>0:b=b*(1-w)+del_plano(i,n)*w
