@@ -34,3 +34,11 @@ Sin confirmar: vistas, suscriptores y si usan IA (salvo donde se indica).
 - Sansón ya tiene varias: P8uoGlGbyvg (4K, 1 may 2026), U5InQ6YXp1w, MDRhO52Bej0, RI2-k4z8X8s, JD-nT4gz-ko; en inglés dWKwkwWE4zY, ccoE8BIH6Oo, hp9uJ_tp1dA.
 - Canales que dicen usar IA: Biblia Clip, Tiempos Bíblicos. En una lista de videos bíblicos con IA: Enoc 7,6 M y Sodoma y Gomorra 7,6 M (idioma y canal sin confirmar).
 - Pendiente: medirlos con vidIQ (saldo 95; cada consulta cuesta 5). Pedir permiso antes.
+
+## Medido con vidIQ (29 dic 2026, 20 créditos)
+- Sansón: Relatos Bíblicos Eternos 1,46 M (1:05), BIBLE GATES 1,10 M con solo 4.340 suscriptores (1:08, 2 nov), TRONOS 549 mil (30 min). También hay flojos: 28,5 mil, 16,6 mil y 14,9 mil.
+- Más grandes: Elías (Archivo Santo) 6,8 M; Jacob 3,8 M y Ezequías 1,1 M (Historias de la biblia, 380 mil subs); Job 3,5 M (El Poder de la Palabra, 1,1 M subs); Noé 2,6 M y Jonás 2,4 M (Relatos Bíblicos Eternos, 158 mil).
+- Canales chicos que lo lograron: Los Nefilim en 3 partes de 17 min, 743 mil en total (4.100 subs); Enoc 414 mil (5.300 subs); Samuel 141 mil en 9 días (2.100 subs).
+- Casi todas duran de 17 a 75 min. Con 10 a 15 min hay pocas y flojas (13 min: 73 mil; 11 min: 18 mil).
+- Muchas vistas no aseguran suscriptores.
+- El molde se repite: NOMBRE + año + "Película bíblica completa 4K". Tema fuerte para después: Los Nefilim / Enoc (Enoc no está en la Biblia católica ni evangélica: decirlo).
