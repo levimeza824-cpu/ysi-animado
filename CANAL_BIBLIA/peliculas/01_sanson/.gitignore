@@ -6,3 +6,4 @@ sound/*.mp3
 img/*.png
 voz.log
 __pycache__/
+hojas/
