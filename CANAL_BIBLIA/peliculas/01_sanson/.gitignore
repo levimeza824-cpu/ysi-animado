@@ -1,6 +1,6 @@
 voice/*.wav
 vid/
-out/
+out/*.wav
 sound/*.wav
 sound/*.mp3
 img/
@@ -10,3 +10,4 @@ hojas/
 sal/
 sound/*.wav
 *.log
+l_*.txt
