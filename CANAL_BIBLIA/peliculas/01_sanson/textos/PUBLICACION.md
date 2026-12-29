@@ -23,10 +23,11 @@ Capítulos:
 4:42 Un hombre contra mil
 5:16 Las puertas de Gaza
 5:46 Dalila
-7:33 El molino
-8:09 El templo de Dagón
-9:24 ¿Quién le cortó el cabello?
-10:08 Próxima película
+7:33 Le sacan los ojos
+8:01 El molino
+8:31 El templo de Dagón
+9:46 ¿Quién le cortó el cabello?
+10:30 Próxima película
 
 Basado en Jueces 13–16. Algunos diálogos son recreados. Imágenes y voces creadas con inteligencia artificial.
 #Sansón #PelículasBíblicas #HistoriasBíblicas #Biblia #Fe

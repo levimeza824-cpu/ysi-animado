@@ -7,8 +7,10 @@ import planos
 cv2.setNumThreads(1);W,H,FPS=1280,720,24;TOT=json.load(open("voice/total.json"));H2=.14   # medio fundido
 AQ=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,AQ+"/../../../CANAL_HISTORIA/caso_premio_escondido")
 REF=json.load(open("voice/ref.json"));MAPA=json.load(open("mapa.json"))
-FINCLIP={"d2b":2.7,"h1":3.3};DESDE={"l3":.55,("m6",567):3.0,("b5",575):2.2,("m2",29):2.0}
+FINCLIP={"d2b":2.7,"h1":3.3};DESDE={("m6",567):3.0,("b5",575):2.2,("m2",29):2.0}
 PL=[[k,a,b,next((v for q,v in DESDE.items() if q==k or (isinstance(q,tuple) and q[0]==k and int(a)==q[1])),d),h] for k,a,b,d,h in planos.plan()]
+# la madre corre una sola vez, de lado: un solo plano seguido y sin labios
+_q=[i for i,p in enumerate(PL) if p[0]=="b8"];PL[_q[0]]=["b8",PL[_q[0]][1],PL[_q[1]][2],0,None];del PL[_q[1]]
 MUDO=[("b5",575),("m6",567)]
 @lru_cache(3)
 def clip(k):
@@ -37,7 +39,10 @@ def del_plano(i,n):
     k=PL[i][0]
     if k=="titulo":return titulo(n)
     n0,m=mapa(i);u=m[min(max(n-n0,0),len(m)-1)]*24;f=clip(k);u=min(u,len(f)-1.001);j=int(u);w=u-j
-    return f[j].astype(np.float32) if w<.07 else f[j+1].astype(np.float32) if w>.93 else morph(f[j],f[j+1],w)
+    z=f[j].astype(np.float32) if w<.07 else f[j+1].astype(np.float32) if w>.93 else morph(f[j],f[j+1],w)
+    if k in RECORTE:x,y,a=RECORTE[k];z=np.clip(cv2.resize(z[y:y+a*9//16,x:x+a],(W,H),interpolation=cv2.INTER_LANCZOS4),0,255)
+    return z
+RECORTE={"b6":(150,0,848)}   # solo el rostro: en el clip ya se veía embarazada
 def fuente(s):return ImageFont.truetype(AQ+"/cinzel.ttf",s)
 TI=next(p for p in PL if p[0]=="titulo")
 @lru_cache(None)
