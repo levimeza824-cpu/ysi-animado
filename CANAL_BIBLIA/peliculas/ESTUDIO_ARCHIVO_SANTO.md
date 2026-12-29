@@ -27,3 +27,10 @@ Fuente: grabación de pantalla del usuario (3 min; se ve el inicio de "Elías" y
 ## Plan para nosotros (sin aprobar)
 Prueba de 10 a 12 min, "Sansón", historia, personajes e imágenes propias. No copiar clips, guion, logo ni miniaturas; no usar escenas de películas ajenas ni poner un año falso de estreno.
 Costo aproximado: 150 planos, unos 900 créditos de Higgsfield y 10.000 de ElevenLabs. Hacer 65 min costaría unos 5.000.
+
+## Competencia encontrada (búsqueda web, 29 dic 2026; YouTube no se abre desde aquí)
+Sin confirmar: vistas, suscriptores y si usan IA (salvo donde se indica).
+- Elías: otras dos películas (cl3QlSc-D-g, 8hkQgKS-Ol4). Noé T9tBzCz-Ohc, Enoc 7andpCNAvJ8, David y Goliat 7Zxg4svnBis (el mismo canal enlaza una de Moisés), Jesús 7NF2kgGt4eE, Nacimiento 7SP0o8EXlEE, "El mundo después de la muerte de Jesús" X_AKgUm6w1c.
+- Sansón ya tiene varias: P8uoGlGbyvg (4K, 1 may 2026), U5InQ6YXp1w, MDRhO52Bej0, RI2-k4z8X8s, JD-nT4gz-ko; en inglés dWKwkwWE4zY, ccoE8BIH6Oo, hp9uJ_tp1dA.
+- Canales que dicen usar IA: Biblia Clip, Tiempos Bíblicos. En una lista de videos bíblicos con IA: Enoc 7,6 M y Sodoma y Gomorra 7,6 M (idioma y canal sin confirmar).
+- Pendiente: medirlos con vidIQ (saldo 95; cada consulta cuesta 5). Pedir permiso antes.
