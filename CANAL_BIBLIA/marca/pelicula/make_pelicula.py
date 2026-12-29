@@ -68,7 +68,7 @@ def portada(W,H,cy,franja,mitad,lado):
     y2=cy-franja*.27+h+franja*.11;d=ImageDraw.Draw(im);z=mitad*.36;d.line([W/2-z,y2-franja*.045,W/2+z,y2-franja*.045],fill=(250,206,120,255),width=max(2,int(franja*.008)))
     oro(im,W/2,y2,t,p2,700,((255,255,255),(255,250,238),(236,222,200)),p2*.06);return im.convert("RGB")
 if __name__=="__main__":
-    e=emblema();e.convert("RGB").save(O+"perfil.png");redondo(e).save(O+"logo_redondo.png");emblema(1080,False);redondo(e).resize((150,150),Image.LANCZOS).save(O+"marca_agua_150.png")
+    e=emblema();e.convert("RGB").save(O+"perfil.png");redondo(e).save(O+"logo_redondo.png");pass  # marca de agua: marca_agua.py
     y=portada(2560,1440,720,423,1235,700);y.save(O+"portada_youtube.jpg",quality=92)
     portada(1640,624,300,440,820,480).save(O+"portada_facebook.jpg",quality=93)
     # vista previa: computadora, celular y perfil en chico
