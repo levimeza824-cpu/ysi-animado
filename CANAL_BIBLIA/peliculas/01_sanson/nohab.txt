@@ -1,0 +1,1 @@
+b1 b2 b3 b4 b6 b7 c2 c3 c6 c9 d0 d1 d2 d2b d3 d7 d8 d9 e1 e2 e3 e4 e5 e6 f1 f5 f8 f9 g2 g3 g4 g8 g9 h1 h2 h5 i1 i2 i3 i4 i5 i7 i8 i9 j2 j3 j4 j6 j7 j8 j9 k1 k3 k6 l3 l5 l7 l8 m1 m2 m4 m7 o3 o4 o5 o7 o8 p01 p03 p04 p08 p09 p10 q2 q3 q5 q6 q7 r2 r5 r8 r9 s12 s2 s3 s4 s6 s7 s8 s9 t1 t2 t3 t4

@@ -7,3 +7,5 @@ img/
 voz.log
 __pycache__/
 hojas/
+sal/
+sound/*.wav
