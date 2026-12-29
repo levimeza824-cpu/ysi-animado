@@ -253,4 +253,7 @@ Cap. 9 "Subió al cielo" (2:30, sin narrador, solo ElevenLabs): aprobado por el 
 Siguiente: cap. 10 "El perseguidor" (Saulo), sin guion todavía. Primer hueco: mar 5 ene.
 
 ## Película 1: Sansón y Dalila (12:37)
-YouTube 61878 (canal que el usuario renombra a "Fe de Película"), mar 29 dic 2026 7 PM Lima, id 92498ca4-28ba-453b-aae0-80d8036a48a4. Facebook (Fe Animada, versión "Sígueme"): mar 29 dic 7 PM Lima, id 6092bd72-a92a-4154-82ef-03affb06abba. Instagram y TikTok (2 partes) también el mar 29, 7 PM: ids en `peliculas/01_sanson/textos/PUBLICACION.md`. El cap. 3 "Las mesas" de YouTube (horario 9159071) se pasó al mié 30 dic, 1 PM Lima (2026-12-30T18:00Z); Facebook, TikTok e Instagram (9159072, 9159074, 9159075) también se pasaron al mié 30, 1 PM.
+YouTube 61878 (canal que el usuario renombra a "Fe de Película"), mar 29 dic 2026 7 PM Lima, id 92498ca4-28ba-453b-aae0-80d8036a48a4. Facebook (Fe Animada, versión "Sígueme"): mar 29 dic 7 PM Lima, id 6092bd72-a92a-4154-82ef-03affb06abba. Instagram y TikTok (2 partes) también el mar 29, 7 PM: ids en `peliculas/01_sanson/textos/PUBLICACION.md`. El cap. 3 "Las mesas" de YouTube (horario 9159071) y de las otras redes (9159072, 9159074, 9159075) se pasó al mié 30 dic, 7 PM Lima.
+
+### Calendario vigente de "La vida de Jesús" (29 dic 2026; reemplaza las fechas de arriba)
+La serie se corrió un día por el estreno de Sansón. Siempre 7 PM Lima, 4 redes: cap. 3 mié 30 dic · 4 jue 31 dic · 5 vie 1 ene · 6 sáb 2 ene · 7 dom 3 ene · 8 lun 4 ene · 9 mar 5 ene. Primer hueco para el cap. 10: mié 6 ene.

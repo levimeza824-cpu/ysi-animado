@@ -319,3 +319,5 @@ Las escenas viven en `canal/<nombre>.json`, con sus archivos en `canal/<nombre>/
 - Para añadir una escena a una película ya armada: `01_sanson/ojos.py` (la inserta y corre todo lo demás).
 
 **Fe Animada pasa a llamarse "Fe de Película" en YouTube (decidido por el usuario, 29 dic 2026):** mismo canal (Blotato 61878, @FeAnimada.Oficial sin cambiar), con películas bíblicas largas Y los dibujos de "La vida de Jesús". Marca en `CANAL_BIBLIA/marca/pelicula/` (logo, portadas, marca de agua). Facebook, TikTok e Instagram siguen como Fe Animada hasta que el usuario lo decida. Primera película: Sansón, 29 dic 2026, 7 PM Lima.
+
+**TODO a las 7 PM EN PUNTO, nunca a la 1 PM (pedido del usuario, 29 dic 2026: "siempre tiene que ser a las 7 de la noche en punto"; "a la 1 no hay gente, de las 7 para adelante sí"), en TODAS las marcas:** cada video sale a las 7 PM Lima (00:00Z del día siguiente). Si esa noche ya hay otro video en el mismo canal, no moverlo a la tarde: correr los siguientes un día.
