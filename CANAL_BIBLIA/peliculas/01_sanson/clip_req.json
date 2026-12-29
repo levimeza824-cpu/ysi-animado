@@ -1,0 +1,2590 @@
+{
+"b0": [
+{
+"index": 1,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the prince speaks. He says in Spanish exactly the voice line of the reference audio: \"¡Traigan al hombre más fuerte del mundo! ¡Que nos haga reír!\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. He shouts to the crowd with cruel joy, sweeps his arm, feathers and robe moving, camera pushes in fast from below. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "82b4397e-f263-4aaa-a478-6dba8479bb46"
+},
+{
+"role": "audio_references",
+"value": "f63200e1-597a-4c47-a887-028f25efbdc1"
+}
+]
+}
+},
+{
+"index": 2,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 5,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the blindfolded man speaks. He says in Spanish exactly the voice line of the reference audio: \"Señor, acuérdate de mí. Solo una vez más.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. He whispers a prayer with trembling lips, slow camera drift around his face. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "83559c32-88cc-4412-ba8f-2c6b8ffdedcf"
+},
+{
+"role": "audio_references",
+"value": "f24ad833-b48d-4001-a9f3-5066086edae6"
+}
+]
+}
+},
+{
+"index": 7,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 5,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the messenger speaks. He says in Spanish exactly the voice line of the reference audio: \"No tengas miedo. Vas a tener un hijo. Nunca\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. He speaks slowly with a gentle hand gesture, robe and wheat moving, slow push-in. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "dc974904-7b4a-433a-a975-1a2d6507e311"
+},
+{
+"role": "audio_references",
+"value": "2ae8055c-f385-444e-8b33-5db5b6d22972"
+}
+]
+}
+},
+{
+"index": 10,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 5,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the woman speaks. She says in Spanish exactly the voice line of the reference audio: \"¡Manoa! ¡Vamos a tener un hijo!\" Precise lip sync: her mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. She runs toward the camera shouting with joy, handheld camera moving backwards in front of her. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "c340658a-2c04-450c-8160-201fd86e7589"
+},
+{
+"role": "audio_references",
+"value": "e6b71e8b-3acc-4996-8595-e595ac819a8f"
+}
+]
+}
+},
+{
+"index": 11,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 6,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the woman speaks. She says in Spanish exactly the voice line of the reference audio: \"No le pregunté su nombre. Pero su rostro daba miedo, y daba paz.\" Precise lip sync: her mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. She speaks in awe, eyes shining, then smiles softly, slow orbit around them. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "7aec28c8-4bdc-41e7-911a-58d1dc2c30ee"
+},
+{
+"role": "audio_references",
+"value": "a52c7a0f-8452-4ae7-b5c7-0521787a354c"
+}
+]
+}
+},
+{
+"index": 14,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 5,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the farmer speaks. He says in Spanish exactly the voice line of the reference audio: \"¿Cómo te llamas? Queremos darte las gracias cuando esto se cumpla.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. He asks respectfully, opening his hands, soft camera drift. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "18de9159-f99b-4d76-bcf3-1ed40cc13068"
+},
+{
+"role": "audio_references",
+"value": "3a9aef30-ae69-4bd5-81e4-f78973638aaf"
+}
+]
+}
+},
+{
+"index": 15,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the messenger speaks. He says in Spanish exactly the voice line of the reference audio: \"¿Por qué preguntas mi nombre? Es un misterio.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. He speaks softly, the light behind him pulses, slow tilt up. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "f11ead82-b381-4a3b-8906-5806ad4b2a77"
+},
+{
+"role": "audio_references",
+"value": "8bf8ba5c-569c-48b8-89c9-fdbf3fbc5b16"
+}
+]
+}
+},
+{
+"index": 17,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the farmer speaks. He says in Spanish exactly the voice line of the reference audio: \"¡Vamos a morir! ¡Hemos visto a Dios!\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. He shouts in terror, hands to his head, sparks in the air, handheld shake. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "f12989aa-ec28-4fa6-b012-59b5cf3298b0"
+},
+{
+"role": "audio_references",
+"value": "f5b1fce5-f03c-4b0e-8ba9-47940bcd6227"
+}
+]
+}
+},
+{
+"index": 18,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the woman speaks. She says in Spanish exactly the voice line of the reference audio: \"Si quisiera matarnos, no nos habría prometido un hijo.\" Precise lip sync: her mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. She speaks serenely and squeezes his hand, slow push-in. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "809445cd-b949-4e7a-be77-8110bfa253de"
+},
+{
+"role": "audio_references",
+"value": "c133174e-7821-48d8-b455-f6a369aa5eed"
+}
+]
+}
+},
+{
+"index": 24,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the man with braids speaks. He says in Spanish exactly the voice line of the reference audio: \"Padre, vi a una mujer. Quiero casarme con ella.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. He speaks with excitement, leaning forward, slow orbit. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "728b99b4-8f1d-4a3c-8a59-d661512e3b41"
+},
+{
+"role": "audio_references",
+"value": "f5313647-cbdb-41aa-9e24-02e971f1f433"
+}
+]
+}
+},
+{
+"index": 25,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the old farmer speaks. He says in Spanish exactly the voice line of the reference audio: \"¿No hay ninguna en todo nuestro pueblo? ¡Es filistea!\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. He protests, upset, moving his hand, handheld. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "4f1c57fc-aabe-4f88-86ef-3b657826bd2b"
+},
+{
+"role": "audio_references",
+"value": "193c4d38-fc3e-4d7f-8904-8e1d14cb7cc6"
+}
+]
+}
+},
+{
+"index": 26,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the man with braids speaks. He says in Spanish exactly the voice line of the reference audio: \"Es ella. Es la que me gusta.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. He answers calm and stubborn, then turns to leave, camera slides with him. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "44bb8b6f-1a91-4491-a78e-e1473ddfd84a"
+},
+{
+"role": "audio_references",
+"value": "eef64bf4-5828-4b99-aa63-a3adc4aad88d"
+}
+]
+}
+}
+],
+"b1": [
+{
+"index": 37,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 8,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the man with braids speaks. He says in Spanish exactly the voice line of the reference audio: \"¡Les propongo un acertijo! Si lo resuelven en siete días, les doy treinta trajes. Si no, ustedes me los dan a\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. He speaks loudly and playfully, points at the guests, laughs, camera orbits around the table. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "32a06312-7230-4718-9344-2fe137992eb3"
+},
+{
+"role": "audio_references",
+"value": "db4bf580-4d9a-4055-b669-1eff2fbf46ab"
+}
+]
+}
+},
+{
+"index": 38,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 5,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the man with braids speaks. He says in Spanish exactly the voice line of the reference audio: \"a mí. Del que come salió comida. Y del fuerte salió dulzura.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. He tells a riddle in a low playful voice, eyebrows raised, slow push-in. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "f3221167-df63-4df1-893f-8000edf76489"
+},
+{
+"role": "audio_references",
+"value": "4f0e398d-2bcc-4ac2-9db3-26136b8964ef"
+}
+]
+}
+},
+{
+"index": 40,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 5,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the prince with feathers speaks. He says in Spanish exactly the voice line of the reference audio: \"Haz que te lo cuente. O quemamos la casa de tu padre, contigo adentro.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. He whispers a threat slowly, she shivers and a tear falls, very slow push-in. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "42c26076-00ba-48ee-9ad9-80c7b45f108c"
+},
+{
+"role": "audio_references",
+"value": "4e859419-f6a4-4e22-811f-37b2aa155389"
+}
+]
+}
+},
+{
+"index": 41,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 6,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the crying woman speaks. She says in Spanish exactly the voice line of the reference audio: \"Tú no me amas, Sansón. Tienes un secreto, y no me lo dices.\" Precise lip sync: her mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. She pleads crying, shaking her head, handheld closeness. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "793711c8-37c6-49bd-b4cb-814159592b55"
+},
+{
+"role": "audio_references",
+"value": "db0c4b1c-0ecc-4015-a042-6303c96137f3"
+}
+]
+}
+},
+{
+"index": 42,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the man with braids speaks. He says in Spanish exactly the voice line of the reference audio: \"Ni a mis padres se lo conté.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. He answers seriously and looks down, camera drifts. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "7c98ad77-6ef4-4cd0-b494-2c1f2896c7b7"
+},
+{
+"role": "audio_references",
+"value": "0ed9ea09-e03b-4452-8f7a-63aa3fd9f11e"
+}
+]
+}
+},
+{
+"index": 44,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 5,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the prince with feathers speaks. He says in Spanish exactly the voice line of the reference audio: \"¿Qué hay más dulce que la miel? ¿Y qué hay más fuerte que un león?\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. He asks mockingly, turning the honeycomb in his fingers, smiles, slow push-in. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "0ce0a6b9-c9d3-403e-8603-0632f40353f6"
+},
+{
+"role": "audio_references",
+"value": "a27e1892-e825-45e5-847b-d953a1027c33"
+}
+]
+}
+},
+{
+"index": 45,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the man with braids speaks. He says in Spanish exactly the voice line of the reference audio: \"Se lo dijiste.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. He turns slowly and speaks coldly with hurt eyes, tiny push-in. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "81178123-e9c0-4f8b-906d-9227a4075629"
+},
+{
+"role": "audio_references",
+"value": "e5915bc5-cbfd-4432-9b9e-44dceefc1aaf"
+}
+]
+}
+},
+{
+"index": 51,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 6,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the heavy man speaks. He says in Spanish exactly the voice line of the reference audio: \"Pensé que la odiabas. Se la di a tu amigo. Llévate a su hermana, que es más joven.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. He explains nervously, eyes darting to the side, handheld. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "8a9038e7-548c-48fb-8a44-476b88e634ed"
+},
+{
+"role": "audio_references",
+"value": "86483dcb-37e4-4c6d-8382-db8bd5425f06"
+}
+]
+}
+},
+{
+"index": 52,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 5,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the man with braids speaks. He says in Spanish exactly the voice line of the reference audio: \"Esta vez, nadie podrá culparme por lo que voy a hacer.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. He speaks slowly between his teeth, wind rises, slow dramatic push-in. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "1c6f0e60-3700-4ea8-8647-80ade4223b72"
+},
+{
+"role": "audio_references",
+"value": "dee49fb9-cacf-42cc-9611-cceaf70bfe22"
+}
+]
+}
+},
+{
+"index": 57,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the man with braids speaks. He says in Spanish exactly the voice line of the reference audio: \"Esto no termina aquí.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. He lifts his eyes and speaks low with fury and grief, ash falling, slow push-in. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "9c0c7e8d-8a27-4b38-b93c-b4426c0e6da3"
+},
+{
+"role": "audio_references",
+"value": "f71a2b66-b8ff-4abe-b9f3-fb7460a593a9"
+}
+]
+}
+},
+{
+"index": 59,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 5,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the bearded man with the rope speaks. He says in Spanish exactly the voice line of the reference audio: \"¿No ves que ellos nos gobiernan? Venimos a atarte y a entregarte.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. He speaks tense and ashamed, lifts the rope, handheld. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "39407a42-6c23-42e1-8f09-849dadecddd9"
+},
+{
+"role": "audio_references",
+"value": "15e54a30-ef50-4cc0-a00b-349d8ab9090f"
+}
+]
+}
+},
+{
+"index": 60,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the man with braids speaks. He says in Spanish exactly the voice line of the reference audio: \"Júrenme que no me matarán ustedes. Aten.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. He speaks calmly and offers his wrists, slow push-in to the hands. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "45278f87-ac6c-4a78-b99e-5962899b2694"
+},
+{
+"role": "audio_references",
+"value": "1a3f8ea5-b70d-4291-9aed-41d93a322a47"
+}
+]
+}
+}
+],
+"b2": [
+{
+"index": 66,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the man with braids speaks. He says in Spanish exactly the voice line of the reference audio: \"Me diste esta victoria. ¿Y ahora voy a morir de sed?\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. He speaks exhausted, breathing hard, looking up, camera descends to his face. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "9765666d-55e2-4da3-873a-9fb3e4015a6a"
+},
+{
+"role": "audio_references",
+"value": "96bc854a-0779-4679-9083-c1384b6f83ab"
+}
+]
+}
+},
+{
+"index": 73,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the prince with feathers speaks. He says in Spanish exactly the voice line of the reference audio: \"Silencio. Cuando amanezca, lo matamos.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. He whispers to his soldiers, eyes on the gate, slow lateral slide. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "83646bc1-16d1-4a97-98cb-7d9bced77832"
+},
+{
+"role": "audio_references",
+"value": "3c8e5f05-6188-4df0-91c4-869a1d1c2351"
+}
+]
+}
+},
+{
+"index": 80,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 6,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the prince with feathers speaks. He says in Spanish exactly the voice line of the reference audio: \"Averigua de dónde sale su fuerza. Cada uno de nosotros te dará mil cien piezas de plata.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. He speaks slowly and persuasively, pushes a bag of silver forward, slow push-in. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "0d80c07d-eaac-455c-aa91-f2eeb2664e06"
+},
+{
+"role": "audio_references",
+"value": "9b6f83c3-db78-42b4-85f5-b1d835cabe6d"
+}
+]
+}
+},
+{
+"index": 81,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the woman in red speaks. She says in Spanish exactly the voice line of the reference audio: \"¿Y qué le van a hacer?\" Precise lip sync: her mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. She asks uneasily, touching the coin, camera slides over the coins. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "85ff902c-09a9-4e07-bf4b-3ffe4ee4a72a"
+},
+{
+"role": "audio_references",
+"value": "49c3993f-ad64-4c5b-a567-3310db54f77e"
+}
+]
+}
+},
+{
+"index": 83,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 5,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the woman in red speaks. She says in Spanish exactly the voice line of the reference audio: \"Sansón, dime tu secreto. ¿Con qué se te podría atar?\" Precise lip sync: her mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. She asks softly and sweetly, playing with the braid, slow orbit. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "f38290f2-ef82-481e-8419-5d3905f6e9ad"
+},
+{
+"role": "audio_references",
+"value": "b064d314-5ae9-473f-8846-8d9fc78275ff"
+}
+]
+}
+},
+{
+"index": 84,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the man with braids speaks. He says in Spanish exactly the voice line of the reference audio: \"Con siete cuerdas frescas.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. He answers playfully and laughs, camera drifts. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "4e932b32-e999-42f8-9191-e4cdd63cba45"
+},
+{
+"role": "audio_references",
+"value": "193f0216-75c6-4784-b94b-a07dc2694011"
+}
+]
+}
+},
+{
+"index": 86,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the woman in red speaks. She says in Spanish exactly the voice line of the reference audio: \"Te burlaste de mí. Dime la verdad.\" Precise lip sync: her mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. She reproaches him, shaking her head, slow push-in. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "ef01bea9-2870-4d58-9ca0-05e9c5cf74fe"
+},
+{
+"role": "audio_references",
+"value": "30d10822-4031-4b87-a1ad-e901734aa946"
+}
+]
+}
+},
+{
+"index": 87,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the man with braids speaks. He says in Spanish exactly the voice line of the reference audio: \"Con sogas nuevas, que nadie haya usado.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. He answers amused, shrugging, camera slides. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "0ca2738e-3fa7-4e10-af01-70a0e19d7009"
+},
+{
+"role": "audio_references",
+"value": "105a3acc-3a06-4d08-bfd2-9c24e80f8466"
+}
+]
+}
+},
+{
+"index": 89,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the man with braids speaks. He says in Spanish exactly the voice line of the reference audio: \"Teje mis siete trenzas en tu telar.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. He speaks sleepily with a smile, she moves threads, slow overhead drift. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "53666683-729e-41d8-9713-1f65c5f8d5c3"
+},
+{
+"role": "audio_references",
+"value": "58e74f1d-d183-4e54-83e7-12c376dc6cbe"
+}
+]
+}
+},
+{
+"index": 93,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 5,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the woman in red speaks. She says in Spanish exactly the voice line of the reference audio: \"Dices que me amas. Pero tu corazón no está conmigo.\" Precise lip sync: her mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. She speaks crying without looking at him, a tear falls, slow push-in. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "9b5297b6-b204-492f-8e6d-91fc5cf760f8"
+},
+{
+"role": "audio_references",
+"value": "00cea299-c1c3-40a0-8b22-4575d41c5550"
+}
+]
+}
+},
+{
+"index": 95,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 8,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the man with braids speaks. He says in Spanish exactly the voice line of the reference audio: \"Nunca pasó navaja por mi cabeza. Soy de Dios desde antes de nacer. Si me cortaran el cabello, sería como cualquier hombre.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. He confesses slowly, looks at the braid, then up, very slow push-in. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "fc39064a-01d6-455b-98ed-2725841d2a4d"
+},
+{
+"role": "audio_references",
+"value": "7247c5d1-90b5-42e7-8a4a-ebbd1d9e5757"
+}
+]
+}
+},
+{
+"index": 97,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 5,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the woman in red speaks. She says in Spanish exactly the voice line of the reference audio: \"Vengan. Ahora sí me abrió el corazón. Y traigan la plata.\" Precise lip sync: her mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. She whispers coldly through the door gap, looks back over her shoulder, slow slide. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "95771fe1-614d-4145-80ce-da2ec654238c"
+},
+{
+"role": "audio_references",
+"value": "8831226b-d6d3-43d2-80bc-0d0a68abd9c5"
+}
+]
+}
+}
+],
+"b3": [
+{
+"index": 101,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the woman in red speaks. She says in Spanish exactly the voice line of the reference audio: \"Sansón. Los filisteos.\" Precise lip sync: her mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. She whispers sadly and slowly, eyes wet, slow drift. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "b341d4c6-36ad-4d60-bfaf-bcd51bc79949"
+},
+{
+"role": "audio_references",
+"value": "aafd1ce5-6a43-4328-b95a-533fc35aea2b"
+}
+]
+}
+},
+{
+"index": 102,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the bearded man speaks. He says in Spanish exactly the voice line of the reference audio: \"Saldré como las otras veces.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. He speaks confidently, rising up, small push-in. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "9fd4b0da-bc6d-4c0f-afc3-0f4f554d5da1"
+},
+{
+"role": "audio_references",
+"value": "ceb3d87b-c3bf-4f30-92be-64f84edefb9c"
+}
+]
+}
+},
+{
+"index": 109,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 6,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the prince with feathers speaks. He says in Spanish exactly the voice line of the reference audio: \"¿Dónde está tu Dios ahora, Sansón?\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. He mocks him laughing cruelly, torch flame moves, slow push-in through the bars. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "563da365-058e-4c84-9546-78896661b7d3"
+},
+{
+"role": "audio_references",
+"value": "9562b640-0384-4632-b525-2fb9af56ab8c"
+}
+]
+}
+},
+{
+"index": 110,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 5,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the blindfolded man speaks. He says in Spanish exactly the voice line of the reference audio: \"Me diste todo. Y yo lo cambié por no estar solo.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. He whispers with a broken voice, head shaking, slow push-in. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "075c9082-2ea8-4f69-9321-087321b02e47"
+},
+{
+"role": "audio_references",
+"value": "45ef9596-318a-46ee-b9d6-f3d22b157344"
+}
+]
+}
+},
+{
+"index": 114,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the prince with feathers speaks. He says in Spanish exactly the voice line of the reference audio: \"¡Nuestro dios nos entregó a Sansón! ¡Tráiganlo!\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. He proclaims triumphantly to the crowd, arms rising, camera orbits from below. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "9216eb7c-88c7-4834-8fc0-d5179f273ddd"
+},
+{
+"role": "audio_references",
+"value": "4fb27ede-cb6e-41b1-9ad5-e926b80d4655"
+}
+]
+}
+},
+{
+"index": 120,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the blindfolded man speaks. He says in Spanish exactly the voice line of the reference audio: \"Llévame donde pueda tocar las columnas. Quiero apoyarme.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. He speaks weakly to the boy, who listens, slow orbit. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "4500abf1-c0bc-4fe0-8125-481b72582dd9"
+},
+{
+"role": "audio_references",
+"value": "c99b49e3-553f-444a-aee4-09822744b305"
+}
+]
+}
+},
+{
+"index": 121,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the boy speaks. He says in Spanish exactly the voice line of the reference audio: \"Son estas dos, señor.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. The boy speaks shyly and puts the man's hand on the stone, camera tilts. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "c097c5db-8960-4429-9555-c5502916d976"
+},
+{
+"role": "audio_references",
+"value": "5937012e-68b5-4643-879a-24f6359d9195"
+}
+]
+}
+},
+{
+"index": 122,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the blindfolded man speaks. He says in Spanish exactly the voice line of the reference audio: \"Vete, hijo. Corre.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. He whispers gently, urgent, and nods, small push-in. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "5c4382f1-a7f1-49bf-9011-97a070850af1"
+},
+{
+"role": "audio_references",
+"value": "3145385f-c29e-448f-9bf1-48d9c3a92577"
+}
+]
+}
+},
+{
+"index": 124,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 6,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the blindfolded man speaks. He says in Spanish exactly the voice line of the reference audio: \"Señor, acuérdate de mí. Dame fuerza, solo una vez más.\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. He prays with growing strength, chest rising, dust falls in the light, slow push-in. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "ce7bf6b9-d898-49c7-a66e-49d77936b266"
+},
+{
+"role": "audio_references",
+"value": "30f837e7-a8d7-4528-8d01-e5fd5086145a"
+}
+]
+}
+},
+{
+"index": 126,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": true,
+"prompt": "Realistic live-action epic film shot, 35mm, natural film grain. The first frame is exactly the reference image: same people, faces, clothes, light, place and framing. Face and mouth clearly visible. Only the blindfolded man speaks. He says in Spanish exactly the voice line of the reference audio: \"¡Que muera yo con ellos!\" Precise lip sync: his mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, stays closed in the silences, and closes when the voice stops. Nobody else speaks or moves the lips. He shouts with all his strength and pushes, stones fall around, camera shakes. Bodies, hair and hands keep moving naturally from the first to the last frame, never frozen. One continuous take, no cuts, no text, no music, no wounds, no blood.",
+"medias": [
+{
+"role": "image_references",
+"value": "11b27cf5-737c-48d2-8c7b-39be9cb467b2"
+},
+{
+"role": "audio_references",
+"value": "2078b1e0-d0ec-4322-b5b5-9d43ef8bfa04"
+}
+]
+}
+},
+{
+"index": 30,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. The silhouettes struggle and turn inside the dust, sun rays cut through, camera orbits fast. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "4d9af937-f282-4d58-9037-d4047eac6063"
+}
+]
+}
+},
+{
+"index": 76,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. He climbs step by step under the enormous gates, clouds pass over the moon, crane up. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "b05b43f3-876c-4da2-972d-80cf3b5abbae"
+}
+]
+}
+}
+],
+"b4": [
+{
+"index": 62,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. The muscles tense, the ropes burst and fly apart in slow motion. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "a859083f-1ac9-4d1c-a6c1-f06699187e0f"
+}
+]
+}
+},
+{
+"index": 96,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. Her eyes widen slightly, she stops breathing, lamp light trembles, very slow push-in. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "ff831a4d-602b-4114-8db0-a07000765304"
+}
+]
+}
+},
+{
+"index": 99,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. The shadow grows on the wall, the razor lifts and glints, slow push-in. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "09e3c821-c38f-4db2-a071-91fa7ab7373b"
+}
+]
+}
+},
+{
+"index": 100,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. The braid falls slowly and lands on the floor, dust rises, macro slow motion. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "c1cd1a9d-1412-41e4-b8fa-8445ae8fae3f"
+}
+]
+}
+},
+{
+"index": 3,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. Drone flies forward over the marching column, dust rising, wheat waving. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "fb62e3f5-abb1-4fb1-b891-b89ba078483f"
+}
+]
+}
+},
+{
+"index": 4,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. Handheld camera moves sideways, a soldier lifts a sack, villagers step back. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "5ff5a9f0-012a-4100-9b44-128e69cb14e6"
+}
+]
+}
+},
+{
+"index": 5,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 5,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. She lowers her eyes and lifts the jar, wind moves her veil, slow lateral dolly. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "997149f6-9df1-4c49-85fb-29e61bc82999"
+}
+]
+}
+},
+{
+"index": 6,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 5,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. The light grows, the jar falls out of her hand, wheat bends in the wind, camera rises slowly behind her. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "35d7ff2d-2bde-465b-9b1d-79f1a5a7d25c"
+}
+]
+}
+},
+{
+"index": 8,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. A tear falls, she breathes in amazed and touches her belly, camera orbits slightly. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "f7d2fb8b-1c0c-45c0-9070-f48e9e405a66"
+}
+]
+}
+},
+{
+"index": 9,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. Sun rays shift, the wheat moves like waves, camera glides low through the stalks toward them. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "5652f0db-dc7e-4f49-8f20-b0dd78a6aca0"
+}
+]
+}
+},
+{
+"index": 12,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. He lowers his head and raises his arms again, clouds pass over the stars, camera cranes up. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "2c22a62d-08cb-47b5-9611-552306862f28"
+}
+]
+}
+},
+{
+"index": 13,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. The messenger walks calmly, the couple hurries toward him, dolly forward. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "ec27ea84-fe4b-457e-9f3d-c042512b1db5"
+}
+]
+}
+}
+],
+"b5": [
+{
+"index": 16,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. The flame rises quickly to the sky, sparks fly, the silhouette ascends, camera tilts up. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "5d2645f1-cb72-415d-9bb1-fbc3856e81f2"
+}
+]
+}
+},
+{
+"index": 19,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. The baby moves his little hand, she smiles crying, lamp flickers, gentle orbit. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "1d08f8f1-b95e-4969-8693-d89b69843806"
+}
+]
+}
+},
+{
+"index": 20,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 5,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. The boy runs, braids flying, tracking shot beside him, sun flares. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "d4ada2f0-3539-4291-b87b-2e348dabacc0"
+}
+]
+}
+},
+{
+"index": 21,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 6,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. He walks with power, braids swinging, steadicam follows close behind. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "d48b57b1-e6ce-4252-8a1b-fb4114ca1a46"
+}
+]
+}
+},
+{
+"index": 22,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. He strides down the path, birds fly up, drone descends behind him. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "2817aa57-941e-4c72-9d6a-de458a414b35"
+}
+]
+}
+},
+{
+"index": 23,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. She glances back and smiles shyly, he stands still while people cross, camera slides behind hanging cloths. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "8eb65e0d-3fd9-4c20-9ee6-8b1ace2f5120"
+}
+]
+}
+},
+{
+"index": 27,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. The low view creeps forward behind the leaves following the walking man. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "dfa621dc-7ef1-4c91-82e8-8e675d1ceebe"
+}
+]
+}
+},
+{
+"index": 28,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. The lion opens its mouth and roars at the camera, mane shaking, dust flying. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "d19e48f8-5676-4e9b-a20d-30719f7d32e6"
+}
+]
+}
+},
+{
+"index": 29,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. The lion leaps and collides with the man in a cloud of dust, slow-motion feeling, camera circles. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "985d40d3-e6bb-47ed-9c03-b443af5e3b9f"
+}
+]
+}
+},
+{
+"index": 31,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. He breathes hard, turns his hands over slowly, dust settles, camera descends. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "d8e78b28-a0b7-4482-8cbe-5c7b26441130"
+}
+]
+}
+},
+{
+"index": 32,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. He stops and leans in, bees cross the frame, rack focus. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "fc58f5ed-afa6-4b8d-95b5-0e909a243c8f"
+}
+]
+}
+},
+{
+"index": 33,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. Bees crawl and fly, honey drips slowly, macro push-in. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "cf1efe60-f73e-4cd5-ac7a-2c6d23f230f6"
+}
+]
+}
+}
+],
+"b6": [
+{
+"index": 34,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. He bites the honeycomb and looks back over his shoulder, camera moves back in front of him. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "2a309417-c055-4ae5-963e-b65e12178a38"
+}
+]
+}
+},
+{
+"index": 35,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. Drone descends toward the courtyard, torches flicker, people dance in a circle. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "39a8c37d-dbf2-4455-ac6a-e9372e5e0d9f"
+}
+]
+}
+},
+{
+"index": 36,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. She smiles and lowers her eyes, lamps pass in front of the camera, slow orbit. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "0b034dbc-f456-44a4-837c-3195fd10161a"
+}
+]
+}
+},
+{
+"index": 39,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 5,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. The men advance, she steps back, torch shadows grow, dolly forward behind them. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "3bb9071f-442b-4f8d-a908-9d5c4931c2ff"
+}
+]
+}
+},
+{
+"index": 43,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 5,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. He whispers in her ear, her eyes fill with tears and fear, slow orbit to her face. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "c46eb49d-b5fe-4e27-b728-2f26bd0f79a1"
+}
+]
+}
+},
+{
+"index": 46,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. He walks straight to the camera out of the smoke, soldiers step back, low tracking shot. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "7587a955-b255-47e1-b9ae-22be2f921eff"
+}
+]
+}
+},
+{
+"index": 47,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 5,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. The robes land and slide, cups fall and roll, men jump back. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "ef6af419-c606-4eea-9b37-d1310b139c3d"
+}
+]
+}
+},
+{
+"index": 48,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 5,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. She steps forward and stops, wind moves her dress, camera slowly pulls back into the dark house. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "e20da7d8-3fe8-49c4-9719-4f82abe0d2a7"
+}
+]
+}
+},
+{
+"index": 49,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 5,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. The curtain moves in the wind, the woman's silhouette turns her head, camera pushes slowly through the curtain. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "4d271dcc-f57a-4e35-aaf0-bfde3f98c008"
+}
+]
+}
+},
+{
+"index": 50,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 6,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. He walks smiling and strokes the baby goat, which moves its ears, then stops at the door and waits, camera follows behind him. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "26b711ca-95ab-4970-85d2-57d7598d03b8"
+}
+]
+}
+},
+{
+"index": 53,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. The foxes run past the camera trailing fire, sparks, wheat catches fire. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "3e3c17b8-24e9-4963-8ac7-a824c65d8f21"
+}
+]
+}
+},
+{
+"index": 54,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. Drone flies over the lines of fire, smoke rolls, embers rise. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "5b69540f-03c3-48a9-b976-3cfdaefc16c0"
+}
+]
+}
+}
+],
+"b7": [
+{
+"index": 55,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. The prince lowers his hand as an order, soldiers walk forward with torches, horse steps, low angle. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "4b795730-aabb-4e6c-8f84-f2cec8eb222d"
+}
+]
+}
+},
+{
+"index": 56,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. He runs, stops, falls to his knees, flames flicker far away, camera moves toward his back. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "c54495b8-174a-4015-8e01-5bb27615c653"
+}
+]
+}
+},
+{
+"index": 58,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 5,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. Drone sweeps over the climbing crowd, dust, spears moving. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "7bf1e8e1-3b07-440f-806e-cf480d81412e"
+}
+]
+}
+},
+{
+"index": 61,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. The army charges to the camera, dust, shields, ground-level shaking camera. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "c9f79d91-c910-4f35-8b0c-c70e20873558"
+}
+]
+}
+},
+{
+"index": 63,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 5,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. He spins and pushes, warriors are thrown back, shields fly, camera orbits 180 degrees around him. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "ff96f668-ffba-4fdc-8299-81097ec99339"
+}
+]
+}
+},
+{
+"index": 64,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. The hand closes on the bone and lifts it, dust falls, camera follows it up. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "ca70abe8-46c3-45ad-be73-8dfce2371bd3"
+}
+]
+}
+},
+{
+"index": 65,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. He swings the arm once and stands breathing, the army runs away, dust moves, slow crane up. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "2e7076ad-871e-4fb4-abe6-d85d7d958e1b"
+}
+]
+}
+},
+{
+"index": 67,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. Water gushes, he drinks and wets his face laughing with relief, splashes toward the camera. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "ef997366-4fae-4a55-aa11-15117e054617"
+}
+]
+}
+},
+{
+"index": 68,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. She walks slowly touching the cloths, they move in the wind, camera follows through the fabrics. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "bae44bfa-78a4-4fae-8da6-471231ae8bcc"
+}
+]
+}
+},
+{
+"index": 69,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. She turns slowly and looks straight at the camera with an enigmatic look, veil flies. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "8ee98ef8-2400-4bcb-99ce-4593bbcaf392"
+}
+]
+}
+},
+{
+"index": 70,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 5,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. He walks through the gate, a guard turns to look, camera follows from behind. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "b124f9be-7905-4c00-81eb-cb01361e9cc2"
+}
+]
+}
+},
+{
+"index": 71,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. He runs, people open shutters and whisper, handheld chase. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "67c7c9ac-ca15-4a3e-ac89-64bd1f89efdb"
+}
+]
+}
+}
+],
+"b8": [
+{
+"index": 72,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. The great gates close with dust, the bar falls into place, slow push-in. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "bcc02310-797e-48ae-9c15-a1f6072215e7"
+}
+]
+}
+},
+{
+"index": 74,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. He pushes, muscles tense, dust falls from the hinges, wood trembles, slow push-in. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "b95f9e63-5d9e-4332-883f-669f3bb04b0c"
+}
+]
+}
+},
+{
+"index": 75,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. The gates rip out of the wall, stones fall, dust bursts, camera shakes. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "a6daade3-1ede-4908-9a3e-3e4fba65033b"
+}
+]
+}
+},
+{
+"index": 77,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. They stare without moving forward, dust falls, the prince clenches his fist, slow pull back. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "8b5ca57c-4df5-4282-a780-80cf06861c31"
+}
+]
+}
+},
+{
+"index": 78,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. The wind moves her veil and his braids, she laughs softly, slow orbit. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "8e872ba6-0371-4f8f-a8f3-821421c98422"
+}
+]
+}
+},
+{
+"index": 79,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. Bags fall, silver coins spill and roll toward the camera. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "8b6b6244-f44e-4a64-8907-836a325ff2f0"
+}
+]
+}
+},
+{
+"index": 82,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. She looks from the silver to the door, lamp flickers, slow drift. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "149456e2-84db-46c0-995c-09e74abc8b38"
+}
+]
+}
+},
+{
+"index": 85,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. He stands and the cords burst and fly, he smiles, camera swings up. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "e563d7c1-2603-45af-9901-08848090256a"
+}
+]
+}
+},
+{
+"index": 88,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. He pulls his arms apart, the ropes burst, soldiers retreat into darkness, camera whips toward them. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "41ffa910-aa60-413e-a5a2-a8ed3943cee4"
+}
+]
+}
+},
+{
+"index": 90,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. He rises, the loom breaks and flies, threads and splinters in the air, camera pulls back fast. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "9761d3f8-bbaa-49dc-b40d-841ceb29050c"
+}
+]
+}
+},
+{
+"index": 91,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 5,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. He looks at the road, hesitates, and slowly closes the door from inside, camera pulls back. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "ecc31139-dd0f-423e-9b57-729f9a7c7a14"
+}
+]
+}
+},
+{
+"index": 92,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 5,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. He sits and leans his head, she stares at the camera without smiling, slow push-in. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "ed6239ad-89c7-4c02-8e48-552dea83152f"
+}
+]
+}
+}
+],
+"b9": [
+{
+"index": 94,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 6,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. He opens his eyes slowly and lifts his face, rain falls behind, slow push-in. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "b494d0eb-7955-4653-97c8-3a5b5decee69"
+}
+]
+}
+},
+{
+"index": 98,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. He breathes asleep, she strokes a braid and lifts her eyes, camera descends slowly. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "fb51a76e-8911-41e2-b3b6-55326b2352f6"
+}
+]
+}
+},
+{
+"index": 103,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. He pulls and pulls but the ropes do not break, his face changes from confidence to fear, camera pushes in. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "3fa22443-a32c-48a2-abe0-63890f2be321"
+}
+]
+}
+},
+{
+"index": 104,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. She closes her eyes and turns away, shadows struggle on the wall, slow push-in. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "29ba3cfc-1edc-44db-ba32-35914f79b772"
+}
+]
+}
+},
+{
+"index": 105,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. The flame trembles and dies, smoke curls up, slow pull back. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "0957adf1-2f0e-48d7-a2d0-7959c6cfb869"
+}
+]
+}
+},
+{
+"index": 106,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 5,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. He walks slowly, the crowd points and laughs, chains swing, camera moves back in front. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "b9fdb029-fd2f-4ca1-806e-da93b7f2247a"
+}
+]
+}
+},
+{
+"index": 107,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 5,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. He walks in circles pushing the heavy mill, the stone turns, flour dust floats, camera orbits above. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "5afa608d-004b-4b37-ad4a-be2c1161fdaf"
+}
+]
+}
+},
+{
+"index": 108,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 5,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. The stone turns heavily, grain breaks, chained feet pass, low macro slide. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "447b758c-fb4d-421c-a5b4-23c4132918b8"
+}
+]
+}
+},
+{
+"index": 111,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. The sunbeam sweeps across the wall time-lapse style, dust glows, slow dolly. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "cf37afe4-5278-4931-bd1d-c9428b5ad9ec"
+}
+]
+}
+},
+{
+"index": 112,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. The golden light grows brighter over the short hair, he breathes, macro slide. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "c96e02ab-0507-42c7-958d-1644ad1a3147"
+}
+]
+}
+},
+{
+"index": 113,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. He touches his hair, stops, lifts his face with a hint of hope, slow crane up. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "340da8de-5611-4fb1-bb34-4afb57ce6e6b"
+}
+]
+}
+},
+{
+"index": 115,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 5,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. Drone glides toward the temple, torches move on the flat roof, the crowd flows in. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "6d370e3a-bdfd-4041-a28c-c1481a808bd5"
+}
+]
+}
+}
+],
+"b10": [
+{
+"index": 116,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. Fire flares, smoke rises around the idol, people raise cups, tilt up. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "8a7c3c14-055b-4961-a8bc-731d8b1ca294"
+}
+]
+}
+},
+{
+"index": 117,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. The people lean over, laugh and point, sparks rise past them, slow rotation. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "2d6ed746-80c3-441b-b9b7-1a0b2d0bc67e"
+}
+]
+}
+},
+{
+"index": 118,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. They laugh and point at the camera, wine splashes, camera pans across the faces. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "56838f01-d8c4-4df6-af0d-3e2e8a13b33c"
+}
+]
+}
+},
+{
+"index": 119,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. He breathes in slowly and lifts his chin, sparks cross the frame, very slow push-in. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "3152e6c1-7939-4e38-8383-034de4ff669c"
+}
+]
+}
+},
+{
+"index": 123,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. The boy runs, looks back, and disappears into the light, handheld tracking. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "b56d65a6-b6f1-470e-9671-2270385d8e5e"
+}
+]
+}
+},
+{
+"index": 125,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. The crack climbs quickly to the ceiling, stones and dust fall, camera shakes. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "919f6d1a-880d-4291-85a8-eaa9ef76d120"
+}
+]
+}
+},
+{
+"index": 127,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. The columns break, the roof collapses in a wave of dust toward the camera. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "80ed3437-c449-47b0-ae6d-606c4d39c1e2"
+}
+]
+}
+},
+{
+"index": 128,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. The building collapses, a wave of dust spreads over the city, camera pulls back. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "388f31b5-9ca7-48d5-8ba9-bbd177bcf04c"
+}
+]
+}
+},
+{
+"index": 129,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. They walk slowly through drifting dust, drone moves forward. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "f6d5b519-0481-4377-8c24-edb2563090fd"
+}
+]
+}
+},
+{
+"index": 130,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. They walk slowly, cloths moving in the wind, camera follows. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "86f56735-bf14-4a0b-a9ef-74a4c4397a48"
+}
+]
+}
+},
+{
+"index": 131,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. Wind moves the wheat and robes, sun goes down, slow crane up. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "4483f40d-26c2-4e62-ada4-81a49da5b546"
+}
+]
+}
+},
+{
+"index": 132,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. The light grows brighter over him, dust glows, he lifts his head, crane up. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "bab16dac-e36b-4c72-972d-0bb397f729d3"
+}
+]
+}
+}
+],
+"b11": [
+{
+"index": 133,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 5,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. Silver coins fall in slow motion in front of her, she looks at the camera. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "fd052919-3c5c-4ff6-ba83-9de79728ad52"
+}
+]
+}
+},
+{
+"index": 134,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 5,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. He looks at the camera, braids moving slightly, light passes over his face. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "d713707f-50f1-4ea7-8862-1a832d13e9c3"
+}
+]
+}
+},
+{
+"index": 135,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 5,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. He slowly stands up while the sun rises, wind moves his cloak, camera rises. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "d388bc8e-ac12-42b3-989c-088ac36a2ff7"
+}
+]
+}
+},
+{
+"index": 136,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 5,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. Birds fly, wheat waves, drone flies forward along the path. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "5def2631-6f1c-46f1-abf8-a5ee4a7c58c4"
+}
+]
+}
+},
+{
+"index": 137,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. The men lean over and then walk away one by one, dust falls into the well, slow rotation. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "0cfbf8f3-dd4f-4573-be04-197366019193"
+}
+]
+}
+},
+{
+"index": 138,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. The coat lands, coins fall and bounce, wind moves the fabric, camels walk behind. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "54afb51f-bcc4-445e-907b-80a3278fdfb2"
+}
+]
+}
+},
+{
+"index": 139,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 4,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. The kneeling men bow their heads to the floor, sunbeams move, camera rises behind the governor. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "310a6e47-7fd6-4624-908d-795b26bf9881"
+}
+]
+}
+},
+{
+"index": 140,
+"params": {
+"model": "seedance_2_0_mini",
+"resolution": "720p",
+"aspect_ratio": "16:9",
+"duration": 6,
+"generate_audio": false,
+"prompt": "One continuous take, no cuts, no transitions. Keep exactly the same people, faces, clothes and place as the first frame. A tear falls and he almost smiles, light moves on the gold, very slow push-in. Realistic live-action film, natural motion at normal speed, everything stays in motion from the first to the last frame, real physics. No wounds, no blood, no text.",
+"medias": [
+{
+"role": "start_image",
+"value": "fb66e936-8e85-4c33-9baa-02d6e4d4496e"
+}
+]
+}
+}
+]
+}

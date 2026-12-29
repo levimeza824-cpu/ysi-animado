@@ -151,8 +151,7 @@ L={
 
 ("=p4",1.9,2.3),
 ("r8",2.4,"T","The two giant columns breaking and the roof beams coming down in a huge cloud of dust inside the temple, fire bowls falling, wide shot, no people visible","The columns break, the roof collapses in a wave of dust toward the camera"),
-("r9",2.6,"","Exterior night view of a massive low flat-roofed stone temple collapsing inward in an enormous cloud of dust above an ancient coastal city, sea and stormy sky. Not Greek, no marble, no pediment","The building collapses, a wave of dust spreads over the city, camera pulls back"),
-("s1",2.4,"","Silent shot after the collapse: dust floating in a single ray of moonlight over broken stones and a broken bronze chain, no people","Dust settles slowly in the ray of light, slow push-in to the broken chain")],
+("r9",2.6,"","Exterior night view of a massive low flat-roofed stone temple collapsing inward in an enormous cloud of dust above an ancient coastal city, sea and stormy sky. Not Greek, no marble, no pediment","The building collapses, a wave of dust spreads over the city, camera pulls back")],
 "N27":[("s2",3.4,"","Dawn over the ruins of an ancient temple, six Israelite men walking with donkeys through the dust toward the stones, wide shot","They walk slowly through drifting dust, drone moves forward"),
 ("s3",3.4,"","Israelite men in mourning carrying a body fully wrapped in white linen on a wooden stretcher along a mountain road at golden light, dignified, seen from behind","They walk slowly, cloths moving in the wind, camera follows"),
 ("s4",3.4,"","An old hillside tomb with stones at sunset, Israelite family standing with heads bowed, wheat field below, peaceful wide shot","Wind moves the wheat and robes, sun goes down, slow crane up")],
@@ -192,7 +191,7 @@ CON={p[0] for v in L.values() for p in v if p[0][0]!="=" and p[2]}   # con perso
 EXTRA={"b8":1.6,"g4":1.75}
 def segundos(r):
     """segundos de clip que se piden: los que no hablan se pueden alargar hasta 12 % (cámara un poco más lenta)"""
-    d=r[2]-r[1]+EXTRA.get(r[0],0);return max(4,math.ceil(d-.05 if r[4] else d/(1.12 if r[0] in CON else 1.22)))
+    d=r[2]-r[1]+EXTRA.get(r[0],0);return max(4,math.ceil(d-.05 if r[4] else d/(1.12 if r[0] in CON else 1.2)))
 def nuevos(): return {p[0]:p for v in L.values() for p in v if p[0][0]!="="}
 if __name__=="__main__":
     R=plan();N=nuevos();print(len(N),"nuevos",len(R),"planos; hablan",sum(1 for r in R if r[4]))

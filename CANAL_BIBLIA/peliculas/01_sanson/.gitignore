@@ -3,7 +3,7 @@ vid/
 out/
 sound/*.wav
 sound/*.mp3
-img/*.png
+img/
 voz.log
 __pycache__/
 hojas/
