@@ -1,0 +1,8 @@
+voice/*.wav
+vid/
+out/
+sound/*.wav
+sound/*.mp3
+img/*.png
+voz.log
+__pycache__/

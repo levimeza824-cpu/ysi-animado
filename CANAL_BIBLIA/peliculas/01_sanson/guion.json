@@ -1,0 +1,547 @@
+{
+ "cola": 2.6,
+ "max_pausa": 0.42,
+ "max_pausa_dialogo": 0.5,
+ "lineas": [
+  [
+   "P1",
+   "principe",
+   "¡Traigan al hombre más fuerte del mundo! ¡Que nos haga reír!",
+   3.2
+  ],
+  [
+   "N1",
+   "n1",
+   "Este hombre venció a un león con las manos. Arrancó las puertas de una ciudad y se las llevó al hombro. Ningún ejército pudo con él. Lo venció una pregunta, hecha por la persona que más amaba.",
+   0.6
+  ],
+  [
+   "S1",
+   "sanson",
+   "Señor, acuérdate de mí. Solo una vez más.",
+   0.7
+  ],
+  [
+   "N2",
+   "n1",
+   "Casi todos creen saber quién le cortó el cabello. Y casi todos se equivocan. Al final vas a ver qué dice la Biblia.",
+   7.0
+  ],
+  [
+   "N3",
+   "n1",
+   "Israel llevaba años bajo el poder de los filisteos. Ellos tenían las armas, los campos y el miedo de la gente. En un pueblo pequeño vivía una mujer que no podía tener hijos. La Biblia ni siquiera nos dice su nombre. Pero el cielo sí sabía dónde encontrarla.",
+   1.6
+  ],
+  [
+   "A1",
+   "angel",
+   "No tengas miedo. Vas a tener un hijo. Nunca pasará navaja por su cabeza, porque será de Dios desde antes de nacer. Él comenzará a liberar a tu pueblo.",
+   0.9
+  ],
+  [
+   "M1",
+   "madre",
+   "¡Manoa! ¡Vamos a tener un hijo!",
+   0.3
+  ],
+  [
+   "O1",
+   "manoa",
+   "¿Quién te dijo eso?",
+   0.3
+  ],
+  [
+   "M2",
+   "madre",
+   "No le pregunté su nombre. Pero su rostro daba miedo, y daba paz.",
+   0.5
+  ],
+  [
+   "N4",
+   "n1",
+   "Manoa quiso escucharlo con sus propios oídos. Rogó que el mensajero volviera. Y volvió.",
+   0.5
+  ],
+  [
+   "O2",
+   "manoa",
+   "¿Cómo te llamas? Queremos darte las gracias cuando esto se cumpla.",
+   0.4
+  ],
+  [
+   "A2",
+   "angel",
+   "¿Por qué preguntas mi nombre? Es un misterio.",
+   2.4
+  ],
+  [
+   "O3",
+   "manoa",
+   "¡Vamos a morir! ¡Hemos visto a Dios!",
+   0.3
+  ],
+  [
+   "M3",
+   "madre",
+   "Si quisiera matarnos, no nos habría prometido un hijo.",
+   0.6
+  ],
+  [
+   "N5",
+   "n1",
+   "El niño nació. Lo llamaron Sansón. Y su cabello creció, como la señal de una promesa que nadie debía romper.",
+   1.2
+  ],
+  [
+   "N5B",
+   "n3",
+   "Pero había un problema. El hombre que iba a liberar a su pueblo no sabía cuidarse de sí mismo.",
+   0.7
+  ],
+  [
+   "N6",
+   "n1",
+   "Se hizo hombre. Y un día bajó a Timnat, tierra de sus enemigos, y regresó con una sola idea.",
+   0.4
+  ],
+  [
+   "S2",
+   "sanson",
+   "Padre, vi a una mujer. Quiero casarme con ella.",
+   0.3
+  ],
+  [
+   "O4",
+   "manoa",
+   "¿No hay ninguna en todo nuestro pueblo? ¡Es filistea!",
+   0.3
+  ],
+  [
+   "S3",
+   "sanson",
+   "Es ella. Es la que me gusta.",
+   1.0
+  ],
+  [
+   "N7",
+   "n1",
+   "Entre las viñas, algo lo estaba siguiendo.",
+   6.0
+  ],
+  [
+   "N8",
+   "n1",
+   "No tenía espada. No tenía lanza. Solo sus manos, y una fuerza que no era suya. No se lo contó a nadie. Días después volvió a pasar por allí. Dentro del león, las abejas habían hecho un panal. Sansón comió la miel, y siguió caminando. Ese fue su primer secreto.",
+   1.4
+  ],
+  [
+   "K1yt",
+   "n3",
+   "Si este video te está gustando, suscríbete. Porque ese secreto está a punto de arruinarle la boda.",
+   1.2
+  ],
+  [
+   "K1sig",
+   "n3",
+   "Si este video te está gustando, sígueme. Porque ese secreto está a punto de arruinarle la boda.",
+   1.2
+  ],
+  [
+   "S4",
+   "sanson",
+   "¡Les propongo un acertijo! Si lo resuelven en siete días, les doy treinta trajes. Si no, ustedes me los dan a mí. Del que come salió comida. Y del fuerte salió dulzura.",
+   0.6
+  ],
+  [
+   "N9",
+   "n1",
+   "Pasaron tres días. Nadie lo entendía. Entonces fueron a buscar a la novia.",
+   0.4
+  ],
+  [
+   "P2",
+   "principe",
+   "Haz que te lo cuente. O quemamos la casa de tu padre, contigo adentro.",
+   0.6
+  ],
+  [
+   "V1",
+   "novia",
+   "Tú no me amas, Sansón. Tienes un secreto, y no me lo dices.",
+   0.3
+  ],
+  [
+   "S5",
+   "sanson",
+   "Ni a mis padres se lo conté.",
+   0.4
+  ],
+  [
+   "N10",
+   "n1",
+   "Ella lloró todos los días de la fiesta. Y al séptimo, él habló.",
+   0.5
+  ],
+  [
+   "P3",
+   "principe",
+   "¿Qué hay más dulce que la miel? ¿Y qué hay más fuerte que un león?",
+   0.7
+  ],
+  [
+   "S6",
+   "sanson",
+   "Se lo dijiste.",
+   0.8
+  ],
+  [
+   "N11",
+   "n1",
+   "Pagó la apuesta, pero a su manera. Bajó a otra ciudad filistea, venció a treinta hombres y entregó sus ropas. Después volvió a la casa de sus padres, ardiendo de rabia, sin despedirse de su esposa.",
+   0.6
+  ],
+  [
+   "N12",
+   "n1",
+   "Recuerda esta escena. Una mujer que llora. Una pregunta que se repite. Y un hombre fuerte que no sabe decir que no. Va a volver a pasar.",
+   1.2
+  ],
+  [
+   "N13",
+   "n1",
+   "Con el tiempo se le pasó la rabia, y volvió con un cabrito de regalo.",
+   0.3
+  ],
+  [
+   "S7",
+   "sanson",
+   "Vengo a ver a mi esposa.",
+   0.3
+  ],
+  [
+   "F1",
+   "padre",
+   "Pensé que la odiabas. Se la di a tu amigo. Llévate a su hermana, que es más joven.",
+   0.4
+  ],
+  [
+   "S8",
+   "sanson",
+   "Esta vez, nadie podrá culparme por lo que voy a hacer.",
+   0.8
+  ],
+  [
+   "N14",
+   "n1",
+   "Soltó trescientas zorras con antorchas por los campos filisteos, y ardió la cosecha entera. Ellos respondieron con más fuego. Quemaron a su esposa y al padre de ella. Lo mismo que ella había intentado evitar.",
+   0.6
+  ],
+  [
+   "S9",
+   "sanson",
+   "Esto no termina aquí.",
+   0.9
+  ],
+  [
+   "N15",
+   "n1",
+   "Se escondió en una cueva. Y quienes vinieron a atraparlo fueron tres mil hombres de su propio pueblo.",
+   0.3
+  ],
+  [
+   "J1",
+   "juda",
+   "¿No ves que ellos nos gobiernan? Venimos a atarte y a entregarte.",
+   0.3
+  ],
+  [
+   "S10",
+   "sanson",
+   "Júrenme que no me matarán ustedes. Aten.",
+   1.2
+  ],
+  [
+   "N16",
+   "n1",
+   "Lo entregaron. Los filisteos corrieron hacia él gritando de alegría. Y las sogas cayeron de sus brazos como hilo quemado.",
+   5.0
+  ],
+  [
+   "N17",
+   "n1",
+   "Tomó del suelo la quijada de un burro. Y ese día, dice la Biblia, cayeron mil hombres.",
+   0.9
+  ],
+  [
+   "S11",
+   "sanson",
+   "Me diste esta victoria. ¿Y ahora voy a morir de sed?",
+   3.6
+  ],
+  [
+   "L1yt",
+   "n1",
+   "Si esta película te está gustando, suscríbete aquí abajo. Porque ahora aparece ella.",
+   1.2
+  ],
+  [
+   "L1sig",
+   "n1",
+   "Si esta película te está gustando, sígueme. Porque ahora aparece ella.",
+   1.2
+  ],
+  [
+   "N18",
+   "n2",
+   "Durante veinte años, Sansón guio a su pueblo. Pero tenía una debilidad, y sus enemigos la conocían. Una noche entró en Gaza a ver a una mujer. La noticia corrió por las calles.",
+   0.4
+  ],
+  [
+   "P4",
+   "principe",
+   "Silencio. Cuando amanezca, lo matamos.",
+   0.5
+  ],
+  [
+   "N19",
+   "n2",
+   "Él no esperó al amanecer. A medianoche abrazó las puertas de la ciudad, las arrancó con todo y postes, y se las llevó al hombro hasta la cima de un monte.",
+   3.4
+  ],
+  [
+   "N20",
+   "n2",
+   "Nadie podía encerrarlo. Hasta que se enamoró de Dalila.",
+   3.0
+  ],
+  [
+   "P5",
+   "principe",
+   "Averigua de dónde sale su fuerza. Cada uno de nosotros te dará mil cien piezas de plata.",
+   0.5
+  ],
+  [
+   "D1",
+   "dalila",
+   "¿Y qué le van a hacer?",
+   0.4
+  ],
+  [
+   "P6",
+   "principe",
+   "Eso no es asunto tuyo.",
+   1.8
+  ],
+  [
+   "D2",
+   "dalila",
+   "Sansón, dime tu secreto. ¿Con qué se te podría atar?",
+   0.4
+  ],
+  [
+   "S12",
+   "sanson",
+   "Con siete cuerdas frescas.",
+   0.8
+  ],
+  [
+   "D3",
+   "dalila",
+   "¡Sansón! ¡Los filisteos!",
+   2.4
+  ],
+  [
+   "D4",
+   "dalila",
+   "Te burlaste de mí. Dime la verdad.",
+   0.3
+  ],
+  [
+   "S13",
+   "sanson",
+   "Con sogas nuevas, que nadie haya usado.",
+   0.7
+  ],
+  [
+   "D5",
+   "dalila",
+   "¡Sansón! ¡Los filisteos!",
+   2.4
+  ],
+  [
+   "S14",
+   "sanson",
+   "Teje mis siete trenzas en tu telar.",
+   0.7
+  ],
+  [
+   "D6",
+   "dalila",
+   "¡Sansón! ¡Los filisteos!",
+   2.4
+  ],
+  [
+   "N21",
+   "n2",
+   "Tres veces le mintió. Tres veces ella intentó entregarlo. Y él se quedó. ¿Por qué no se fue?",
+   1.6
+  ],
+  [
+   "D7",
+   "dalila",
+   "Dices que me amas. Pero tu corazón no está conmigo.",
+   0.5
+  ],
+  [
+   "N22",
+   "n2",
+   "Ella insistió un día, y otro, y otro. Hasta que él se cansó de callar.",
+   0.6
+  ],
+  [
+   "S15",
+   "sanson",
+   "Nunca pasó navaja por mi cabeza. Soy de Dios desde antes de nacer. Si me cortaran el cabello, sería como cualquier hombre.",
+   2.4
+  ],
+  [
+   "D8",
+   "dalila",
+   "Vengan. Ahora sí me abrió el corazón. Y traigan la plata.",
+   8.0
+  ],
+  [
+   "D9",
+   "dalila",
+   "Sansón. Los filisteos.",
+   0.8
+  ],
+  [
+   "S16",
+   "sanson",
+   "Saldré como las otras veces.",
+   0.7
+  ],
+  [
+   "N23",
+   "n2",
+   "Y aquí está la frase más triste de toda la historia. Él no sabía que Dios ya se había apartado de él.",
+   6.0
+  ],
+  [
+   "N24",
+   "n2",
+   "Le quitaron la vista. Lo llevaron a Gaza, la misma ciudad que él había humillado, atado con cadenas de bronce. Y el hombre más fuerte del mundo dio vueltas a un molino, como un animal.",
+   3.2
+  ],
+  [
+   "P7",
+   "principe",
+   "¿Dónde está tu Dios ahora, Sansón?",
+   2.2
+  ],
+  [
+   "S17",
+   "sanson",
+   "Me diste todo. Y yo lo cambié por no estar solo.",
+   0.9
+  ],
+  [
+   "N25",
+   "n2",
+   "Pero hubo algo que nadie vigiló. En la oscuridad, día tras día, su cabello empezó a crecer.",
+   3.4
+  ],
+  [
+   "P8",
+   "principe",
+   "¡Nuestro dios nos entregó a Sansón! ¡Tráiganlo!",
+   0.8
+  ],
+  [
+   "N26",
+   "n2",
+   "Era la gran fiesta de los filisteos. Celebraban a Dagón, su dios, por haber vencido al hombre que quemó sus campos. El templo estaba repleto: hombres, mujeres y todos los príncipes. Y había unas tres mil personas solo en el techo, mirando cómo se burlaban de él.",
+   0.6
+  ],
+  [
+   "K2yt",
+   "n3",
+   "Si este video te está gustando, suscríbete ahora. Porque sus enemigos se están riendo, y Sansón todavía guarda un último golpe.",
+   1.2
+  ],
+  [
+   "K2sig",
+   "n3",
+   "Si este video te está gustando, sígueme ahora. Porque sus enemigos se están riendo, y Sansón todavía guarda un último golpe.",
+   1.2
+  ],
+  [
+   "S18",
+   "sanson",
+   "Llévame donde pueda tocar las columnas. Quiero apoyarme.",
+   0.3
+  ],
+  [
+   "C1",
+   "muchacho",
+   "Son estas dos, señor.",
+   0.4
+  ],
+  [
+   "S19",
+   "sanson",
+   "Vete, hijo. Corre.",
+   3.0
+  ],
+  [
+   "S20",
+   "sanson",
+   "Señor, acuérdate de mí. Dame fuerza, solo una vez más.",
+   4.6
+  ],
+  [
+   "S21",
+   "sanson",
+   "¡Que muera yo con ellos!",
+   9.0
+  ],
+  [
+   "N27",
+   "n2",
+   "Ese día venció a más enemigos que en toda su vida. Y le costó la suya. Sus hermanos bajaron a buscarlo. Lo llevaron a casa, y lo enterraron junto a su padre.",
+   2.0
+  ],
+  [
+   "N28",
+   "n2",
+   "Ahora sí. ¿Quién le cortó el cabello? No fue Dalila con sus manos. Ella lo durmió en sus rodillas, y llamó a un hombre para que lo hiciera. Pero el cabello nunca fue el verdadero secreto. Era la señal de una promesa. Su fuerza venía de Dios. Y cuando volvió a llamarlo, ciego y encadenado, Dios todavía lo escuchó.",
+   1.2
+  ],
+  [
+   "N29",
+   "n2",
+   "¿Quién tuvo más culpa? A, Dalila, por venderlo. B, Sansón, por quedarse. Escríbelo en los comentarios. Y envíale esta película por WhatsApp a alguien que crea que ya es tarde para volver a empezar. Compártela, porque todos conocemos a alguien que perdió su fuerza y todavía puede levantarse.",
+   0.9
+  ],
+  [
+   "N30",
+   "n2",
+   "En la próxima película, sus propios hermanos lo vendieron. Y años después, tuvieron que arrodillarse ante él. José, el soñador.",
+   0.5
+  ],
+  [
+   "L2yt",
+   "n3",
+   "Si este video te gustó, suscríbete, para que no te la pierdas.",
+   2.6
+  ],
+  [
+   "L2sig",
+   "n3",
+   "Si este video te gustó, sígueme, para que no te la pierdas.",
+   2.6
+  ]
+ ]
+}

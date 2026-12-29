@@ -1,6 +1,6 @@
 # SANSÓN: el secreto que lo destruyó
 
-**Estado:** guion APROBADO el 29 dic 2026, con hasta 920 créditos de Higgsfield y 10.000 de ElevenLabs. Narrador: Charly `aYGtzYH5cHWumdJ1TGA1`. No publicar sin el "sí" del usuario.
+**Estado:** guion APROBADO el 29 dic 2026, con hasta 920 créditos de Higgsfield y 10.000 de ElevenLabs. Narrador: El Faraón 4 `8mBRP99B2Ng2QwsJMFQl` (elegido por el usuario el 29 dic). No publicar sin el "sí" del usuario.
 **Título:** SANSÓN: el secreto que lo destruyó | Película bíblica en español
 **Formato:** horizontal 16:9, 10 a 12 min, YouTube de Fe Animada. Cine realista hecho con IA (rostros inventados, nunca de actores). Texto base: Jueces 13 al 16, contado con palabras propias.
 **Personajes:** Sansón (enorme, siete trenzas) · su madre · Manoa, su padre · la novia de Timnat · Dalila · el príncipe filisteo (villano frío) · un muchacho · el narrador.
