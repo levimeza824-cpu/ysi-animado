@@ -18,18 +18,19 @@ Capítulos:
 0:00 ¿Quién venció al más fuerte?
 0:38 La promesa del ángel
 1:56 El león de Timnat
-2:42 La boda y el acertijo
-4:11 Trescientas zorras
-4:42 Un hombre contra mil
-5:16 Las puertas de Gaza
-5:46 Dalila
-7:33 Le sacan los ojos
-8:01 El molino
-8:31 El templo de Dagón
-9:46 ¿Quién le cortó el cabello?
-10:30 Próxima película
+3:11 La boda y el acertijo
+4:40 Trescientas zorras
+5:16 Un hombre contra mil
+5:50 Las puertas de Gaza
+6:20 Dalila
+7:50 Las siete trenzas
+8:38 Le sacan los ojos
+9:26 La cárcel
+10:02 El templo de Dagón
+11:41 ¿Quién le cortó el cabello?
+12:21 Próxima película
 
-Basado en Jueces 13–16. Algunos diálogos son recreados. Imágenes y voces creadas con inteligencia artificial.
+Basado en Jueces 13–16. Algunos diálogos y detalles son recreados (por ejemplo, cómo le abre la boca al león). Imágenes y voces creadas con inteligencia artificial.
 #Sansón #PelículasBíblicas #HistoriasBíblicas #Biblia #Fe
 
 ## Facebook, TikTok e Instagram (video `out/Sanson_sig.mp4`)

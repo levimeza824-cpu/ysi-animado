@@ -1,0 +1,39 @@
+[Script Info]
+PlayResX: 1280
+PlayResY: 720
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,OutlineColour,BackColour,Bold,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,BorderStyle,Encoding
+Style: C,Cinzel,30,&H00B4DCF5,&H80101010,&H80000000,0,1.6,1,9,40,44,34,1,1
+[Events]
+Format: Layer,Start,End,Style,Text
+Dialogue: 0,0:00:56.60,0:01:01.00,C,{\fad(400,400)}Jueces 13:3-5
+Dialogue: 0,0:01:31.20,0:01:35.00,C,{\fad(400,400)}Jueces 13:20
+Dialogue: 0,0:02:22.54,0:02:27.04,C,{\fad(400,400)}Jueces 14:6
+Dialogue: 0,0:02:34.84,0:02:38.64,C,{\fad(400,400)}Jueces 14:6
+Dialogue: 0,0:02:49.60,0:02:53.20,C,{\fad(400,400)}Jueces 14:8
+Dialogue: 0,0:02:55.31,0:02:59.71,C,{\fad(400,400)}Jueces 14:9
+Dialogue: 0,0:03:25.21,0:03:29.71,C,{\fad(400,400)}Jueces 14:14
+Dialogue: 0,0:03:57.21,0:04:01.21,C,{\fad(400,400)}Jueces 14:19
+Dialogue: 0,0:04:40.72,0:04:45.22,C,{\fad(400,400)}Jueces 15:4-5
+Dialogue: 0,0:04:53.88,0:04:57.88,C,{\fad(400,400)}Jueces 15:6
+Dialogue: 0,0:05:21.57,0:05:26.97,C,{\fad(400,400)}Jueces 15:14
+Dialogue: 0,0:05:30.57,0:05:34.88,C,{\fad(400,400)}Jueces 15:15
+Dialogue: 0,0:05:37.38,0:05:42.38,C,{\fad(400,400)}Jueces 15:18-19
+Dialogue: 0,0:06:11.38,0:06:16.38,C,{\fad(400,400)}Jueces 16:3
+Dialogue: 0,0:06:27.27,0:06:31.38,C,{\fad(400,400)}Jueces 16:5
+Dialogue: 0,0:06:47.38,0:06:51.38,C,{\fad(400,400)}Jueces 16:9
+Dialogue: 0,0:06:57.77,0:07:01.77,C,{\fad(400,400)}Jueces 16:12
+Dialogue: 0,0:07:04.98,0:07:08.88,C,{\fad(400,400)}Jueces 16:14
+Dialogue: 0,0:07:42.53,0:07:45.63,C,{\fad(400,400)}Jueces 16:18
+Dialogue: 0,0:07:51.36,0:07:55.96,C,{\fad(400,400)}Jueces 16:19
+Dialogue: 0,0:08:02.56,0:08:06.96,C,{\fad(400,400)}Jueces 16:19
+Dialogue: 0,0:08:15.30,0:08:20.00,C,{\fad(400,400)}Jueces 16:20
+Dialogue: 0,0:09:11.75,0:09:15.15,C,{\fad(400,400)}Jueces 16:21
+Dialogue: 0,0:09:51.04,0:09:56.04,C,{\fad(400,400)}Jueces 16:22
+Dialogue: 0,0:10:22.34,0:10:27.64,C,{\fad(400,400)}Jueces 16:25
+Dialogue: 0,0:10:16.44,0:10:20.64,C,{\fad(400,400)}Jueces 16:27
+Dialogue: 0,0:10:52.73,0:10:56.33,C,{\fad(400,400)}Jueces 16:28
+Dialogue: 0,0:10:59.34,0:11:02.84,C,{\fad(400,400)}Jueces 16:29
+Dialogue: 0,0:11:06.22,0:11:09.52,C,{\fad(400,400)}Jueces 16:30
+Dialogue: 0,0:11:14.32,0:11:17.52,C,{\fad(400,400)}Jueces 16:30
+Dialogue: 0,0:11:29.92,0:11:33.92,C,{\fad(400,400)}Jueces 16:31

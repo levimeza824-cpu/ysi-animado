@@ -1,6 +1,6 @@
 """Escena añadida (29 dic): le quitan la vista a Sansón, sin mostrar la herida. Entra en el cuadro C0 y vuelve en C1.
 la usa escenas.py (escena O); cuadro(k,n) dibuja cualquier escena añadida"""
-import sys,subprocess,os,numpy as np
+import json,sys,subprocess,os,numpy as np
 import monta as M
 C0,C1=10878,10885          # 453,25 s y 453,54 s: el fundido de la lámpara al portón de Gaza
 #      clip  ini   fin   desde hasta (segundos del clip)
@@ -15,8 +15,9 @@ def letras():
     for s,sz,y in((LETR[3],46,M.H-138),(LETR[2],28,M.H-76)):
         f=M.fuente(sz);x=(M.W-f.getlength(s))/2;ImageDraw.Draw(sh).text((x,y),s,font=f,fill=(0,0,0,255),stroke_width=6,stroke_fill=(0,0,0,255));ImageDraw.Draw(im).text((x,y),s,font=f,fill=(252,238,208,255))
     o=sh.filter(ImageFilter.GaussianBlur(7));return np.asarray(Image.alpha_composite(Image.alpha_composite(o,o),im),np.float32)
+LAB={k:list(zip(*v)) for k,v in json.load(open('labios_n.json')).items()}   # segundo de la escena -> segundo del clip (dtw_n.py)
 def plano(q,t):
-    k,a,b,c,d=q;f=M.clip(k);u=float(np.clip(c+(t-a)/(b-a)*(d-c),0,(len(f)-1.01)/24))*24;j=int(u);w=u-j
+    k,a,b,c,d=q;f=M.clip(k);u=float(np.clip(np.interp(t,*LAB[k]) if k in LAB else c+(t-a)/(b-a)*(d-c),0,(len(f)-1.01)/24))*24;j=int(u);w=u-j
     return f[j].astype(np.float32) if w<.07 else f[j+1].astype(np.float32) if w>.93 else M.morph(f[j],f[j+1],w)
 IP={p[0]:i for i,p in enumerate(M.PL)}
 def crudo(n):

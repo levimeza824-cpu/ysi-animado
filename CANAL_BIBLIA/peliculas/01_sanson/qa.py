@@ -1,7 +1,7 @@
 """Revisa la película: cuadros quietos, repetidos, negros y tirones"""
 import subprocess,numpy as np,sys
 from concurrent.futures import ThreadPoolExecutor as P
-f=sys.argv[1];T=646
+f=sys.argv[1];T=757
 def g(a):
     x=np.frombuffer(subprocess.check_output(["ffmpeg","-v","error","-ss",str(a),"-t","80","-i",f,"-vf","scale=160:90:flags=area","-pix_fmt","gray","-f","rawvideo","-"]),np.uint8).reshape(-1,90,160).astype(np.float32)
     return a,np.abs(np.diff(x,axis=0)).mean((1,2)),x.mean((1,2))

@@ -1,5 +1,5 @@
-# Sansón: escenas para alargar la película (de ~11 a ~13:20)
-**Estado:** falta el "sí" del usuario (hasta 200 créditos de Higgsfield). Fuente: Jueces 13–16. Lo recreado va marcado con (R).
+# Sansón: escenas añadidas (de 10:46 a 12:37)
+**Estado:** HECHO el 29 dic 2026 (autorizó 200 créditos; usados unos 169). Lista única de escenas, planos y voces: `escenas.py`. Rehacer: `nuevas.sh`, `son.py yt|sig`, `srt.py`, `final.sh yt|sig`. En la pelea no usar las tomas de atardecer (d3) ni y4/y26: el león cerraba la boca después de partírsela; se usan y3 (hasta 3,85 s), y28 e y27, con la mandíbula caída. Fuente: Jueces 13–16. Lo recreado va marcado con (R).
 
 1. **La pelea con el león, completa (20 s, 14:5-6)** · pedido del usuario. a) el león lo tumba y ruedan en el polvo; b) Sansón lo abraza por atrás, el brazo en el cuello; c) muy cerca: las dos manos le agarran las mandíbulas y le abren la boca (R); d) contra el sol, da el último tirón y suena el crujido: la mandíbula se parte (R); e) el león cae y él respira, mirándose las manos.
    NARRADOR: "El león lo tiró al suelo. Sansón lo abrazó por detrás, y le abrió la boca con las manos. La Biblia dice que lo despedazó como quien despedaza un cabrito."
