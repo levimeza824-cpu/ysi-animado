@@ -162,3 +162,4 @@ CANAL_HISTORIA/caso_*/voice/antes/
 CANAL_HISTORIA/caso_*/vid/.*
 CANAL_HISTORIA/caso_*/fb/voice/*.wav
 CANAL_HISTORIA/caso_*/out/Premio.mp4
+ESPANOL/*/sound/mix.flac
