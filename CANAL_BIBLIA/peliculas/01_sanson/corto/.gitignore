@@ -1,0 +1,7 @@
+hojas/
+*.wav
+*.mp3
+*.npz
+*.log
+trozos/
+__pycache__/
