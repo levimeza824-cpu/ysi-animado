@@ -1,0 +1,2319 @@
+{
+"b0": [
+{
+"index": 1,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Low angle close-up of the Philistine prince (lean clean-shaven man with feathered bronze crown, dark blue robe and bronze scale collar) standing on the temple stairs at night, arm stretched toward the camera, calling to a huge laughing crowd, torches and smoke behind. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "02b573de-4002-4d0f-9cc3-cdb2a129a344"
+}
+]
+}
+},
+{
+"index": 2,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Extreme close-up profile of the blinded Samson (very short cropped hair, cloth over his eyes, bronze shackles) with his forehead against a cold stone column, breath visible, torch glow behind, crowd blurred far away. Keep exactly the same face, hair, beard and clothes as in the reference images. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "a6556796-0a4a-43b0-8e7b-0fd249ab5f53"
+},
+{
+"role": "image",
+"value": "6cd0ef90-6977-4d23-bd5e-aa1ac6848add"
+}
+]
+}
+},
+{
+"index": 3,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "medium",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Aerial wide shot of a column of Philistine soldiers with feathered helmets and round shields marching through golden wheat fields toward a small Israelite village at dawn. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects."
+}
+},
+{
+"index": 4,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "medium",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Philistine soldiers taking sacks of grain from frightened Israelite villagers at a mud-brick doorway, a child hides behind his grandmother, low handheld angle. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects."
+}
+},
+{
+"index": 5,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. The Israelite mother (blue head covering) alone at a stone well at dawn, looking sadly at children playing far away, clay jar in her hands, side view, shallow focus. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "898df651-5114-4f55-baa9-a5096bcdfa26"
+}
+]
+}
+},
+{
+"index": 6,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Over-the-shoulder view from behind the Israelite mother (blue head covering) standing in tall wheat, a strong golden light appearing between the wheat ahead, her clay jar slipping from her hand. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "898df651-5114-4f55-baa9-a5096bcdfa26"
+}
+]
+}
+},
+{
+"index": 7,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Medium close-up of the luminous messenger in pale linen in a wheat field, sun exactly behind his head, calm powerful eyes looking at the camera. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "05c54103-f4b9-407b-8eb1-ad5d122dd36a"
+}
+]
+}
+},
+{
+"index": 8,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Close-up of the Israelite mother (blue head covering) bathed in golden light, tears in her wide eyes, hand rising to her belly. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "898df651-5114-4f55-baa9-a5096bcdfa26"
+}
+]
+}
+},
+{
+"index": 9,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Wide low angle from inside the wheat: the luminous messenger in pale linen facing the Israelite mother (blue head covering) kneeling, huge dawn sky, sun rays between them. Keep exactly the same face, hair, beard and clothes as in the reference images. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "05c54103-f4b9-407b-8eb1-ad5d122dd36a"
+},
+{
+"role": "image",
+"value": "898df651-5114-4f55-baa9-a5096bcdfa26"
+}
+]
+}
+},
+{
+"index": 10,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. The Israelite mother (blue head covering) running toward the camera down a dirt path between olive trees, veil flying, overjoyed face. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "898df651-5114-4f55-baa9-a5096bcdfa26"
+}
+]
+}
+},
+{
+"index": 11,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Two-shot inside a small mud-brick house, the Israelite mother (blue head covering) facing the camera holding the hands of Manoah (the older farmer with grey beard) who is seen from behind, light from a small window. Keep exactly the same face, hair, beard and clothes as in the reference images. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "898df651-5114-4f55-baa9-a5096bcdfa26"
+},
+{
+"role": "image",
+"value": "81951ba7-916e-4c75-82c1-37be482df881"
+}
+]
+}
+},
+{
+"index": 12,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Manoah (the older farmer with grey beard) kneeling alone on a rocky hill at night under a sky full of stars, arms raised, seen from low behind. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "81951ba7-916e-4c75-82c1-37be482df881"
+}
+]
+}
+}
+],
+"b1": [
+{
+"index": 13,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Wide shot: the luminous messenger in pale linen walking through the wheat toward the Israelite mother (blue head covering) and Manoah (the older farmer with grey beard) who run to meet him, long shadows at sunrise. Keep exactly the same face, hair, beard and clothes as in the reference images. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "05c54103-f4b9-407b-8eb1-ad5d122dd36a"
+},
+{
+"role": "image",
+"value": "898df651-5114-4f55-baa9-a5096bcdfa26"
+},
+{
+"role": "image",
+"value": "81951ba7-916e-4c75-82c1-37be482df881"
+}
+]
+}
+},
+{
+"index": 14,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Close-up of Manoah (the older farmer with grey beard) looking up with humility at someone brighter than the sun, golden light on his face, beside a rough stone altar. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "81951ba7-916e-4c75-82c1-37be482df881"
+}
+]
+}
+},
+{
+"index": 15,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Low angle portrait of the luminous messenger in pale linen, wind in his hair, mysterious half smile, backlit by a blazing sun. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "05c54103-f4b9-407b-8eb1-ad5d122dd36a"
+}
+]
+}
+},
+{
+"index": 16,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "medium",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. A rough stone altar on a hill, a tall column of golden fire shooting up to heaven with the faint luminous silhouette of a robed man rising inside the flame, a peasant couple falling to the ground, wide shot. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects."
+}
+},
+{
+"index": 17,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Manoah (the older farmer with grey beard) on his knees on the ground, terrified, orange glow of fire on his face, looking up, dutch angle. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "81951ba7-916e-4c75-82c1-37be482df881"
+}
+]
+}
+},
+{
+"index": 18,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Close-up of the Israelite mother (blue head covering) kneeling, holding the shaking hand of Manoah (the older farmer with grey beard), calm wise face, warm glow. Keep exactly the same face, hair, beard and clothes as in the reference images. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "898df651-5114-4f55-baa9-a5096bcdfa26"
+},
+{
+"role": "image",
+"value": "81951ba7-916e-4c75-82c1-37be482df881"
+}
+]
+}
+},
+{
+"index": 19,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. The Israelite mother (blue head covering) by lamplight holding a newborn baby wrapped in linen, tiny hand grasping her finger, close and tender. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "898df651-5114-4f55-baa9-a5096bcdfa26"
+}
+]
+}
+},
+{
+"index": 20,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "medium",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. A strong ten-year-old Israelite boy with seven dark braids running free through a golden wheat field at sunset, laughing, seen from the side, wide lens. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects."
+}
+},
+{
+"index": 21,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Seen from behind at shoulder level: Samson (the huge muscular man with seven long dark braids and thick beard) as a young adult walking along a dusty road at sunrise, seven long braids swinging on his broad back. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 22,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. High angle: Samson (the huge muscular man with seven long dark braids and thick beard) walking down a hillside of vineyards toward a walled Philistine town with flat roofs, harsh sun. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 23,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Market street of a Philistine town: the Philistine bride (red dress, bronze headband) walking past colorful cloths looks back at Samson (the huge muscular man with seven long dark braids and thick beard), who stands still in the crowd staring at her. Keep exactly the same face, hair, beard and clothes as in the reference images. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+},
+{
+"role": "image",
+"value": "c4951db6-8547-4466-8d7f-8dc6c42ffdb0"
+}
+]
+}
+},
+{
+"index": 24,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Medium close-up of Samson (the huge muscular man with seven long dark braids and thick beard) at a rough wooden table in a peasant house, eager smile, window light. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+}
+],
+"b2": [
+{
+"index": 25,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Manoah (the older farmer with grey beard) standing up from the table indignant, one hand open, dark interior with window light, low angle. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "81951ba7-916e-4c75-82c1-37be482df881"
+}
+]
+}
+},
+{
+"index": 26,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Side profile close-up of Samson (the huge muscular man with seven long dark braids and thick beard) in a doorway, stubborn, bright exterior behind him. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 27,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Point of view of a predator hidden low among vine leaves, watching Samson (the huge muscular man with seven long dark braids and thick beard) walking alone on a dusty path, blurred leaves in the foreground. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 28,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "medium",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Extreme close-up of a real wild lion face snarling among vine leaves, golden eyes, dust in sunlight. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects."
+}
+},
+{
+"index": 29,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. A real lion leaping through the air toward Samson (the huge muscular man with seven long dark braids and thick beard), who braces with bare open hands, vineyards and flying dust, dramatic low side angle, moment before contact. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 30,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Silhouettes of Samson (the huge muscular man with seven long dark braids and thick beard) and a real lion wrestling inside a thick golden dust cloud at sunset, only shapes visible, epic wide low angle. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 31,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Samson (the huge muscular man with seven long dark braids and thick beard) kneeling exhausted in settling dust, looking at his own empty dusty open hands in amazement, close-up from above. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 32,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Samson (the huge muscular man with seven long dark braids and thick beard) walking again on the same vineyard path days later, stopping to look at something off-screen on the ground, bees flying in the sunlight. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 33,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "medium",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Macro shot of a glowing golden honeycomb inside dry weathered bones among vine leaves, bees crawling, honey shining in the sun. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects."
+}
+},
+{
+"index": 34,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Samson (the huge muscular man with seven long dark braids and thick beard) walking away eating a piece of honeycomb from his hands, honey on his fingers, private smile, vineyards at golden hour, front view. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 35,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "medium",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Aerial view of a Philistine village at night prepared for a wedding, hundreds of torches and lamps, long tables in a stone courtyard, people dancing. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects."
+}
+},
+{
+"index": 36,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. The Philistine bride (red dress, bronze headband) smiling in her wedding headdress of bronze discs among women with lamps, night, shallow focus. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "c4951db6-8547-4466-8d7f-8dc6c42ffdb0"
+}
+]
+}
+}
+],
+"b3": [
+{
+"index": 37,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Samson (the huge muscular man with seven long dark braids and thick beard) standing on a bench at a night wedding banquet, cup raised, laughing at thirty young Philistine men around the table, torchlight, low angle medium close-up. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 38,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Close-up of Samson (the huge muscular man with seven long dark braids and thick beard) leaning over the banquet table toward the camera, torch flames in the foreground, mischievous eyes. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 39,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. The Philistine prince (lean clean-shaven man with feathered bronze crown, dark blue robe and bronze scale collar) and two soldiers walking down a dark stone corridor toward the Philistine bride (red dress, bronze headband) who backs against the wall, long shadows. Keep exactly the same face, hair, beard and clothes as in the reference images. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "02b573de-4002-4d0f-9cc3-cdb2a129a344"
+},
+{
+"role": "image",
+"value": "c4951db6-8547-4466-8d7f-8dc6c42ffdb0"
+}
+]
+}
+},
+{
+"index": 40,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. The Philistine prince (lean clean-shaven man with feathered bronze crown, dark blue robe and bronze scale collar) speaking from behind close to the ear of the Philistine bride (red dress, bronze headband), her terrified face in the foreground, single torch, tight two-shot. Keep exactly the same face, hair, beard and clothes as in the reference images. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "02b573de-4002-4d0f-9cc3-cdb2a129a344"
+},
+{
+"role": "image",
+"value": "c4951db6-8547-4466-8d7f-8dc6c42ffdb0"
+}
+]
+}
+},
+{
+"index": 41,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Close-up of the Philistine bride (red dress, bronze headband) crying in a lamplit bedroom doorway, hands pressed to her chest, the blurred shoulder of Samson (the huge muscular man with seven long dark braids and thick beard) in the foreground. Keep exactly the same face, hair, beard and clothes as in the reference images. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "c4951db6-8547-4466-8d7f-8dc6c42ffdb0"
+},
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 42,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Samson (the huge muscular man with seven long dark braids and thick beard) sitting by a small window at night, uncomfortable, looking away, blue moonlight and warm lamp. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 43,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Samson (the huge muscular man with seven long dark braids and thick beard) seated, defeated, whispering into the ear of the Philistine bride (red dress, bronze headband) at dawn, her eyes open wide over his shoulder toward the camera. Keep exactly the same face, hair, beard and clothes as in the reference images. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+},
+{
+"role": "image",
+"value": "c4951db6-8547-4466-8d7f-8dc6c42ffdb0"
+}
+]
+}
+},
+{
+"index": 44,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. The Philistine prince (lean clean-shaven man with feathered bronze crown, dark blue robe and bronze scale collar) smiling triumphantly at the banquet table, holding a piece of honeycomb in front of his face, torchlight, young men laughing behind. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "02b573de-4002-4d0f-9cc3-cdb2a129a344"
+}
+]
+}
+},
+{
+"index": 45,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Close-up of Samson (the huge muscular man with seven long dark braids and thick beard) turning his head toward the Philistine bride (red dress, bronze headband) blurred behind him, his smile dying, torchlight on half of his face. Keep exactly the same face, hair, beard and clothes as in the reference images. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+},
+{
+"role": "image",
+"value": "c4951db6-8547-4466-8d7f-8dc6c42ffdb0"
+}
+]
+}
+},
+{
+"index": 46,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Samson (the huge muscular man with seven long dark braids and thick beard) walking furious through the night gate of a coastal walled city, only a powerful silhouette against torch smoke, soldiers turning in fear. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 47,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. A heap of fine colored robes thrown onto a banquet table knocking over cups, Samson (the huge muscular man with seven long dark braids and thick beard) standing behind it, faces of stunned young men, low table-level angle. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 48,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. The Philistine bride (red dress, bronze headband) alone in a doorway at dawn in her wedding dress looking at an empty road, seen from behind. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "c4951db6-8547-4466-8d7f-8dc6c42ffdb0"
+}
+]
+}
+}
+],
+"b4": [
+{
+"index": 49,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "medium",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Dreamlike dark shot: the silhouette of a veiled woman in red behind a thin curtain, one oil lamp, in front of her a huge man with long braids sits with his head bowed. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects."
+}
+},
+{
+"index": 50,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Samson (the huge muscular man with seven long dark braids and thick beard) seen from behind walking up a village street in bright midday sun toward a wooden door, carrying a small white baby goat in his arms, the goat looks at the camera over his shoulder. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 51,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. The nervous Philistine father (heavy, clean-shaven, ochre tunic) blocking the wooden door with his body, sweating, both palms up, midday sun. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "8558723b-03f0-4db6-9e30-f47311c57777"
+}
+]
+}
+},
+{
+"index": 52,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Low angle close-up of Samson (the huge muscular man with seven long dark braids and thick beard), face hardening with contained rage, white sky behind, wind in his braids. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 53,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "medium",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Dozens of foxes running at night through dry wheat fields carrying small burning torches on ropes trailing behind them, lines of fire spreading, low wide angle. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects."
+}
+},
+{
+"index": 54,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "medium",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Aerial view of vast wheat fields burning at night in long lines of fire, smoke, distant Philistine towns. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects."
+}
+},
+{
+"index": 55,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. The Philistine prince (lean clean-shaven man with feathered bronze crown, dark blue robe and bronze scale collar) on horseback at night with soldiers holding torches in front of a stone house, orange light on his cold face. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "02b573de-4002-4d0f-9cc3-cdb2a129a344"
+}
+]
+}
+},
+{
+"index": 56,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Back silhouette of Samson (the huge muscular man with seven long dark braids and thick beard) running up a hill and stopping, far below a single house burning in the night, no people visible. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 57,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Samson (the huge muscular man with seven long dark braids and thick beard) kneeling before grey ashes at dawn, ash falling like snow, face down then up to the camera, a burned bronze headband in his hand. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 58,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "medium",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Aerial shot of thousands of Israelite men with spears climbing a rocky gorge toward a cave, dusty light. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects."
+}
+},
+{
+"index": 59,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. The leader of Judah (black beard, brown cloak, rope) at the mouth of a cave with armed men behind him, holding thick new rope, ashamed, medium close-up. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "eda6c886-ed11-41e8-bf83-efdc8086bf07"
+}
+]
+}
+},
+{
+"index": 60,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Samson (the huge muscular man with seven long dark braids and thick beard) standing at the cave mouth stretching both wrists forward to the camera, calm, resigned, spears around him. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+}
+],
+"b5": [
+{
+"index": 61,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "medium",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. A huge wave of Philistine warriors with feathered helmets and round shields running and shouting toward the camera across a dusty plain, low angle. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects."
+}
+},
+{
+"index": 62,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Extreme close-up of thick ropes around the powerful forearms of Samson (the huge muscular man with seven long dark braids and thick beard) snapping apart, fibers and dust exploding, backlit. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 63,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Samson (the huge muscular man with seven long dark braids and thick beard) in the center of a circle of charging warriors, a ring of dust bursting outward, round shields flying in the air, high wide angle, no wounds. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 64,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Low ground-level close-up: the hand of Samson (the huge muscular man with seven long dark braids and thick beard) grabbing a dry white donkey jawbone from the dust, warriors blurred behind. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 65,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Epic silhouette of Samson (the huge muscular man with seven long dark braids and thick beard) raising a jawbone against a huge red sun, dust clouds, silhouettes of an army fleeing in the distance. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 66,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Samson (the huge muscular man with seven long dark braids and thick beard) on his knees in an empty dusty valley at sunset, cracked lips, dusty face looking at the sky, close-up from above. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 67,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Clear water bursting out of a cracked rock hollow, Samson (the huge muscular man with seven long dark braids and thick beard) catching it with both hands and drinking, drops sparkling in the last sun, close low angle. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 68,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Delilah (the woman in the dark red dress and red veil) seen from behind walking through hanging red cloths toward the sunset over a green valley, mysterious. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "d88a1ed9-41c1-47fc-9ef5-1bb94c63cb17"
+}
+]
+}
+},
+{
+"index": 69,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Delilah (the woman in the dark red dress and red veil) turning her face over her shoulder toward the camera, red veil in the wind, sunset light, deep eyes, close-up. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "d88a1ed9-41c1-47fc-9ef5-1bb94c63cb17"
+}
+]
+}
+},
+{
+"index": 70,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Samson (the huge muscular man with seven long dark braids and thick beard) with a hood entering through enormous wooden city gates of Gaza at night, guards with torches looking at him. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 71,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "medium",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. A frightened messenger running through narrow night alleys of an ancient coastal city, torches, people whispering at windows. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects."
+}
+},
+{
+"index": 72,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "medium",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Soldiers with feathered helmets silently closing huge wooden city gates and lowering a heavy bar at night, low angle. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects."
+}
+}
+],
+"b6": [
+{
+"index": 73,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. The Philistine prince (lean clean-shaven man with feathered bronze crown, dark blue robe and bronze scale collar) crouching in the shadow of the city wall with soldiers, finger on his lips, moonlight. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "02b573de-4002-4d0f-9cc3-cdb2a129a344"
+}
+]
+}
+},
+{
+"index": 74,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Samson (the huge muscular man with seven long dark braids and thick beard) at midnight pressing his chest and wide open arms against gigantic wooden city gates, moonlight, seen from the side. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 75,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Gigantic wooden gates being torn out of the stone wall with their posts by Samson (the huge muscular man with seven long dark braids and thick beard), stones and dust exploding, low angle. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 76,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Samson (the huge muscular man with seven long dark braids and thick beard) carrying two gigantic wooden city gates with posts on his shoulders up a steep hill at night, huge full moon behind him, epic wide shot. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 77,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. The Philistine prince (lean clean-shaven man with feathered bronze crown, dark blue robe and bronze scale collar) and his soldiers standing open-mouthed at a broken city gateway, looking up at a far hill, moonlight, frontal shot. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "02b573de-4002-4d0f-9cc3-cdb2a129a344"
+}
+]
+}
+},
+{
+"index": 78,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Samson (the huge muscular man with seven long dark braids and thick beard) and Delilah (the woman in the dark red dress and red veil) sitting on a hill above a green valley at red sunset, fully dressed, looking at each other and smiling, side view. Keep exactly the same face, hair, beard and clothes as in the reference images. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+},
+{
+"role": "image",
+"value": "d88a1ed9-41c1-47fc-9ef5-1bb94c63cb17"
+}
+]
+}
+},
+{
+"index": 79,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "medium",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Heavy leather bags of silver dropped one after another onto a dark wooden table by lamplight, coins spilling, hands with bronze rings, table-level close-up. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects."
+}
+},
+{
+"index": 80,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. The Philistine prince (lean clean-shaven man with feathered bronze crown, dark blue robe and bronze scale collar) leaning over a table with bags of silver in a lamplit room, seductive and cold, looking at someone across the table. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "02b573de-4002-4d0f-9cc3-cdb2a129a344"
+}
+]
+}
+},
+{
+"index": 81,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Delilah (the woman in the dark red dress and red veil) by lamplight touching a silver coin on the table with one finger, uneasy eyes looking up. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "d88a1ed9-41c1-47fc-9ef5-1bb94c63cb17"
+}
+]
+}
+},
+{
+"index": 82,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Delilah (the woman in the dark red dress and red veil) alone looking at the silver on the table, then toward a door with light, conflicted, side close-up. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "d88a1ed9-41c1-47fc-9ef5-1bb94c63cb17"
+}
+]
+}
+},
+{
+"index": 83,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Delilah (the woman in the dark red dress and red veil) sitting beside Samson (the huge muscular man with seven long dark braids and thick beard) by lamplight, fully dressed, holding one of his braids between her fingers, charming smile. Keep exactly the same face, hair, beard and clothes as in the reference images. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "d88a1ed9-41c1-47fc-9ef5-1bb94c63cb17"
+},
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 84,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Samson (the huge muscular man with seven long dark braids and thick beard) reclining on cushions by lamplight with a playful smile, looking at the blurred Delilah (the woman in the dark red dress and red veil). Keep exactly the same face, hair, beard and clothes as in the reference images. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+},
+{
+"role": "image",
+"value": "d88a1ed9-41c1-47fc-9ef5-1bb94c63cb17"
+}
+]
+}
+}
+],
+"b7": [
+{
+"index": 85,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Samson (the huge muscular man with seven long dark braids and thick beard) standing up in a dark room as seven fresh cords snap from his arms and chest, lamp light, dust, low angle. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 86,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Close-up of Delilah (the woman in the dark red dress and red veil) hurt and angry, turned three quarters, lamplight on her tears. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "d88a1ed9-41c1-47fc-9ef5-1bb94c63cb17"
+}
+]
+}
+},
+{
+"index": 87,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Samson (the huge muscular man with seven long dark braids and thick beard) eating grapes by a window at night, amused, looking sideways. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 88,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Samson (the huge muscular man with seven long dark braids and thick beard) breaking thick new ropes with one pull in a lamplit room while soldiers hidden in the shadows of a doorway step back in fear, wide dramatic angle. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 89,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Samson (the huge muscular man with seven long dark braids and thick beard) lying sleepy, his long braids spread over a wooden weaving loom, Delilah (the woman in the dark red dress and red veil) seated behind the loom. Keep exactly the same face, hair, beard and clothes as in the reference images. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+},
+{
+"role": "image",
+"value": "d88a1ed9-41c1-47fc-9ef5-1bb94c63cb17"
+}
+]
+}
+},
+{
+"index": 90,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Samson (the huge muscular man with seven long dark braids and thick beard) standing up violently tearing a whole wooden weaving loom out of the floor with his braids woven in the cloth, wood splinters, low angle. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 91,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Samson (the huge muscular man with seven long dark braids and thick beard) standing at an open door at night with the road and freedom outside, looking back into the warm room, seen from outside. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 92,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Samson (the huge muscular man with seven long dark braids and thick beard) sitting down again beside Delilah (the woman in the dark red dress and red veil), placing his head on her shoulder, sad beautiful lamplight, seen through a doorway. Keep exactly the same face, hair, beard and clothes as in the reference images. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+},
+{
+"role": "image",
+"value": "d88a1ed9-41c1-47fc-9ef5-1bb94c63cb17"
+}
+]
+}
+},
+{
+"index": 93,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Delilah (the woman in the dark red dress and red veil) crying with her back to Samson (the huge muscular man with seven long dark braids and thick beard), her face toward the camera in the foreground, he blurred behind, single lamp. Keep exactly the same face, hair, beard and clothes as in the reference images. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "d88a1ed9-41c1-47fc-9ef5-1bb94c63cb17"
+},
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 94,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Close-up of Samson (the huge muscular man with seven long dark braids and thick beard) exhausted at night, eyes closed, rain behind the window, then opening his eyes defeated. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 95,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Intimate close-up of Samson (the huge muscular man with seven long dark braids and thick beard) by one lamp, holding one of his seven braids in his hand and looking at it, honest tired eyes. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 96,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Extreme close-up of Delilah (the woman in the dark red dress and red veil)'s face half in shadow, she understands the truth, one tear, lamp reflected in her eyes. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "d88a1ed9-41c1-47fc-9ef5-1bb94c63cb17"
+}
+]
+}
+}
+],
+"b8": [
+{
+"index": 97,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Delilah (the woman in the dark red dress and red veil) at a half-open door at night whispering to a feathered shadow outside, one side of her face lit. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "d88a1ed9-41c1-47fc-9ef5-1bb94c63cb17"
+}
+]
+}
+},
+{
+"index": 98,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Samson (the huge muscular man with seven long dark braids and thick beard) deeply asleep with his head on the knees of Delilah (the woman in the dark red dress and red veil), fully dressed, his seven braids spread over her red dress, overhead shot. Keep exactly the same face, hair, beard and clothes as in the reference images. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+},
+{
+"role": "image",
+"value": "d88a1ed9-41c1-47fc-9ef5-1bb94c63cb17"
+}
+]
+}
+},
+{
+"index": 99,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "medium",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. The big shadow of an unknown man holding a bronze razor cast on a stone wall by lamplight, the blade glinting in the foreground. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects."
+}
+},
+{
+"index": 100,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "medium",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. A single long dark braid falling in slow motion through lamplight toward a stone floor, dust particles, black background. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects."
+}
+},
+{
+"index": 101,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Close-up of Delilah (the woman in the dark red dress and red veil) leaning down to whisper to a sleeping man with very short cropped hair, lamplight, guilty eyes. Keep exactly the same face, hair, beard and clothes as in the reference images. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "d88a1ed9-41c1-47fc-9ef5-1bb94c63cb17"
+},
+{
+"role": "image",
+"value": "a6556796-0a4a-43b0-8e7b-0fd249ab5f53"
+}
+]
+}
+},
+{
+"index": 102,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. The strong bearded man of the reference but WITHOUT blindfold and WITHOUT shackles, eyes open, very short cropped hair, sitting up confident on a bed of cushions, lamplight, ropes around his arms. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "a6556796-0a4a-43b0-8e7b-0fd249ab5f53"
+}
+]
+}
+},
+{
+"index": 103,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. The strong bearded man of the reference WITHOUT blindfold, eyes open, very short cropped hair, arms tied with rope, straining with all his strength, shocked face, lamplight, low angle. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "a6556796-0a4a-43b0-8e7b-0fd249ab5f53"
+}
+]
+}
+},
+{
+"index": 104,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Delilah (the woman in the dark red dress and red veil) turning her face away to the wall, clutching a bag of silver, soldiers' torchlight and shadows moving behind her. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "d88a1ed9-41c1-47fc-9ef5-1bb94c63cb17"
+}
+]
+}
+},
+{
+"index": 105,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "medium",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. A single oil lamp on a stone table going out, smoke rising in blue darkness, silver coins and a cut braid beside it. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects."
+}
+},
+{
+"index": 106,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. The blinded Samson (very short cropped hair, cloth over his eyes, bronze shackles) led in heavy bronze chains through the ruined gateway of Gaza between a mocking crowd at dusk, seen from the front, dusty. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "a6556796-0a4a-43b0-8e7b-0fd249ab5f53"
+}
+]
+}
+},
+{
+"index": 107,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. The blinded Samson (very short cropped hair, cloth over his eyes, bronze shackles) pushing the wooden beam of a huge stone mill in a dark underground prison, blue light from above, dust of flour in the air, wide high angle. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "a6556796-0a4a-43b0-8e7b-0fd249ab5f53"
+}
+]
+}
+},
+{
+"index": 108,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "medium",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Extreme close-up of a rough millstone grinding wheat, flour falling, bare feet and chains passing behind in blue light. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects."
+}
+}
+],
+"b9": [
+{
+"index": 109,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. The Philistine prince (lean clean-shaven man with feathered bronze crown, dark blue robe and bronze scale collar) laughing behind the iron bars of a prison, torch in his hand, looking down, face crossed by shadows of the bars. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "02b573de-4002-4d0f-9cc3-cdb2a129a344"
+}
+]
+}
+},
+{
+"index": 110,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. The blinded Samson (very short cropped hair, cloth over his eyes, bronze shackles) sitting alone against a wet stone wall, head down then lifted toward a ray of light, blue darkness, close-up. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "a6556796-0a4a-43b0-8e7b-0fd249ab5f53"
+}
+]
+}
+},
+{
+"index": 111,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "medium",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. A dark stone prison cell with a sunbeam from a high window moving across the wall like passing days, scratched marks, a sleeping guard. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects."
+}
+},
+{
+"index": 112,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Macro shot from behind of the short dark hair of the blinded Samson (very short cropped hair, cloth over his eyes, bronze shackles) growing, rim-lit by a golden ray of light, dust particles. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "a6556796-0a4a-43b0-8e7b-0fd249ab5f53"
+}
+]
+}
+},
+{
+"index": 113,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. The blinded Samson (very short cropped hair, cloth over his eyes, bronze shackles) slowly touching his own short hair with his chained hand and lifting his face into a ray of golden light, medium close-up. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "a6556796-0a4a-43b0-8e7b-0fd249ab5f53"
+}
+]
+}
+},
+{
+"index": 114,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. The Philistine prince (lean clean-shaven man with feathered bronze crown, dark blue robe and bronze scale collar) with both arms raised on a platform before a giant stone idol, huge crowd below, fire bowls, low angle. Keep exactly the same face, hair, beard and clothes as in the reference images. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "02b573de-4002-4d0f-9cc3-cdb2a129a344"
+},
+{
+"role": "image",
+"value": "6cd0ef90-6977-4d23-bd5e-aa1ac6848add"
+}
+]
+}
+},
+{
+"index": 115,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "medium",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Exterior at night of a massive Iron Age Philistine temple, low wide building of stone and cedar beams with a flat roof packed with people holding torches, crowds entering, sea behind, aerial view. Not Greek, no marble, no pediment. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects."
+}
+},
+{
+"index": 116,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Giant stone idol of Dagon with fire bowls and thick smoke, dancers and people raising cups in front of it, view from the ground. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "6cd0ef90-6977-4d23-bd5e-aa1ac6848add"
+}
+]
+}
+},
+{
+"index": 117,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "medium",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. View from below of hundreds of people leaning over the edge of a roof opening in a dark temple, laughing and pointing down, torches, night sky behind. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects."
+}
+},
+{
+"index": 118,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "medium",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Laughing Philistine nobles with cups and feathered headdresses pointing at someone off-screen, distorted by heat haze, handheld close shots. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects."
+}
+},
+{
+"index": 119,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Frontal close-up of the blinded Samson (very short cropped hair, cloth over his eyes, bronze shackles) standing calm among blurred laughing people, a slight determined change in his mouth, hot light. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "a6556796-0a4a-43b0-8e7b-0fd249ab5f53"
+}
+]
+}
+},
+{
+"index": 120,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Blind Samson and the boy who guides him, and the great temple hall: close two-shot, the big blindfolded man with short hair leaning down toward the ear of the boy, noisy temple blurred behind. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "cec2125e-8355-48f0-a86e-7d4ce0eab0a9"
+}
+]
+}
+}
+],
+"b10": [
+{
+"index": 121,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Blind Samson and the boy who guides him, and the great temple hall: the boy looking up and placing the big hand of the blindfolded man on an enormous stone column, close-up on the boy. Keep exactly the same face, hair, beard and clothes as in the reference images. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "cec2125e-8355-48f0-a86e-7d4ce0eab0a9"
+},
+{
+"role": "image",
+"value": "6cd0ef90-6977-4d23-bd5e-aa1ac6848add"
+}
+]
+}
+},
+{
+"index": 122,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. The blinded Samson (very short cropped hair, cloth over his eyes, bronze shackles) bending his face down with a tender expression, stone column beside him, torch glow, close-up. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "a6556796-0a4a-43b0-8e7b-0fd249ab5f53"
+}
+]
+}
+},
+{
+"index": 123,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. The boy of the reference running away between the legs of the laughing crowd toward a bright doorway, looking back once, low angle. Keep exactly the same face, hair, beard and clothes as in the reference images. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "cec2125e-8355-48f0-a86e-7d4ce0eab0a9"
+},
+{
+"role": "image",
+"value": "6cd0ef90-6977-4d23-bd5e-aa1ac6848add"
+}
+]
+}
+},
+{
+"index": 124,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. The blinded Samson (very short cropped hair, cloth over his eyes, bronze shackles) standing between two enormous stone columns, arms open, a palm on each one, face lifted, ray of light from above, medium close-up. Keep exactly the same face, hair, beard and clothes as in the reference images. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "a6556796-0a4a-43b0-8e7b-0fd249ab5f53"
+},
+{
+"role": "image",
+"value": "6cd0ef90-6977-4d23-bd5e-aa1ac6848add"
+}
+]
+}
+},
+{
+"index": 125,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. A crack racing up an enormous stone column, dust pouring, looking straight up from the base. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "6cd0ef90-6977-4d23-bd5e-aa1ac6848add"
+}
+]
+}
+},
+{
+"index": 126,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Low angle close-up of the blinded Samson (very short cropped hair, cloth over his eyes, bronze shackles) pushing two enormous cracking columns apart with all his strength, mouth open shouting, dust and light. Keep exactly the same face, hair, beard and clothes as in the reference images. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "a6556796-0a4a-43b0-8e7b-0fd249ab5f53"
+},
+{
+"role": "image",
+"value": "6cd0ef90-6977-4d23-bd5e-aa1ac6848add"
+}
+]
+}
+},
+{
+"index": 127,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. The two giant columns breaking and the roof beams coming down in a huge cloud of dust inside the temple, fire bowls falling, wide shot, no people visible. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "6cd0ef90-6977-4d23-bd5e-aa1ac6848add"
+}
+]
+}
+},
+{
+"index": 128,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "medium",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Exterior night view of a massive low flat-roofed stone temple collapsing inward in an enormous cloud of dust above an ancient coastal city, sea and stormy sky. Not Greek, no marble, no pediment. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects."
+}
+},
+{
+"index": 129,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "medium",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Silent shot after the collapse: dust floating in a single ray of moonlight over broken stones and a broken bronze chain, no people. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects."
+}
+},
+{
+"index": 130,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "medium",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Dawn over the ruins of an ancient temple, six Israelite men walking with donkeys through the dust toward the stones, wide shot. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects."
+}
+},
+{
+"index": 131,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "medium",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Israelite men in mourning carrying a body fully wrapped in white linen on a wooden stretcher along a mountain road at golden light, dignified, seen from behind. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects."
+}
+},
+{
+"index": 132,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "medium",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. An old hillside tomb with stones at sunset, Israelite family standing with heads bowed, wheat field below, peaceful wide shot. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects."
+}
+}
+],
+"b11": [
+{
+"index": 133,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. The blinded Samson (very short cropped hair, cloth over his eyes, bronze shackles) kneeling alone in darkness with a powerful ray of golden light falling on him from above, chains on the floor, wide shot. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "a6556796-0a4a-43b0-8e7b-0fd249ab5f53"
+}
+]
+}
+},
+{
+"index": 134,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Symmetrical dark portrait of Delilah (the woman in the dark red dress and red veil) looking at the camera, silver coins falling in front of her on the left side, right side of the frame empty and black. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "d88a1ed9-41c1-47fc-9ef5-1bb94c63cb17"
+}
+]
+}
+},
+{
+"index": 135,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "high",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Symmetrical dark portrait of Samson (the huge muscular man with seven long dark braids and thick beard) looking at the camera, serious, on the right side, left side of the frame empty and black. Keep exactly the same face, hair, beard and clothes as in the reference image. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects.",
+"medias": [
+{
+"role": "image",
+"value": "031885d3-5614-42cc-82c6-589e6af432c4"
+}
+]
+}
+},
+{
+"index": 136,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "medium",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. A lone tired man sitting on the edge of a cliff before dawn, seen from behind, a small light growing on the horizon, epic landscape. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects."
+}
+},
+{
+"index": 137,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "medium",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Wide sunrise over a valley of golden wheat with a path leading to the light, birds flying. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects."
+}
+},
+{
+"index": 138,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "medium",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. View from the bottom of a dark dry well looking up: a circle of bright sky with the silhouettes of ten men leaning over the edge. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects."
+}
+},
+{
+"index": 139,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "medium",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. A beautiful coat of many colors thrown onto the sand, silver coins falling on it, desert caravan with camels behind, low close-up. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects."
+}
+},
+{
+"index": 140,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "medium",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. A powerful young Egyptian governor in white linen and a gold collar, seen from behind on a throne platform, ten bearded men in dusty robes kneeling before him in a grand Egyptian hall, sunbeams. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects."
+}
+},
+{
+"index": 141,
+"params": {
+"model": "gpt_image_2_6",
+"quality": "medium",
+"resolution": "1k",
+"aspect_ratio": "16:9",
+"use_case": "film_story",
+"prompt": "Photorealistic cinematic film still, wide 16:9, shot on 35mm film with natural film grain, epic biblical drama, ancient Near East around 1100 BC, realistic skin and fabrics, dramatic natural light. Close-up of a young Egyptian governor with tears in his eyes, gold collar, warm light, adult man about 30, invented face. Fictional invented faces, only adults unless a child is mentioned, modest clothing. Correct anatomy, exactly two arms and two legs per person. No wounds, no blood, no text, no letters, no modern objects."
+}
+}
+]
+}

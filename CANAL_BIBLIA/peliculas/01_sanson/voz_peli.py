@@ -101,4 +101,4 @@ for a, x in sig:   # versión "Sígueme": quita la frase de YouTube y pone la ot
     i = int(a*SR); z[i:i+len(x)] += x[:len(z)-i]
 wavfile.write(V("voice_sig48.wav"), SR, (np.clip(z, -.98, .98)*32767).astype(np.int16))
 json.dump(dict(lineas=SIG, words=wsig), open(V("sig.json"), "w"), ensure_ascii=False)
-print("TOTAL", round(t, 2)); print(" ".join(f"{l[0]}:{l[1]:.2f}-{l[2]:.2f}" for l in lines)); print(" ".join(f"{w['text']}@{w['start']:.1f}" for w in words))
+json.dump(round(t,2), open(V("total.json"), "w")); print("TOTAL", round(t, 2)); print(" ".join(f"{l[0]}:{l[1]:.2f}-{l[2]:.2f}" for l in lines)); print(" ".join(f"{w['text']}@{w['start']:.1f}" for w in words))

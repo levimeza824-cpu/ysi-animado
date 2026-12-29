@@ -34,8 +34,8 @@ L={
 "M3":[("c8",4,"MO","Close-up of {M} kneeling, holding the shaking hand of {O}, calm wise face, warm glow","She speaks serenely and squeezes his hand, slow push-in","habla","the woman")],
 "N5":[("c9",4,"M","{M} by lamplight holding a newborn baby wrapped in linen, tiny hand grasping her finger, close and tender","The baby moves his little hand, she smiles crying, lamp flickers, gentle orbit"),
 ("d0",5,"","A strong ten-year-old Israelite boy with seven dark braids running free through a golden wheat field at sunset, laughing, seen from the side, wide lens","The boy runs, braids flying, tracking shot beside him, sun flares")],
-"N5B":[("d1",3.4,"S","Seen from behind at shoulder level: {S} as a young adult walking along a dusty road at sunrise, seven long braids swinging on his broad back","He walks with power, braids swinging, steadicam follows close behind"),
-("d1b",3.2,"S","Extreme close-up of the dark intense eyes of {S}, one braid crossing his face, hard sunlight","His eyes turn slowly to the side and narrow, wind moves the braid, slow push-in")],
+"N5B":[("d1",3.4,"S","Seen from behind at shoulder level: {S} as a young adult walking along a dusty road at sunrise, seven long braids swinging on his broad back","He walks with power, braids swinging, steadicam follows close behind")
+],
 "N6":[("d2",3.6,"S","High angle: {S} walking down a hillside of vineyards toward a walled Philistine town with flat roofs, harsh sun","He strides down the path, birds fly up, drone descends behind him"),
 ("d2b",3.6,"SV","Market street of a Philistine town: {V} walking past colorful cloths looks back at {S}, who stands still in the crowd staring at her","She glances back and smiles shyly, he stands still while people cross, camera slides behind hanging cloths")],
 "S2":[("d4",3.6,"S","Medium close-up of {S} at a rough wooden table in a peasant house, eager smile, window light","He speaks with excitement, leaning forward, slow orbit","habla","the man with braids")],
@@ -86,9 +86,9 @@ L={
 ("i7",3.6,"S","Clear water bursting out of a cracked rock hollow, {S} catching it with both hands and drinking, drops sparkling in the last sun, close low angle","Water gushes, he drinks and wets his face laughing with relief, splashes toward the camera")],
 "L1yt":[("i8",3.6,"D","{D} seen from behind walking through hanging red cloths toward the sunset over a green valley, mysterious","She walks slowly touching the cloths, they move in the wind, camera follows through the fabrics"),
 ("i9",3.8,"D","{D} turning her face over her shoulder toward the camera, red veil in the wind, sunset light, deep eyes, close-up","She turns slowly and looks straight at the camera with an enigmatic look, veil flies")],
-"N18":[("j1",3.4,"S","{S}, older with some grey in his beard, seated on a stone under a big tree judging a dispute, Israelite people around listening","He speaks and gestures, people nod, leaves move, slow orbit"),
-("j2",3.3,"S","{S} with a hood entering through enormous wooden city gates of Gaza at night, guards with torches looking at him","He walks through the gate, a guard turns to look, camera follows from behind"),
+"N18":[("j2",3.8,"S","{S} with a hood entering through enormous wooden city gates of Gaza at night, guards with torches looking at him","He walks through the gate, a guard turns to look, camera follows from behind"),
 
+("j3",2.9,"","A frightened messenger running through narrow night alleys of an ancient coastal city, torches, people whispering at windows","He runs, people open shutters and whisper, handheld chase"),
 ("j4",3.6,"","Soldiers with feathered helmets silently closing huge wooden city gates and lowering a heavy bar at night, low angle","The great gates close with dust, the bar falls into place, slow push-in")],
 "P4":[("j5",3.3,"P","{P} crouching in the shadow of the city wall with soldiers, finger on his lips, moonlight","He whispers to his soldiers, eyes on the gate, slow lateral slide","habla","the prince with feathers")],
 "N19":[("j6",3.2,"S","{S} at midnight pressing his chest and wide open arms against gigantic wooden city gates, moonlight, seen from the side","He pushes, muscles tense, dust falls from the hinges, wood trembles, slow push-in"),
@@ -111,8 +111,7 @@ L={
 "N21":[("l7",3,"S","{S} standing at an open door at night with the road and freedom outside, looking back into the warm room, seen from outside","He looks at the road, hesitates, and slowly closes the door from inside, camera pulls back"),
 ("l8",3,"SD","{S} sitting down again beside {D}, placing his head on her shoulder, sad beautiful lamplight, seen through a doorway","He sits and leans his head, she stares at the camera without smiling, slow push-in")],
 "D7":[("l9",4.5,"DS","{D} crying with her back to {S}, her face toward the camera in the foreground, he blurred behind, single lamp","She speaks crying without looking at him, a tear falls, slow push-in","habla","the woman in red")],
-"N22":[("m3",3.2,"DS","{D} pleading and pulling the arm of {S} who covers his ears with his hands, daylight through shutters","She insists, he shakes his head tired, light moves across the wall, handheld"),
-("m4",3.1,"S","Close-up of {S} exhausted at night, eyes closed, rain behind the window, then opening his eyes defeated","He opens his eyes slowly and lifts his face, rain falls behind, slow push-in")],
+"N22":[("m4",3.1,"S","Close-up of {S} exhausted at night, eyes closed, rain behind the window, then opening his eyes defeated","He opens his eyes slowly and lifts his face, rain falls behind, slow push-in")],
 "S15":[("m5",7.9,"S","Intimate close-up of {S} by one lamp, holding one of his seven braids in his hand and looking at it, honest tired eyes","He confesses slowly, looks at the braid, then up, very slow push-in","habla","the man with braids"),
 ("m2",2.6,"D","Extreme close-up of {D}'s face half in shadow, she understands the truth, one tear, lamp reflected in her eyes","Her eyes widen slightly, she stops breathing, lamp light trembles, very slow push-in")],
 "D8":[("m6",4.4,"D","{D} at a half-open door at night whispering to a feathered shadow outside, one side of her face lit","She whispers coldly through the door gap, looks back over her shoulder, slow slide","habla","the woman in red"),
@@ -126,7 +125,6 @@ L={
 ("o7",3.6,"D","{D} turning her face away to the wall, clutching a bag of silver, soldiers' torchlight and shadows moving behind her","She closes her eyes and turns away, shadows struggle on the wall, slow push-in"),
 ("o8",3.4,"","A single oil lamp on a stone table going out, smoke rising in blue darkness, silver coins and a cut braid beside it","The flame trembles and dies, smoke curls up, slow pull back")],
 "N24":[("p01",4,"C","{C} led in heavy bronze chains through the ruined gateway of Gaza between a mocking crowd at dusk, seen from the front, dusty","He walks slowly, the crowd points and laughs, chains swing, camera moves back in front"),
-("p02",3.6,"","Heavy bronze prison door with bars closing in a dark stone corridor, a beam of light narrowing on the floor","The door swings shut, the light beam disappears, slow push-in"),
 ("p03",4.2,"C","{C} pushing the wooden beam of a huge stone mill in a dark underground prison, blue light from above, dust of flour in the air, wide high angle","He walks in circles pushing the heavy mill, the stone turns, flour dust floats, camera orbits above"),
 ("p04",4.3,"","Extreme close-up of a rough millstone grinding wheat, flour falling, bare feet and chains passing behind in blue light","The stone turns heavily, grain breaks, chained feet pass, low macro slide")],
 "P7":[("p05",2.9,"P","{P} laughing behind the iron bars of a prison, torch in his hand, looking down, face crossed by shadows of the bars","He mocks him laughing cruelly, torch flame moves, slow push-in through the bars","habla","the prince with feathers")],
@@ -177,7 +175,7 @@ def lineas(): return json.load(open("voice/lineas.json"))
 def corta(q): return re.sub(r"\s*\(.*?\)","",q)
 def plan():
     """[(clave, ini, fin, desde, habla o None)] en segundos de la película"""
-    R=[];ls=[l for l in lineas()];tot=634.24;W=json.load(open("voice/words_scribe.json"))["words"]
+    R=[];ls=[l for l in lineas()];tot=json.load(open("voice/total.json"));W=json.load(open("voice/words_scribe.json"))["words"]
     for i,(id,a,b) in enumerate(ls):
         ps=L[id];fin=ls[i+1][1] if i+1<len(ls) else tot;ini=0 if i==0 else a;t=ini;ws=[w for w in W if w["who"]==id];hab=[p for p in ps if len(p)>5]
         dur=[p[1] for p in ps];k=(fin-ini)/sum(dur)
@@ -190,10 +188,11 @@ def plan():
                 if n and len(ps[n-1])>5:t=min(t,h[1])
             R.append((p[0].lstrip("="),round(t,2),round(f,2),p[2] if p[0][0]=="=" and len(p)>2 else 0,h));t=f
     return R
+CON={p[0] for v in L.values() for p in v if p[0][0]!="=" and p[2]}   # con personaje conocido
 EXTRA={"b8":1.6,"g4":1.75}
 def segundos(r):
     """segundos de clip que se piden: los que no hablan se pueden alargar hasta 12 % (cámara un poco más lenta)"""
-    d=r[2]-r[1]+EXTRA.get(r[0],0);return max(4,math.ceil(d+.15 if r[4] else d/1.12))
+    d=r[2]-r[1]+EXTRA.get(r[0],0);return max(4,math.ceil(d-.05 if r[4] else d/(1.12 if r[0] in CON else 1.22)))
 def nuevos(): return {p[0]:p for v in L.values() for p in v if p[0][0]!="="}
 if __name__=="__main__":
     R=plan();N=nuevos();print(len(N),"nuevos",len(R),"planos; hablan",sum(1 for r in R if r[4]))
@@ -204,4 +203,4 @@ if __name__=="__main__":
         if r[2]-r[1]<1.4 or r[2]-r[1]>6 or (r[4] and r[4][2]>r[2]+.05):print("OJO",r)
     for r in R:
         if r[0] not in N and not re.match(r"p\d$|titulo",r[0]):print("SIN CLAVE",r[0])
-    print("clips",s,"imágenes",len(N)*1.25,"total",s+len(N)*1.25)
+    print("clips",s,"imágenes",sum(1.25 if p[2] else 1 for p in N.values()),"total",s+sum(1.25 if p[2] else 1 for p in N.values()))
