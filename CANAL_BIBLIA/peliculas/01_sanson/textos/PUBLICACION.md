@@ -1,5 +1,5 @@
 # Sansón: textos para publicar
-**YouTube: PROGRAMADO** por pedido del usuario para el mar 29 dic 2026, 7 PM Lima (2026-12-30T00:00Z), miniatura A, Blotato `92498ca4-28ba-453b-aae0-80d8036a48a4`. Facebook, TikTok e Instagram: sin programar, falta preguntar.
+**YouTube: PROGRAMADO** por pedido del usuario para el mar 29 dic 2026, 7 PM Lima (2026-12-30T00:00Z), miniatura A, Blotato `92498ca4-28ba-453b-aae0-80d8036a48a4`. **Facebook (página Fe Animada): PROGRAMADO** mié 30 dic 2026, 8 PM Lima (2026-12-31T01:00Z), `6092bd72-a92a-4154-82ef-03affb06abba`. TikTok e Instagram: sin programar.
 
 Marcar siempre la casilla de contenido hecho con IA. No decir que es una grabación.
 
