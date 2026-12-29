@@ -1,0 +1,29 @@
+# Estudio: Archivo Santo (@Archivo-Santo, YouTube), 28 dic 2026
+Fuente: grabación de pantalla del usuario (3 min; se ve el inicio de "Elías" y la portada del canal). El resto del video no se vio.
+
+## Números
+96,7 mil suscriptores · 15 videos · 20.094.564 vistas · creado el 3 abr 2025 (unos 21 meses) · Brasil, con canal hermano en portugués (Arquivo Sagrado). Unos 4,8 suscriptores por cada 1.000 vistas. Botones "Unirse" y "Gracias" activos.
+
+| Video | Duración | Vistas | Antigüedad |
+|---|---|---|---|
+| Elías, la película (doblado) | 1:05:38 | 6,8 M | 1 mes |
+| 12 lugares que Jesús visitó | 35:01 | 2,1 M | 4 meses |
+| Lugares bíblicos que todavía existen | 24:30 | 1,9 M | 11 meses |
+| Daniel, la película | 43:08 | 1,5 M | 3 meses |
+| Nombres de la Biblia en piedra | 20:20 | 1,3 M | 10 meses |
+| Cómo se construyó el arca | 28:00 | 1,3 M | 1 año |
+| Actores de La Pasión hoy | 24:28 | 1,3 M | 1 año |
+| 12 aguas que Jesús tocó | 36:45 | 84 mil | 1 mes |
+| Mel Gibson, La Resurrección | 38:04 | 21 mil | 2 meses |
+| El pozo de Jesús | 22:31 | 10 mil | 5 meses |
+
+## Formato de "Elías" (los primeros minutos)
+- Horizontal, realista, etiquetado como IA. Colores fríos y apagados afuera; cálidos con el fuego.
+- Un plano nuevo cada 4 a 5 s: pies, manos y ojos muy cerca, espalda del héroe a contraluz, paisajes. Casi un minuto sin voz: ambiente y música.
+- Título en letras doradas a los 45 s, luego el lugar escrito ("Samaria").
+- Un narrador une la historia con frases cortas; los personajes hablan y discuten. Villana fuerte (Jezabel).
+- Miniatura: héroe, un elemento gigante (fuego, león), nombre enorme. Título: NOMBRE + frase de misterio + "Película bíblica completa".
+
+## Plan para nosotros (sin aprobar)
+Prueba de 10 a 12 min, "Sansón", historia, personajes e imágenes propias. No copiar clips, guion, logo ni miniaturas; no usar escenas de películas ajenas ni poner un año falso de estreno.
+Costo aproximado: 150 planos, unos 900 créditos de Higgsfield y 10.000 de ElevenLabs. Hacer 65 min costaría unos 5.000.
