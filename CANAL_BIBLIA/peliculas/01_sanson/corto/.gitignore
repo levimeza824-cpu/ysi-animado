@@ -5,3 +5,4 @@ hojas/
 *.log
 trozos/
 __pycache__/
+out/*_portada.mp4
