@@ -9,3 +9,4 @@ __pycache__/
 hojas/
 sal/
 sound/*.wav
+*.log
