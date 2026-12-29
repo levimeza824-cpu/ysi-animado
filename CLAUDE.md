@@ -317,3 +317,5 @@ Las escenas viven en `canal/<nombre>.json`, con sus archivos en `canal/<nombre>/
 - Movimientos de clip: una sola acción sencilla, pies en el suelo, cámara casi quieta. Nada de órbitas, giros ni gente volando.
 - Escenas crueles (los ojos de Sansón): el hierro al rojo se acerca a la cámara, luz, oscuridad y el grito. Nunca la herida.
 - Para añadir una escena a una película ya armada: `01_sanson/ojos.py` (la inserta y corre todo lo demás).
+
+**Fe Animada pasa a llamarse "Fe de Película" en YouTube (decidido por el usuario, 29 dic 2026):** mismo canal (Blotato 61878, @FeAnimada.Oficial sin cambiar), con películas bíblicas largas Y los dibujos de "La vida de Jesús". Marca en `CANAL_BIBLIA/marca/pelicula/` (logo, portadas, marca de agua). Facebook, TikTok e Instagram siguen como Fe Animada hasta que el usuario lo decida. Primera película: Sansón, 29 dic 2026, 7 PM Lima.

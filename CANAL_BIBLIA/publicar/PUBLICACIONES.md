@@ -251,3 +251,6 @@ Cap. 9 "Subió al cielo" (2:30, sin narrador, solo ElevenLabs): aprobado por el 
 | Instagram (93795) | cb08b078-0be5-4bd0-a3fc-731da1db214d |
 
 Siguiente: cap. 10 "El perseguidor" (Saulo), sin guion todavía. Primer hueco: mar 5 ene.
+
+## Película 1: Sansón y Dalila (12:37)
+YouTube 61878 (canal que el usuario renombra a "Fe de Película"), mar 29 dic 2026 7 PM Lima, id 92498ca4-28ba-453b-aae0-80d8036a48a4. Coincide en hora con el cap. 3 "Las mesas".
