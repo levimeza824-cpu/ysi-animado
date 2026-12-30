@@ -259,3 +259,5 @@ YouTube 61878 (canal que el usuario renombra a "Fe de Película"), mar 29 dic 20
 La serie se corrió un día por el estreno de Sansón. Siempre 7 PM Lima, 4 redes: cap. 3 mié 30 dic · 4 jue 31 dic · 5 vie 1 ene · 6 sáb 2 ene · 7 dom 3 ene · 8 lun 4 ene · 9 mar 5 ene. Primer hueco para el cap. 10: mié 6 ene.
 
 **Calendario vigente (corrido un día el 29 dic 2026, por pedido del usuario; 4 redes, 7 PM Lima):** mié 30 dic = short vertical de Sansón (programado en las 4 redes) · cap. 3 jue 31 dic · cap. 4 vie 1 ene · cap. 5 sáb 2 · cap. 6 dom 3 · cap. 7 lun 4 · cap. 8 mar 5 · cap. 9 mié 6 ene. El cap. 10 queda cancelado: desde ahí, solo películas realistas y sus shorts.
+
+**Película de Sansón, publicada el mar 29 dic 2026, 7 PM Lima:** YouTube https://www.youtube.com/watch?v=FXhHxMmy0B0 · Instagram https://www.instagram.com/reel/DhjUV9Vh9UZ/ · TikTok parte 1 https://www.tiktok.com/@historiasfeanimada/video/7724880484013968692 y parte 2 https://www.tiktok.com/@historiasfeanimada/video/7724881352247594292 · Facebook: a las 7:30 PM seguía "en proceso" (6092bd72-a92a-4154-82ef-03affb06abba).
