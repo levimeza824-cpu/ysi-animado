@@ -4,3 +4,4 @@ Versión "Sígueme" con portada, la misma de Facebook. Comprobados el 30 dic. Ba
 4 e2797ac3-727e-44b7-b880-fd14c5ff6ede.mp4 · 5 7981711c-a0c3-4c27-a1b0-4d294ba55188.mp4 · 6 fcc0b944-6931-4277-baee-1f5ea85339e5.mp4
 7 20be4e59-953f-442c-940d-c592d650194c.mp4 · 8 f462cf99-3466-4a55-9e0e-2d8b62911505.mp4 · 9 5b1f32dc-2c89-491c-91e5-0c1253c7d7c7.mp4
 Ojo: la descripción programada del cap. 9 anuncia "el perseguidor" (cap. 10), que está cancelado; decidir antes del 6 ene.
+Reyes Magos, final "Sígueme" (30 dic): ca7131b1-0867-427d-9904-09aaf93e2082.mp4. OJO: ya estaba en su perfil personal como "Los magos de oriente" (281 vistas).
