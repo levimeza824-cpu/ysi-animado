@@ -24,12 +24,12 @@ function hand(g,w,dir,side,s,m,curl,sg){ // mano natural: palma, 4 dedos de larg
 /* p: hip,neck,head (V), hL,hR,fL,fR; poles eL,eR,kL,kR; toe dirs; s=escala */
 export function figura(p){const g=new T.Group(),s=p.s||1,m=mat(p.color??0xf4f1ea,.5),R=.062*s,big=p.head??1;
   const up=p.neck.clone().sub(p.hip).normalize(),rt=(p.right||V(1,0,0)).clone().addScaledVector(up,-(p.right||V(1,0,0)).dot(up)).normalize(),fw=rt.clone().cross(up);
-  const rp=p.ropa,mC=rp&&mat(rp.camisa,.8),mP=rp&&mat(rp.pantalon,.85),mZ=rp&&mat(rp.zapato,.45);if(rp){const c1=p.hip.clone().addScaledVector(up,.06*s);bone(g,p.hip.clone().addScaledVector(up,-.03*s),c1,.094*s,.096*s,mP);bone(g,c1,p.neck.clone().addScaledVector(up,-.03*s),.108*s,.094*s,mC);bone(g,c1.clone().addScaledVector(up,-.015*s),c1.clone().addScaledVector(up,.02*s),.112*s,.112*s,mC)}else bone(g,p.hip,p.neck,.082*s,.086*s,m);const hr=.185*s*big;
+  const rp=p.ropa,mC=rp&&mat(rp.camisa,.8),mG=rp&&(rp.manga===undefined?mC:mat(rp.manga,.8)),mP=rp&&mat(rp.pantalon,.85),mZ=rp&&mat(rp.zapato,.45);if(rp){const c1=p.hip.clone().addScaledVector(up,.06*s);bone(g,p.hip.clone().addScaledVector(up,-.03*s),c1,.094*s,.096*s,mP);const cv=rp.manga===undefined?1:1.16;bone(g,c1,p.neck.clone().addScaledVector(up,-.03*s),.108*s*cv,.094*s*cv,mC);bone(g,c1.clone().addScaledVector(up,-.015*s),c1.clone().addScaledVector(up,.02*s),.112*s*cv,.112*s*cv,mC)}else bone(g,p.hip,p.neck,.082*s,.086*s,m);const hr=.185*s*big;
   const head=p.head3||p.neck.clone().addScaledVector(up,.06*s+hr);bone(g,p.neck,head,.05*s,.05*s,m,0);ball(g,head,hr,m,.009);if(p.cara)cara(g,head,hr,p.mira||fw,p.cara);
   for(const [k,sg] of [['L',-1],['R',1]]){
     const sh0=p.neck.clone().addScaledVector(rt,sg*.085*s).addScaledVector(up,-.075*s);
     const [e,w]=ik(sh0,p['h'+k],.31*s,.30*s,p['e'+k]||fw.clone().multiplyScalar(-1).addScaledVector(up,-.6));
-    bone(g,sh0,e,R*.92,R*.8,m);bone(g,e,w,R*.8,R*.66,m);if(rp)bone(g,sh0,sh0.clone().lerp(e,.72),R*1.2,R*1.28,mC);
+    bone(g,sh0,e,R*.92,R*.8,m);bone(g,e,w,R*.8,R*.66,m);if(rp)bone(g,sh0,sh0.clone().lerp(e,.72),R*1.2,R*1.28,mG);
     const hd=(p['d'+k]||w.clone().sub(e)).clone().normalize(),du=hd.dot(up),pul=fw.clone().multiplyScalar(Math.max(0,-du)+.15).addScaledVector(up,Math.max(0,hd.dot(fw))+Math.abs(hd.dot(rt))).addScaledVector(rt,-sg*(Math.max(0,du)*1.3+.2));
     hand(g,w,hd,p['s'+k]||pul.multiplyScalar(-1),s*1.42,m,p['c'+k]??(du>.5?.14:.38),sg);
     const h0=p.hip.clone().addScaledVector(rt,sg*.05*s);

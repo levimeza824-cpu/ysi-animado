@@ -31,7 +31,7 @@ const triste=(t,k={})=>({ojo:.8*pest(t),ceja:.1,tri:1.15,son:-1.05,ancho:.8,llor
 
 // "Protect your light": 8 escenas, sin voz
 S.fog.color.set(0x141a3a);
-const HE={camisa:0x2f7bff,pantalon:0x27325e,zapato:0xe8413a},CC=[[0xe85d5d,0x3b4a7a,0xf5f5f5],[0xf2bf2b,0x4a3a2c,0x2b2b2b],[0x8a5bd6,0x2f2f3f,0xf2bf2b],[0x17a398,0x5a4632,0xe85d5d],[0xf07a1c,0x2b3a5a,0xf5f5f5],[0xe85d8f,0x3a3a4a,0x17a398]];
+const HE={camisa:0x2f7bff,pantalon:0x27325e,zapato:0xe8413a};{const g=new URLSearchParams(location.search),h=k=>g.get(k)&&parseInt(g.get(k),16);if(h('cam'))HE.camisa=h('cam');if(h('man'))HE.manga=h('man')}const CC=[[0xe85d5d,0x3b4a7a,0xf5f5f5],[0xf2bf2b,0x4a3a2c,0x2b2b2b],[0x8a5bd6,0x2f2f3f,0xf2bf2b],[0x17a398,0x5a4632,0xe85d5d],[0xf07a1c,0x2b3a5a,0xf5f5f5],[0xe85d8f,0x3a3a4a,0x17a398]];
 const GR=[0x4a4d5a,0x33353f,0x6a6d7a],hexmix=(p,q,k)=>new T.Color(p).lerp(new T.Color(q),k).getHex();
 const luna=new T.Mesh(new T.CircleGeometry(16,48),new T.MeshBasicMaterial({color:0xfff6dc,fog:false,toneMapped:false}));S.add(luna);
 const LZ=new T.PointLight(0xffb347,0,16,1.5);LZ.castShadow=false;S.add(LZ);
@@ -122,7 +122,7 @@ if(q===11){R.setSize(1600,1600);cam.aspect=1}if(q===12){R.setSize(2560,1440);cam
 function cine(){sky.visible=false;est.visible=false;luna.visible=false;S.background=new T.Color(0x060a1c);S.fog.color.set(0x0a1130);S.fog.near=5;S.fog.far=24;sol.intensity=.25;hem.intensity=.22;fr.intensity=0;RIM.intensity=5}
 E[11]=t=>{bosque(0,0,0);cine();arb.forEach(g=>g.visible=false);roc.forEach(g=>g.visible=false);camara(0,1.42,2.75,.03,1.57,0,33);
  const G={s:4.1,px:.1,pz:-4.2,py:-3.7,incl:.12};P({...G,piel:0x1a1f38,sinb:1,ropa:{camisa:0x0c0e18,pantalon:0x0c0e18,zapato:0x0c0e18}});ojos(G,.13,'255,60,20',.085);
- heroe({px:-.12,pz:0,yaw:.16,t:.4,wx:-.8,incl:.02,mira:V(-.02,.03,1),cara:{ojo:1.15,ceja:.05,tri:-.75,son:.75,ancho:1.0},x:{hR:V(.33,1.52,.3),hL:V(-.27,.92,.1)}},.72);LZ.position.add(V(.12,.12,.3));LZ.intensity=1.15;LZ.color.set(0xffb27a);fr.intensity=.55;fr.color.set(0xbfd0ff)};
+ heroe({px:-.12,pz:0,yaw:.16,t:.4,wx:-.8,incl:.02,mira:V(-.02,.03,1),cara:{ojo:1.15,ceja:.05,tri:-.75,son:.75,ancho:1.0},x:{hR:V(.33,1.52,.3),hL:V(-.27,.92,.1),dR:V(.12,-.25,1),sR:V(1,0,-.1),cR:1.75}},.72);LZ.position.add(V(.12,.12,.3));LZ.intensity=1.15;LZ.color.set(0xffb27a);fr.intensity=.55;fr.color.set(0xbfd0ff)};
 E[12]=t=>{bosque(0,0,0);cine();RIM.position.set(-2,4,-8);camara(0,1.15,7.4,0,1.38,-.5,38);S.fog.far=30;
  const G={s:5.2,px:.95,pz:-9,py:-5.75,incl:.12};P({...G,piel:0x2b3462,sinb:1,ropa:{camisa:0x0c0e18,pantalon:0x0c0e18,zapato:0x0c0e18},x:{hL:V(-2.4,5.6,1.2),hR:V(2.4,5.6,1.2)}});ojos(G,.13,'255,60,20',.085);
  for(let i=0;i<96;i++){const f=Math.floor(i/16),x=(i%16-7.5)*.95+(rn(i)-.5)*.5+(f%2)*.45,z=-1.9-f*1.0;if(f===0&&Math.abs(x-1.6)<1)continue;const o={px:x,pz:z,ph:i*1.7,anda:1.2,incl:.26,x:garra(.3,i)};sombra(i,o)}
