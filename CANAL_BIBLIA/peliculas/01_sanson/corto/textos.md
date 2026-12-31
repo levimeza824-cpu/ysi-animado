@@ -28,3 +28,4 @@ Basado en Jueces 14–16. Creado con inteligencia artificial.
 
 ## Publicado (30 dic 2026, 7 PM Lima, comprobado en las 4 redes)
 YouTube https://www.youtube.com/watch?v=-nojP4JgZos · Facebook https://facebook.com/reel/1895627664787730/ · Instagram https://www.instagram.com/reel/Dhl5TLpgnVI/ · TikTok https://www.tiktok.com/@historiasfeanimada/video/7725251355174046984
+**YouTube a las 4 h 20 min (captura 30 dic, 23:25):** 15 vistas (lo habitual a esa hora: 1.000 más), 84,6 % se quedó a mirar, 1:31 de promedio de 2:41, 2 me gusta, +1 suscriptor. Casi no lo mostró. Película: 9 vistas, 174 impresiones, 1,7 % de clics. Comparar con el cap. 3 (31 dic): si ese anda normal, el freno es de este video; si también se frena, es del canal.
