@@ -8,6 +8,6 @@ def pinta(k,txt,size,y,col,caja=None):
     for i,l in enumerate(ls):d.text((360,y+i*h),l,font=f,anchor='ma',fill=col,stroke_width=0 if caja else 7,stroke_fill='#11131c')
     im=im.resize((1080,1920),Image.LANCZOS);im.save(f'{O}/L{k}.png')
 B='#ffffff';A='#ffd23c'
-L=[(.0,3.9,'GOODBYE,|2026',74,150,A),(30.2,32.0,'WELCOME,|2027!',84,150,A),(40.7,44.04,'WHO WILL YOU|HUG TONIGHT?',58,120,B)]
+L=[(.0,3.9,'GOODBYE,|2026',74,150,A),(35.9,37.7,'WELCOME,|2027!',84,150,A),(45.5,48.875,'WHO WILL YOU|HUG TONIGHT?',58,120,B)]
 for i,(a,b,t,s,y,c) in enumerate(L):pinta(i,t,s,y,c)
 json.dump([(a,b) for a,b,*_ in L],open(O+'/l.json','w'))

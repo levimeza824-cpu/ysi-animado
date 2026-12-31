@@ -14,7 +14,8 @@ Música propia (ElevenLabs Music): piano triste + chelo; baja a silencio en la m
 Costo: música ~910 + voces (~200 letras, 3 voces, con repeticiones) hasta 500 → tope 1.500 de ElevenLabs. Higgsfield 0.
 
 ## Prueba enviada (31 dic): `prueba.mp4` (43,5 s, 720x1280, 0 créditos)
-Diálogos escritos, sin voces. Música: `jesus_te_habla_B.mp3` (ya pagada) + efectos sintetizados. Rehacer: `ver.js` (cuadros, ~10 min en segundo plano) → `sonido.py` + `letras.py` → `arma.py`.
+Diálogos escritos, sin voces. Música: `jesus_te_habla_B.mp3` (ya pagada) + efectos sintetizados. Música: piano triste propio + orquesta cálida ya pagada (jose2_calida) desde que entra el 7. Escenas: 1, 2, 3, 4, 5, 8 (llega el 7), 9 (consuelo), 6 (fiesta), 7.
+Rehacer: `ver.js` (cuadros, ~10 min en segundo plano) → `sonido.py` + `letras.py` → `arma.py`.
 Por mejorar en el final: luces que sigan en el cielo durante "Gracias", mano del 2026 que tapa la cabeza del niño, botón Sígueme/Suscríbete, 1080x1920.
 
 ## Versión 2 propuesta (31 dic, tras ver 3 TikToks que mandó el usuario; SIN aprobar)
@@ -23,8 +24,9 @@ Lección: el 2, el 0 y el 2 se quedan; solo se va el 6 y llega el 7. No copiar m
 1 cargan el 2026 llorando · 2 el 6 se separa y se pone de pie: "Hasta aquí llego yo" · 3 niño: "No te vayas" · 4 el 6: "No llores. Yo también tuve días malos… pero los traje hasta aquí" · 5 llega el 7 con miedo: "¿Y si no lo hago bien?" · 6 el 6 le pone su bufanda: "Cuídamelos" · 7 el 6 se vuelve luz, campana de medianoche · 8 el 7 se une: 2027, los carga a todos, fuegos artificiales: "Ahora me toca cargarlos a mí".
 Imagen 0 créditos; voces (niño, 6 y 7) tope 500 de ElevenLabs; misma música.
 
-## VERSIÓN FINAL EN INGLÉS (31 dic): `goodbye_2026.mp4` (44 s, 1080x1920, 0 créditos)
+## VERSIÓN FINAL EN INGLÉS (31 dic): `goodbye_2026.mp4` (49 s, 1080x1920, 0 créditos)
 **Título:** Don't Go, 2026
 **Descripción:** We weren't ready to let 2026 go. Then 2027 hugged us back. 👇 Who will you hug tonight? · #happynewyear #2027 #goodbye2026 #animation #shorts
-El niño abraza al 6 (lo último que desaparece), duelo; nace el 2027, abrazos y fiesta. Sin voz: mueven la boca y la palabra sale sobre su cabeza (`lab`). Solo el héroe a color; los demás en blanco y negro con bufanda dorada al llegar el 2027.
+El niño abraza al 6, que se vuelve luz (el 2, el 0 y el 2 se quedan). Un amigo nuevo llega bailando con el 7 dorado ("HE LEFT YOU THIS!") y lo pone al lado del 2; la luz contagia a los demás números. Primero ese amigo consuela al que llora ("DON'T CRY", "HE LIVES IN YOU" / "THANK YOU") y después se abrazan todos. Sin voz: mueven la boca y la palabra sale sobre su cabeza (`lab`). Solo el héroe a color; los demás en blanco y negro con bufanda dorada al llegar el 2027.
+Música: piano triste propio + orquesta cálida ya pagada (jose2_calida) desde que entra el 7. Escenas: 1, 2, 3, 4, 5, 8 (llega el 7), 9 (consuelo), 6 (fiesta), 7.
 Rehacer: `dibuja.sh` (no llena el disco) → `letras.py` + `sonido.py` → `arma.py`.
