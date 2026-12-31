@@ -24,3 +24,8 @@ Conclusión: funciona el estilo con idea NUEVA; copiar la historia no.
 3. El paraguas: lo regala bajo la tormenta; años después, una multitud lo cubre.
 ## Costo estimado de una prueba de 35 s
 ~35 de Higgsfield en clips (seedance mini 720p, 1 por segundo) + ~12 de imágenes + ~13 de repuesto = tope 60. Sin voz. Música y efectos propios. Quedan 136,5 hasta el 7 ene.
+
+## Muestra gratis (31 dic): `prueba-escalera/`
+El original es 3D con luz y contorno: se puede hacer igual con código (three.js), SIN créditos de Higgsfield. `mundo.js` (muñecos, bufanda, muro, cielo, escalera), `escenas.js` (3 escenas), `ver.js` (render: 205 cuadros en 82 s). Uso: `node ver.js <carpeta three/build> <salida> 1:0-2.2,2:0-3,3:0-3.2`.
+Diseño propio: padre e hijo blancos con bufanda naranja (nunca cinturón azul ni capa roja). Reemplaza el costo de 60 créditos: la imagen cuesta 0; solo la música gasta (ElevenLabs, preguntar antes).
+Por pulir: mano derecha del padre en la escena 2, abrazo más cerrado y espalda más natural. Falta su visto bueno del diseño y del video completo.

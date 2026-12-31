@@ -1,0 +1,70 @@
+// Muñecos y mundo 3D hechos con código (sin créditos). Diseño propio: padre e hijo con bufanda naranja.
+import * as T from 'three';
+export const V=(x,y,z)=>new T.Vector3(x,y,z);
+const INK=new T.MeshBasicMaterial({color:0x10131c,side:T.BackSide,polygonOffset:true,polygonOffsetFactor:2,polygonOffsetUnits:60});
+export const mat=(c,r=.55)=>new T.MeshStandardMaterial({color:c,roughness:r,metalness:0});
+function sh(m){m.castShadow=m.receiveShadow=true;return m}
+export function ball(g,p,r,m,o=.007){const a=sh(new T.Mesh(new T.SphereGeometry(r,40,28),m));a.position.copy(p);g.add(a);if(o){const b=new T.Mesh(new T.SphereGeometry(r+o,32,22),INK);b.position.copy(p);g.add(b)}return a}
+export function bone(g,a,b,r1,r2,m,o=.007){const d=b.clone().sub(a),L=d.length();if(L<1e-4)return;
+  const q=new T.Quaternion().setFromUnitVectors(V(0,1,0),d.clone().normalize()),c=a.clone().add(b).multiplyScalar(.5);
+  for(const [e,mm] of [[0,m],[o,INK]]){if(e===0||o){const k=new T.Mesh(new T.CylinderGeometry(r2+e,r1+e,L,26,1,!!e),mm);k.position.copy(c);k.quaternion.copy(q);if(!e)sh(k);g.add(k)}}
+  ball(g,a,r1,m,o);ball(g,b,r2,m,o)}
+export function ik(a,b,l1,l2,pole){let d=b.clone().sub(a),L=Math.min(d.length(),(l1+l2)*.999);d.normalize();const e=a.clone().addScaledVector(d,L);
+  const x=(l1*l1-l2*l2+L*L)/(2*L),h=Math.sqrt(Math.max(0,l1*l1-x*x));const p=pole.clone().addScaledVector(d,-pole.dot(d)).normalize();
+  return [a.clone().addScaledVector(d,x).addScaledVector(p,h),e]}
+function hand(g,w,dir,side,s,m,curl){ // palma + 4 dedos + pulgar
+  dir=dir.clone().normalize();side=side.clone().addScaledVector(dir,-side.dot(dir)).normalize();const n=dir.clone().cross(side);
+  const pal=w.clone().addScaledVector(dir,.055*s);bone(g,w,pal,.032*s,.042*s,m,.005);
+  for(let i=0;i<4;i++){const o=(i-1.5)*.023*s,a=pal.clone().addScaledVector(side,o).addScaledVector(dir,.022*s);
+    const k=a.clone().addScaledVector(dir,.04*s*(1-curl*.5)).addScaledVector(n,.03*s*curl),t=k.clone().addScaledVector(dir,.035*s*(1-1.6*curl)).addScaledVector(n,.03*s*curl);
+    bone(g,a,k,.0125*s,.0125*s,m,.004);bone(g,k,t,.0125*s,.011*s,m,.004)}
+  const a=w.clone().addScaledVector(side,-.03*s).addScaledVector(dir,.02*s);bone(g,a,a.clone().addScaledVector(side,-.03*s).addScaledVector(dir,.04*s).addScaledVector(n,.02*s*curl),.014*s,.012*s,m,.004)}
+/* p: hip,neck,head (V), hL,hR,fL,fR; poles eL,eR,kL,kR; toe dirs; s=escala */
+export function figura(p){const g=new T.Group(),s=p.s||1,m=mat(p.color??0xf4f1ea,.5),R=.062*s,big=p.head??1;
+  const up=p.neck.clone().sub(p.hip).normalize(),rt=(p.right||V(1,0,0)).clone().addScaledVector(up,-(p.right||V(1,0,0)).dot(up)).normalize(),fw=rt.clone().cross(up);
+  bone(g,p.hip,p.neck,.082*s,.086*s,m);const hr=.185*s*big;
+  const head=p.head3||p.neck.clone().addScaledVector(up,.06*s+hr);bone(g,p.neck,head,.05*s,.05*s,m,0);ball(g,head,hr,m,.009);
+  for(const [k,sg] of [['L',-1],['R',1]]){
+    const sh0=p.neck.clone().addScaledVector(rt,sg*.085*s).addScaledVector(up,-.075*s);
+    const [e,w]=ik(sh0,p['h'+k],.31*s,.30*s,p['e'+k]||fw.clone().multiplyScalar(-1).addScaledVector(up,-.6));
+    bone(g,sh0,e,R*.92,R*.8,m);bone(g,e,w,R*.8,R*.66,m);
+    hand(g,w,p['d'+k]||w.clone().sub(e),p['s'+k]||rt.clone().multiplyScalar(sg),s*1.12,m,p['c'+k]??.35);
+    const h0=p.hip.clone().addScaledVector(rt,sg*.05*s);
+    const [kn,f]=ik(h0,p['f'+k],.40*s,.40*s,p['k'+k]||fw);
+    bone(g,h0,kn,R*1.12,R*.95,m);bone(g,kn,f,R*.95,R*.8,m);
+    const td=(p['t'+k]||fw).clone().normalize();bone(g,f,f.clone().addScaledVector(td,.13*s).add(V(0,-.015*s,0)),R*.8,R*.85,m)}
+  if(p.scarf!==undefined){const sm=mat(p.scarf,.8),c=p.neck.clone().addScaledVector(up,.03*s);
+    const q=new T.Quaternion().setFromUnitVectors(V(0,0,1),up);
+    for(const [r,mm,dy] of [[.045,sm,0],[.052,INK,0],[.04,sm,.045],[.047,INK,.045]]){const t=new T.Mesh(new T.TorusGeometry(.088*s,r*s,18,40),mm);t.position.copy(c).addScaledVector(up,dy*s);t.quaternion.copy(q);if(mm===sm)sh(t);g.add(t)}
+    const w=(p.wind||V(.5,-.2,-.6)),tl=p.tail??.5;
+    for(const z of [0,1]){const a=c.clone().addScaledVector(rt,(z?-.05:.03)*s).addScaledVector(fw,.06*s*(p.tf??-1)),pts=[];
+      for(let i=0;i<=8;i++){const u=i/8;pts.push(a.clone().addScaledVector(w,u*tl*s*(z?.78:1)).add(V(0,-.16*u*u*s+Math.sin(u*6+z*1.4-(p.t||0)*7)*.05*s*(.3+u),Math.cos(u*5+z-(p.t||0)*5)*.05*s*u)))}
+      const cv=new T.CatmullRomCurve3(pts);
+      for(const [e,mm] of [[0,sm],[.007,INK]]){const N=40,wd=.052*s+e,th=.013*s+e,P=[],I=[];
+        for(let i=0;i<=N;i++){const u=i/N,c0=cv.getPoint(u),tg=cv.getTangent(u),b=(p.flat||V(0,1,0)).clone().addScaledVector(tg,-(p.flat||V(0,1,0)).dot(tg)).normalize(),n=tg.clone().cross(b);
+          const k=wd*(.62+.5*u);for(const [x,y] of [[-1,-1],[1,-1],[1,1],[-1,1]]){const v=c0.clone().addScaledVector(b,x*k).addScaledVector(n,y*th);if(e&&i===N)v.addScaledVector(tg,e);P.push(v.x,v.y,v.z)}
+          if(i<N)for(let j=0;j<4;j++){const A=i*4+j,B=i*4+(j+1)%4;I.push(A,B,B+4,A,B+4,A+4)}}
+        const E=N*4;I.push(0,2,1,0,3,2,E,E+1,E+2,E,E+2,E+3);let ge=new T.BufferGeometry();ge.setAttribute('position',new T.Float32BufferAttribute(P,3));ge.setIndex(I);if(!e)ge=ge.toNonIndexed();ge.computeVertexNormals();
+        const M=mm===sm?Object.assign(sm.clone(),{side:T.DoubleSide}):INK;const o=new T.Mesh(ge,M);if(!e)sh(o);g.add(o)}}}
+  return g}
+// ---- ruido y texturas
+function rnd(s){return()=>(s=(s*16807)%2147483647)/2147483647}
+function noise(W,H,cells,seed){const r=rnd(seed),g=Float32Array.from({length:cells*cells},r),o=new Float32Array(W*H),f=t=>t*t*(3-2*t);
+  for(let y=0;y<H;y++)for(let x=0;x<W;x++){const u=x/W*cells,v=y/H*cells,i=u|0,j=v|0,a=f(u-i),b=f(v-j),G=(i,j)=>g[(j%cells)*cells+i%cells];
+    o[y*W+x]=(G(i,j)*(1-a)+G(i+1,j)*a)*(1-b)+(G(i,j+1)*(1-a)+G(i+1,j+1)*a)*b}return o}
+function fbm(W,H,c,s,n=5){const o=new Float32Array(W*H);let a=.5;for(let k=0;k<n;k++){const q=noise(W,H,c<<k,s+k*17);for(let i=0;i<o.length;i++)o[i]+=q[i]*a;a*=.5}return o}
+function canvasTex(W,H,fn){const c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d'),d=x.createImageData(W,H);for(let i=0;i<W*H;i++){const v=fn(i%W,(i/W)|0,i);d.data.set([v[0],v[1],v[2],255],i*4)}x.putImageData(d,0,0);return [c,x]}
+export function piedra(tone,W=2048,juntas=true){const H=W,a=fbm(W,H,6,11,7),st=fbm(W,1,90,5,2),b=noise(W,H,512,77),r=rnd(9);
+  const [c,x]=canvasTex(W,H,(px,py,i)=>{const s=(juntas?Math.max(0,st[px]-.36)*.9*a[i]:0),k=.62+a[i]*.62+(b[i]-.5)*.09-s;return tone.map(t=>Math.min(255,t*k))});
+  if(juntas){const rows=6,h=H/rows;x.lineCap='round';for(let j=0;j<=rows;j++){const L=(w,col,y0,y1,x0,x1)=>{x.strokeStyle=col;x.lineWidth=w;x.beginPath();x.moveTo(x0,y0);x.lineTo(x1,y1);x.stroke()};
+     const seg=(x0,y0,x1,y1)=>{L(26,'rgba(20,24,36,.22)',y0,y1,x0,x1);L(13,'#12151f',y0,y1,x0,x1);L(3,'rgba(210,215,235,.35)',y0+(y0===y1?9:0),y1+(y0===y1?9:0),x0+(y0===y1?0:9),x1+(y0===y1?0:9))};
+     seg(0,j*h,W,j*h);if(j<rows)for(let i=0;i<3;i++){const X=(i+(j%2?.5:.08)+((j*7)%5)*.04)*W/3;seg(X,j*h,X,j*h+h)}}}
+  const t=new T.CanvasTexture(c);t.wrapS=t.wrapT=T.RepeatWrapping;t.colorSpace=T.SRGBColorSpace;t.anisotropy=16;return t}
+export function cielo(top,mid,low,cl,shade,cover=.5,sun){const W=2048,H=1024,a=fbm(W,H,7,31,6),d=fbm(W,H,14,8,5),mix=(p,q,t)=>p.map((v,i)=>v+(q[i]-v)*t);
+  const [c]=canvasTex(W,H,(x,y,i)=>{const e=1-y/(H*.5);let col=e>.35?mix(mid,top,Math.min(1,(e-.35)/.5)):mix(low,mid,Math.max(0,e)/.35);
+    if(sun){const dx=Math.min(Math.abs(x/W-sun[0]),1-Math.abs(x/W-sun[0]))*2,dy=(y/H-sun[1]),q=Math.exp(-(dx*dx+dy*dy)*38);col=mix(col,[255,246,214],Math.min(1,q*1.15))}
+    const n=a[i]*.65+d[i]*.35,k=Math.max(0,Math.min(1,(n-cover)*7)),l=Math.max(0,Math.min(1,(n-cover)*3.2));return mix(col,mix(shade,cl,l),k*.92)});
+  const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;return new T.Mesh(new T.SphereGeometry(400,60,40),new T.MeshBasicMaterial({map:t,side:T.BackSide,fog:false,toneMapped:false}))}
+export function escalera(a,b,n,{w=.42,skip=()=>false,color=0xa9713d}={}){const g=new T.Group(),m=mat(color,.8),m2=mat(0xc08a50,.8),sd=V(1,0,0).multiplyScalar(w/2);
+  for(const s of [-1,1])bone(g,a.clone().addScaledVector(sd,s),b.clone().addScaledVector(sd,s),.032,.032,m,.007);
+  for(let i=0;i<n;i++)if(!skip(i)){const c=a.clone().lerp(b,(i+.6)/n);bone(g,c.clone().addScaledVector(sd,-1.1),c.clone().addScaledVector(sd,1.1),.024,.024,m2,.006)}return g}
