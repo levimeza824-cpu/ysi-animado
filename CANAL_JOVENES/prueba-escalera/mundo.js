@@ -4,10 +4,11 @@ export const V=(x,y,z)=>new T.Vector3(x,y,z);
 const INK=new T.MeshBasicMaterial({color:0x10131c,side:T.BackSide,polygonOffset:true,polygonOffsetFactor:2,polygonOffsetUnits:60});
 export const mat=(c,r=.55)=>new T.MeshStandardMaterial({color:c,roughness:r,metalness:0});
 function sh(m){m.castShadow=m.receiveShadow=true;return m}
-export function ball(g,p,r,m,o=.007){const a=sh(new T.Mesh(new T.SphereGeometry(r,40,28),m));a.position.copy(p);g.add(a);if(o){const b=new T.Mesh(new T.SphereGeometry(r+o,32,22),INK);b.position.copy(p);g.add(b)}return a}
+const ES={};const esf=(a,b)=>{const k=a+'_'+b;if(!ES[k]){ES[k]=new T.SphereGeometry(1,a,b);ES[k].dispose=()=>{}}return ES[k]};const seg=r=>r>.1?[40,28]:r>.03?[18,14]:[10,8];
+export function ball(g,p,r,m,o=.007){const a=sh(new T.Mesh(esf(...seg(r)),m));a.scale.setScalar(r);a.position.copy(p);g.add(a);if(o){const b=new T.Mesh(esf(...seg(r)),INK);b.scale.setScalar(r+o);b.position.copy(p);g.add(b)}return a}
 export function bone(g,a,b,r1,r2,m,o=.007){const d=b.clone().sub(a),L=d.length();if(L<1e-4)return;
   const q=new T.Quaternion().setFromUnitVectors(V(0,1,0),d.clone().normalize()),c=a.clone().add(b).multiplyScalar(.5);
-  for(const [e,mm] of [[0,m],[o,INK]]){if(e===0||o){const k=new T.Mesh(new T.CylinderGeometry(r2+e,r1+e,L,26,1,!!e),mm);k.position.copy(c);k.quaternion.copy(q);if(!e)sh(k);g.add(k)}}
+  for(const [e,mm] of [[0,m],[o,INK]]){if(e===0||o){const k=new T.Mesh(new T.CylinderGeometry(r2+e,r1+e,L,r1>.03?22:9,1,!!e),mm);k.position.copy(c);k.quaternion.copy(q);if(!e)sh(k);g.add(k)}}
   ball(g,a,r1,m,o);ball(g,b,r2,m,o)}
 export function ik(a,b,l1,l2,pole){let d=b.clone().sub(a),L=Math.min(d.length(),(l1+l2)*.999);d.normalize();const e=a.clone().addScaledVector(d,L);
   const x=(l1*l1-l2*l2+L*L)/(2*L),h=Math.sqrt(Math.max(0,l1*l1-x*x));const p=pole.clone().addScaledVector(d,-pole.dot(d)).normalize();
@@ -71,20 +72,21 @@ export function escalera(a,b,n,{w=.42,skip=()=>false,color=0xa9713d}={}){const g
 
 // ---- cara: ojos, cejas y boca dibujados sobre la esfera. mira = hacia donde apunta la cara
 const pl=c=>new T.MeshBasicMaterial({color:c,side:T.DoubleSide});
-const NEG=pl(0x14161f),BLA=pl(0xffffff),ROJ=pl(0x6d1420),LEN=pl(0xe0606a);
+const NEG=pl(0x14161f),BLA=pl(0xffffff),ROJ=pl(0x6d1420),LEN=pl(0xe0606a),AGU=pl(0x7cc4f5),AGB=pl(0xa8defc);
 export function cara(g,c,r,mira,k){k={ojo:1,ceja:0,tri:0,abre:0,ancho:1,son:.5,mx:0,my:0,...k};
   const f=mira.clone().normalize(),x=V(0,1,0).cross(f).normalize(),y=f.clone().cross(x);
-  const P=(u,v,e)=>(u*=1.2,v*=1.2,f.clone().addScaledVector(x,Math.tan(u)).addScaledVector(y,Math.tan(v)).normalize().multiplyScalar(r*e).add(c));
+  const P=(u,v,e)=>k.plano?V(c.x+u*1.2*r,c.y+v*1.2*r,c.z+(e-1)*r*.6):(u*=1.2,v*=1.2,f.clone().addScaledVector(x,Math.tan(u)).addScaledVector(y,Math.tan(v)).normalize().multiplyScalar(r*e).add(c));
   const disco=(fn,cu,cv,e,m,A=6,N=44)=>{const q=[],I=[];for(let j=0;j<=A;j++)for(let i=0;i<N;i++){const [u,v]=fn(i/N*Math.PI*2),s=j/A;const p=P(cu+(u-cu)*s,cv+(v-cv)*s,e);q.push(p.x,p.y,p.z)}
     for(let j=0;j<A;j++)for(let i=0;i<N;i++){const a=j*N+i,b=j*N+(i+1)%N;I.push(a,b,b+N,a,b+N,a+N)}
     const ge=new T.BufferGeometry();ge.setAttribute('position',new T.Float32BufferAttribute(q,3));ge.setIndex(I);g.add(new T.Mesh(ge,m))};
   const el=(cu,cv,a,b)=>t=>[cu+Math.cos(t)*a,cv+Math.sin(t)*b];
   const linea=(pts,w,m,e)=>{const cv=new T.CatmullRomCurve3(pts.map(([u,v])=>P(u,v,e)));g.add(new T.Mesh(new T.TubeGeometry(cv,24,w*r,10),m));for(const q of [0,1]){const b=new T.Mesh(new T.SphereGeometry(w*r,12,10),m);b.position.copy(cv.getPoint(q));g.add(b)}};
   for(const s of [-1,1]){const cu=s*.33+k.mx*.09,cv=.12+k.my*.08,h=.185*k.ojo;
-    if(k.ojo>.16){disco(el(cu,cv,.105,h),cu,cv,1.012,NEG);disco(el(cu+.035,cv+h*.42,.034,.045*Math.min(1,k.ojo)),cu+.035,cv+h*.42,1.02,BLA,3,20);disco(el(cu-.035,cv-h*.4,.016,.02),cu-.035,cv-h*.4,1.02,BLA,2,14)}
+    if(k.ojo>.16){if(k.blanco){disco(el(cu,cv,.19,.235*Math.min(1,k.ojo+.1)),cu,cv,1.0,NEG);disco(el(cu,cv,.165,.21*Math.min(1,k.ojo+.1)),cu,cv,1.006,BLA)}disco(el(cu,cv,.105,h),cu,cv,1.012,NEG);disco(el(cu+.035,cv+h*.42,.034,.045*Math.min(1,k.ojo)),cu+.035,cv+h*.42,1.02,BLA,3,20);disco(el(cu-.035,cv-h*.4,.016,.02),cu-.035,cv-h*.4,1.02,BLA,2,14)}
     else linea([[cu-.11,cv+.01],[cu,cv-.035],[cu+.11,cv+.01]],.028,NEG,1.0);
     const b=.43+k.ceja*.09;linea([[s*.21+k.mx*.05,b+k.tri*.09],[s*.34+k.mx*.05,b+.05],[s*.47+k.mx*.05,b-k.tri*.10]],.03,NEG,1.0)}
-  const w=.20*k.ancho,cm=-.33,cu=k.mx*.05,cur=k.son*.10;
+  if(k.llora!==undefined)for(const s of [-1,1]){const cu=s*.36+k.mx*.09;linea([[cu,-.05],[cu+s*.03,-.3],[cu+s*.01,-.52]],.042,AGU,1.0);for(let j=0;j<2;j++){const u=((k.llora*.85+j*.5+(s>0?.25:0))%1),q=P(cu+s*.03*Math.sin(u*3),-.05-.75*u*u,1.035);const M=new T.Mesh(esf(18,14),AGB);M.scale.set(r*.062,r*.085,r*.062);M.position.copy(q);g.add(M);const I=new T.Mesh(esf(18,14),INK);I.scale.set(r*.085,r*.11,r*.085);I.position.copy(q);g.add(I)}}
+  const w=.20*k.ancho*(k.boca||1),cm=-.33,cu=k.mx*.05,cur=k.son*.10;
   if(k.abre<.06)linea([-1,-.6,0,.6,1].map(t=>[cu+t*w,cm+(t*t-.5)*cur*1.3]),.026,NEG,1.0);
   else{const h=.23*k.abre,forma=q=>t=>{const X=Math.cos(t),Z=Math.sin(t);return [cu+X*(w*q),cm+(X*X-.5)*cur+(Z>0?Z*h*.42:Z*h)*q-(q<1?0:0)]};
     disco(t=>{const [a,b]=forma(1)(t);return [a+Math.cos(t)*.024,b+Math.sin(t)*.024]},cu,cm-cur*.4,1.008,NEG);disco(forma(1),cu,cm-cur*.4,1.014,ROJ);
