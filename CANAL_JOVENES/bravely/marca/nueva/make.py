@@ -13,14 +13,12 @@ if N=='negro':
     m=b.split()[3].filter(ImageFilter.MaxFilter(21));w=Image.new('RGBA',b.size,(255,255,255,255));w.putalpha(m);p.alpha_composite(w)
 p.alpha_composite(sombra(b,0,26,30,.35 if N!='negro' else 0));p.alpha_composite(b);p=p.convert('RGB');p.resize((1024,1024),Image.LANCZOS).save(H+f'/perfil{X}.png')
 # portada 2560x1440 (zona segura 1546x423 al centro)
-w,h=2560,1440;q=fondo(w,h,.66,.5,.62);g=O('n3');L=g.convert('LA').convert('RGBA');L=Image.merge('RGBA',[*Image.merge('RGB',L.split()[:3]).point(lambda v:int(28+v*.50)).split(),g.split()[3]])
-def capa(sc,dy,bl,br,dx=-60):
-    a=L.resize((int(w*sc),int(h*sc)),Image.LANCZOS).filter(ImageFilter.GaussianBlur(bl));a=Image.merge('RGBA',[*ImageEnhance.Brightness(a.convert('RGB')).enhance(br).split(),a.split()[3]]);z=Image.new('RGBA',(w,h),(0,0,0,0));z.paste(a,(int((w-a.width)/2)+dx,dy+int(60*sc)));q.alpha_composite(z)
-capa(1.1,-60,3,.92)
-lu=Image.new('L',(w,h),0);ImageDraw.Draw(lu).ellipse((1380,380,2080,1100),fill=240);lu=lu.filter(ImageFilter.GaussianBlur(95));q.paste(Image.new('RGBA',(w,h),LUZ),(0,0),lu)
-# el heroe entero (gorra y las dos manos) cabe en la franja segura; la fila de adelante tapa la base
-e=O('n2');bb=e.getbbox();T=float(os.environ.get('T','605'));e=e.resize((int(T),int(T)),Image.LANCZOS);z=Image.new('RGBA',(w,h),(0,0,0,0));z.paste(e,(int(1735-T/2),int(513-bb[1]*T/1600)));q.alpha_composite(sombra(z,10,14,20,.45));q.alpha_composite(z)
-capa(1.38,190,2,.72,int(os.environ.get('DX','-60')))
+w,h=2560,1440;q=fondo(w,h,.68,.5,.62)
+# suelo: un tono mas oscuro que el fondo desde el horizonte (y=479), y luz detras del heroe
+sy=np.clip((np.arange(h)-560)/260,0,1)[:,None]*np.ones((1,w));su=Image.new('RGBA',(w,h),tuple(int(v*.80) for v in C1)+(255,));q.paste(su,(0,0),Image.fromarray((sy*190).astype('u1')))
+g=O('n3');al=g.split()[3];L=g.convert('L').point(lambda v:int(24+v*.50));cr=Image.merge('RGBA',[L,L,L,al]).filter(ImageFilter.GaussianBlur(1.6));q.alpha_composite(cr)
+lu=Image.new('L',(w,h),0);ImageDraw.Draw(lu).ellipse((1365,390,2065,1110),fill=225);lu=lu.filter(ImageFilter.GaussianBlur(95));q.paste(Image.new('RGBA',(w,h),LUZ),(0,0),lu)
+e=O('n4');q.alpha_composite(e)
 d=ImageDraw.Draw(q)
 for t,y,n,co in(('BRAVELY',520,170,'#ffffff'),('ANIMATED',680,143,'#ffd23c')):
     m=f(n);d.text((540,y+12),t,font=m,fill='#14161f',stroke_width=22,stroke_fill='#14161f');d.text((540,y),t,font=m,fill=co,stroke_width=17,stroke_fill='#14161f');d.text((540,y),t,font=m,fill=co)

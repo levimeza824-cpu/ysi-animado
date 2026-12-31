@@ -122,7 +122,13 @@ let CU;function curita(fg,hr,k={}){if(!CU){const c=document.createElement('canva
 export function rellenito(p){const g=new T.Group(),piel=mat(0xf6f3ec,.5),C=mat(p.col??0xd8202c,.8),D=mat(p.osc??0xa5141f,.85),G=mat(p.ver??0x23a55a,.7),O=mat(0xffc62e,.4),ink=.011;
   const prof=[[.30,.42],[.335,.50],[.35,.62],[.345,.76],[.325,.90],[.29,1.02],[.235,1.12],[.15,1.19]],cu=new T.CatmullRomCurve3(prof.map(([r,y])=>V(r,y,0))),P=(o,a=0,b=1,n=60)=>[...Array(n+1)].map((_,i)=>{const q=cu.getPoint(a+(b-a)*i/n);return new T.Vector2(q.x+o,q.y)});
   g.add(sh(new T.Mesh(new T.LatheGeometry(P(0),72),C)),new T.Mesh(new T.LatheGeometry(P(ink),72),INK));
-  bone(g,V(0,.40,0),V(0,.42,0),.31,.32,D,ink);
+  if(p.piernas){ // con piernas: elastico plano abajo y cadera del pantalon
+    for(const [o,mm] of [[0,D],[ink,INK]]){const z=new T.Mesh(new T.CylinderGeometry(.305+o,.285+o,.075+o*2,72),mm);z.position.y=.405;if(!o)sh(z);g.add(z)}
+    const c=new T.Mesh(esf(40,24),mat(p.piernas.pan??0x2b3040,.85));c.scale.set(.27,.10,.21);c.position.y=.36;g.add(c)}
+  else bone(g,V(0,.40,0),V(0,.42,0),.31,.32,D,ink);
+  if(p.piernas){const k=p.piernas,M=mat(k.pan??0x2b3040,.85),Z=mat(k.zap??0xf4f1ea,.5),X=mat(k.sue??0xd8202c,.6);for(const s of [-1,1]){const x=s*(k.sep??.155),f=k.pie?.[s<0?0:1]||V(x*1.1,0,0),t=V(x,.42,0),b=f.clone().add(V(0,.09,-.01));bone(g,t,b,.135,.112,M,ink);bone(g,t.clone().lerp(b,.88),b,.122,.122,M,ink); // piernas y zapatillas; suelo en y=-.08
+     const q=(k.gira??.35)*s;for(const [o,mm] of [[0,Z],[ink,INK]]){const z=new T.Mesh(esf(36,24),mm);z.scale.set(.115+o,.088+o,.185+o);z.rotation.y=q;z.position.copy(f).add(V(Math.sin(q)*.075,.005,Math.cos(q)*.075));if(!o)sh(z);g.add(z)}
+     for(const [o,mm] of [[0,X],[ink,INK]]){const z=new T.Mesh(new T.CylinderGeometry(1,1,.04+o*2,40),mm);z.scale.set(.122+o,1,.192+o);z.rotation.y=q;z.position.copy(f).add(V(Math.sin(q)*.075,-.055,Math.cos(q)*.075));g.add(z)}}}
   if(p.logo){const q=P(.004,p.lg?p.lg[0]:.27,p.lg?p.lg[1]:.775,40),m=new T.Mesh(new T.LatheGeometry(q,48,-(p.lw||1),2*(p.lw||1)),new T.MeshStandardMaterial({map:p.logo,emissiveMap:p.logo,emissive:0xffffff,emissiveIntensity:.42,transparent:true,roughness:.6,polygonOffset:true,polygonOffsetFactor:-2}));g.add(m)}
   { // bolsillo canguro
     const T0=P(0,0,1,400),rad=y=>{let b=T0[0];for(const q of T0)if(Math.abs(q.y-y)<Math.abs(b.y-y))b=q;return b.x},bu=(f,y)=>p.bols?.115*Math.exp(-Math.pow((Math.abs(f)-.60)/.26,2)-Math.pow((y-.585)/.085,2)):0,sf=(f,y,o0,o=o0+bu(f,y))=>V(Math.sin(f)*(rad(y)+o),y,Math.cos(f)*(rad(y)+o)),y0=.44,y1=.685,an=v=>.86-(v<.42?0:(v-.42)/.58*.40),N=40,M=20,q=[],I=[];
