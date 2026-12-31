@@ -85,11 +85,12 @@ export function cara(g,c,r,mira,k){k={ojo:1,ceja:0,tri:0,abre:0,ancho:1,son:.5,m
     const ge=new T.BufferGeometry();ge.setAttribute('position',new T.Float32BufferAttribute(q,3));ge.setIndex(I);g.add(new T.Mesh(ge,m))};
   const el=(cu,cv,a,b)=>t=>[cu+Math.cos(t)*a,cv+Math.sin(t)*b];
   const linea=(pts,w,m,e)=>{const cv=new T.CatmullRomCurve3(pts.map(([u,v])=>P(u,v,e)));g.add(new T.Mesh(new T.TubeGeometry(cv,24,w*r,10),m));for(const q of [0,1]){const b=new T.Mesh(new T.SphereGeometry(w*r,12,10),m);b.position.copy(cv.getPoint(q));g.add(b)}};
-  for(const s of [-1,1]){const cu=s*.33+k.mx*.09,cv=.12+k.my*.08,h=.185*k.ojo;
+  for(const s of [-1,1]){const cu=s*.33+k.mx*.09,cv=.12+k.my*.08,h=.185*k.ojo;if(k.parp!==undefined){const W=.15,H=.2*k.ojo,y0=cv+H*k.parp,cf=t=>[cu+Math.cos(t)*W,Math.min(y0,cv+Math.sin(t)*H)],x0=W*Math.sqrt(Math.max(0,1-k.parp*k.parp));disco(cf,cu,cv-H*.35,1.012,NEG);disco(el(cu+k.mx*.03+.045,y0-H*.34,.032,.04),cu+.045+k.mx*.03,y0-H*.34,1.02,BLA,3,20);linea([[cu-x0-.035,y0+.004],[cu,y0+.012],[cu+x0+.035,y0+.004]],.034,NEG,1.0);linea(k.cejas[s<0?0:1],.04,NEG,1.0);continue}
     if(k.ojo>.16){if(k.blanco){disco(el(cu,cv,.19,.235*Math.min(1,k.ojo+.1)),cu,cv,1.0,NEG);disco(el(cu,cv,.165,.21*Math.min(1,k.ojo+.1)),cu,cv,1.006,BLA)}disco(el(cu,cv,.105,h),cu,cv,1.012,NEG);disco(el(cu+.035,cv+h*.42,.034,.045*Math.min(1,k.ojo)),cu+.035,cv+h*.42,1.02,BLA,3,20);disco(el(cu-.035,cv-h*.4,.016,.02),cu-.035,cv-h*.4,1.02,BLA,2,14)}
     else linea([[cu-.11,cv+.01],[cu,cv-.035],[cu+.11,cv+.01]],.028,NEG,1.0);
     const b=.43+k.ceja*.09;linea([[s*.21+k.mx*.05,b+k.tri*.09],[s*.34+k.mx*.05,b+.05],[s*.47+k.mx*.05,b-k.tri*.10]],.03,NEG,1.0)}
   if(k.llora!==undefined)for(const s of [-1,1]){const cu=s*.36+k.mx*.09;linea([[cu,-.05],[cu+s*.03,-.3],[cu+s*.01,-.52]],.042,AGU,1.0);for(let j=0;j<2;j++){const u=((k.llora*.85+j*.5+(s>0?.25:0))%1),q=P(cu+s*.03*Math.sin(u*3),-.05-.75*u*u,1.035);const M=new T.Mesh(esf(18,14),AGB);M.scale.set(r*.062,r*.085,r*.062);M.position.copy(q);g.add(M);const I=new T.Mesh(esf(18,14),INK);I.scale.set(r*.085,r*.11,r*.085);I.position.copy(q);g.add(I)}}
+  if(k.labio){linea(k.labio,.032,NEG,1.0);return}
   const w=.20*k.ancho*(k.boca||1),cm=-.33,cu=k.mx*.05,cur=k.son*.10;
   if(k.abre<.06)linea([-1,-.6,0,.6,1].map(t=>[cu+t*w,cm+(t*t-.5)*cur*1.3]),.026,NEG,1.0);
   else{const h=.23*k.abre,forma=q=>t=>{const X=Math.cos(t),Z=Math.sin(t);return [cu+X*(w*q),cm+(X*X-.5)*cur+(Z>0?Z*h*.42:Z*h)*q-(q<1?0:0)]};
@@ -109,7 +110,7 @@ export function rellenito(p){const g=new T.Group(),piel=mat(0xf6f3ec,.5),C=mat(p
   const hb=(r,m,z,sy)=>{const b=new T.Mesh(esf(40,28),m);b.scale.set(r*1.12,r*sy,r*.8);b.position.set(0,1.27,z);g.add(b)};hb(.29,C,-.15,.72);hb(.29+ink,INK,-.15,.72);
   for(const [R1,r,m,y,z] of [[.215,.082,C,1.225,.02],[.215,.082+ink,INK,1.225,.02],[.185,.062,G,1.268,.02]]){const t=new T.Mesh(new T.TorusGeometry(R1,r,20,64),m);t.rotation.x=Math.PI/2+.16;t.position.set(0,y,z);if(m!==INK)sh(t);g.add(t)}
   for(const k of [-1,1]){const pts=[V(k*.085,1.2,.29),V(k*.097,1.155,.313),V(k*.105,1.11,.318),V(k*.105,1.07,.318)],c=new T.CatmullRomCurve3(pts);for(const [r,m] of [[.0155,G],[.0235,INK]])g.add(new T.Mesh(new T.TubeGeometry(c,24,r,12),m));bone(g,pts[3],pts[3].clone().add(V(0,-.045,.004)),.021,.021,O,.007);ball(g,pts[0],.024,O,.006)}
-  const hd=V(0,1.60,0),hr=.375;ball(g,hd,hr,piel,.013);if(p.cara)cara(g,hd,hr,p.mira||V(0,0,1),p.cara);
+  const hd=p.hd||V(0,1.60,0),hr=.375;ball(g,hd,hr,piel,.013);if(p.cara){const fg=new T.Group();cara(fg,V(0,0,0),hr,V(0,0,1),p.cara);const mi=(p.mira||V(0,0,1)).clone().normalize();fg.quaternion.setFromUnitVectors(V(0,0,1),mi).multiply(new T.Quaternion().setFromAxisAngle(V(0,0,1),p.ladeo||0));fg.position.copy(hd);g.add(fg)}
   for(const [k,sg] of [['L',-1],['R',1]]){const a=V(sg*.225,1.03,.02),[e,w]=ik(a,p['h'+k],.27,.27,p['e'+k]||V(sg*.7,-1,0)),q=e.clone().lerp(w,.80);bone(g,a,e,.118,.108,C,ink);bone(g,e,q,.108,.092,C,ink);bone(g,q,e.clone().lerp(w,.92),.099,.097,D,ink);
     hand(g,w,(p['d'+k]||V(sg*.12,1,.02)).clone().normalize(),p['s'+k]||V(sg,0,-.05),1.95,piel,p['c'+k]??'v',sg,1.38)}
   return g}
