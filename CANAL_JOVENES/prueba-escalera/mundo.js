@@ -13,12 +13,12 @@ export function bone(g,a,b,r1,r2,m,o=.007){const d=b.clone().sub(a),L=d.length()
 export function ik(a,b,l1,l2,pole){let d=b.clone().sub(a),L=Math.min(d.length(),(l1+l2)*.999);d.normalize();const e=a.clone().addScaledVector(d,L);
   const x=(l1*l1-l2*l2+L*L)/(2*L),h=Math.sqrt(Math.max(0,l1*l1-x*x));const p=pole.clone().addScaledVector(d,-pole.dot(d)).normalize();
   return [a.clone().addScaledVector(d,x).addScaledVector(p,h),e]}
-function hand(g,w,dir,side,s,m,curl,sg){ // mano natural: palma, 4 dedos de largo distinto con 3 falanges y pulgar. side = lado del meñique
+function hand(g,w,dir,side,s,m,curl,sg,gor=1){ // mano natural: palma, 4 dedos de largo distinto con 3 falanges y pulgar. side = lado del meñique
   dir=dir.clone().normalize();side=side.clone().addScaledVector(dir,-side.dot(dir)).normalize();const n=dir.clone().cross(side).multiplyScalar(-sg),at=(a,b,c)=>w.clone().addScaledVector(dir,a*s).addScaledVector(side,b*s).addScaledVector(n,c*s);
   bone(g,w,at(.03,0,0),.027*s,.032*s,m,.004);
   const q=new T.Quaternion().setFromRotationMatrix(new T.Matrix4().makeBasis(side,dir,side.clone().cross(dir)));
   for(const [o,mm] of [[0,m],[.005,INK]]){const b=new T.Mesh(esf(24,18),mm);b.scale.set(.049*s+o,.053*s+o,.025*s+o);b.quaternion.copy(q);b.position.copy(at(.06,0,0));if(!o)sh(b);g.add(b)}
-  const vv=curl==='v';if(vv)curl=.06;const dedo=(a,d,l,r,cs)=>{let th=0;for(let j=0;j<3;j++){th+=cs[j];const u=d.clone().multiplyScalar(Math.cos(th)).addScaledVector(n,Math.sin(th)),b=a.clone().addScaledVector(u,l*[.42,.32,.26][j]*s);bone(g,a,b,r*(1-j*.08)*s,r*(.92-j*.08)*s,m,.0035);a=b}};
+  const vv=curl==='v';if(vv)curl=.06;const dedo=(a,d,l,r,cs)=>{r*=gor;let th=0;for(let j=0;j<3;j++){th+=cs[j];const u=d.clone().multiplyScalar(Math.cos(th)).addScaledVector(n,Math.sin(th)),b=a.clone().addScaledVector(u,l*[.42,.32,.26][j]*s);bone(g,a,b,r*(1-j*.08)*s,r*(.92-j*.08)*s,m,.0035);a=b}};
   for(let i=0;i<4;i++){const x=i-1.5,sp=vv?[-.24,.2,.05,.1][i]:x*(.13-.09*curl);dedo(at(.094-Math.abs(x-.1)*.006,x*.0245,0),dir.clone().multiplyScalar(Math.cos(sp)).addScaledVector(side,Math.sin(sp)),[.082,.094,.087,.068][i],.0142,vv&&i>1?[1.45,1.65,1.1]:[curl*.75,curl*1.1,curl*.8])}
   if(vv)dedo(at(.04,-.034,.014),dir.clone().multiplyScalar(.62).addScaledVector(side,.62).addScaledVector(n,.5).normalize(),.08,.0165,[.1,.15,.1]);else dedo(at(.035,-.036,.006),dir.clone().multiplyScalar(.66).addScaledVector(side,-.75).normalize(),.085,.0165,[curl*.5+.08,curl*.45,curl*.4])}
 /* p: hip,neck,head (V), hL,hR,fL,fR; poles eL,eR,kL,kR; toe dirs; s=escala */
@@ -98,3 +98,18 @@ export function cara(g,c,r,mira,k){k={ojo:1,ceja:0,tri:0,abre:0,ancho:1,son:.5,m
     if(k.abre>.3)disco(t=>[cu+Math.cos(t)*w*.68,cm+h*.27-cur*.42+Math.sin(t)*h*.10+Math.cos(t)**2*cur*.5],cu,cm+h*.27-cur*.4,1.022,BLA,3,28)}}
 // boca al hablar, imitando silabas (en el video final la mueve la voz)
 export function habla(t,on){if(!on)return 0;const a=Math.abs(Math.sin(t*13.5))*.62+Math.abs(Math.sin(t*8.3+1))*.38;return Math.max(0,a*(.72+.28*Math.sin(t*3.1))-.06)}
+
+// ---- muñeco rellenito con polera de capucha (Bravely). p: hL,hR manos; dL,dR; sL,sR; cL,cR; cara; mira; logo; col; ver
+export function rellenito(p){const g=new T.Group(),piel=mat(0xf6f3ec,.5),C=mat(p.col??0xd8202c,.8),D=mat(p.osc??0xa5141f,.85),G=mat(p.ver??0x23a55a,.7),O=mat(0xffc62e,.4),ink=.011;
+  const prof=[[.30,.42],[.335,.50],[.35,.62],[.345,.76],[.325,.90],[.29,1.02],[.235,1.12],[.15,1.19]],cu=new T.CatmullRomCurve3(prof.map(([r,y])=>V(r,y,0))),P=(o,a=0,b=1,n=60)=>[...Array(n+1)].map((_,i)=>{const q=cu.getPoint(a+(b-a)*i/n);return new T.Vector2(q.x+o,q.y)});
+  g.add(sh(new T.Mesh(new T.LatheGeometry(P(0),72),C)),new T.Mesh(new T.LatheGeometry(P(ink),72),INK));
+  bone(g,V(0,.40,0),V(0,.42,0),.31,.32,D,ink);
+  if(p.logo){const q=P(.004,.27,.775,40),m=new T.Mesh(new T.LatheGeometry(q,48,-1.0,2.0),new T.MeshStandardMaterial({map:p.logo,emissiveMap:p.logo,emissive:0xffffff,emissiveIntensity:.42,transparent:true,roughness:.6,polygonOffset:true,polygonOffsetFactor:-2}));g.add(m)}
+  // capucha: bulto detras, borde grueso y forro verde
+  const hb=(r,m,z,sy)=>{const b=new T.Mesh(esf(40,28),m);b.scale.set(r*1.12,r*sy,r*.8);b.position.set(0,1.27,z);g.add(b)};hb(.29,C,-.15,.72);hb(.29+ink,INK,-.15,.72);
+  for(const [R1,r,m,y,z] of [[.215,.082,C,1.225,.02],[.215,.082+ink,INK,1.225,.02],[.185,.062,G,1.268,.02]]){const t=new T.Mesh(new T.TorusGeometry(R1,r,20,64),m);t.rotation.x=Math.PI/2+.16;t.position.set(0,y,z);if(m!==INK)sh(t);g.add(t)}
+  for(const k of [-1,1]){const pts=[V(k*.085,1.2,.29),V(k*.097,1.155,.313),V(k*.105,1.11,.318),V(k*.105,1.07,.318)],c=new T.CatmullRomCurve3(pts);for(const [r,m] of [[.0155,G],[.0235,INK]])g.add(new T.Mesh(new T.TubeGeometry(c,24,r,12),m));bone(g,pts[3],pts[3].clone().add(V(0,-.045,.004)),.021,.021,O,.007);ball(g,pts[0],.024,O,.006)}
+  const hd=V(0,1.60,0),hr=.375;ball(g,hd,hr,piel,.013);if(p.cara)cara(g,hd,hr,p.mira||V(0,0,1),p.cara);
+  for(const [k,sg] of [['L',-1],['R',1]]){const a=V(sg*.225,1.03,.02),[e,w]=ik(a,p['h'+k],.27,.27,p['e'+k]||V(sg*.7,-1,0)),q=e.clone().lerp(w,.80);bone(g,a,e,.118,.108,C,ink);bone(g,e,q,.108,.092,C,ink);bone(g,q,e.clone().lerp(w,.92),.099,.097,D,ink);
+    hand(g,w,(p['d'+k]||V(sg*.12,1,.02)).clone().normalize(),p['s'+k]||V(sg,0,-.05),1.95,piel,p['c'+k]??'v',sg,1.38)}
+  return g}
