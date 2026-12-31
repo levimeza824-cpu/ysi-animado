@@ -116,9 +116,9 @@ export function rellenito(p){const g=new T.Group(),piel=mat(0xf6f3ec,.5),C=mat(p
   const prof=[[.30,.42],[.335,.50],[.35,.62],[.345,.76],[.325,.90],[.29,1.02],[.235,1.12],[.15,1.19]],cu=new T.CatmullRomCurve3(prof.map(([r,y])=>V(r,y,0))),P=(o,a=0,b=1,n=60)=>[...Array(n+1)].map((_,i)=>{const q=cu.getPoint(a+(b-a)*i/n);return new T.Vector2(q.x+o,q.y)});
   g.add(sh(new T.Mesh(new T.LatheGeometry(P(0),72),C)),new T.Mesh(new T.LatheGeometry(P(ink),72),INK));
   bone(g,V(0,.40,0),V(0,.42,0),.31,.32,D,ink);
-  if(p.logo){const q=P(.004,p.lg?p.lg[0]:.27,p.lg?p.lg[1]:.775,40),m=new T.Mesh(new T.LatheGeometry(q,48,-1.0,2.0),new T.MeshStandardMaterial({map:p.logo,emissiveMap:p.logo,emissive:0xffffff,emissiveIntensity:.42,transparent:true,roughness:.6,polygonOffset:true,polygonOffsetFactor:-2}));g.add(m)}
+  if(p.logo){const q=P(.004,p.lg?p.lg[0]:.27,p.lg?p.lg[1]:.775,40),m=new T.Mesh(new T.LatheGeometry(q,48,-(p.lw||1),2*(p.lw||1)),new T.MeshStandardMaterial({map:p.logo,emissiveMap:p.logo,emissive:0xffffff,emissiveIntensity:.42,transparent:true,roughness:.6,polygonOffset:true,polygonOffsetFactor:-2}));g.add(m)}
   { // bolsillo canguro
-    const T0=P(0,0,1,400),rad=y=>{let b=T0[0];for(const q of T0)if(Math.abs(q.y-y)<Math.abs(b.y-y))b=q;return b.x},sf=(f,y,o)=>V(Math.sin(f)*(rad(y)+o),y,Math.cos(f)*(rad(y)+o)),y0=.44,y1=.685,an=v=>.86-(v<.42?0:(v-.42)/.58*.40),N=40,M=20,q=[],I=[];
+    const T0=P(0,0,1,400),rad=y=>{let b=T0[0];for(const q of T0)if(Math.abs(q.y-y)<Math.abs(b.y-y))b=q;return b.x},bu=(f,y)=>p.bols?.115*Math.exp(-Math.pow((Math.abs(f)-.60)/.26,2)-Math.pow((y-.585)/.085,2)):0,sf=(f,y,o0,o=o0+bu(f,y))=>V(Math.sin(f)*(rad(y)+o),y,Math.cos(f)*(rad(y)+o)),y0=.44,y1=.685,an=v=>.86-(v<.42?0:(v-.42)/.58*.40),N=40,M=20,q=[],I=[];
     for(let j=0;j<=M;j++)for(let i=0;i<=N;i++){const v=j/M,u=i/N*2-1,c=sf(u*an(v),y0+(y1-y0)*v,.024);q.push(c.x,c.y,c.z)}
     for(let j=0;j<M;j++)for(let i=0;i<N;i++){const a=j*(N+1)+i;I.push(a,a+1,a+N+2,a,a+N+2,a+N+1)}
     const ge=new T.BufferGeometry();ge.setAttribute('position',new T.Float32BufferAttribute(q,3));ge.setIndex(I);ge.computeVertexNormals();g.add(sh(new T.Mesh(ge,C)));
@@ -130,5 +130,6 @@ export function rellenito(p){const g=new T.Group(),piel=mat(0xf6f3ec,.5),C=mat(p
   for(const k of [-1,1]){const pts=[V(k*.085,1.2,.29),V(k*.097,1.155,.313),V(k*.105,1.11,.318),V(k*.105,1.07,.318)],c=new T.CatmullRomCurve3(pts);for(const [r,m] of [[.0155,G],[.0235,INK]])g.add(new T.Mesh(new T.TubeGeometry(c,24,r,12),m));bone(g,pts[3],pts[3].clone().add(V(0,-.045,.004)),.021,.021,O,.007);ball(g,pts[0],.024,O,.006)}
   const hd=p.hd||V(0,1.60,0),hr=.375;ball(g,hd,hr,piel,.013);if(p.cara){const fg=new T.Group();cara(fg,V(0,0,0),hr,V(0,0,1),p.cara);const mi=(p.mira||V(0,0,1)).clone().normalize();fg.quaternion.setFromUnitVectors(V(0,0,1),mi).multiply(new T.Quaternion().setFromAxisAngle(V(0,0,1),p.ladeo||0));if(p.gorra)gorra(fg,hr,p.gorra);fg.position.copy(hd);g.add(fg)}
   for(const [k,sg] of [['L',-1],['R',1]]){const a=V(sg*.225,1.03,.02),[e,w]=ik(a,p['h'+k],.27,.27,p['e'+k]||V(sg*.7,-1,0)),q=e.clone().lerp(w,.80);bone(g,a,e,.118,.108,C,ink);bone(g,e,q,.108,.092,C,ink);bone(g,q,e.clone().lerp(w,.92),.099,.097,D,ink);
+    if(p.bols){const n=V(-sg*.80,-.42,.12).normalize();bone(g,w.clone().addScaledVector(n,-.01),w.clone().addScaledVector(n,.10),.066,.05,piel,ink);continue}
     hand(g,w,(p['d'+k]||V(sg*.12,1,.02)).clone().normalize(),p['s'+k]||V(sg,0,-.05),1.95,piel,p['c'+k]??'v',sg,1.38)}
   return g}
