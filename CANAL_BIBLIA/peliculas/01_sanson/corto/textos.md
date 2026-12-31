@@ -25,3 +25,6 @@ Venció a un león con las manos… hasta que le confió su secreto a alguien.
 
 Basado en Jueces 14–16. Creado con inteligencia artificial.
 #Sansón #Dalila #Biblia #HistoriasBíblicas #Fe
+
+## Publicado (30 dic 2026, 7 PM Lima, comprobado en las 4 redes)
+YouTube https://www.youtube.com/watch?v=-nojP4JgZos · Facebook https://facebook.com/reel/1895627664787730/ · Instagram https://www.instagram.com/reel/Dhl5TLpgnVI/ · TikTok https://www.tiktok.com/@historiasfeanimada/video/7725251355174046984
