@@ -16,3 +16,9 @@ Costo: música ~910 + voces (~200 letras, 3 voces, con repeticiones) hasta 500 �
 ## Prueba enviada (31 dic): `prueba.mp4` (43,5 s, 720x1280, 0 créditos)
 Diálogos escritos, sin voces. Música: `jesus_te_habla_B.mp3` (ya pagada) + efectos sintetizados. Rehacer: `ver.js` (cuadros, ~10 min en segundo plano) → `sonido.py` + `letras.py` → `arma.py`.
 Por mejorar en el final: luces que sigan en el cielo durante "Gracias", mano del 2026 que tapa la cabeza del niño, botón Sígueme/Suscríbete, 1080x1920.
+
+## Versión 2 propuesta (31 dic, tras ver 3 TikToks que mandó el usuario; SIN aprobar)
+Referencias: 1) el 6 se va en avión y baja el 7; 2) pelea de palitos 2027 vs 2026 (termina con sangre: descartada); 3) el 7 llega con maleta y flor, abraza al 6, foto de grupo, el 6 se va llorando, fuegos artificiales. La mejor es la 3.
+Lección: el 2, el 0 y el 2 se quedan; solo se va el 6 y llega el 7. No copiar maleta, flor, foto ni avión. Elemento propio: la bufanda naranja pasa del 6 al 7.
+1 cargan el 2026 llorando · 2 el 6 se separa y se pone de pie: "Hasta aquí llego yo" · 3 niño: "No te vayas" · 4 el 6: "No llores. Yo también tuve días malos… pero los traje hasta aquí" · 5 llega el 7 con miedo: "¿Y si no lo hago bien?" · 6 el 6 le pone su bufanda: "Cuídamelos" · 7 el 6 se vuelve luz, campana de medianoche · 8 el 7 se une: 2027, los carga a todos, fuegos artificiales: "Ahora me toca cargarlos a mí".
+Imagen 0 créditos; voces (niño, 6 y 7) tope 500 de ElevenLabs; misma música.
