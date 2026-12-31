@@ -14,6 +14,8 @@ const heroe=k=>{const c=rellenito({gorra:{col:0xd8202c,ala:0x23a55a,letra:letraB
 const sello=()=>{window.dibuja=()=>{cam.updateProjectionMatrix();R.render(S,cam)};document.title='listo'};
 new FontFace('Montserrat','url(/Montserrat-Black.ttf)').load().then(f=>{document.fonts.add(f);
  if(q===1){const v=Q.get('v')||'a';if(v==='a'){heroe({Y:.2});mira(0,1.62,4.3,.02,1.63,0,15.2)}if(v==='b'){heroe({Y:.24,cara:{ojo:1.2,parp:.55,mx:.2,my:-.1,cejas:[[[-.54,.47],[-.34,.40],[-.12,.27]],[[.12,.27],[.32,.42],[.53,.52]]],labio:[[-.24,-.24],[-.10,-.34],[.07,-.36],[.22,-.27],[.29,-.17]]}});mira(0,1.62,4.3,.02,1.63,0,15.2)}if(v==='c'){heroe({Y:.12,ladeo:.12,giro:-.3,curita:{az:-.72,el:.44,roll:-.5,w:.76}});mira(.1,1.45,4.3,.0,1.64,0,15.2)}}
- if(q===2){heroe({Y:-.22,ladeo:.05,giro:-.2,bols:1});mira(0,1.35,5,0,1.32,0,20)}
+ if(q===2){const v=Q.get('v')||'';if(v==='bols'){heroe({Y:-.22,ladeo:.05,giro:-.2,bols:1});mira(0,1.35,5,0,1.32,0,20)}
+  else{const Y=-.62,w=(x,y,z)=>V(x*Math.cos(Y)-z*Math.sin(Y),y,x*Math.sin(Y)+z*Math.cos(Y)),A=+(Q.get('y')||118)*Math.PI/180; // de costado, mira a la camara; dos dedos: una mano arriba y otra abajo
+   heroe({Y,ladeo:.09,giro:-.16,x:{hL:w(-.57,1.42,.3),dL:w(-.2,1,.05),sL:w(-1,0,0),eL:w(-.7,-1,.1),cL:'v',hR:w(.53,.97,.36),dR:w(Math.sin(A),Math.cos(A),.05),sR:w(Math.cos(A),-Math.sin(A),0),eR:w(.9,-.6,-.2),cR:'v'}});mira(.08,1.25,5,.08,1.22,0,24)}}
  if(q===3){const g=[0x8d929b,0x7b808a,0x9ba0a8,0x6d727c];let n=0;for(let f=0;f<4;f++)for(let i=0;i<13;i++){const x=(i-6)*.95+(f%2)*.47,z=-f*1.05;const c=rellenito({col:g[(i+f)%4],osc:0x5b606a,ver:0x6a6f79,hd:V(0,1.57,.05),mira:V(((n*37)%7-3)*.06,-.3,1),cara:{ojo:.8,ceja:0,tri:1,son:-.9,ancho:.8,abre:0},hL:V(-.36,.56,.08),hR:V(.36,.56,.08),dL:V(0,-1,.1),dR:V(0,-1,.1),cL:.5,cR:.5});c.position.set(x,((n*53)%5)*.02,z);c.rotation.y=((n*29)%9-4)*.05;S.add(c);n++}mira(0,2.2,9.5,0,1.35,-1,24)}
  sello()});
