@@ -100,12 +100,20 @@ export function cara(g,c,r,mira,k){k={ojo:1,ceja:0,tri:0,abre:0,ancho:1,son:.5,m
 // boca al hablar, imitando silabas (en el video final la mueve la voz)
 export function habla(t,on){if(!on)return 0;const a=Math.abs(Math.sin(t*13.5))*.62+Math.abs(Math.sin(t*8.3+1))*.38;return Math.max(0,a*(.72+.28*Math.sin(t*3.1))-.06)}
 
+const INK2=new T.MeshBasicMaterial({color:0x10131c});
 // ---- muñeco rellenito con polera de capucha (Bravely). p: hL,hR manos; dL,dR; sL,sR; cL,cR; cara; mira; logo; col; ver
 export function rellenito(p){const g=new T.Group(),piel=mat(0xf6f3ec,.5),C=mat(p.col??0xd8202c,.8),D=mat(p.osc??0xa5141f,.85),G=mat(p.ver??0x23a55a,.7),O=mat(0xffc62e,.4),ink=.011;
   const prof=[[.30,.42],[.335,.50],[.35,.62],[.345,.76],[.325,.90],[.29,1.02],[.235,1.12],[.15,1.19]],cu=new T.CatmullRomCurve3(prof.map(([r,y])=>V(r,y,0))),P=(o,a=0,b=1,n=60)=>[...Array(n+1)].map((_,i)=>{const q=cu.getPoint(a+(b-a)*i/n);return new T.Vector2(q.x+o,q.y)});
   g.add(sh(new T.Mesh(new T.LatheGeometry(P(0),72),C)),new T.Mesh(new T.LatheGeometry(P(ink),72),INK));
   bone(g,V(0,.40,0),V(0,.42,0),.31,.32,D,ink);
-  if(p.logo){const q=P(.004,.27,.775,40),m=new T.Mesh(new T.LatheGeometry(q,48,-1.0,2.0),new T.MeshStandardMaterial({map:p.logo,emissiveMap:p.logo,emissive:0xffffff,emissiveIntensity:.42,transparent:true,roughness:.6,polygonOffset:true,polygonOffsetFactor:-2}));g.add(m)}
+  if(p.logo){const q=P(.004,p.lg?p.lg[0]:.27,p.lg?p.lg[1]:.775,40),m=new T.Mesh(new T.LatheGeometry(q,48,-1.0,2.0),new T.MeshStandardMaterial({map:p.logo,emissiveMap:p.logo,emissive:0xffffff,emissiveIntensity:.42,transparent:true,roughness:.6,polygonOffset:true,polygonOffsetFactor:-2}));g.add(m)}
+  { // bolsillo canguro
+    const T0=P(0,0,1,400),rad=y=>{let b=T0[0];for(const q of T0)if(Math.abs(q.y-y)<Math.abs(b.y-y))b=q;return b.x},sf=(f,y,o)=>V(Math.sin(f)*(rad(y)+o),y,Math.cos(f)*(rad(y)+o)),y0=.44,y1=.685,an=v=>.86-(v<.42?0:(v-.42)/.58*.40),N=40,M=20,q=[],I=[];
+    for(let j=0;j<=M;j++)for(let i=0;i<=N;i++){const v=j/M,u=i/N*2-1,c=sf(u*an(v),y0+(y1-y0)*v,.024);q.push(c.x,c.y,c.z)}
+    for(let j=0;j<M;j++)for(let i=0;i<N;i++){const a=j*(N+1)+i;I.push(a,a+1,a+N+2,a,a+N+2,a+N+1)}
+    const ge=new T.BufferGeometry();ge.setAttribute('position',new T.Float32BufferAttribute(q,3));ge.setIndex(I);ge.computeVertexNormals();g.add(sh(new T.Mesh(ge,C)));
+    const tubo=(pts,r,m)=>g.add(new T.Mesh(new T.TubeGeometry(new T.CatmullRomCurve3(pts,false,'catmullrom',.1),90,r,12),m)),L=(a,b,n=14)=>[...Array(n+1)].map((_,i)=>{const t=i/n,v=a[1]+(b[1]-a[1])*t;return sf(a[0]+(b[0]-a[0])*t,y0+(y1-y0)*v,.022)});
+    tubo(L([-.46,1],[.46,1]),.0125,INK2);for(const k of [-1,1]){tubo(L([k*.46,1],[k*.86,.42]),.021,D);tubo(L([k*.46,1],[k*.86,.42]).map(c=>c.multiply(V(1.012,1,1.0))),.0125,INK2);tubo(L([k*.86,.42],[k*.86,0]),.0125,INK2)}tubo(L([-.86,0],[.86,0],30),.0125,INK2)}
   // capucha: bulto detras, borde grueso y forro verde
   const hb=(r,m,z,sy)=>{const b=new T.Mesh(esf(40,28),m);b.scale.set(r*1.12,r*sy,r*.8);b.position.set(0,1.27,z);g.add(b)};hb(.29,C,-.15,.72);hb(.29+ink,INK,-.15,.72);
   for(const [R1,r,m,y,z] of [[.215,.082,C,1.225,.02],[.215,.082+ink,INK,1.225,.02],[.185,.062,G,1.268,.02]]){const t=new T.Mesh(new T.TorusGeometry(R1,r,20,64),m);t.rotation.x=Math.PI/2+.16;t.position.set(0,y,z);if(m!==INK)sh(t);g.add(t)}
