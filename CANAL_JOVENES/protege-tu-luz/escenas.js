@@ -31,7 +31,7 @@ const triste=(t,k={})=>({ojo:.8*pest(t),ceja:.1,tri:1.15,son:-1.05,ancho:.8,llor
 
 // "Protect your light": 8 escenas, sin voz
 S.fog.color.set(0x141a3a);
-const HE={camisa:0x2f7bff,pantalon:0x27325e,zapato:0xe8413a};{const g=new URLSearchParams(location.search),h=k=>g.get(k)&&parseInt(g.get(k),16);if(h('cam'))HE.camisa=h('cam');if(h('man'))HE.manga=h('man')}const CC=[[0xe85d5d,0x3b4a7a,0xf5f5f5],[0xf2bf2b,0x4a3a2c,0x2b2b2b],[0x8a5bd6,0x2f2f3f,0xf2bf2b],[0x17a398,0x5a4632,0xe85d5d],[0xf07a1c,0x2b3a5a,0xf5f5f5],[0xe85d8f,0x3a3a4a,0x17a398]];
+const HE={camisa:0x2f7bff,pantalon:0x27325e,zapato:0xe8413a};{const g=new URLSearchParams(location.search),h=k=>g.get(k)&&parseInt(g.get(k),16);if(h('cam'))HE.camisa=h('cam');HE.larga=q===11||q===12?1:0}const CC=[[0xe85d5d,0x3b4a7a,0xf5f5f5],[0xf2bf2b,0x4a3a2c,0x2b2b2b],[0x8a5bd6,0x2f2f3f,0xf2bf2b],[0x17a398,0x5a4632,0xe85d5d],[0xf07a1c,0x2b3a5a,0xf5f5f5],[0xe85d8f,0x3a3a4a,0x17a398]];
 const GR=[0x4a4d5a,0x33353f,0x6a6d7a],hexmix=(p,q,k)=>new T.Color(p).lerp(new T.Color(q),k).getHex();
 const luna=new T.Mesh(new T.CircleGeometry(16,48),new T.MeshBasicMaterial({color:0xfff6dc,fog:false,toneMapped:false}));S.add(luna);
 const LZ=new T.PointLight(0xffb347,0,16,1.5);LZ.castShadow=false;S.add(LZ);
