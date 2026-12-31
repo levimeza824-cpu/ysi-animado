@@ -1,7 +1,7 @@
 # python3 make.py <carpeta con n1a.png n2.png n3.png>  -> perfil, portadas y marca de agua (0 creditos)
 import sys,os,numpy as np
 from PIL import Image,ImageDraw,ImageFont,ImageFilter,ImageEnhance
-H=os.path.dirname(os.path.abspath(__file__));F=H+'/../../../../CANAL_HISTORIA/_fuentes/Montserrat-Black.ttf';f=lambda n:ImageFont.truetype(F,n);S=sys.argv[1];COL=dict(amarillo=([255,226,92],[255,176,28],(255,206,60,255),(120,50,0,0)),plomo=([176,182,192],[92,98,109],(196,202,212,255),(20,22,30,0)),negro=([58,62,74],[13,14,19],(255,190,60,255),(0,0,0,0)));N=sys.argv[2] if len(sys.argv)>2 else 'amarillo';C0,C1,LUZ,SO=COL[N];X='' if N=='amarillo' else '_'+N;O=lambda n:Image.open(f'{S}/{n}.png').convert('RGBA')
+H=os.path.dirname(os.path.abspath(__file__));F=H+'/../../../../CANAL_HISTORIA/_fuentes/Montserrat-Black.ttf';f=lambda n:ImageFont.truetype(F,n);S=sys.argv[1];COL=dict(amarillo=([255,226,92],[255,176,28],(255,206,60,255),(120,50,0,0)),plomo=([176,182,192],[92,98,109],(196,202,212,255),(20,22,30,0)),negro=([58,62,74],[13,14,19],(255,190,60,255),(0,0,0,0)));N=sys.argv[2] if len(sys.argv)>2 else 'amarillo';C0,C1,LUZ,SO=COL[N];X='' if N=='amarillo' else '_'+N;XP=X+('_bolsillo' if os.environ.get('POSE')=='c' else '');O=lambda n:Image.open(f'{S}/{n}.png').convert('RGBA')
 def fondo(w,h,cx,cy,r):
     y,x=np.mgrid[0:h,0:w];d=np.clip(np.hypot(x-cx*w,y-cy*h)/(r*w),0,1)[...,None];return Image.fromarray(((1-d)*np.array(C0)+d*np.array(C1)).astype('u1')).convert('RGBA')
 def sombra(im,dx,dy,b,a):
@@ -26,7 +26,7 @@ d=ImageDraw.Draw(q)
 for t,y,n,co in(('BRAVELY',520,170,'#ffffff'),('ANIMATED',680,143,'#ffd23c')):
     m=f(n);d.text((540,y+12),t,font=m,fill='#14161f',stroke_width=22,stroke_fill='#14161f');d.text((540,y),t,font=m,fill=co,stroke_width=17,stroke_fill='#14161f');d.text((540,y),t,font=m,fill=co)
 m=f(44);t='WHAT IF IT WAS YOU?';x1=d.textlength(t,font=m);d.rounded_rectangle((534,852,534+x1+52,922),35,fill='#e8202a',outline='#14161f',width=7);d.text((560,887),t,font=m,fill='white',anchor='lm')
-q=q.convert('RGB');q.save(H+f'/portada_youtube{X}.jpg',quality=93);q.crop((0,345,2560,1319)).resize((1640,624),Image.LANCZOS).save(H+f'/portada_facebook{X}.jpg',quality=94)
+q=q.convert('RGB');q.save(H+f'/portada_youtube{XP}.jpg',quality=93);q.crop((0,345,2560,1319)).resize((1640,624),Image.LANCZOS).save(H+f'/portada_facebook{XP}.jpg',quality=94)
 # marca de agua
 n=600;M=Image.new('L',(n*2,n*2),0);ImageDraw.Draw(M).ellipse((130,0,1070,940),fill=255);M=M.resize((n,n),Image.LANCZOS);W=Image.new('RGBA',(n,n),(0,0,0,0));fa=Image.new('RGBA',(n,n));fa.paste(p.resize((470,470),Image.LANCZOS),(65,0));W.paste(fa,(0,0),M);d=ImageDraw.Draw(W);d.ellipse((65,0,535,470),outline='#14161f',width=14)
 d.rounded_rectangle((6,452,594,594),46,fill='#e8202a',outline='white',width=9);d.text((300,523),'SUBSCRIBE',font=f(84),fill='white',anchor='mm');W.save(H+f'/marca_de_agua_grande{X}.png');W.resize((150,150),Image.LANCZOS).save(H+f'/marca_de_agua{X}.png')
