@@ -23,7 +23,7 @@ function hand(g,w,dir,side,s,m,curl){ // palma + 4 dedos + pulgar
 export function figura(p){const g=new T.Group(),s=p.s||1,m=mat(p.color??0xf4f1ea,.5),R=.062*s,big=p.head??1;
   const up=p.neck.clone().sub(p.hip).normalize(),rt=(p.right||V(1,0,0)).clone().addScaledVector(up,-(p.right||V(1,0,0)).dot(up)).normalize(),fw=rt.clone().cross(up);
   bone(g,p.hip,p.neck,.082*s,.086*s,m);const hr=.185*s*big;
-  const head=p.head3||p.neck.clone().addScaledVector(up,.06*s+hr);bone(g,p.neck,head,.05*s,.05*s,m,0);ball(g,head,hr,m,.009);
+  const head=p.head3||p.neck.clone().addScaledVector(up,.06*s+hr);bone(g,p.neck,head,.05*s,.05*s,m,0);ball(g,head,hr,m,.009);if(p.cara)cara(g,head,hr,p.mira||fw,p.cara);
   for(const [k,sg] of [['L',-1],['R',1]]){
     const sh0=p.neck.clone().addScaledVector(rt,sg*.085*s).addScaledVector(up,-.075*s);
     const [e,w]=ik(sh0,p['h'+k],.31*s,.30*s,p['e'+k]||fw.clone().multiplyScalar(-1).addScaledVector(up,-.6));
@@ -68,3 +68,27 @@ export function cielo(top,mid,low,cl,shade,cover=.5,sun){const W=2048,H=1024,a=f
 export function escalera(a,b,n,{w=.42,skip=()=>false,color=0xa9713d}={}){const g=new T.Group(),m=mat(color,.8),m2=mat(0xc08a50,.8),sd=V(1,0,0).multiplyScalar(w/2);
   for(const s of [-1,1])bone(g,a.clone().addScaledVector(sd,s),b.clone().addScaledVector(sd,s),.032,.032,m,.007);
   for(let i=0;i<n;i++)if(!skip(i)){const c=a.clone().lerp(b,(i+.6)/n);bone(g,c.clone().addScaledVector(sd,-1.1),c.clone().addScaledVector(sd,1.1),.024,.024,m2,.006)}return g}
+
+// ---- cara: ojos, cejas y boca dibujados sobre la esfera. mira = hacia donde apunta la cara
+const pl=c=>new T.MeshBasicMaterial({color:c,side:T.DoubleSide});
+const NEG=pl(0x14161f),BLA=pl(0xffffff),ROJ=pl(0x6d1420),LEN=pl(0xe0606a);
+export function cara(g,c,r,mira,k){k={ojo:1,ceja:0,tri:0,abre:0,ancho:1,son:.5,mx:0,my:0,...k};
+  const f=mira.clone().normalize(),x=V(0,1,0).cross(f).normalize(),y=f.clone().cross(x);
+  const P=(u,v,e)=>(u*=1.2,v*=1.2,f.clone().addScaledVector(x,Math.tan(u)).addScaledVector(y,Math.tan(v)).normalize().multiplyScalar(r*e).add(c));
+  const disco=(fn,cu,cv,e,m,A=6,N=44)=>{const q=[],I=[];for(let j=0;j<=A;j++)for(let i=0;i<N;i++){const [u,v]=fn(i/N*Math.PI*2),s=j/A;const p=P(cu+(u-cu)*s,cv+(v-cv)*s,e);q.push(p.x,p.y,p.z)}
+    for(let j=0;j<A;j++)for(let i=0;i<N;i++){const a=j*N+i,b=j*N+(i+1)%N;I.push(a,b,b+N,a,b+N,a+N)}
+    const ge=new T.BufferGeometry();ge.setAttribute('position',new T.Float32BufferAttribute(q,3));ge.setIndex(I);g.add(new T.Mesh(ge,m))};
+  const el=(cu,cv,a,b)=>t=>[cu+Math.cos(t)*a,cv+Math.sin(t)*b];
+  const linea=(pts,w,m,e)=>{const cv=new T.CatmullRomCurve3(pts.map(([u,v])=>P(u,v,e)));g.add(new T.Mesh(new T.TubeGeometry(cv,24,w*r,10),m));for(const q of [0,1]){const b=new T.Mesh(new T.SphereGeometry(w*r,12,10),m);b.position.copy(cv.getPoint(q));g.add(b)}};
+  for(const s of [-1,1]){const cu=s*.33+k.mx*.09,cv=.12+k.my*.08,h=.185*k.ojo;
+    if(k.ojo>.16){disco(el(cu,cv,.105,h),cu,cv,1.012,NEG);disco(el(cu+.035,cv+h*.42,.034,.045*Math.min(1,k.ojo)),cu+.035,cv+h*.42,1.02,BLA,3,20);disco(el(cu-.035,cv-h*.4,.016,.02),cu-.035,cv-h*.4,1.02,BLA,2,14)}
+    else linea([[cu-.11,cv+.01],[cu,cv-.035],[cu+.11,cv+.01]],.028,NEG,1.0);
+    const b=.43+k.ceja*.09;linea([[s*.21+k.mx*.05,b+k.tri*.09],[s*.34+k.mx*.05,b+.05],[s*.47+k.mx*.05,b-k.tri*.10]],.03,NEG,1.0)}
+  const w=.20*k.ancho,cm=-.33,cu=k.mx*.05,cur=k.son*.10;
+  if(k.abre<.06)linea([-1,-.6,0,.6,1].map(t=>[cu+t*w,cm+(t*t-.5)*cur*1.3]),.026,NEG,1.0);
+  else{const h=.23*k.abre,forma=q=>t=>{const X=Math.cos(t),Z=Math.sin(t);return [cu+X*(w*q),cm+(X*X-.5)*cur+(Z>0?Z*h*.42:Z*h)*q-(q<1?0:0)]};
+    disco(t=>{const [a,b]=forma(1)(t);return [a+Math.cos(t)*.024,b+Math.sin(t)*.024]},cu,cm-cur*.4,1.008,NEG);disco(forma(1),cu,cm-cur*.4,1.014,ROJ);
+    if(k.abre>.25)disco(el(cu,cm-h*.62-cur*.45,w*.55,h*.27),cu,cm-h*.62-cur*.45,1.02,LEN,4,28);
+    if(k.abre>.3)disco(t=>[cu+Math.cos(t)*w*.68,cm+h*.27-cur*.42+Math.sin(t)*h*.10+Math.cos(t)**2*cur*.5],cu,cm+h*.27-cur*.4,1.022,BLA,3,28)}}
+// boca al hablar, imitando silabas (en el video final la mueve la voz)
+export function habla(t,on){if(!on)return 0;const a=Math.abs(Math.sin(t*13.5))*.62+Math.abs(Math.sin(t*8.3+1))*.38;return Math.max(0,a*(.72+.28*Math.sin(t*3.1))-.06)}
