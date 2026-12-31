@@ -12,3 +12,7 @@ Idea del usuario (31 dic): grupo de muñequitos llorando que cargan el 2026, se 
 | 43–47 | Caminan hacia el amanecer | Letrero: ¿QUÉ PALABRA RESUME TU 2026? · Sígueme / Suscríbete |
 Música propia (ElevenLabs Music): piano triste + chelo; baja a silencio en la medianoche; vuelve cálida con el 2027. Nada de canciones conocidas.
 Costo: música ~910 + voces (~200 letras, 3 voces, con repeticiones) hasta 500 → tope 1.500 de ElevenLabs. Higgsfield 0.
+
+## Prueba enviada (31 dic): `prueba.mp4` (43,5 s, 720x1280, 0 créditos)
+Diálogos escritos, sin voces. Música: `jesus_te_habla_B.mp3` (ya pagada) + efectos sintetizados. Rehacer: `ver.js` (cuadros, ~10 min en segundo plano) → `sonido.py` + `letras.py` → `arma.py`.
+Por mejorar en el final: luces que sigan en el cielo durante "Gracias", mano del 2026 que tapa la cabeza del niño, botón Sígueme/Suscríbete, 1080x1920.
