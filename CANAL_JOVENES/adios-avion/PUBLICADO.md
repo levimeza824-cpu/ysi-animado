@@ -3,3 +3,6 @@
 - Versión final = imagen de `last_flight_2026.mp4` + audio de `sonido.py` (`ffmpeg -c:v copy`, volume=-1.2dB).
 - Programado 31 dic 7 PM Lima (2027-01-01T00:00Z): YouTube 60949 y Facebook página 1171848346011744.
 - Video: https://database.blotato.io/storage/v1/object/public/public_media/7ec8eead-bc4a-4ab9-b3f8-51651a0478e0/b0ab133d-b85e-4d8e-8e29-2eba819bb773.mp4
+
+- 31 dic 2026, 5:59 PM Lima: el usuario dijo "Sí, cancélalo los 30 videos de una vez para programarlo". Las dos publicaciones de hoy 7 PM (9550144 YouTube, 9550147 Facebook) llevan ahora `last_flight_2026_voz.mp4`: con voces y sin letras en los diálogos.
+- Video: https://database.blotato.io/storage/v1/object/public/public_media/7ec8eead-bc4a-4ab9-b3f8-51651a0478e0/f19e3733-faea-4601-bfdf-40b852da5aca.mp4
