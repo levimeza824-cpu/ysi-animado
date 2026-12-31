@@ -24,3 +24,11 @@ What if it was YOU? Animated stories about fear, courage, family and never givin
 Some will make you laugh. Some will make you cry.
 🎬 New stories every week
 👉 Follow and be brave with us
+
+**Presentación de Instagram (máx. 150 caracteres):**
+
+He fell. He got back up. 🩹
+What if it was YOU?
+Animated stories about fear, courage and family
+🎬 New stories every week
+👉 Follow and be brave
