@@ -1,0 +1,19 @@
+// Marca nueva de Bravely Animated (31 dic 2026): gorra con la B + curita. e=1 perfil, e=2 heroe portada (fondo transparente), e=3 multitud gris (transparente)
+import * as T from 'three';import {rellenito,V} from './mundo.js';
+const Q=new URLSearchParams(location.search),q=+Q.get('e'),R=new T.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true}),H=q===3?[2560,1440]:[1600,1600];R.setSize(...H);document.body.style.margin=0;document.body.append(R.domElement);
+R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.42;
+const S=new T.Scene(),cam=new T.PerspectiveCamera(24,H[0]/H[1],.05,100);
+const sol=new T.DirectionalLight(0xfff1dc,2.1);sol.position.set(-2.4,4.2,4.5);sol.castShadow=true;sol.shadow.mapSize.set(2048,2048);Object.assign(sol.shadow.camera,{left:-6,right:6,top:4,bottom:-3,near:.1,far:20});sol.shadow.bias=-.0008;sol.shadow.normalBias=.02;sol.shadow.radius=6;S.add(sol);
+S.add(new T.HemisphereLight(0xffffff,0xffc987,1.55));const ri=new T.DirectionalLight(0xffd27a,2.4);ri.position.set(3.5,2.2,-3);S.add(ri);const fr=new T.DirectionalLight(0xffffff,.5);fr.position.set(3,1.5,5);S.add(fr);
+const lienzo=(w,h,f)=>{const c=document.createElement('canvas');c.width=w;c.height=h;f(c.getContext('2d'));const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;t.anisotropy=16;return t};
+const letraB=()=>lienzo(512,512,x=>{x.textAlign='center';x.textBaseline='middle';x.font='900 430px Montserrat';x.lineJoin='round';x.lineWidth=60;x.strokeStyle='#14161f';x.strokeText('B',256,280);x.fillStyle='#fff';x.fillText('B',256,280)});
+const estampa=()=>lienzo(1024,1024,x=>{x.textAlign='center';x.lineJoin='round';const pinta=(tx,y,w,col)=>{let n=300;x.font=`900 ${n}px Montserrat`;n*=w/x.measureText(tx).width;x.font=`900 ${n}px Montserrat`;x.lineWidth=n*.16;x.strokeStyle='#14161f';x.save();x.translate(512,y);x.scale(1,1.75);x.strokeText(tx,0,0);x.fillStyle=col;x.fillText(tx,0,0);x.restore()};pinta('BRAVELY',560,850,'#fff');pinta('ANIMATED',860,860,'#ffd23c')});
+const mira=(x,y,z,a,b,c,f)=>{cam.fov=f;cam.position.set(x,y,z);cam.lookAt(a,b,c)};
+const VAL={ojo:1.3,ceja:.05,tri:-.85,son:1.25,ancho:1.5,abre:.5,mx:.1,my:-.05};
+const heroe=k=>{const c=rellenito({gorra:{col:0xd8202c,ala:0x23a55a,letra:letraB(),giro:k.giro??.3},curita:k.curita||{az:.72,el:.44,roll:.5,w:.76},lg:[.39,.815],lw:.87,logo:estampa(),bols:k.bols,hd:V(.02,1.6,.03),ladeo:k.ladeo??-.1,mira:V(-Math.sin(k.Y),.0,Math.cos(k.Y)),cara:k.cara||VAL,hL:k.hL||V(-.272,.645,.265),eL:k.eL||V(-1,-.25,-.25),hR:k.hR||V(.272,.645,.265),eR:k.eR||V(1,-.25,-.25),...k.x});c.rotation.y=k.Y;S.add(c);return c};
+const sello=()=>{window.dibuja=()=>{cam.updateProjectionMatrix();R.render(S,cam)};document.title='listo'};
+new FontFace('Montserrat','url(/Montserrat-Black.ttf)').load().then(f=>{document.fonts.add(f);
+ if(q===1){const v=Q.get('v')||'a';if(v==='a'){heroe({Y:.2});mira(0,1.62,4.3,.02,1.63,0,15.2)}if(v==='b'){heroe({Y:.24,cara:{ojo:1.2,parp:.55,mx:.2,my:-.1,cejas:[[[-.54,.47],[-.34,.40],[-.12,.27]],[[.12,.27],[.32,.42],[.53,.52]]],labio:[[-.24,-.24],[-.10,-.34],[.07,-.36],[.22,-.27],[.29,-.17]]}});mira(0,1.62,4.3,.02,1.63,0,15.2)}if(v==='c'){heroe({Y:.12,ladeo:.12,giro:-.3,curita:{az:-.72,el:.44,roll:-.5,w:.76}});mira(.1,1.45,4.3,.0,1.64,0,15.2)}}
+ if(q===2){heroe({Y:-.22,ladeo:.05,giro:-.2,bols:1});mira(0,1.35,5,0,1.32,0,20)}
+ if(q===3){const g=[0x8d929b,0x7b808a,0x9ba0a8,0x6d727c];let n=0;for(let f=0;f<4;f++)for(let i=0;i<13;i++){const x=(i-6)*.95+(f%2)*.47,z=-f*1.05;const c=rellenito({col:g[(i+f)%4],osc:0x5b606a,ver:0x6a6f79,hd:V(0,1.57,.05),mira:V(((n*37)%7-3)*.06,-.3,1),cara:{ojo:.8,ceja:0,tri:1,son:-.9,ancho:.8,abre:0},hL:V(-.36,.56,.08),hR:V(.36,.56,.08),dL:V(0,-1,.1),dR:V(0,-1,.1),cL:.5,cR:.5});c.position.set(x,((n*53)%5)*.02,z);c.rotation.y=((n*29)%9-4)*.05;S.add(c);n++}mira(0,2.2,9.5,0,1.35,-1,24)}
+ sello()});

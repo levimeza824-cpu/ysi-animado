@@ -111,6 +111,13 @@ function gorra(fg,hr,k){const c=new T.Group(),R=hr*1.05,E=.98,m=mat(k.col,.75),v
   if(k.letra){const o=new T.Mesh(new T.SphereGeometry(R+.005,32,24,Math.PI/2-.37,.74,.50,.44),new T.MeshStandardMaterial({map:k.letra,emissiveMap:k.letra,emissive:0xffffff,emissiveIntensity:.45,transparent:true,roughness:.6,polygonOffset:true,polygonOffsetFactor:-2}));o.scale.y=es;c.add(o)}
   c.rotation.set(-.24,k.giro||0,0,"YXZ");c.position.y=-.045;fg.add(c)}
 const INK2=new T.MeshBasicMaterial({color:0x10131c});
+// curita (venda adhesiva) pegada a la mejilla: el sello de Bravely. k: az, el (radianes desde el centro de la cara), roll, w, h
+let CU;function curita(fg,hr,k={}){if(!CU){const c=document.createElement('canvas');c.width=1024;c.height=384;const x=c.getContext('2d'),rr=(a,b,w,h,r)=>{x.beginPath();x.roundRect(a,b,w,h,r);x.fill()};
+  x.fillStyle='#10131c';rr(4,4,1016,376,186);x.fillStyle='#f0b27a';rr(36,36,952,312,156);x.fillStyle='#ffe3bd';rr(338,52,348,280,38);x.fillStyle='#c98550';for(const s of [0,1])for(let i=0;i<3;i++)for(let j=0;j<2;j++){x.beginPath();x.arc((s?762:122)+i*70,142+j*100,17,0,7);x.fill()}
+  x.strokeStyle='#d8955c';x.lineWidth=10;for(const u of [338,686]){x.beginPath();x.moveTo(u,54);x.lineTo(u,330);x.stroke()}
+  CU=new T.CanvasTexture(c);CU.colorSpace=T.SRGBColorSpace;CU.anisotropy=16}
+ const w=k.w||.62,h=k.h||w*.4,o=new T.Mesh(new T.SphereGeometry(hr*1.022,40,16,Math.PI/2-w/2,w,Math.PI/2-h/2,h),new T.MeshStandardMaterial({map:CU,emissiveMap:CU,emissive:0xffffff,emissiveIntensity:.25,transparent:true,roughness:.7,polygonOffset:true,polygonOffsetFactor:-4}));
+ o.quaternion.setFromEuler(new T.Euler(k.el??.42,k.az??.62,k.roll??-.5,'YXZ'));fg.add(o)}
 // ---- muñeco rellenito con polera de capucha (Bravely). p: hL,hR manos; dL,dR; sL,sR; cL,cR; cara; mira; logo; col; ver
 export function rellenito(p){const g=new T.Group(),piel=mat(0xf6f3ec,.5),C=mat(p.col??0xd8202c,.8),D=mat(p.osc??0xa5141f,.85),G=mat(p.ver??0x23a55a,.7),O=mat(0xffc62e,.4),ink=.011;
   const prof=[[.30,.42],[.335,.50],[.35,.62],[.345,.76],[.325,.90],[.29,1.02],[.235,1.12],[.15,1.19]],cu=new T.CatmullRomCurve3(prof.map(([r,y])=>V(r,y,0))),P=(o,a=0,b=1,n=60)=>[...Array(n+1)].map((_,i)=>{const q=cu.getPoint(a+(b-a)*i/n);return new T.Vector2(q.x+o,q.y)});
@@ -128,7 +135,7 @@ export function rellenito(p){const g=new T.Group(),piel=mat(0xf6f3ec,.5),C=mat(p
   const hb=(r,m,z,sy)=>{const b=new T.Mesh(esf(40,28),m);b.scale.set(r*1.12,r*sy,r*.8);b.position.set(0,1.27,z);g.add(b)};hb(.29,C,-.15,.72);hb(.29+ink,INK,-.15,.72);
   for(const [R1,r,m,y,z] of [[.215,.082,C,1.225,.02],[.215,.082+ink,INK,1.225,.02],[.185,.062,G,1.268,.02]]){const t=new T.Mesh(new T.TorusGeometry(R1,r,20,64),m);t.rotation.x=Math.PI/2+.16;t.position.set(0,y,z);if(m!==INK)sh(t);g.add(t)}
   for(const k of [-1,1]){const pts=[V(k*.085,1.2,.29),V(k*.097,1.155,.313),V(k*.105,1.11,.318),V(k*.105,1.07,.318)],c=new T.CatmullRomCurve3(pts);for(const [r,m] of [[.0155,G],[.0235,INK]])g.add(new T.Mesh(new T.TubeGeometry(c,24,r,12),m));bone(g,pts[3],pts[3].clone().add(V(0,-.045,.004)),.021,.021,O,.007);ball(g,pts[0],.024,O,.006)}
-  const hd=p.hd||V(0,1.60,0),hr=.375;ball(g,hd,hr,piel,.013);if(p.cara){const fg=new T.Group();cara(fg,V(0,0,0),hr,V(0,0,1),p.cara);const mi=(p.mira||V(0,0,1)).clone().normalize();fg.quaternion.setFromUnitVectors(V(0,0,1),mi).multiply(new T.Quaternion().setFromAxisAngle(V(0,0,1),p.ladeo||0));if(p.gorra)gorra(fg,hr,p.gorra);fg.position.copy(hd);g.add(fg)}
+  const hd=p.hd||V(0,1.60,0),hr=.375;ball(g,hd,hr,piel,.013);if(p.cara){const fg=new T.Group();cara(fg,V(0,0,0),hr,V(0,0,1),p.cara);const mi=(p.mira||V(0,0,1)).clone().normalize();fg.quaternion.setFromUnitVectors(V(0,0,1),mi).multiply(new T.Quaternion().setFromAxisAngle(V(0,0,1),p.ladeo||0));if(p.gorra)gorra(fg,hr,p.gorra);if(p.curita)curita(fg,hr,p.curita);fg.position.copy(hd);g.add(fg)}
   for(const [k,sg] of [['L',-1],['R',1]]){const a=V(sg*.225,1.03,.02),[e,w]=ik(a,p['h'+k],.27,.27,p['e'+k]||V(sg*.7,-1,0)),q=e.clone().lerp(w,.80);bone(g,a,e,.118,.108,C,ink);bone(g,e,q,.108,.092,C,ink);bone(g,q,e.clone().lerp(w,.92),.099,.097,D,ink);
     if(p.bols){const n=V(-sg*.80,-.42,.12).normalize();bone(g,w.clone().addScaledVector(n,-.01),w.clone().addScaledVector(n,.10),.066,.05,piel,ink);continue}
     hand(g,w,(p['d'+k]||V(sg*.12,1,.02)).clone().normalize(),p['s'+k]||V(sg,0,-.05),1.95,piel,p['c'+k]??'v',sg,1.38)}
