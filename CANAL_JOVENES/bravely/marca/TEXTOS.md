@@ -2,18 +2,17 @@
 **Nombre:** Bravely Animated
 **Usuario:** @BravelyAnimatedVisuals
 
-**Descripción (pegar en YouTube):**
+**Descripción (pegar en YouTube), sin farol, 31 dic 2026:**
 
-One small light against a crowd of shadows. 🏮
+He fell. He got back up. And he's still smiling. 🩹
 
-Short animated stories about fear, doubt, discipline and never giving up. Just a little hero, his lantern and the music.
+What if it was YOU? Animated stories about fear, courage, family and never giving up, where one small hero in a red cap faces the moments we are all afraid of.
 
-If you have ever felt alone while everyone else was running the other way, this channel is for you.
+Some stories will make you laugh. Some will make you cry. All of them will make you ask: what would I do?
 
-🎬 New animations every week
-👉 Subscribe and keep your light on
+🎬 New stories every week
+👉 Subscribe and be brave with us
 
-**En español:** Una pequeña luz contra una multitud de sombras. Historias animadas cortas sobre el miedo, la duda, la disciplina y no rendirse. Solo un pequeño héroe, su farol y la música. Si alguna vez te sentiste solo mientras todos corrían hacia el otro lado, este canal es para ti. Nuevas animaciones cada semana. Suscríbete y mantén tu luz encendida.
-
-**Presentación corta (Facebook, TikTok, Instagram):** One small light vs. every shadow 🏮 Short animations about never giving up.
-**Palabras clave:** motivation animation, stickman animation, discipline, mindset, never give up, short animated story
+**Presentación corta de Facebook (máx. 101 caracteres):** He fell. He got back up. Animated stories that ask: what if it was YOU? 🩹
+**Presentación corta de TikTok (máx. 80):** What if it was YOU? Animated stories about being brave 🩹
+**Palabras clave:** what if animation, animated stories, emotional animation, 3d animation, short animated story, never give up, courage, family stories
