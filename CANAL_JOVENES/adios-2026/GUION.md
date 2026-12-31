@@ -22,3 +22,9 @@ Referencias: 1) el 6 se va en avión y baja el 7; 2) pelea de palitos 2027 vs 20
 Lección: el 2, el 0 y el 2 se quedan; solo se va el 6 y llega el 7. No copiar maleta, flor, foto ni avión. Elemento propio: la bufanda naranja pasa del 6 al 7.
 1 cargan el 2026 llorando · 2 el 6 se separa y se pone de pie: "Hasta aquí llego yo" · 3 niño: "No te vayas" · 4 el 6: "No llores. Yo también tuve días malos… pero los traje hasta aquí" · 5 llega el 7 con miedo: "¿Y si no lo hago bien?" · 6 el 6 le pone su bufanda: "Cuídamelos" · 7 el 6 se vuelve luz, campana de medianoche · 8 el 7 se une: 2027, los carga a todos, fuegos artificiales: "Ahora me toca cargarlos a mí".
 Imagen 0 créditos; voces (niño, 6 y 7) tope 500 de ElevenLabs; misma música.
+
+## VERSIÓN FINAL EN INGLÉS (31 dic): `goodbye_2026.mp4` (44 s, 1080x1920, 0 créditos)
+**Título:** Don't Go, 2026
+**Descripción:** We weren't ready to let 2026 go. Then 2027 hugged us back. 👇 Who will you hug tonight? · #happynewyear #2027 #goodbye2026 #animation #shorts
+El niño abraza al 6 (lo último que desaparece), duelo; nace el 2027, abrazos y fiesta. Sin voz: mueven la boca y la palabra sale sobre su cabeza (`lab`). Solo el héroe a color; los demás en blanco y negro con bufanda dorada al llegar el 2027.
+Rehacer: `dibuja.sh` (no llena el disco) → `letras.py` + `sonido.py` → `arma.py`.
