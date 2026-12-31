@@ -18,9 +18,9 @@ function hand(g,w,dir,side,s,m,curl,sg){ // mano natural: palma, 4 dedos de larg
   bone(g,w,at(.03,0,0),.027*s,.032*s,m,.004);
   const q=new T.Quaternion().setFromRotationMatrix(new T.Matrix4().makeBasis(side,dir,side.clone().cross(dir)));
   for(const [o,mm] of [[0,m],[.005,INK]]){const b=new T.Mesh(esf(24,18),mm);b.scale.set(.049*s+o,.053*s+o,.025*s+o);b.quaternion.copy(q);b.position.copy(at(.06,0,0));if(!o)sh(b);g.add(b)}
-  const dedo=(a,d,l,r,cs)=>{let th=0;for(let j=0;j<3;j++){th+=cs[j];const u=d.clone().multiplyScalar(Math.cos(th)).addScaledVector(n,Math.sin(th)),b=a.clone().addScaledVector(u,l*[.42,.32,.26][j]*s);bone(g,a,b,r*(1-j*.08)*s,r*(.92-j*.08)*s,m,.0035);a=b}};
-  for(let i=0;i<4;i++){const x=i-1.5,sp=x*(.13-.09*curl);dedo(at(.094-Math.abs(x-.1)*.006,x*.0245,0),dir.clone().multiplyScalar(Math.cos(sp)).addScaledVector(side,Math.sin(sp)),[.082,.094,.087,.068][i],.0142,[curl*.75,curl*1.1,curl*.8])}
-  dedo(at(.035,-.036,.006),dir.clone().multiplyScalar(.66).addScaledVector(side,-.75).normalize(),.085,.0165,[curl*.5+.08,curl*.45,curl*.4])}
+  const vv=curl==='v';if(vv)curl=.06;const dedo=(a,d,l,r,cs)=>{let th=0;for(let j=0;j<3;j++){th+=cs[j];const u=d.clone().multiplyScalar(Math.cos(th)).addScaledVector(n,Math.sin(th)),b=a.clone().addScaledVector(u,l*[.42,.32,.26][j]*s);bone(g,a,b,r*(1-j*.08)*s,r*(.92-j*.08)*s,m,.0035);a=b}};
+  for(let i=0;i<4;i++){const x=i-1.5,sp=vv?[-.24,.2,.05,.1][i]:x*(.13-.09*curl);dedo(at(.094-Math.abs(x-.1)*.006,x*.0245,0),dir.clone().multiplyScalar(Math.cos(sp)).addScaledVector(side,Math.sin(sp)),[.082,.094,.087,.068][i],.0142,vv&&i>1?[1.45,1.65,1.1]:[curl*.75,curl*1.1,curl*.8])}
+  if(vv)dedo(at(.04,-.034,.014),dir.clone().multiplyScalar(.62).addScaledVector(side,.62).addScaledVector(n,.5).normalize(),.08,.0165,[.1,.15,.1]);else dedo(at(.035,-.036,.006),dir.clone().multiplyScalar(.66).addScaledVector(side,-.75).normalize(),.085,.0165,[curl*.5+.08,curl*.45,curl*.4])}
 /* p: hip,neck,head (V), hL,hR,fL,fR; poles eL,eR,kL,kR; toe dirs; s=escala */
 export function figura(p){const g=new T.Group(),s=p.s||1,m=mat(p.color??0xf4f1ea,.5),R=.062*s,big=p.head??1;
   const up=p.neck.clone().sub(p.hip).normalize(),rt=(p.right||V(1,0,0)).clone().addScaledVector(up,-(p.right||V(1,0,0)).dot(up)).normalize(),fw=rt.clone().cross(up);
