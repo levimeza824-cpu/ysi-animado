@@ -13,13 +13,14 @@ export function bone(g,a,b,r1,r2,m,o=.007){const d=b.clone().sub(a),L=d.length()
 export function ik(a,b,l1,l2,pole){let d=b.clone().sub(a),L=Math.min(d.length(),(l1+l2)*.999);d.normalize();const e=a.clone().addScaledVector(d,L);
   const x=(l1*l1-l2*l2+L*L)/(2*L),h=Math.sqrt(Math.max(0,l1*l1-x*x));const p=pole.clone().addScaledVector(d,-pole.dot(d)).normalize();
   return [a.clone().addScaledVector(d,x).addScaledVector(p,h),e]}
-function hand(g,w,dir,side,s,m,curl){ // palma + 4 dedos + pulgar
-  dir=dir.clone().normalize();side=side.clone().addScaledVector(dir,-side.dot(dir)).normalize();const n=dir.clone().cross(side);
-  const pal=w.clone().addScaledVector(dir,.055*s);bone(g,w,pal,.032*s,.042*s,m,.005);
-  for(let i=0;i<4;i++){const o=(i-1.5)*.023*s,a=pal.clone().addScaledVector(side,o).addScaledVector(dir,.022*s);
-    const k=a.clone().addScaledVector(dir,.04*s*(1-curl*.5)).addScaledVector(n,.03*s*curl),t=k.clone().addScaledVector(dir,.035*s*(1-1.6*curl)).addScaledVector(n,.03*s*curl);
-    bone(g,a,k,.0125*s,.0125*s,m,.004);bone(g,k,t,.0125*s,.011*s,m,.004)}
-  const a=w.clone().addScaledVector(side,-.03*s).addScaledVector(dir,.02*s);bone(g,a,a.clone().addScaledVector(side,-.03*s).addScaledVector(dir,.04*s).addScaledVector(n,.02*s*curl),.014*s,.012*s,m,.004)}
+function hand(g,w,dir,side,s,m,curl,sg){ // mano natural: palma, 4 dedos de largo distinto con 3 falanges y pulgar. side = lado del meñique
+  dir=dir.clone().normalize();side=side.clone().addScaledVector(dir,-side.dot(dir)).normalize();const n=dir.clone().cross(side).multiplyScalar(-sg),at=(a,b,c)=>w.clone().addScaledVector(dir,a*s).addScaledVector(side,b*s).addScaledVector(n,c*s);
+  bone(g,w,at(.03,0,0),.027*s,.032*s,m,.004);
+  const q=new T.Quaternion().setFromRotationMatrix(new T.Matrix4().makeBasis(side,dir,side.clone().cross(dir)));
+  for(const [o,mm] of [[0,m],[.005,INK]]){const b=new T.Mesh(esf(24,18),mm);b.scale.set(.049*s+o,.053*s+o,.025*s+o);b.quaternion.copy(q);b.position.copy(at(.06,0,0));if(!o)sh(b);g.add(b)}
+  const dedo=(a,d,l,r,cs)=>{let th=0;for(let j=0;j<3;j++){th+=cs[j];const u=d.clone().multiplyScalar(Math.cos(th)).addScaledVector(n,Math.sin(th)),b=a.clone().addScaledVector(u,l*[.42,.32,.26][j]*s);bone(g,a,b,r*(1-j*.08)*s,r*(.92-j*.08)*s,m,.0035);a=b}};
+  for(let i=0;i<4;i++){const x=i-1.5,sp=x*(.13-.09*curl);dedo(at(.094-Math.abs(x-.1)*.006,x*.0245,0),dir.clone().multiplyScalar(Math.cos(sp)).addScaledVector(side,Math.sin(sp)),[.082,.094,.087,.068][i],.0142,[curl*.75,curl*1.1,curl*.8])}
+  dedo(at(.035,-.036,.006),dir.clone().multiplyScalar(.66).addScaledVector(side,-.75).normalize(),.085,.0165,[curl*.5+.08,curl*.45,curl*.4])}
 /* p: hip,neck,head (V), hL,hR,fL,fR; poles eL,eR,kL,kR; toe dirs; s=escala */
 export function figura(p){const g=new T.Group(),s=p.s||1,m=mat(p.color??0xf4f1ea,.5),R=.062*s,big=p.head??1;
   const up=p.neck.clone().sub(p.hip).normalize(),rt=(p.right||V(1,0,0)).clone().addScaledVector(up,-(p.right||V(1,0,0)).dot(up)).normalize(),fw=rt.clone().cross(up);
@@ -29,7 +30,8 @@ export function figura(p){const g=new T.Group(),s=p.s||1,m=mat(p.color??0xf4f1ea
     const sh0=p.neck.clone().addScaledVector(rt,sg*.085*s).addScaledVector(up,-.075*s);
     const [e,w]=ik(sh0,p['h'+k],.31*s,.30*s,p['e'+k]||fw.clone().multiplyScalar(-1).addScaledVector(up,-.6));
     bone(g,sh0,e,R*.92,R*.8,m);bone(g,e,w,R*.8,R*.66,m);if(rp)bone(g,sh0,sh0.clone().lerp(e,.72),R*1.2,R*1.28,mC);
-    hand(g,w,p['d'+k]||w.clone().sub(e),p['s'+k]||rt.clone().multiplyScalar(sg),s*1.12,m,p['c'+k]??.35);
+    const hd=(p['d'+k]||w.clone().sub(e)).clone().normalize(),du=hd.dot(up),pul=fw.clone().multiplyScalar(Math.max(0,-du)+.15).addScaledVector(up,Math.max(0,hd.dot(fw))+Math.abs(hd.dot(rt))).addScaledVector(rt,-sg*(Math.max(0,du)*1.3+.2));
+    hand(g,w,hd,p['s'+k]||pul.multiplyScalar(-1),s*1.42,m,p['c'+k]??(du>.5?.14:.38),sg);
     const h0=p.hip.clone().addScaledVector(rt,sg*.05*s);
     const [kn,f]=ik(h0,p['f'+k],.40*s,.40*s,p['k'+k]||fw);
     bone(g,h0,kn,R*1.12,R*.95,m);bone(g,kn,f,R*.95,R*.8,m);if(rp){bone(g,h0,kn,R*1.3,R*1.2,mP);bone(g,kn,kn.clone().lerp(f,.8),R*1.2,R*1.25,mP)}
