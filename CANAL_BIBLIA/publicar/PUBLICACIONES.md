@@ -266,3 +266,5 @@ La serie se corrió un día por el estreno de Sansón. Siempre 7 PM Lima, 4 rede
 **Película de Sansón a las 19 h:** 156 impresiones, 1,3 % de clics, 6 vistas, 2 usuarios únicos, 2:52 de promedio. La portada "SANSÓN" quedaba tapada por la duración: en portadas horizontales nunca poner texto en la esquina inferior derecha y usar letra gigante. Portadas nuevas: `peliculas/01_sanson/mini/D_navaja.jpg` y `C_nofue.jpg` (`mini2.py`).
 
 - **31 dic 2026 (pedido del usuario): el capítulo del vie 1 ene pasa al sáb 2, y los siguientes se corren un día.** Todos a las 7 PM Lima, en las 4 redes: cap. 4 sáb 2, cap. 5 dom 3, cap. 6 lun 4, cap. 7 mar 5, cap. 8 mié 6, cap. 9 jue 7 ene. El vie 1 queda libre.
+
+- **31 dic 2026, después (pedido del usuario): Fe Animada sale UN DÍA SÍ Y UN DÍA NO, 7 PM Lima.** Reemplaza la línea anterior: cap. 4 sáb 2, cap. 5 lun 4, cap. 6 mié 6, cap. 7 vie 8, cap. 8 dom 10, cap. 9 mar 12 ene 2027.
