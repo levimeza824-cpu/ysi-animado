@@ -1,4 +1,4 @@
-# Reflexión 2: "Jesús lo hizo caer a propósito" (propuesta, FALTA el sí del usuario)
+# Reflexión 2: "Jesús lo hizo caer a propósito" (APROBADAS voces e imágenes el 31 dic 2026; animar necesita otro sí)
 **1 Parece malo:** Jesús le amarra los pasadores para que se caiga. **2 Peligro:** el corazón se le iba a parar en la cancha. **3 Explicación:** "Yo te hice caer. Por esa caída te revisaron". **4 Reflexión:** a veces Dios te deja caer para que no te pierdas.
 Objeto que abre y cierra: los pasadores. Mateo, 19 años, chimpunes gastados; su papá; el cazatalentos; la doctora; Jesús 3D `844603c7…`.
 | Seg | Se ve | Voz |
@@ -22,3 +22,10 @@ Objeto que abre y cierra: los pasadores. Mateo, 19 años, chimpunes gastados; su
 | 63–70 | Abrazo muy cerca, luz dorada | MATEO: Pensé que me habías abandonado. JESÚS: Te estaba salvando la vida. |
 | 70–78 | Jesús le amarra bien los pasadores; el papá le da la mano; Jesús mira a la cámara | JESÚS: ¿De qué caída te levanté a ti? Cuéntamela. + Sígueme / Suscríbete |
 Costo: unas 20 imágenes (25) + unos 80 s de clips (80) + repeticiones = hasta 140 de Higgsfield (quedan 1,25) y hasta 1.800 de ElevenLabs.
+
+## Estado (31 dic 2026)
+- Voces (5) y 20 escenas hechas: **6.331 de 6.500** créditos de ElevenLabs. No gastar más sin un sí.
+- Imágenes: `bytedance-seedream-5.5`, 212 créditos con la lámina como referencia. Originales en `img/orig/`; `prepara.py` las arregla gratis (curita, recortes) → `img/<n>.jpg`. Los enlaces dan una vista previa; antes de animar bajar las de 1536x2720 (`master_url`, flow `v1ikl4JQnjRjaBeGAwce`).
+- Descartadas: 11 (Jesús repetido; se usa 11b) y 20 completa. El final son dos planos: 20a (detalle del nudo, de `20b.webp`) y 20b (Jesús a la cámara, de `20.webp`).
+- `entrega.py` → `escenas.jpg` y `voces_en_orden.mp3` (52,8 s sin "Sígueme/Suscríbete" ni las escenas calladas; el video quedaría en unos 70–75 s).
+- Animar 75 s en ElevenLabs: 1080p real ~310.000 créditos; 720p ampliado ~60.000. Renovación: vie 8 ene 2027, 5:36 PM Lima. Con Higgsfield: unos 80–120 créditos (quedan 1,25).
