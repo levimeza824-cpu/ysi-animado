@@ -5,3 +5,4 @@
 - TikTok 73107 (vertical, FOLLOW): b710d967-1702-4498-97a7-e1e26348a12a
 - Instagram 91904 (vertical, portada_vertical, FOLLOW): 4a37e2aa-4250-491f-9409-a045dc701a99
 - Las versiones se rehacen gratis con `python3 redes.py carpeta`.
+- 31 dic, más tarde: el usuario pidió pasarlo al "sábado en la noche, 7 en punto". Movido al sáb 2 ene 2027, 7 PM Lima (2027-01-03T00:00Z), en las 4 redes (ids 9562451, 9562452, 9562453, 9562459).
