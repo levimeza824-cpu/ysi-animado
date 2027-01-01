@@ -1,0 +1,24 @@
+# Reflexión 2: "Jesús lo hizo caer a propósito" (propuesta, FALTA el sí del usuario)
+**1 Parece malo:** Jesús le amarra los pasadores para que se caiga. **2 Peligro:** el corazón se le iba a parar en la cancha. **3 Explicación:** "Yo te hice caer. Por esa caída te revisaron". **4 Reflexión:** a veces Dios te deja caer para que no te pierdas.
+Objeto que abre y cierra: los pasadores. Mateo, 19 años, chimpunes gastados; su papá; el cazatalentos; la doctora; Jesús 3D `844603c7…`.
+| Seg | Se ve | Voz |
+|---|---|---|
+| 0–3,5 | Muy cerca: Jesús, llorando, amarra juntos los pasadores de unos chimpunes | JESÚS: Perdóname, hijo. Hoy te vas a caer. |
+| 3,5–7 | Amanecer naranja. Mateo se los pone, feliz | MATEO: Hoy me ven los del club. Gracias, Señor. |
+| 7–10 | El papá, en la puerta, sin mirarlo | PAPÁ: No pierdas el tiempo. No sirves para eso. |
+| 10–13 | Corre por la escalera del barrio, tropieza y cae; la pelota se va rodando | MATEO: ¡No, no! ¡Hoy no! |
+| 13–15 | Jesús lo ve en el suelo, mano al pecho | (sin voz) |
+| 15–18 | La cancha; el cazatalentos tacha un nombre | CAZATALENTOS: No llegó. Que pase el siguiente. |
+| 18–22 | Hospital frío. La doctora baja la mirada | DOCTORA: Lo siento, Mateo. No puedes volver a jugar. |
+| 22–25 | Él mira sus chimpunes; Jesús borroso detrás | (sin voz) |
+| 25–28 | Noche y lluvia, muy abierto: cae de rodillas en el patio del hospital | (sin voz) |
+| 28–36 | Dos primeros planos; en el segundo ya se ven los pies de Jesús | MATEO: ¿Por qué, Señor? Entrené toda mi vida. ¡Te recé todas las noches! ¿Dónde estabas? |
+| 36–40 | Jesús de rodillas, lo toca | JESÚS: A tu lado, hijo. Yo te hice caer. |
+| 40–43 | Él, agarrado a su manto | MATEO: ¿Tú? ¿Por qué me quitaste mi sueño? |
+| 43–49 | Dron sobre la cancha llena: Mateo corre, se toca el pecho y se desploma; todo en silencio | JESÚS: En el minuto diez, tu corazón se iba a parar. |
+| 49–53 | La doctora señala la pantalla con el latido | JESÚS: Por esa caída te revisaron. Lo encontraron a tiempo. |
+| 53–58 | Lluvia: el papá corre con él en brazos, llorando | JESÚS: Y cuando te desmayaste, ¿quién te trajo corriendo? Tu papá. |
+| 58–63 | Detalle de los pies de Jesús con la marca, junto a los chimpunes; sube a su cara | JESÚS: A mí también me hirieron los pies. Fue por ti. |
+| 63–70 | Abrazo muy cerca, luz dorada | MATEO: Pensé que me habías abandonado. JESÚS: Te estaba salvando la vida. |
+| 70–78 | Jesús le amarra bien los pasadores; el papá le da la mano; Jesús mira a la cámara | JESÚS: ¿De qué caída te levanté a ti? Cuéntamela. + Sígueme / Suscríbete |
+Costo: unas 20 imágenes (25) + unos 80 s de clips (80) + repeticiones = hasta 140 de Higgsfield (quedan 1,25) y hasta 1.800 de ElevenLabs.
