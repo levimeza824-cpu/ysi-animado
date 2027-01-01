@@ -19,3 +19,9 @@
 **Cierre sin pantalla negra:** el botón sale sobre la última escena. Facebook, TikTok e Instagram: "Envíaselo a quien extrañas y sígueme" (azul). YouTube: "…y suscríbete" (rojo). Las dos frases en la misma toma.
 **Pantalla:** 2 o 3 palabras abajo, nunca sobre la boca. Gancho seg 0–3: "¿POR QUÉ JESÚS LE HIZO ESTO?"
 **Costo:** unas 20 imágenes (1 crédito cada una) + unos 80 s de clips (1 crédito por segundo, Seedance mini 720p) + repeticiones = 110 a 130 de Higgsfield (hay 136,5). Voces: hasta 1.500 de ElevenLabs. Música: la que ya está pagada.
+
+## Muestras (31 dic 2026): historia APROBADA por el usuario ("Sí, apruebo la historia, haz las 3 imágenes")
+Autorizó hasta 6 créditos de Higgsfield; gastados 3,75 (gpt_image_2_6, high, 1k, 1,25 cada una). El video completo NO está autorizado.
+1 Jesús nuevo `b35d43cd-7355-489b-be4a-638cbed24477` · 2 Rosa `06df0483-49eb-4d3d-acf3-d3efc37f1667` · 3 don Julián `31e2766d-9a36-4bc7-8e4d-043a36e112f5`
+El usuario preguntó si se puede con los personajes que ya tiene: sí, con su lámina como referencia (`6048388b-…`), 1,25 por imagen. Ese Jesús en 3D NO está hecho todavía.
+Por corregir en el video: Rosa al fondo de la imagen 1 debe llevar chompa mostaza y mandil verde; don Julián un poco más de dibujo (ojos más grandes).
