@@ -28,7 +28,7 @@ Proyecto aparte. No mezclar con los demás canales.
 | 6–9 | Muy cerca: hormigas pegadas en la lengua | Patitas y lengua |
 | 9–11 | Traga y vuelve a empezar | Trago y olfateo |
 
-Pantalla: "¿Cuántas hormigas se come al día?" Respuesta en la descripción (hasta unas 30.000; fuentes en `ESTUDIO.md`).
+Pantalla: "¿Cuántas hormigas se come al día?" Respuesta en la descripción (hasta unas 30.000 hormigas y termitas; zoos de Lincoln y Belfast dicen 30.000, National Geographic 35.000).
 
 ## 5. Costo (consultado el 1 ene 2027)
 - Modelo `minimax-h3`, 2K, 9:16. ElevenLabs: 788 créditos por segundo; 11 s = unos 8.700. El sonido viene incluido.

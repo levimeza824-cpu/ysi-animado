@@ -5,7 +5,7 @@ Vistas de sus 6 reels visibles: 6,9 mill. · 1,1 mill. · 322.127 · 197.385 · 
 - **Propuesta propia:** animales distintos, comportamientos REALES comprobados, 12–15 s, marcar IA siempre. No copiar su página, sus escenas ni su música.
 - **Monetizar:** Facebook por invitación; Perú aparece en la lista según guías de terceros (no verificado en Meta). YouTube no paga canales repetitivos o hechos con plantilla.
 - **Costo estimado:** 4.000–6.000 créditos de ElevenLabs por video (minimax-h3 ~364/s + imagen). Créditos desde el vie 8 ene.
-- **Blotato:** NO reconectar Facebook para añadir la página mientras haya posts programados (se borrarían). Primeros videos a mano.
+- **Blotato:** página nueva con "Reconnect", nunca "Disconnect" (ver `PARA_EL_LUNES.md`). Los primeros videos pueden ir a mano.
 
 ## Decisión del usuario (1 ene 2027)
 Página NUEVA de Facebook solo de animales; su perfil personal queda como está. Comparar a las 2 semanas.
