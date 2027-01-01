@@ -268,3 +268,5 @@ La serie se corrió un día por el estreno de Sansón. Siempre 7 PM Lima, 4 rede
 - **31 dic 2026 (pedido del usuario): el capítulo del vie 1 ene pasa al sáb 2, y los siguientes se corren un día.** Todos a las 7 PM Lima, en las 4 redes: cap. 4 sáb 2, cap. 5 dom 3, cap. 6 lun 4, cap. 7 mar 5, cap. 8 mié 6, cap. 9 jue 7 ene. El vie 1 queda libre.
 
 - **31 dic 2026, después (pedido del usuario): Fe Animada sale UN DÍA SÍ Y UN DÍA NO, 7 PM Lima.** Reemplaza la línea anterior: cap. 4 sáb 2, cap. 5 lun 4, cap. 6 mié 6, cap. 7 vie 8, cap. 8 dom 10, cap. 9 mar 12 ene 2027.
+
+- **Reflexión 3D "Jesús le arruinó el día" (Rosa): jue 14 ene 2027, 7 PM Lima**, vertical, 4 redes. Siguiente hueco: sáb 16 ene.
