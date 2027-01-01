@@ -10,3 +10,4 @@
 - Nota: tras cambiar un post con update_schedule, get_post_status se queda en "in-progress"; mirar con list_posts.
 - 31 dic, 11 PM Lima (pedido del usuario): TikTok 267191ed-4c76-4a0b-8ad2-27af2152b885 e Instagram 3448e508-0e47-4697-8552-a0012f23d9c1.
 - El usuario rechazó quitar el avión de las 11 PM (TikTok 9555232, Instagram 9555235): siguen programados hasta que responda.
+- SALIÓ (11:01 PM Lima, 31 dic): TikTok https://www.tiktok.com/@dinero_en_1_minuto/video/7725684085300956468. Instagram: falta confirmar.
