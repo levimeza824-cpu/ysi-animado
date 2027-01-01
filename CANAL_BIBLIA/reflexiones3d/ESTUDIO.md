@@ -37,3 +37,13 @@ Imagen: 3D de película animada, noche azul para el dolor y dorado para la esper
 Texto de la llanta: "Perdió el contrato, la novia y todo en un solo día… hasta que Jesús le enseñó el ¿POR QUÉ?". Lectura: se envía mucho más de lo que se comenta (18 a 1); la llanta es un caso excepcional (24 veces el segundo), lo normal de la cuenta es 200 mil a 1 millón.
 
 **Otro creador, @thefactory444 (60 s, 11 s de pantalla final):** el hijo grita a su mamá anciana "¡solo me das trabajo!"; Jesús: "Entonces me la llevo". Foto, recuerdos de ella cuidándolo, pide perdón. Cierre a la cámara: "No esperes a extrañarla para decirle que la amas". Sus vistas no se conocen. Gancho: una frase cruel de todos los días y una consecuencia inmediata. (Solo estructura: no copiar la historia.)
+
+## Por qué la llanta emociona más que "Jesús le arruinó el día" (el usuario lo notó el 31 dic 2026)
+Comparados escena por escena. Toda reflexión nueva tiene que llevar esto desde el guion:
+1. **Reclamo directo a Jesús, largo y llorando** (unos 11 s: "¿dónde estabas?"). El nuestro: una frase suave de 3 s.
+2. **Jesús le contesta al protagonista, a su lado y tocándolo.** En el nuestro nunca se hablan: Jesús solo le habla a la cámara.
+3. **Abrazo de Jesús con el protagonista** (unos 10 s, caras muy cerca). En el nuestro el abrazo es solo con el papá.
+4. **Tres pérdidas seguidas, cada una peor.** El nuestro tiene dos, y el dueño cae como villano de caricatura.
+5. **Jesús sufre con él** (su propio sacrificio, mano marcada). En el nuestro sonríe demasiado al final.
+6. Cierre con una pregunta muy corta; el "sígueme" no corta la emoción.
+Solo se copia la estructura: nunca el clavo, el puente, el anillo ni sus frases.
