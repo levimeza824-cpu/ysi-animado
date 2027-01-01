@@ -30,3 +30,10 @@ Costo: unas 20 imágenes (25) + unos 80 s de clips (80) + repeticiones = hasta 1
 - `entrega.py` → `escenas.jpg` y `voces_en_orden.mp3` (ya con las escenas calladas y "Sígueme": esa es la duración prevista del video).
 - Animar 75 s en ElevenLabs: 1080p real ~310.000 créditos; 720p ampliado ~60.000. Renovación: vie 8 ene 2027, 5:36 PM Lima. Con Higgsfield: unos 80–120 créditos (quedan 1,25).
 - **31 dic 2026: el usuario aprobó las escenas y las voces** (72,5 s). Falta: créditos, su sí al precio exacto de animar, y su sí para publicar.
+
+## Animación (1 ene 2027, autorizada con el saldo de ElevenLabs: "Haz con los créditos de 11 Labs")
+- **Animadas y revisadas: 4, 10, 11, 13, 14 y 17** (`vid/<n>.mp4`). Gasto: 10.235 créditos (10, 11 y 13: 1.818 cada una; 17: 2.909; 4 y 14: 936 cada una). Quedan unos 100 hasta el 8 ene, 5:36 PM Lima.
+- `avance.py` → `out/avance.mp4` (29 s): voz original alineada con la boca del clip, efectos (Epidemic, no se suben), música, subtítulos de 1 palabra.
+- Con voz: `minimax-h3` 768p, ~364 créditos por segundo, imagen en `reference_images` y frase en `reference_audios`. Sin voz: `bytedance-seedance-v1-pro` 720p 3 s, 936.
+- La voz de Jesús de la escena 1 la bloqueó el filtro al subirla como referencia: no insistir; animar la boca con el texto y alinear después la voz original con `avance.py`.
+- **Faltan:** 1, 2, 3, 5, 6, 7, 8, 9, 12, 15, 16, 18, 19, 20a y 20b (unos 45–48 s): ~17.500 créditos de ElevenLabs, o unos 70 de Higgsfield con repeticiones.
