@@ -46,3 +46,12 @@ Objeto que abre y cierra: LA CUERDA del toldo. Estilo 3D de dibujo, Jesús = `84
 
 ## VERSIÓN FINAL de 1:15 (31 dic 2026): dos escenas más, aprobadas por el usuario
 Le faltaba la emoción de la llanta. Se añadieron: escena 21 (22,9 s) Rosa reclama "¡Te hablé todas las noches! ¿Por qué no me contestaste?" con Jesús consolándola detrás; escena 22 (56,2 s) abrazo de Jesús: "Pensé que me habías olvidado" / "Lloré contigo cada noche, hija". Gasto: 13,5 de Higgsfield y 256 de ElevenLabs. Total del video: unos 130 de Higgsfield. Se insertaron con `une2.sh` sobre el video de 1:04.
+
+## VERSIÓN 3 PROPUESTA (31 dic 2026, FALTA el sí del usuario y que recargue Higgsfield): con peligro y explicación
+1. Parece malo: Jesús suelta la cuerda y Rosa pierde toda su venta. 2. Peligro: esa noche se cae el techo del cuarto que iba a pagar. 3. Explicación a Rosa: "Fui yo, hija. Yo solté la cuerda…". 4. Reflexión: lo que hoy parece una pérdida puede ser Dios salvándote.
+Después del abrazo de Jesús (escena 22), antes de la cámara (19):
+- NUEVA 23, Jesús y Rosa cara a cara: "Fui yo, hija. Yo solté la cuerda."
+- NUEVA 24, el cuarto vacío, de noche, se cae el techo sobre la cama (nadie herido): "Si hoy vendías todo, ibas a dormir en ese cuarto. Y esta noche se cayó."
+- Escena 17 (papá pasando de largo): "Y tu papá pasó cien veces por esta calle. Hoy, por fin, se detuvo."
+- Escena 18 rehecha (cuerda en las manos): "No te estaba castigando. Te estaba salvando."
+Se quitan J2 y J3 de donde están. Dura cerca de 1:25. Costo: unos 18 de Higgsfield (quedan 1,25) y 350 de ElevenLabs; tope pedido 25 y 500.
