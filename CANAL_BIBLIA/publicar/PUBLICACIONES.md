@@ -270,3 +270,5 @@ La serie se corrió un día por el estreno de Sansón. Siempre 7 PM Lima, 4 rede
 - **31 dic 2026, después (pedido del usuario): Fe Animada sale UN DÍA SÍ Y UN DÍA NO, 7 PM Lima.** Reemplaza la línea anterior: cap. 4 sáb 2, cap. 5 lun 4, cap. 6 mié 6, cap. 7 vie 8, cap. 8 dom 10, cap. 9 mar 12 ene 2027.
 
 - **Reflexión 3D "Jesús le arruinó el día" (Rosa): jue 14 ene 2027, 7 PM Lima**, vertical, 4 redes. Siguiente hueco: sáb 16 ene.
+
+- **Cap. 10 "El perseguidor" (31 dic 2026):** el usuario dijo "lo que falta, ya lo terminaremos otro día". Queda en pausa, no programado. La descripción del cap. 9 (mar 12 ene) se deja como está. Solo se programan videos terminados.
