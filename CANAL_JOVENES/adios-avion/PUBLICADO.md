@@ -9,4 +9,4 @@
 - SALIÓ (7:02 PM Lima, 31 dic 2026): YouTube https://www.youtube.com/watch?v=GHxr4bMBEjI · Facebook https://facebook.com/reel/3123869514625037/
 - Nota: tras cambiar un post con update_schedule, get_post_status se queda en "in-progress"; mirar con list_posts.
 - 31 dic, 11 PM Lima (pedido del usuario): TikTok 267191ed-4c76-4a0b-8ad2-27af2152b885 e Instagram 3448e508-0e47-4697-8552-a0012f23d9c1.
-- El usuario aclaró que el avión ya había salido y solo faltaba el otro video: se quitó el avión de las 11 PM en TikTok (9555232) e Instagram (9555235). El avión queda solo en YouTube y Facebook.
+- El usuario rechazó quitar el avión de las 11 PM (TikTok 9555232, Instagram 9555235): siguen programados hasta que responda.
