@@ -6,12 +6,14 @@ cv2.setNumThreads(1); W,H,FPS=1080,1920,24; RED=sys.argv[1]; FB="../../../CANAL_
 LT={l:(a,b) for l,a,b in json.load(open("voice/lineas.json"))}; LW=json.load(open("voice/linea_words.json")); M=json.load(open("mapa.json"))
 TOTAL=LT["J5"][1]+1.0
 # inicio de cada plano en el video
-P=[(0,1),(3.05,2),(7.0,3),(9.75,4),(12.2,5),(14.0,6),(17.5,7),(22.9,8),(25.6,9),(29.5,11),(33.15,12),(35.0,13),(38.35,14),(40.25,15),(43.3,16),(46.05,17),(48.6,18),(51.15,19),(57.6,20)]
+P=[(0,1),(3.05,2),(7.0,3),(9.75,4),(12.2,5),(14.0,6),(17.5,7),(22.9,21),(27.9,8),(30.6,9),(34.5,11),(38.15,12),(40.0,13),(43.35,14),(45.25,15),(48.3,16),(51.05,17),(53.6,18),(56.15,22),(62.15,19),(68.6,20)]
 # palabras ancladas a mano (voz de la línea -> segundo del clip) donde la comparación automática no es segura
 A={1:[(.02,.13),(.62,.65),(1.0,.98),(1.25,1.87),(1.49,2.12),(1.69,2.4),(1.97,2.75),(2.05,2.92),(2.29,3.1),(2.37,3.18),(2.82,3.5)],
    4:[(.177,.5),(.465,.75),(.505,.85),(.785,1.1),(.825,1.15),(1.33,1.5)],
    8:[(.29,1.05),(.57,1.4),(.65,1.45),(1.25,2.25),(1.29,2.3),(1.89,3.0)],
    12:[(.05,1.85),(.29,2.1),(.41,2.2),(.69,2.42),(.77,2.5),(1.01,2.75),(1.05,2.8),(1.5,3.35)],
+   21:[(.04,.58),(.2,.74),(.6,1.02),(.68,1.06),(1.08,1.36),(1.2,1.46),(1.4,1.6),(1.8,1.85),(2.3,2.02),(2.9,2.4),(3.22,2.72),(3.56,3.04),(3.9,3.38),(4.82,4.32)],
+   22:[(.12,.2),(.5,.55),(1.0,.99),(1.72,1.85),(2.31,2.65),(2.8,3.04),(3.35,3.47),(3.65,3.66),(4.1,3.99),(4.64,4.42)],
    18:[(.135,.6),(.295,.7),(.535,1.0),(.615,1.05),(1.095,1.68)]}
 SALTO={4:(1.335,[(1.345,2.4),(1.545,2.75),(1.625,2.83),(2.185,3.3)],1.28,.5,.34),18:(1.15,[(1.175,2.32),(1.255,2.5),(1.335,2.6),(1.415,2.75),(1.495,2.9),(1.575,3.0),(2.24,3.5)],1.0,.5,.4)}   # cambio a plano más cercano en medio de la frase
 ACC={3:(0,1),5:(.35,1),14:(.1,1),16:(.9,1),17:(.3,1),20:(0,.985)}
@@ -75,7 +77,7 @@ def frases():
         for k,w in enumerate(ws):
             c.append(w); n=len(" ".join(q[0] for q in c)); fin=lambda q: re.search(r"[.?!]$",q[0]); sig=ws[k+1] if k+1<len(ws) else None
             cabe=sig and n+1+len(sig[0])<=22
-            if sig is None or (fin(w) and not w[0].startswith("no")) or not cabe or (len(c)>=3 and not fin(sig)): o.append((" ".join(q[0] for q in c),c[0][1],c[-1][2],l)); c=[]
+            if sig is None or (fin(w) and w[0]!="no!") or not cabe or (len(c)>=3 and not fin(sig)): o.append((" ".join(q[0] for q in c),c[0][1],c[-1][2],l)); c=[]
     corte=lambda s,e: min([a for a,_ in P if s<a<e and a>e-.56]+[e])   # el subtítulo no pasa a la escena siguiente
     o2=[(t,s-.04,min(e+.35,o[k+1][1]-.04) if k+1<len(o) else e+.5,l) for k,(t,s,e,l) in enumerate(o)]
     return [(t,s,corte(s,e),l) for t,s,e,l in o2]
@@ -91,14 +93,14 @@ def pinta(t):
     for q,k in ((7.02,.75),(7.2,.45),(12.22,.5)):   # relámpagos
         if 0<=t-q<.16: g=np.clip(g.astype(np.float32)*(1+k*(1-(t-q)/.16))+70*k*(1-(t-q)/.16),0,255).astype(np.uint8)
     for b,i2 in P[j+1:j+2]:   # fundidos suaves: abrazo, recuerdo y vuelta
-        if i2 in (16,17,18,20) and b-t<.3: c2,_=donde(i2,t,b); k=1-(b-t)/.3; g2=grande(cuadro(i2,max(c2,0)),1,.5,.5); g=cv2.addWeighted(g,1-k,g2,k,0)
+        if i2 in (16,17,18,19,20,22) and b-t<.3: c2,_=donde(i2,t,b); k=1-(b-t)/.3; g2=grande(cuadro(i2,max(c2,0)),1,.5,.5); g=cv2.addWeighted(g,1-k,g2,k,0)
     im=Image.fromarray(g).convert("RGBA")
     if t<3.0: k=boton.rebote((t+.25)/.4) if t<.15 else 1; pega(im,letra("¿POR QUÉ JESÚS|*LE HIZO ESTO?",104),215,max(.6,k),min(1,(3.0-t)/.2))
     for x,s,e,l in FR:
         if s<=t<e:
             b=.86+.14*min(1,(t-s)/.1); pega(im,letra(("*" if x in AM else "")+x,92 if x in AM else 84),1500,b)
-    if 26.1<t<29.3:   # aviso discreto a mitad de la historia, arriba
-        x=min(1,(t-26.1)/.25,(29.3-t)/.25); bt=boton.capa(1.0 if t<27.6 else 2.9,RED).crop((150,200,930,460)).resize((430,143),Image.LANCZOS); im.alpha_composite(bt,(325,int(-150+215*x)))
+    if 31.1<t<34.3:   # aviso discreto a mitad de la historia, arriba
+        x=min(1,(t-31.1)/.25,(34.3-t)/.25); bt=boton.capa(1.0 if t<32.6 else 2.9,RED).crop((150,200,930,460)).resize((430,143),Image.LANCZOS); im.alpha_composite(bt,(325,int(-150+215*x)))
     if t>=S0:
         y=boton.capa(min(t-S0,boton.DUR-.45),RED); im.alpha_composite(y.crop((0,0,W,900)),(0,0))
     return im.convert("RGB")

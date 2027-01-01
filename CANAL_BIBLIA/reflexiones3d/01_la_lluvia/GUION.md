@@ -1,4 +1,4 @@
-# Reflexión 1: "Jesús le arruinó el día" (unos 75 s, vertical, 3D). HECHO el 31 dic 2026 (1:04, falta el sí para publicar)
+# Reflexión 1: "Jesús le arruinó el día" (unos 75 s, vertical, 3D). HECHO el 31 dic 2026 (1:15, falta el sí para publicar)
 **Idea propia:** no la salvó de un peligro: le trajo a alguien. Rosa vende caldo en un carrito en la calle.
 **Personajes:** Rosa (35, trenza, mandil verde), don Julián (70, sombrero gastado, poncho gris), Jesús (pelo castaño oscuro, túnica crema, manto azul; diseño propio y siempre igual).
 
@@ -43,3 +43,6 @@ Objeto que abre y cierra: LA CUERDA del toldo. Estilo 3D de dibujo, Jesús = `84
 | 54–59 | Abrazo; la lluvia se vuelve dorada | (música) |
 | 59–66 | Jesús abre la mano: la cuerda. Se ve a Julián pasar de largo muchos días | JESÚS: Cien veces pasó por aquí. Yo solté la cuerda para que se detuviera. |
 | 66–75 | Jesús a la cámara | JESÚS: Tú ves la tormenta. Yo veo quién viene en camino. ¿A quién estás esperando tú? Escríbeme su nombre. |
+
+## VERSIÓN FINAL de 1:15 (31 dic 2026): dos escenas más, aprobadas por el usuario
+Le faltaba la emoción de la llanta. Se añadieron: escena 21 (22,9 s) Rosa reclama "¡Te hablé todas las noches! ¿Por qué no me contestaste?" con Jesús consolándola detrás; escena 22 (56,2 s) abrazo de Jesús: "Pensé que me habías olvidado" / "Lloré contigo cada noche, hija". Gasto: 13,5 de Higgsfield y 256 de ElevenLabs. Total del video: unos 130 de Higgsfield. Se insertaron con `une2.sh` sobre el video de 1:04.

@@ -1,0 +1,3 @@
+# une2.sh sigueme|suscribete: version de 1:15 = video de 1:04 + escena 21 (reclamo) y 22 (abrazo). Cortes por cuadro: 550 y 1167-1228 del video anterior.
+R=$([ "$1" = sigueme ] && echo facebook || echo youtube); N=out/Jesus_le_arruino_el_dia_$1
+ffmpeg -v error -y -i ${N}.mp4 -i out/n1.mp4 -i out/n2.mp4 -i sound/mix_$R.wav -filter_complex "[0:v]split=3[x][y][z];[x]trim=end_frame=550,setpts=PTS-STARTPTS[a];[y]trim=start_frame=550:end_frame=1167,setpts=PTS-STARTPTS[b];[z]trim=start_frame=1228,setpts=PTS-STARTPTS[c];[a][1:v][b][2:v][c]concat=n=5:v=1:a=0,fps=24[v]" -map "[v]" -map 3:a -c:v libx264 -crf ${2:-22} -preset veryfast -threads 2 -pix_fmt yuv420p -c:a aac -b:a 192k -shortest -movflags +faststart ${3:-out/v2_$1.mp4}

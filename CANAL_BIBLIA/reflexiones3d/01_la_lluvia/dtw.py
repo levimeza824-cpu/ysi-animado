@@ -8,10 +8,12 @@ def feat(x):
     _,_,Z=stft(x,SR,nperseg=512,noverlap=512-HOP);P=np.abs(Z)**2;fq=np.linspace(0,SR/2,257);m=lambda f:2595*np.log10(1+f/700)
     e=np.linspace(m(100),m(7500),27);B=np.array([np.interp(m(fq),[e[i],e[i+1],e[i+2]],[0,1,0]) for i in range(25)]);M=np.log(B@P+1e-7)
     M=np.maximum(M,M.max()-9);return ((M-M.mean())/M.std()).T
-L={1:"J1",2:"R1",4:"R2",6:"D1",7:"R3",8:"A1",9:"R4",11:"A2",12:"R5",13:"A3",15:"R6",18:"J3",19:"J4"};R={}
+L={1:"J1",2:"R1",4:"R2",6:"D1",7:"R3",8:"A1",9:"R4",11:"A2",12:"R5",13:"A3",15:"R6",18:"J3",19:"J4",21:"R7",22:"R8"};R={}
+R=json.load(open('mapa.json')) if len(sys.argv)>1 else {}   # dtw.py 21 22: solo esos clips
 for i,l in L.items():
+    if len(sys.argv)>1 and str(i) not in sys.argv[1:]: continue
     fs=sorted(glob.glob(f"vid/{i}_*.mp4"),key=lambda f:__import__('os').path.getmtime(f))
-    a=feat(au(f"voice/linea_{l}.mp3"));W=json.load(open("voice/linea_words.json"))[l];end=int(W[-1][2]*100)+4;a=a[:end]
+    a=feat(au("voice/linea_%s.mp3"%("H" if l=="R8" else l)));W=json.load(open("voice/linea_words.json"))[l];end=470 if l=="R8" else int(W[-1][2]*100)+4;a=a[:end]
     b=feat(au(fs[-1]));n,m=len(a),len(b);C=((a[:,None]-b[None])**2).mean(2)**.5
     D=np.full((n+1,m+1),1e9);D[0,:60]=np.arange(60)*.05
     bt=np.zeros((n+1,m+1),int)
