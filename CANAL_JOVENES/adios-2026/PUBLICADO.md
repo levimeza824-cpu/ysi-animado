@@ -3,3 +3,4 @@
 - TikTok 73107: envío 47ee6dd0-d3cd-4c06-9944-c757c712da4d
 - Instagram 91904: envío 65ce35c1-47a3-4045-b30a-c468bd41045d
 - NO va en YouTube ni Facebook: ahí sale el avión a la misma hora.
+- SALIERON (comprobado 7:06 PM Lima): TikTok https://www.tiktok.com/@dinero_en_1_minuto/video/7725622706456022292 · Instagram https://www.instagram.com/reel/Dhod7x1pRuf/

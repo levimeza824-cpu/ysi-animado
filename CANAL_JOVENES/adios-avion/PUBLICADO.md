@@ -6,3 +6,5 @@
 
 - 31 dic 2026, 5:59 PM Lima: el usuario dijo "Sí, cancélalo los 30 videos de una vez para programarlo". Las dos publicaciones de hoy 7 PM (9550144 YouTube, 9550147 Facebook) llevan ahora `last_flight_2026_voz.mp4`: con voces y sin letras en los diálogos.
 - Video: https://database.blotato.io/storage/v1/object/public/public_media/7ec8eead-bc4a-4ab9-b3f8-51651a0478e0/f19e3733-faea-4601-bfdf-40b852da5aca.mp4
+- SALIÓ (7:02 PM Lima, 31 dic 2026): YouTube https://www.youtube.com/watch?v=GHxr4bMBEjI · Facebook https://facebook.com/reel/3123869514625037/
+- Nota: tras cambiar un post con update_schedule, get_post_status se queda en "in-progress"; mirar con list_posts.
