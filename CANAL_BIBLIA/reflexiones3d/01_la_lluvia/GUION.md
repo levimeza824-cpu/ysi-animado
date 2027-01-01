@@ -1,0 +1,21 @@
+# Reflexión 1: "Jesús le arruinó el día" (unos 75 s, vertical, 3D). SIN APROBAR
+**Idea propia:** no la salvó de un peligro: le trajo a alguien. Rosa vende caldo en un carrito en la calle.
+**Personajes:** Rosa (35, trenza, mandil verde), don Julián (70, sombrero gastado, poncho gris), Jesús (pelo castaño oscuro, túnica crema, manto azul; diseño propio y siempre igual).
+
+| Seg | Imagen | Voz |
+|---|---|---|
+| 0–4 | Atardecer. Jesús, muy cerca, mira a Rosa encender su carrito. Levanta la mano al cielo y truena | JESÚS: Perdóname, hija. Hoy vas a llorar por mi culpa. |
+| 4–9 | Rosa cuenta sus monedas y mira la foto de su hijito | ROSA: Hoy vendo todo, Señor. Hoy pago el cuarto. |
+| 9–15 | Cae un aguacero. La gente corre, el toldo se dobla, se apaga el fuego | ROSA: ¡No, no, no! ¡Hoy no! |
+| 15–20 | El dueño del cuarto, bajo su paraguas | DUEÑO: Mañana quiero mis trescientos soles. O te vas. |
+| 20–27 | De noche, sola. Queda un solo plato. Un anciano empapado se mete bajo el toldo, temblando | JULIÁN: No tengo con qué pagarle. ROSA: Siéntese. Hoy nadie se queda con hambre. |
+| 27–34 | Él come. Ella se da vuelta y llora. Jesús está detrás, también llorando | ROSA: ¿Por qué, Señor? Solo te pedí un día bueno. |
+| 34–42 | Él prueba otra cucharada y se queda helado | JULIÁN: Este caldo… así lo hacía mi esposa. ROSA: Era la receta de mi mamá. |
+| 42–50 | Él saca una foto mojada: él, su esposa y una niña de trenza. Ella suelta el cucharón | JULIÁN: Llevo veinte años buscando a mi hija. ROSA: ¿Papá? |
+| 50–56 | Abrazo bajo la lluvia, que se vuelve dorada | (solo música y lluvia) |
+| 56–65 | Se ve lo que pasó: Julián iba a pasar de largo, hasta que empezó a llover | JESÚS: Pasó por esta calle cien veces. Solo la lluvia lo hizo detenerse. |
+| 65–75 | Jesús a la cámara, muy cerca; detrás, los dos ríen junto al carrito encendido | JESÚS: Tú ves la tormenta. Yo veo quién viene en camino. ¿A quién estás esperando tú? Escríbeme su nombre. |
+
+**Cierre sin pantalla negra:** el botón sale sobre la última escena. Facebook, TikTok e Instagram: "Envíaselo a quien extrañas y sígueme" (azul). YouTube: "…y suscríbete" (rojo). Las dos frases en la misma toma.
+**Pantalla:** 2 o 3 palabras abajo, nunca sobre la boca. Gancho seg 0–3: "¿POR QUÉ JESÚS LE HIZO ESTO?"
+**Costo:** unas 20 imágenes (1 crédito cada una) + unos 80 s de clips (1 crédito por segundo, Seedance mini 720p) + repeticiones = 110 a 130 de Higgsfield (hay 136,5). Voces: hasta 1.500 de ElevenLabs. Música: la que ya está pagada.
