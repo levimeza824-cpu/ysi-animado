@@ -29,3 +29,4 @@ Costo: unas 20 imágenes (25) + unos 80 s de clips (80) + repeticiones = hasta 1
 - Descartadas: 11 (Jesús repetido; se usa 11b) y 20 completa. El final son dos planos: 20a (detalle del nudo, de `20b.webp`) y 20b (Jesús a la cámara, de `20.webp`).
 - `entrega.py` → `escenas.jpg` y `voces_en_orden.mp3` (ya con las escenas calladas y "Sígueme": esa es la duración prevista del video).
 - Animar 75 s en ElevenLabs: 1080p real ~310.000 créditos; 720p ampliado ~60.000. Renovación: vie 8 ene 2027, 5:36 PM Lima. Con Higgsfield: unos 80–120 créditos (quedan 1,25).
+- **31 dic 2026: el usuario aprobó las escenas y las voces** (72,5 s). Falta: créditos, su sí al precio exacto de animar, y su sí para publicar.
