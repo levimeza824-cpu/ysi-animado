@@ -17,15 +17,15 @@ Objeto que abre y cierra: los pasadores. Mateo, 19 años, chimpunes gastados; su
 | 40–43 | Él, agarrado a su manto | MATEO: ¿Tú? ¿Por qué me quitaste mi sueño? |
 | 43–49 | Dron sobre la cancha llena: Mateo corre, se toca el pecho y se desploma; todo en silencio | JESÚS: En el minuto diez, tu corazón se iba a parar. |
 | 49–53 | La doctora señala la pantalla con el latido | JESÚS: Por esa caída te revisaron. Lo encontraron a tiempo. |
-| 53–58 | Lluvia: el papá corre con él en brazos, llorando | JESÚS: Y cuando te desmayaste, ¿quién te trajo corriendo? Tu papá. |
+| 53–58 | Lluvia: el papá corre con él en brazos, llorando | JESÚS: Y cuando te desmayaste, ¿quién te trajo corriendo? Tu papá. PAPÁ (corriendo, llorando): Perdóname, hijo. Yo sí creo en ti. |
 | 58–63 | Detalle de los pies de Jesús con la marca, junto a los chimpunes; sube a su cara | JESÚS: A mí también me hirieron los pies. Fue por ti. |
 | 63–70 | Abrazo muy cerca, luz dorada | MATEO: Pensé que me habías abandonado. JESÚS: Te estaba salvando la vida. |
 | 70–78 | Jesús le amarra bien los pasadores; el papá le da la mano; Jesús mira a la cámara | JESÚS: ¿De qué caída te levanté a ti? Cuéntamela. + Sígueme / Suscríbete |
 Costo: unas 20 imágenes (25) + unos 80 s de clips (80) + repeticiones = hasta 140 de Higgsfield (quedan 1,25) y hasta 1.800 de ElevenLabs.
 
 ## Estado (31 dic 2026)
-- Voces (5) y 20 escenas hechas: **6.331 de 6.500** créditos de ElevenLabs. No gastar más sin un sí.
+- Voces (5) y 20 escenas hechas: **6.398 de 6.500** (incluye `papa2.mp3`, frase añadida el 31 dic) créditos de ElevenLabs. No gastar más sin un sí.
 - Imágenes: `bytedance-seedream-5.5`, 212 créditos con la lámina como referencia. Originales en `img/orig/`; `prepara.py` las arregla gratis (curita, recortes) → `img/<n>.jpg`. Los enlaces dan una vista previa; antes de animar bajar las de 1536x2720 (`master_url`, flow `v1ikl4JQnjRjaBeGAwce`).
 - Descartadas: 11 (Jesús repetido; se usa 11b) y 20 completa. El final son dos planos: 20a (detalle del nudo, de `20b.webp`) y 20b (Jesús a la cámara, de `20.webp`).
-- `entrega.py` → `escenas.jpg` y `voces_en_orden.mp3` (52,8 s sin "Sígueme/Suscríbete" ni las escenas calladas; el video quedaría en unos 70–75 s).
+- `entrega.py` → `escenas.jpg` y `voces_en_orden.mp3` (ya con las escenas calladas y "Sígueme": esa es la duración prevista del video).
 - Animar 75 s en ElevenLabs: 1080p real ~310.000 créditos; 720p ampliado ~60.000. Renovación: vie 8 ene 2027, 5:36 PM Lima. Con Higgsfield: unos 80–120 créditos (quedan 1,25).
