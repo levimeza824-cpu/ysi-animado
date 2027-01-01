@@ -11,7 +11,7 @@ for i,x in enumerate(ids):
 c.save("escenas.jpg",quality=90)
 M,J,P,C,D="mateo jesus papa cazatalentos doctora".split()
 L=[(J,0,3.3),(M,0,2.72),(P,0,9),(M,2.72,4.85),(None,0,2),(C,0,9),(D,0,9),(None,0,5.5),(M,4.9,11.72),
-(J,3.35,6.5),(M,11.75,14.55),(J,6.55,9.7),(None,0,2.5),(J,9.72,13.1),(J,13.15,17.2),("papa2",0,9),(None,0,.6),(J,17.3,20.25),(M,14.65,17),(J,20.35,22.1),(None,0,3),(J,22.2,28.25)]
+(J,3.35,6.5),(M,11.75,14.55),(J,6.55,9.7),(None,0,2.5),(J,9.72,13.1),(J,13.15,17.2),("papa2",0,9),(None,0,.6),(J,17.3,20.25),(M,14.65,17),(J,20.35,22.1),(None,0,3),(J,22.2,29.65)]
 a=[];f=""
 for i,(v,s,e) in enumerate(L):
     a+= ["-f","lavfi","-t",str(e),"-i","anullsrc=r=44100:cl=mono"] if v is None else ["-i",f"voice/{v}.mp3"]
