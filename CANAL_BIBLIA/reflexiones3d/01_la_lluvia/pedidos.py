@@ -1,0 +1,32 @@
+"""Pedidos de clips de la reflexión 1. Escribe clip_req.json (hablados: imagen + voz real; acción: imagen como primer cuadro)."""
+import json
+J={1:"590266c1-8f1c-4cd3-a569-9a0eab197379",2:"3727199d-db49-430d-b313-efee8ffb6499",3:"66adc643-7c5a-4e3e-9232-786683e7bf97",4:"168d90af-19ba-43ff-9ccb-66ede291f6f7",5:"2dfd2973-8844-4ca7-b1a0-c166c7fe8297",6:"9fd8a24b-43d7-4933-bcb6-19e653b13e35",7:"4e09f8ff-67c2-4aeb-a565-2d7a32c0c092",8:"907e3dbb-ced2-49f5-8be4-f72aa29f8911",9:"ec6f3c64-0fa7-43d7-ae5e-2b35b57400c3",11:"74f7d3eb-28be-4015-beec-8e3e41df69ea",12:"b8171b85-d59e-432f-9b29-1487c7d7dbb8",13:"4946adc6-10d1-4cfc-b66f-af8bf58bf2dc",14:"ab049827-f2a7-4c50-803f-a5e88fbaa5e8",15:"4322c6f1-2fd4-4cdd-af37-d6499536b2c9",16:"5f0125c5-84fa-4538-b886-98c726f984eb",17:"8039809b-907f-48b1-910e-f994e8e453b4",18:"9900b706-54c7-4747-a17d-552667793394",19:"a7fda9bb-8557-40ee-a7c2-8fd906e84871",20:"3de6642c-d71d-448f-8b2d-82e89b566aa6"}
+A=json.load(open("aud.json")); G={l[0]:l[2] for l in json.load(open("guion.json"))["lineas"]}
+B={"model":"seedance_2_0_mini","resolution":"720p","aspect_ratio":"9:16"}
+T={1:("J1",4,"Jesus, tender and guilty, almost crying","His fingers keep slowly loosening the rope knot on the pole, a tear runs down; he looks at the camera; very slow push-in, wind moves his hair and the green awning."),
+2:("R1",5,"The woman, hopeful and smiling, looking up to the sky","She holds the photograph against her chest, steam rises from the pot; slow push-in."),
+4:("R2",4,"*The woman, desperate, crying out","Heavy rain falls on her, her open hands shake, water drips from her hair; slight handheld camera."),
+6:("D1",5,"The landlord, cold and threatening","He points his finger and keeps the umbrella still; rain falls around; slow low push-in."),
+7:("R3",6,"*The woman, crying with a broken voice, looking up at the sky","After speaking she lowers her head and sobs with her mouth closed. Behind her Jesus stays silent with his mouth closed, crying, his hand gently reaching toward her shoulder. Heavy rain, slow push-in."),
+8:("A1",4,"The old man, kind, tired and shivering","He holds the awning up with both hands, rain drips from his hat; slow push-in."),
+9:("R4",5,"*The woman, kind, sniffling, with a soft smile","She holds the steaming bowl out to the old man with both hands; the old man in the foreground stays silent and still turned away; gentle slow push-in."),
+11:("A2",5,"The old man, stunned, speaking slowly","He has just tasted the soup; the spoon trembles in his hand, steam rises, tears fill his eyes; slow push-in to his face."),
+12:("R5",4,"*The woman, surprised and curious","She stops wiping the ladle; slow push-in."),
+13:("A3",4,"The old man, voice trembling, about to cry","His hands hold the old photograph against his chest, its back toward us; no drawn motion lines; slow push-in."),
+15:("R6",4,"*The woman, in shock, whispering","Her eyes fill with tears and one tear falls, her chin trembles; then she stays silent with parted lips and an emotional smile slowly appears; slow push-in."),
+18:("J3",4,"Jesus, tender, with a small smile","He shows the rope on his open palms, soft rain falls; slow push-in."),
+19:("J4",7,"Jesus, intimate and loving, looking straight into the camera","Small natural nods and soft blinks, hair moves in the breeze, the golden light grows; very slow push-in to his face.")}
+W={1:"Jesus",18:"Jesus",19:"Jesus"}
+C={3:(4,"Sudden storm: the green awning flaps violently and tears away from her hands, the loose rope whips in the wind, heavy rain pours, Rosa struggles to hold the awning with both hands, people run away in the background splashing. Dynamic low camera moving slightly sideways."),
+5:(4,"The soup keeps pouring out of the tipped pot and mixes with the rain water, steam rises, one coin rolls and falls flat, rain splashes on the stones. Camera glides slowly forward at ground level. The woman's legs stay still, then her knees bend and she starts to kneel down."),
+14:(4,"The two old hands tremble slightly, raindrops fall on the photograph, the thumb softly strokes the edge of the paper, the picture inside the photograph stays completely still like printed paper. Slow push-in to the girl with the braid."),
+16:(5,"They hug tightly and rock gently, both crying and smiling with eyes closed, his hand softly pats her back, golden rain falls, the sun rises brighter behind them. Camera slowly orbits a little around them."),
+17:(4,"The old man walks slowly from left to right looking down at the photograph, natural steps with feet firmly on the ground, he does not stop; behind him the woman serves soup to the customer and does not see him. Camera tracks sideways with him."),
+20:(7,"Jesus pulls the rope and ties the knot firmly around the pole, then smiles and turns his face a little to look at the camera, mouth closed. Behind him the woman and the old man laugh together and serve soup to the happy customers, steam rises, sun rays shine. Gentle slow push-in.")}
+R=[]
+for i,(k,d,who,h) in T.items():
+    f=who.startswith("*") or i==2; who=who.lstrip("*"); He,his=("She","her") if f else ("He","his")
+    R.append({"index":i,"params":{**B,"duration":d,"generate_audio":True,"prompt":f"3D cartoon family animated film shot. Keep exactly the same character, clothes, framing, art style and place as the reference image. {who}, speaks. {He} says in Spanish exactly the voice line of the reference audio: \"{G[k]}\" Precise lip sync: {his} mouth starts moving at the very first instant, opens and closes with every word at the same rhythm as the reference audio, and closes when the voice stops. Nobody else speaks. {h} The face stays fully visible, body and hair move gently from the first to the last frame, never frozen. Exactly two arms. One continuous shot, no cuts, no text, no music.","medias":[{"role":"image_references","value":J[i]},{"role":"audio_references","value":A[k]}]}})
+for i,(d,p) in C.items():
+    R.append({"index":i,"params":{**B,"duration":d,"generate_audio":False,"prompt":f"3D cartoon family animated film shot, keep the exact characters, faces and art style. {p} Nobody speaks. The movement starts in the very first frame and never stops. Smooth natural motion, one continuous take, no cuts, no text.","medias":[{"role":"start_image","value":J[i]}]}})
+json.dump({"c1":R[:10],"c2":R[10:]},open("clip_req.json","w"),ensure_ascii=False); print(len(R),sum(r["params"]["duration"] for r in R),[r["index"] for r in R])

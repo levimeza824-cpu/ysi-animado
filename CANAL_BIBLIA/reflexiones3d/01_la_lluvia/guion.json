@@ -1,0 +1,16 @@
+{"cola":1.9,"max_pausa":0.2,"max_pausa_dialogo":0.3,"lineas":[
+["J1","J","Perdóname, hija. Hoy vas a llorar por mi culpa.",0.45],
+["R1","R","Hoy vendo todo, Señor. Hoy pago el cuarto.",3.0],
+["R2","R","¡No, no, no! ¡Hoy no!",2.1],
+["D1","D","Mañana quiero mis trescientos soles. O te vas.",0.6],
+["R3","R","¿Por qué, Señor? Solo te pedí un día bueno.",1.5],
+["A1","A","Déjeme ayudarla, hijita.",0.7],
+["R4","R","Es el último plato. Tome, está temblando.",0.75],
+["A2","A","Este caldo. Así lo hacía mi esposa.",0.25],
+["R5","R","Es la receta de mi mamá.",0.5],
+["A3","A","Veinte años llevo buscando a mi Rosita.",2.2],
+["R6","R","¿Papá?",5.0],
+["J2","J","Pasó por esta calle cien veces.",0.2],
+["J3","J","Yo solté la cuerda para que se detuviera.",0.4],
+["J4","J","Tú ves la tormenta. Yo veo quién viene en camino. ¿A quién estás esperando tú? Escríbeme su nombre.",0.2],
+["J5","J","Y envíale este video a alguien que hoy la está pasando mal. Sígueme para más.",0.0]]}

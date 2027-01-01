@@ -163,3 +163,9 @@ CANAL_HISTORIA/caso_*/vid/.*
 CANAL_HISTORIA/caso_*/fb/voice/*.wav
 CANAL_HISTORIA/caso_*/out/Premio.mp4
 ESPANOL/*/sound/mix.flac
+
+CANAL_BIBLIA/reflexiones3d/*/sound/
+CANAL_BIBLIA/reflexiones3d/*/voice/*.wav
+CANAL_BIBLIA/reflexiones3d/*/vid/
+CANAL_BIBLIA/reflexiones3d/*/out/
+CANAL_BIBLIA/reflexiones3d/*/img/*.png

@@ -1,4 +1,4 @@
-# Reflexión 1: "Jesús le arruinó el día" (unos 75 s, vertical, 3D). SIN APROBAR
+# Reflexión 1: "Jesús le arruinó el día" (unos 75 s, vertical, 3D). HECHO el 31 dic 2026 (1:04, falta el sí para publicar)
 **Idea propia:** no la salvó de un peligro: le trajo a alguien. Rosa vende caldo en un carrito en la calle.
 **Personajes:** Rosa (35, trenza, mandil verde), don Julián (70, sombrero gastado, poncho gris), Jesús (pelo castaño oscuro, túnica crema, manto azul; diseño propio y siempre igual).
 
@@ -27,7 +27,7 @@ El usuario preguntó si se puede con los personajes que ya tiene: sí, con su l�
 Por corregir en el video: Rosa al fondo de la imagen 1 debe llevar chompa mostaza y mandil verde; don Julián un poco más de dibujo (ojos más grandes).
 **Pedido del usuario:** "Debes hacer similar a los videos que te mandé. Similar, idéntico." → estilo 3D de dibujo (piel lisa, ojos grandes, cejas gruesas, mejillas rosadas), no casi real. Su Jesús en ese estilo: `844603c7-4339-4efd-9393-72a84adccb2e` (muestras/4_tu_jesus_3d.png). Gastado en total: 5 de los 6 créditos. Para el video: cara más cerca y un poco más de textura en pelo y lana; rehacer a Rosa y don Julián en este estilo.
 
-## VERSIÓN 2 (tras saber que la llanta es la más vista). Reemplaza la tabla de arriba. Falta el sí del usuario para el gasto
+## VERSIÓN 2 (tras saber que la llanta es la más vista). Reemplaza la tabla de arriba. APROBADO por el usuario el 31 dic 2026 del usuario para el gasto
 Objeto que abre y cierra: LA CUERDA del toldo. Estilo 3D de dibujo, Jesús = `844603c7…`.
 | Seg | Imagen | Voz |
 |---|---|---|
