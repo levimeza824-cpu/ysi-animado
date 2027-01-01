@@ -26,3 +26,20 @@ Autorizó hasta 6 créditos de Higgsfield; gastados 3,75 (gpt_image_2_6, high, 1
 El usuario preguntó si se puede con los personajes que ya tiene: sí, con su lámina como referencia (`6048388b-…`), 1,25 por imagen. Ese Jesús en 3D NO está hecho todavía.
 Por corregir en el video: Rosa al fondo de la imagen 1 debe llevar chompa mostaza y mandil verde; don Julián un poco más de dibujo (ojos más grandes).
 **Pedido del usuario:** "Debes hacer similar a los videos que te mandé. Similar, idéntico." → estilo 3D de dibujo (piel lisa, ojos grandes, cejas gruesas, mejillas rosadas), no casi real. Su Jesús en ese estilo: `844603c7-4339-4efd-9393-72a84adccb2e` (muestras/4_tu_jesus_3d.png). Gastado en total: 5 de los 6 créditos. Para el video: cara más cerca y un poco más de textura en pelo y lana; rehacer a Rosa y don Julián en este estilo.
+
+## VERSIÓN 2 (tras saber que la llanta es la más vista). Reemplaza la tabla de arriba. Falta el sí del usuario para el gasto
+Objeto que abre y cierra: LA CUERDA del toldo. Estilo 3D de dibujo, Jesús = `844603c7…`.
+| Seg | Imagen | Voz |
+|---|---|---|
+| 0–4 | Jesús, muy cerca, desata la cuerda del toldo de Rosa; una lágrima; truena | JESÚS: Perdóname, hija. |
+| 4–9 | Rosa enciende su cocina y mira la foto de su hijito | ROSA: Hoy vendo todo, Señor. Hoy pago el cuarto. |
+| 9–16 | Aguacero. El toldo cae, la olla se vuelca, los clientes se van | ROSA: ¡No, no! ¡Hoy no! |
+| 16–21 | El dueño, bajo su paraguas | DUEÑO: Mañana quiero mis trescientos soles. O te vas. |
+| 21–28 | De noche, sola bajo la lluvia, de rodillas junto a la olla. Jesús detrás, llorando | ROSA: ¿Por qué, Señor? Solo te pedí un día bueno. |
+| 28–34 | Unas manos viejas levantan el toldo: un anciano empapado se detuvo a ayudarla | JULIÁN: Déjeme ayudarla, hija. |
+| 34–40 | Ella le sirve el único plato que quedó | ROSA: Es el último. Tome, está temblando. |
+| 40–47 | Él prueba y se queda helado | JULIÁN: Este caldo… así lo hacía mi esposa. |
+| 47–54 | Saca una foto mojada: él, su esposa y una niña de trenza | JULIÁN: Veinte años buscando a mi hija. ROSA: ¿Papá? |
+| 54–59 | Abrazo; la lluvia se vuelve dorada | (música) |
+| 59–66 | Jesús abre la mano: la cuerda. Se ve a Julián pasar de largo muchos días | JESÚS: Cien veces pasó por aquí. Yo solté la cuerda para que se detuviera. |
+| 66–75 | Jesús a la cámara | JESÚS: Tú ves la tormenta. Yo veo quién viene en camino. ¿A quién estás esperando tú? Escríbeme su nombre. |

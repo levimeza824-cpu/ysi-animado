@@ -20,3 +20,5 @@ El usuario mandó 6 videos de NEEC Production y pidió "ese mismo formato". Se c
 Imagen: 3D de película animada, noche azul para el dolor y dorado para la esperanza, primeros planos de ojos con lágrimas, fondo desenfocado. Cada uno habla con su boca. Casi sin narrador.
 
 **Lo que se puede mejorar:** 10–15 s de pantalla negra; palabras encima de la boca; marca de agua que se pasea; cara y pelo de Jesús cambian entre videos; polera con publicidad; siempre la misma lección ("te protegí de algo malo").
+
+**La más vista, según el usuario (31 dic 2026): la llanta.** Por qué es más fuerte: se ve a Jesús hacer el daño con sus manos en el segundo 0; un objeto (el clavo) abre y cierra la historia; dos sorpresas. Toda reflexión nueva lleva esas 3 cosas.
