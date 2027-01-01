@@ -22,3 +22,18 @@ Imagen: 3D de película animada, noche azul para el dolor y dorado para la esper
 **Lo que se puede mejorar:** 10–15 s de pantalla negra; palabras encima de la boca; marca de agua que se pasea; cara y pelo de Jesús cambian entre videos; polera con publicidad; siempre la misma lección ("te protegí de algo malo").
 
 **La más vista, según el usuario (31 dic 2026): la llanta.** Por qué es más fuerte: se ve a Jesús hacer el daño con sus manos en el segundo 0; un objeto (el clavo) abre y cierra la historia; dos sorpresas. Toda reflexión nueva lleva esas 3 cosas.
+
+## Vistas reales de @neecproduction (grabación del usuario, 31 dic 2026, 8:11 PM): 98 mil seguidores, 8 reels
+| Reel | Vistas |
+|---|---|
+| **La llanta** | **24,5 millones** (2,3 M me gusta · 17,7 mil comentarios · 288 mil republicaciones · 323 mil envíos · 198 mil guardados) |
+| Hospital | 1 millón |
+| Papas fritas (no visto) | 632 mil |
+| El vaso roto | 556 mil |
+| Jesús pide silencio (cinta en la boca) | 436 mil |
+| Navidad | 310 mil |
+| Cama de noche (no visto) | 222 mil |
+| Año nuevo (2:25, pura conversación) | 209 mil |
+Texto de la llanta: "Perdió el contrato, la novia y todo en un solo día… hasta que Jesús le enseñó el ¿POR QUÉ?". Lectura: se envía mucho más de lo que se comenta (18 a 1); la llanta es un caso excepcional (24 veces el segundo), lo normal de la cuenta es 200 mil a 1 millón.
+
+**Otro creador, @thefactory444 (60 s, 11 s de pantalla final):** el hijo grita a su mamá anciana "¡solo me das trabajo!"; Jesús: "Entonces me la llevo". Foto, recuerdos de ella cuidándolo, pide perdón. Cierre a la cámara: "No esperes a extrañarla para decirle que la amas". Sus vistas no se conocen. Gancho: una frase cruel de todos los días y una consecuencia inmediata. (Solo estructura: no copiar la historia.)
