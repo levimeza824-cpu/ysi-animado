@@ -114,3 +114,5 @@ Diana: fría, luego desesperada · Tomás: dolido, luego furioso · Rosa: chismo
 - Gastado: 381 créditos de ElevenLabs en las 2 miniaturas (`mini/`, hechas con `mini_caso.py`).
 - Tope AUTORIZADO (28 dic): 260 de Higgsfield (unos 45 imágenes y 170 s de clips con Seedance mini, 1 crédito por segundo) y 2.500 de ElevenLabs (voces). Saldos: 1.532 y unos 33.900.
 - Personajes: los de `img/mA.png` y `img/mB.png` son la referencia de Diana y Tomás.
+
+- **31 dic 2026 (pedido del usuario):** el caso pasa del mar 5 ene al **vie 1 ene 2027, 7 PM Lima** (2027-01-02T00:00Z): YouTube 9363449, Facebook 9363454, TikTok 9363457.
