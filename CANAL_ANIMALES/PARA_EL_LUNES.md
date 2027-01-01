@@ -5,7 +5,7 @@ Proyecto aparte. No mezclar con los demás canales.
 - Buscar antes si "Zoom Salvaje" ya existe. Otras opciones: "Zoom Salvaje Oficial", "Ojo Salvaje".
 - Nombre: Zoom Salvaje · Usuario: ZoomSalvaje (si está libre) · Categoría: Creador digital
 - Presentación: La naturaleza, muy de cerca 👁️ Animales raros y cosas que casi nadie ha visto.
-- Foto: `marca/perfil.png` · Portada: `marca/portada_facebook.jpg`
+- Logo: el ojo le pareció raro y da miedo (1 ene). 6 opciones nuevas en `marca/opciones/` (todos.png); recomendado el 1, ranita. FALTA que elija; después rehacer la portada con ese animal (la del ojo ya no sirve).
 
 ## 2. Conectarla a Blotato
 - 11 de 11 espacios ocupados: falta que el usuario diga cuál TikTok está bloqueado, para desconectarlo. Mirar antes lo programado en esa cuenta.
